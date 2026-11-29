@@ -54,3 +54,9 @@
     g.addEventListener('scroll', function () { requestAnimationFrame(zeig); }, { passive: true }); zeig();
   });
 })();
+
+/* Fahrbahnlinie zieht beim Scrollen mit (Nicolas 2026-11-29) */
+  (function () { var p = document.getElementById('fahrbahn-pfad'); if (!p || matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('ruhig')) return;
+    var l = p.getTotalLength(); p.style.strokeDasharray = '70 52'; var an = false;
+    function z() { an = false; var max = Math.max(1, document.documentElement.scrollHeight - innerHeight); p.style.strokeDashoffset = String(-scrollY * 0.6); p.parentNode.style.transform = 'translateY(' + (-(scrollY / max) * 18) + 'vh)'; }
+    addEventListener('scroll', function () { if (!an) { an = true; requestAnimationFrame(z); } }, { passive: true }); z(); })();

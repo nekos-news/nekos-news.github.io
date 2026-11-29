@@ -165,7 +165,7 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 /* Intro (~1,5 s): weich unscharfer, dunkler Grund -> Buchstaben ploppen einzeln auf -> das Logo fährt klein an seinen Platz oben
    -> Grund blendet weg, Papierstücke fliegen rein. Bei „Bewegung reduzieren“ entfällt alles. */
 #intro { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden;
-  background: rgba(6,14,38,0.62); -webkit-backdrop-filter: blur(18px) brightness(0.7); backdrop-filter: blur(18px) brightness(0.7);
+  background: rgba(3,8,22,0.8); -webkit-backdrop-filter: blur(18px) brightness(0.55); backdrop-filter: blur(18px) brightness(0.55);  /* dunkler, damit das K im Logo nicht untergeht (Nicolas 2026-11-29) */
   transition: opacity 0.3s steps(3, end), visibility 0.3s; }
 #intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%); }
 #intro::after { content: ""; position: absolute; inset: 0; background: url("/bilder/halbton_hell.png") 0 0 / 420px; pointer-events: none; transition: opacity 1s ease-in, filter 1s ease-in, transform 1s ease-in; }  /* Halbton in der Unschärfe (Nicolas 2026-11-29) */
@@ -1529,6 +1529,11 @@ body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(11,11,12,0
 .seitenfuss a { color: rgba(234,223,203,0.75); text-decoration: none; }
 .seitenfuss a:hover { color: var(--creme); }
 html.start-ansicht .seitenfuss, html:not(.start-ansicht) .seitenfuss { }
+
+/* Runde 2026-11-29 nachts */
+h2.zettel.neu-neko { text-transform: none !important; letter-spacing: 0 !important; font-size: 1.9rem !important; }
+h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px currentColor; paint-order: stroke fill; }
+.start-shop2 .ausschnitt { background-color: #0b0b0c !important; background-image: none !important; }
 </style>
 </head>
 <body>
@@ -1908,7 +1913,7 @@ function mzVideoZeit(code, i) {
     /* Nur nach Datum, Anheften auf Instagram spielt hier keine Rolle (Wunsch Nicolas 2026-11-08) */
     var neu = alle.map(function (x, i) { return { x: x, t: mzVideoZeit(x.code, i) }; }).sort(function (p, q) { return q.t - p.t; }).map(function (o) { return o.x; }).slice(0, 24); if (!neu.length) return; /* alle 24 aus content.json statt 8 (Wunsch Nicolas 2026-11-09) */
     var sek = document.createElement('section'); sek.className = 'reels';
-    sek.innerHTML = '<div class="reels-kopf"><h2 class="zettel">Neu von Neko</h2></div><div class="reels-leiste"></div>';
+    sek.innerHTML = '<div class="reels-kopf"><h2 class="zettel neu-neko">Neu von <span class="klammer">[Neko]</span></h2></div><div class="reels-leiste"></div>';
     var leiste = sek.querySelector('.reels-leiste');
     neu.forEach(function (x, i) {
       var a = document.createElement('a'); a.className = 'reel'; a.href = 'https://www.instagram.com/p/' + x.code + '/'; a.rel = 'noopener'; a.style.setProperty('--n', i);
@@ -2086,8 +2091,8 @@ function mzVideoZeit(code, i) {
     '</ul><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen →</a></article>');
   kurz.insertAdjacentElement('afterend', top);
   /* 5. Wahlen als Zeitungsausschnitt mit kleiner Karte */
-  var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html"><span class="aus-kopf">Wahlen</span><b>Wer regiert eigentlich dein Bundesland?</b>' +
-    '<span class="mini-karte" aria-hidden="true"></span><span class="aus-text">Bundestag, alle 16 Länder und ein Werte-Test, der zeigt, welche Parteien zu dir passen.</span><span class="aus-los">Zur Karte →</span></a>');
+  var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html"><span class="aus-kopf">Wahlen</span><b>Wer hat gerade die Macht?</b>' +
+    '<span class="mini-karte" aria-hidden="true"></span><span class="aus-text">Im Bund und in deinem Bundesland. Und welche Partei zu dir passt.</span><span class="aus-los">Nachsehen →</span></a>');
   /* 6. Shop als ein Ausschnitt */
   var shop = neu('section', 'start-ausschnitt start-shop2', '<a class="ausschnitt dunkel" href="/shop.html#hoodie"><span class="polaroid"><img src="/bilder/shop/hoodie/bild_1.jpg" alt="Hoodie STOP – F*cking Fascists" loading="lazy"></span>' +
     '<span class="aus-rechts"><span class="aus-kopf">Bald im Shop</span><b>STOP – F*cking Fascists</b><span class="aus-text">Eine klare Linie. Und die überfährt man nicht.</span><span class="aus-los">Ansehen →</span></span></a>');
