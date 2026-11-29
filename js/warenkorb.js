@@ -115,7 +115,8 @@
   zug.addEventListener('focus', function () { zug.blur(); });  /* kein Springen durch Fokus-Scrollen */
   zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); oeffnen(); } });
   addEventListener('resize', function () { if (!fertig) setze(x); });
-  if (/^#(sticker|pins|kratzer|lifestyle)$/.test(location.hash)) { fertig = true; setze(t.clientWidth - 26); z.classList.add('offen', 'fertig'); hinter.classList.add('da'); document.body.classList.add('zip-auf'); }
+  if (/^#(sticker|pins|kratzer|lifestyle)$/.test(location.hash)) { fertig = true; setze(t.clientWidth - 26); z.classList.add('offen', 'fertig'); hinter.classList.add('da'); document.body.classList.add('zip-auf');
+    setTimeout(function () { var z2 = document.getElementById(location.hash.slice(1)); if (z2) z2.scrollIntoView({ block: 'center' }); }, 300); }  /* Bugfix 2026-11-30: Anker zeigen */
 })();
 /* Galerie am Desktop: Pfeile und mit der Maus ziehen (Nicolas 2026-11-29) */
 (function () {

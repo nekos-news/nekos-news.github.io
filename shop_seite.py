@@ -59,7 +59,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=11" defer></script>
+  <script src="/js/warenkorb.js?v=12" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -127,7 +127,7 @@ body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(8,8,8,0.9)
 .shop-wrap { gap: 0 !important; }
 #shop.gruppe { margin-top: -2.2rem; }
 /* Warenkorb erst nach dem Aufziehen, sonst liegt er auf dem Zipper */
-body.shop-dunkel:not(.zip-auf) .wagen { opacity: 0; pointer-events: none; }
+body.shop-dunkel:not(.zip-auf) .wagen:not(.voll) { opacity: 0; pointer-events: none; }
 body.shop-dunkel .wagen { transition: opacity 0.4s; }
 /* gestickte Schrift: hell, leicht erhaben, mit feiner Stichkante */
 .stick, .shop-produkt h1.stick { margin: 0; font: 900 2.3rem/1.02 var(--sans) !important; text-transform: uppercase; color: #ece8e1 !important; letter-spacing: 0.01em;
@@ -204,6 +204,22 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
 .groessen-tabelle summary { cursor: pointer; font: 700 0.75rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #bdb7ae; text-decoration: underline dashed rgba(236,232,225,0.4); text-underline-offset: 4px; list-style: none; }
 .groessen-tabelle summary::-webkit-details-marker { display: none; }
 .groessen-tabelle p { margin: 0.5rem 0 0; font: 400 0.85rem/1.5 var(--sans); color: #d8d2c9; }
+/* Warenkorb-Blatt im Teddy-Look (Bugfix 2026-11-30: CSS fehlte nach dem Umbau) */
+.korb-grund { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 1rem; background: rgba(5,5,5,0.7); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.korb-grund[hidden] { display: none; }
+.korb-blatt { position: relative; width: min(26rem, 100%); max-height: 85vh; overflow: auto; padding: 1.3rem 1.1rem 1.1rem; color: #ece8e1; background: #111 url("/bilder/shop/teddy.jpg") 0 0 / 200px; border: 2px dashed rgba(236,232,225,0.45); border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,0.8); }
+.korb-blatt::before { display: none !important; }
+.korb-blatt h3 { margin: 0 0 0.6rem; font: 900 1.4rem var(--sans) !important; text-transform: uppercase; color: #ece8e1; background: none !important; padding: 0 !important; }
+.korb-zu { position: absolute; top: 0.6rem; right: 0.7rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 0; background: rgba(0,0,0,0.5); color: #ece8e1; font: 800 1.1rem var(--sans); cursor: pointer; }
+.korb-zeile { display: flex; align-items: center; gap: 0.7rem; padding: 0.7rem 0; border-bottom: 1px dashed rgba(236,232,225,0.25); }
+.korb-zeile img { width: 3.4rem; height: 3.4rem; object-fit: cover; border-radius: 6px; flex: none; }
+.kz-name { flex: 1; display: grid; font: 700 0.9rem var(--sans); } .kz-name small { opacity: 0.7; font-weight: 500; }
+.kz-menge { display: flex; align-items: center; gap: 0.45rem; }
+.kz-menge button { width: 2rem; height: 2rem; border-radius: 50%; border: 2px dashed rgba(236,232,225,0.5); background: transparent; color: #ece8e1; font: 800 1rem var(--sans); cursor: pointer; }
+.korb-summe { text-align: right; font: 700 0.85rem var(--sans); margin: 0.6rem 0 0; opacity: 0.8; }
+.korb-kasse { display: block; width: 100%; margin-top: 0.9rem; padding: 0.9rem; border: 0; border-radius: 10px; background: #c8603a; color: #fff; font: 800 0.9rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.5; }
+.korb-hinweis { font: 400 0.8rem/1.5 var(--sans); margin: 0.6rem 0 0; color: #bdb7ae; }
+.korb-leer { font: italic 400 0.95rem var(--lesen); }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }
 .zoom-grund[hidden] { display: none; }

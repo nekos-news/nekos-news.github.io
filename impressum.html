@@ -153,7 +153,7 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 .menue { position: fixed; z-index: 7; inset: 0; display: none; background: rgba(6,14,38,0.55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 .menue.offen { display: block; }
 .menue nav { position: absolute; top: calc(0.7rem + env(safe-area-inset-top, 0px)); right: max(0.8rem, env(safe-area-inset-right, 0px)); width: min(19rem, 82vw);
-  display: grid; gap: 0.55rem; padding: 1rem 1rem 1.1rem; background-color: var(--creme); background-image: var(--faser); transform: rotate(-1deg);
+  display: grid; gap: 0.55rem; padding: 1rem 1rem 1.1rem; background-color: var(--creme); background-image: var(--faser); transform: rotate(-1deg); max-height: calc(100dvh - 1.6rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); overflow-y: auto; overscroll-behavior: contain;
   filter: drop-shadow(0 4px 0 rgba(0,0,0,0.28)) drop-shadow(6px 16px 18px rgba(2,6,20,0.62)); }
 .menue nav > a, .menue summary { font-family: var(--sans); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--anthrazit);
   text-decoration: none; border-bottom: 2px solid var(--anthrazit); padding-bottom: 0.3rem; cursor: pointer; list-style: none; }
@@ -1567,6 +1567,12 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 .start-top li small { justify-self: start; padding: 0.15rem 0.45rem 0.1rem; background: var(--rost); color: var(--creme) !important; font-size: 0.58rem !important; transform: rotate(-1deg); }
 .start-top li b { font: 600 1rem/1.35 var(--lesen) !important; }
 .start-top .alle-lesen { background: none !important; color: var(--rost) !important; text-align: right !important; padding: 0.7rem 0 0 !important; margin: 0 !important; font-size: 0.8rem !important; }
+
+/* Bugfix 2026-11-30 */
+article h3 mark.kreis::after { top: -6%; bottom: -10%; left: -6%; right: -6%; }
+.macht-fakten .laender-reihe span { display: none; }
+.macht-fakten .laender-reihe { gap: 0.2rem 0.8rem; }
+.macht-fakten .laender-reihe b { white-space: nowrap; font-weight: 700; }
 </style>
 </head>
 <body>
@@ -1997,6 +2003,8 @@ function mzVideoZeit(code, i) {
   var fuss = wrap.querySelector('footer');
   function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function neu(tag, kl, html) { var x = document.createElement(tag); x.className = 'start-block ' + kl; x.innerHTML = html; return x; }
+  /* „Zum Artikel“ im Wichtigsten führt auf der Startseite nach /heute (Bugfix 2026-11-30) */
+  kurz.addEventListener('click', function (e) { if (!document.documentElement.classList.contains('start-ansicht')) return; var a = e.target.closest('a[href^="#m"]'); if (!a) return; e.preventDefault(); e.stopPropagation(); location.href = '/heute' + a.getAttribute('href'); }, true);
   /* Versprechen-Kopf entfernt (Nicolas 2026-11-29: doppelt zum „Wichtigsten“) */
   /* 3. Heute wichtig: Top 3 + ehrlich, wie es entsteht */
   var arts = Array.prototype.slice.call(wrap.querySelectorAll('section.gruppe:not(.start-block) article[id]'));
@@ -2020,7 +2028,7 @@ function mzVideoZeit(code, i) {
       var l = nach[k], r = (l && l.regierung) || {}, p = r.partei_mp || (r.koalition || [])[0]; return '<path d="' + K.laender[k].d + '" fill="' + (F[p] || '#9a948b') + '" fill-rule="evenodd"/>'; }).join('') + '</svg>';
     /* die wichtigsten Fakten in drei Zeilen */
     var b = W.bundestag, z = {}; W.laender.forEach(function (l) { var p = (l.regierung || {}).partei_mp; if (p) z[p] = (z[p] || 0) + 1; });
-    var reihe = Object.keys(z).sort(function (a, c) { return z[c] - z[a]; }).map(function (p) { return '<i style="background:' + (F[p] || '#9a948b') + '"></i>' + p + ' ' + z[p]; }).join('<span>·</span>');
+    var reihe = Object.keys(z).sort(function (a, c) { return z[c] - z[a]; }).map(function (p) { return '<b><i style="background:' + (F[p] || '#9a948b') + '"></i>' + p + ' ' + z[p] + '</b>'; }).join('');
     wahl.querySelector('.macht-fakten').innerHTML = '<li><small>Kanzler</small>' + (b.regierung.kanzler || '') + '</li><li><small>Bund</small>' + (b.regierung.koalition || '') + '</li><li><small>Länder (Regierungschef)</small><span class="laender-reihe">' + reihe + '</span></li>';
   }).catch(function () {});
 })();
@@ -2046,6 +2054,7 @@ function mzVideoZeit(code, i) {
     b.addEventListener('click', function (e) { e.stopPropagation(); zu(n); var o = n.classList.toggle('news-offen'); b.setAttribute('aria-expanded', o); });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.leiste-oben .news')) zu(null); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zu(null); });
   var norm = function (x) { return x.replace(/#.*$/, '').replace(/index\.html$/, '').replace(/\.html$/, ''); }, pfad = norm(location.pathname), schon = false;
   document.querySelectorAll('.news-wahl a').forEach(function (a) { var h = norm(a.getAttribute('href') || ''); if (h === pfad && !(schon && h === '/wahlen')) { a.setAttribute('aria-current', 'page'); if (h === '/wahlen') schon = true; } });
 })();
@@ -2065,6 +2074,7 @@ function mzVideoZeit(code, i) {
   function speichern() { try { localStorage.setItem('mz-hilfe', JSON.stringify(['gross','kontrast','ruhig','leicht'].filter(function (c) { return root.classList.contains(c); }))); } catch (e) {} }
   k.addEventListener('click', function (e) { e.stopPropagation(); var o = h.classList.toggle('hilfe-offen'); k.setAttribute('aria-expanded', o); });
   document.addEventListener('click', function (e) { if (!h.contains(e.target)) { h.classList.remove('hilfe-offen'); k.setAttribute('aria-expanded', false); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { h.classList.remove('hilfe-offen'); k.setAttribute('aria-expanded', false); } });
   h.querySelectorAll('[data-hilfe]').forEach(function (b) {
     var c = b.getAttribute('data-hilfe'); b.setAttribute('aria-pressed', root.classList.contains(c));
     b.addEventListener('click', function () { var an = root.classList.toggle(c); b.setAttribute('aria-pressed', an); speichern(); });
@@ -2379,6 +2389,7 @@ function mzVideoZeit(code, i) {
   if (tief && arts.indexOf(tief) >= 0) { i = arts.indexOf(tief); setzen(false); var hin = function () { w.scrollIntoView({ block: 'center' }); }, gescrollt = false;
     addEventListener('touchstart', function () { gescrollt = true; }, { once: true, passive: true }); addEventListener('wheel', function () { gescrollt = true; }, { once: true, passive: true });
     requestAnimationFrame(hin); setTimeout(function () { if (!gescrollt) hin(); }, 900); }
+  addEventListener('hashchange', function () { var t = location.hash && document.getElementById(location.hash.slice(1)); if (t && arts.indexOf(t) >= 0) { i = arts.indexOf(t); setzen(false); w.scrollIntoView({ block: 'center' }); } });  /* Bugfix 2026-11-30 */
 })();
 /* „Das Wichtigste“ als Story direkt im Zettel: ein Punkt nach dem anderen, läuft von selbst, tippen/wischen (Wunsch Nicolas 2026-11-08) */
 (function () {

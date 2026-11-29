@@ -68,7 +68,8 @@
     function vsLandKurz(k, land) { var L = vsLand(k); if (!L.length) return '';
       var drin = L.filter(function (e) { return e.im_landtag; }), raus = L.filter(function (e) { return !e.im_landtag; });
       return '<div class="vs-kurz"><h4 class="unterzeile">Verfassungsschutz</h4>' +
-        drin.map(function (e) { return '<details class="vs-k"><summary>' + chip(e.partei) + '<b>' + vsBegriff(e) + '</b><span class="vs-im">im Landtag</span></summary>' +
+        drin.map(function (e) { return '<details class="vs-k"><summary><span class="partei-chip' + (hell(e.partei) ? ' hell' : '') + '" style="--pf:' + f(e.partei) + '">' + esc(e.partei) + '</span><b>' + esc(e.einstufung || '') + '</b><span class="vs-im">im Landtag</span></summary>' +
+          '<p class="klein">Was heißt das? ' + vsBegriff(e) + '</p>' +
           (e.text ? '<p>' + esc(e.text) + '</p>' : '') + (e.seit ? '<p class="klein">Seit ' + esc(e.seit) + '</p>' : '') + (e.gerichtlich ? '<p class="klein">' + esc(e.gerichtlich) + '</p>' : '') + (e.teil ? '<p class="klein">Betrifft nur einen Teil: ' + esc(e.teil) + '</p>' : '') + '</details>'; }).join('') +
         (raus.length ? '<p class="vs-raus">Außerdem beobachtet, nicht im Landtag: ' + raus.map(function (e) { return esc(e.partei); }).join(', ') + '</p>' : '') +
         quellenHtml([].concat.apply([], L.map(function (e) { return e.quellen || []; })).filter(function (u, i, a) { return a.indexOf(u) === i; })) + '</div>'; }
@@ -110,7 +111,7 @@
     var draussen = bt.nicht_im_bundestag ? Object.keys(bt.nicht_im_bundestag) : [];
     /* Merksatz ganz oben */
     wurzel.querySelector('#merksatz').innerHTML = 'Die letzte ' + bg('bundestag', 'Bundestagswahl') + ' war am <b>' + datum(bt.wahl_datum, true) + '</b>. Seitdem regieren ' +
-      und(regFr.map(function (x) { return pw(x.partei); })) + ' zusammen in einer ' + bg('koalition') + (kanzler ? '. ' + bg('kanzler') + ' ist <b>' + esc(kanzler) + '</b>' + (kanzlerPartei ? ' (' + pw(kanzlerPartei) + ')' : '') : '') + '.' +
+      und(regFr.map(function (x) { return pw(x.partei); })) + ' zusammen in einer ' + bg('koalition') + (kanzler ? '. ' + bg('kanzler') + ' ist <b>' + esc(kanzler) + '</b>' + (kanzlerPartei ? '<span class="nw"> (' + pw(kanzlerPartei) + ')</span>' : '') : '') + '.' +
       (bt.naechste_wahl ? ' Die nächste Wahl ist ' + esc(bt.naechste_wahl.replace(/\s*\(.*\)$/, '')) + '.' : '');
     /* Wie funktionieren Wahlen? */
     var st = D.statistik || [];
@@ -171,7 +172,7 @@
         return '<g class="land" data-land="' + k + '" tabindex="0" role="button" aria-label="' + esc(l.land) + ': ' + esc(((l.regierung && l.regierung.koalition) || []).join(', ')) + '">' +
           '<path class="flaeche" d="' + g.d + '" fill="' + fuellung(l) + '" fill-rule="evenodd"/>' + lagen(g, l) + '<path class="rand" d="' + g.d + '" fill="none" fill-rule="evenodd"/>' +
           (g.mitte && vsLand(k).some(function (e) { return e.im_landtag && hoechste(e); }) ? '<g class="vs-punkt" transform="translate(' + (g.mitte[0] + (klein ? 14 : 0)) + ',' + (g.mitte[1] - (klein ? 14 : 0)) + ')"><circle r="11"/><text y="5" text-anchor="middle">!</text></g>' : '') +
-          (klein && g.mitte ? '<circle class="tipp-feld" cx="' + g.mitte[0] + '" cy="' + g.mitte[1] + '" r="16"/>' : '') + '</g>'; }).join('');
+          (klein && g.mitte ? '<circle class="tipp-feld" cx="' + g.mitte[0] + '" cy="' + g.mitte[1] + '" r="24"/>' : '') + '</g>'; }).join('');
       kz.innerHTML = '<svg class="de-svg" viewBox="' + KARTE.viewBox + '" role="group" aria-label="Deutschlandkarte: Wer regiert in welchem Bundesland"><defs>' + defs + '</defs>' + flaechen + '</svg>';
       var regParteien = {}; laender.forEach(function (l) { ((l.regierung && l.regierung.koalition) || []).forEach(function (p) { regParteien[p] = 1; }); });
       var vsAn = Object.keys(VS.laender || {}).some(function (k) { return vsLand(k).some(function (e) { return e.im_landtag && hoechste(e); }); });

@@ -146,6 +146,8 @@
       zu.addEventListener('click', schliessen);
       karte = document.createElement('div'); karte.className = 'wt-karte';
       grund.appendChild(zu); grund.appendChild(karte); document.body.appendChild(grund);
+      grund.addEventListener('click', function (e) { if (e.target === grund) schliessen(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && grund && !grund.hidden) schliessen(); });  /* Bugfix 2026-11-30 */
     }
     grund.hidden = false; document.documentElement.style.overflow = 'hidden';
     if (st.fertig) ergebnis(); else if (st.i >= FRAGEN.length) gewichten(); else if (st.i === 0 && !Object.keys(st.a).length) intro(); else frage();
