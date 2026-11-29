@@ -48,7 +48,9 @@ def bestenliste():
         auswahl.sort(key=lambda a: (-a.get("krass", 0), a["datum"]), reverse=False)
         auswahl = sorted(auswahl, key=lambda a: (-a.get("krass", 0), -datetime.date.fromisoformat(a["datum"]).toordinal()))[:anzahl]
         # Ohne Kopfzettel und ohne Platzierungen; Überschrift = Zeitraum (Wunsch Nicolas 2026-11-08)
-        teile = ['<div class="wrap">', '  <section class="gruppe" id="liste">\n    <h2 class="zettel zettel-gross">%s</h2>' % titel]
+        von = heute - datetime.timedelta(days=tage - 1)
+        zeitraum = (f"{von:%d.%m.} – {heute:%d.%m.%Y}" if tage <= 31 else f"{von:%d.%m.%Y} – {heute:%d.%m.%Y}") + f" · die {len(auswahl)} wichtigsten Meldungen"
+        teile = ['<div class="wrap">', '  <section class="gruppe" id="liste">\n    <h2 class="zettel zettel-gross">%s</h2>\n    <p class="zeitraum">%s</p>' % (titel, zeitraum)]  # Zeitraum, damit Woche und Jahr unterscheidbar sind (UI-Runde 2026-11-29)
         if not auswahl:
             teile.append('    <article class="papier riss"><p>Noch keine Meldungen gesammelt.</p></article>')
         for i, a in enumerate(auswahl, 1):
@@ -238,6 +240,9 @@ b .begriff, .begriff b { font-weight: inherit; }
 .de-svg .land path.flaeche, .de-svg .land path.lage { stroke: none !important; }
 .de-svg .land path.rand { pointer-events: none; }
 .wahl-lead { margin: -0.6rem 0 0; color: var(--creme); font: 600 1.02rem/1.5 var(--lesen); text-shadow: 0 1px 2px rgba(0,0,0,0.5); }
+.wahl-sprung { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: -0.6rem; }
+.wahl-sprung a { font: 800 0.74rem var(--sans); letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; padding: 0.55rem 0.8rem 0.5rem; color: var(--anthrazit); background-color: var(--papier-3); background-image: var(--faser); }
+.wahl-sprung a:last-child { background-color: var(--rost); color: var(--creme); }
 .wahl-lead .lead-bsp { background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; padding: 0.04em 0.32em 0.02em; }
 .karte-schluessel { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; }
 .karte-schluessel span { display: inline-flex; align-items: center; gap: 0.35rem; }
@@ -385,7 +390,9 @@ html.kontrast .begriff:not(.partei-wort) { background: #000 !important; color: #
    zarter Rost-Kasten, normale Schrift; Parteien nur mit kleinem Farbpunkt statt bunter Etiketten */
 #wahlen .begriff:not(.partei-wort), .info-blatt .begriff:not(.partei-wort) { background: none !important; background-image: none !important; color: inherit !important; font-weight: inherit !important; transform: none !important; padding: 0 !important; border-bottom: 2px solid rgba(200,96,58,0.75); }
 #wahlen .begriff.partei-wort, .info-blatt .begriff.partei-wort { background: none !important; background-image: none !important; color: inherit !important; font: inherit !important; font-weight: 700 !important; letter-spacing: 0 !important;
-  transform: none !important; box-shadow: none !important; padding: 0 !important; display: inline !important; vertical-align: baseline !important; line-height: inherit !important; border-bottom: 2px solid rgba(200,96,58,0.75); }
+  transform: none !important; box-shadow: none !important; padding: 0 !important; display: inline !important; vertical-align: baseline !important; line-height: inherit !important; border-bottom: 0 !important; }
+#bundestag p, #laender p, .info-blatt p { line-height: 1.55 !important; }
+#wahlen .begriff:not(.partei-wort), .info-blatt .begriff:not(.partei-wort) { border-bottom-style: dotted !important; }
 #wahlen .begriff.partei-wort::before, .info-blatt .begriff.partei-wort::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: var(--pf); margin-right: 0.25em; vertical-align: 0.08em; }
 .wahl-lead .lead-bsp { background: none !important; border-bottom: 2px solid #f0a07e; padding: 0 !important; }
 .begriff.partei-wort { text-decoration: none; background: var(--pf); color: #fff; font: 800 0.8em var(--sans); letter-spacing: 0.02em; padding: 0.12em 0.4em 0.08em; margin: 0 0.05em;
@@ -428,6 +435,7 @@ def wahlen():
   <section class="gruppe" id="wahlen">
     <h2 class="zettel zettel-gross">Wahlen</h2>
     <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles <span class="lead-bsp">Unterstrichene</span> kannst du antippen.</p>
+    <nav class="wahl-sprung"><a href="#bundestag">Bundestag</a><a href="#laender">Länder-Karte</a><a href="#wahltest">Werte-Test starten</a></nav>
     <span id="wahl-stand"></span>
     <p class="wahl-laedt">Wahldaten werden geladen …</p>
     <article class="papier riss" id="bundestag">

@@ -38,14 +38,15 @@ def inhalt():
         <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
         <ul class="details"><li>Dicker Stick auf dem Rücken</li><li>Weiche Teddy-Struktur, weiter Schnitt</li><li>Bauchtasche mit Reißverschluss</li><li>Tunnelzug an den Ärmeln</li></ul>
         <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span>{GROESSEN}</div>
+        <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
         <button type="button" class="in-korb">In den Warenkorb</button>
-        <p class="hinweis-klein">Bestellen geht noch nicht. Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
+        <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
       </div>
     </article>
     <div class="bald-kopf" id="lifestyle"><span class="kicker">Als Nächstes</span></div>
     <div class="bald-reihe">
-      <article class="bald-teil" id="kappe"><div class="bald-bild"><img src="bilder/shop/pix_kappe.png" alt="" width="22" height="22"></div><b>MENSCH.</b><small>Kappe · bald</small></article>
-      <article class="bald-teil" id="sticker"><div class="bald-bild"><img src="bilder/shop/pix_sticker_product.png" alt="" width="22" height="22"></div><b>You are the product</b><small>Sticker · bald</small></article>
+      <article class="bald-teil" id="kappe"><div class="bald-bild"><span>MENSCH.</span></div><small>Kappe · bald</small></article>
+      <article class="bald-teil" id="sticker"><div class="bald-bild"><span>You are<br>the product</span></div><small>Sticker · bald</small></article>
     </div>
   </section>
   {WAGEN}
@@ -88,16 +89,20 @@ body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::
 .shop-produkt .groessen button[aria-pressed="true"] { background: #f3efe8; color: #0b0b0c; border-color: #f3efe8; }
 .shop-produkt button.in-korb { width: 100%; padding: 1.05rem; border: 0; background: #c8603a !important; background-image: none !important; color: #fff; font: 800 0.88rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; transform: none !important; box-shadow: none; }
 .shop-produkt button.in-korb.drin { background: #3f7a3a !important; }
+.bald-info { margin: 0.2rem 0 0; font: 400 0.9rem/1.5 var(--sans); color: #d8d2c9; }
+.bald-info b { color: #f3efe8; }
 .hinweis-klein { margin: 0; font: 400 0.78rem/1.5 var(--sans); color: #8a857e; }
 .bald-kopf { margin-top: 0.6rem; border-top: 1px solid #2a2a2c; padding-top: 1.4rem; }
 .bald-reihe { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
 .bald-teil { display: grid; gap: 0.3rem; color: #f3efe8; }
-.bald-teil .bald-bild { aspect-ratio: 4 / 5; overflow: hidden; background: #161617; }
+.bald-teil .bald-bild { aspect-ratio: 4 / 5; overflow: hidden; background: #161617; border: 1px solid #2a2a2c; display: grid; place-items: center; text-align: center; padding: 0.8rem; }
+.bald-teil .bald-bild span { font: 900 1.25rem/1.05 var(--sans); text-transform: uppercase; color: transparent; -webkit-text-stroke: 1px #6b6762; }  /* statt verschwommener Bilder (Nicolas 2026-11-29) */
 .bald-teil img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; filter: blur(6px) brightness(0.55) grayscale(0.4); transform: scale(1.15); }
 .bald-teil b { font: 800 0.9rem var(--sans); text-transform: uppercase; margin-top: 0.3rem; }
 .bald-teil small { font: 600 0.72rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: #8a857e; }
 body.shop-dunkel .wagen { background: #f3efe8 !important; background-image: none !important; color: #0b0b0c !important; }
 body.shop-dunkel .wagen .anzahl { background: #c8603a; color: #fff; }
+@media (min-width: 700px) { .shop-held, .shop-produkt .galerie { margin-inline: 0; } .shop-produkt .galerie { padding-inline: 0; scroll-padding-inline: 0; } .shop-held .held-bild { height: 40rem; } .held-text { width: auto; left: 1.4rem; right: 1.4rem; } }
 html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dunkel .held-text p { color: #fff; }
 </style>
 """

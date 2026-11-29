@@ -1508,6 +1508,27 @@ html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross {
 .start-shop2 .aus-kopf, .start-shop2 .aus-los { color: #f0a07e; }
 .wrap > .start-held + .kurz { margin-top: 0; }
 html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color: #000 !important; clip-path: none; }
+
+/* ===== UI-Runde 2026-11-29 (Review): nichts verdecken, einheitliche Zustände, klarer Abschluss ===== */
+/* 1. Unten ein dunkler Verlauf hinter den festen Knöpfen, damit kein Text hart darunter verschwindet; mehr Platz am Seitenende */
+.fussband { transition: opacity 0.3s; position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: calc(6.2rem + env(safe-area-inset-bottom, 0px)); pointer-events: none;
+  background: linear-gradient(to top, rgba(5,15,39,0.97) 0%, rgba(5,15,39,0.85) 45%, rgba(5,15,39,0) 100%); }
+body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(11,11,12,0.97) 0%, rgba(11,11,12,0.85) 45%, rgba(11,11,12,0) 100%); }
+.wrap { padding-bottom: 9rem !important; }
+.leiste .hoch[hidden] { display: none !important; }
+/* 5. News-Menü: alle Einträge im gleichen Papierton, aktiv = Rost mit Häkchen */
+.news-wahl a, .news-wahl a:nth-child(n) { background-color: var(--papier-3) !important; color: var(--anthrazit) !important; }
+.news-wahl a[aria-current] { background-color: var(--rost) !important; color: var(--creme) !important; box-shadow: none; }
+.news-wahl a[aria-current]::after { content: " ✓"; }
+/* 6. Menü-Hintergrund dunkler, damit es nicht mit dem Inhalt konkurriert */
+.news-offen::before { content: ""; position: fixed; inset: 0; z-index: -1; background: rgba(3,8,22,0.82); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); pointer-events: none; }
+/* 25. Seitenfuß mit Impressum, Datenschutz, Kontakt */
+.seitenfuss { position: relative; z-index: 2; width: min(33rem, 84vw); margin: -6.5rem auto 0; padding: 0 0 8.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.1rem;
+  font: 600 0.78rem var(--sans); letter-spacing: 0.03em; }
+.zeitraum { margin: 0.2rem 0 0.4rem; text-align: center; font: 400 0.78rem var(--maschine); letter-spacing: 0.06em; color: rgba(234,223,203,0.8); }
+.seitenfuss a { color: rgba(234,223,203,0.75); text-decoration: none; }
+.seitenfuss a:hover { color: var(--creme); }
+html.start-ansicht .seitenfuss, html:not(.start-ansicht) .seitenfuss { }
 </style>
 </head>
 <body class="shop-dunkel">
@@ -1701,16 +1722,20 @@ body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::
 .shop-produkt .groessen button[aria-pressed="true"] { background: #f3efe8; color: #0b0b0c; border-color: #f3efe8; }
 .shop-produkt button.in-korb { width: 100%; padding: 1.05rem; border: 0; background: #c8603a !important; background-image: none !important; color: #fff; font: 800 0.88rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; transform: none !important; box-shadow: none; }
 .shop-produkt button.in-korb.drin { background: #3f7a3a !important; }
+.bald-info { margin: 0.2rem 0 0; font: 400 0.9rem/1.5 var(--sans); color: #d8d2c9; }
+.bald-info b { color: #f3efe8; }
 .hinweis-klein { margin: 0; font: 400 0.78rem/1.5 var(--sans); color: #8a857e; }
 .bald-kopf { margin-top: 0.6rem; border-top: 1px solid #2a2a2c; padding-top: 1.4rem; }
 .bald-reihe { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
 .bald-teil { display: grid; gap: 0.3rem; color: #f3efe8; }
-.bald-teil .bald-bild { aspect-ratio: 4 / 5; overflow: hidden; background: #161617; }
+.bald-teil .bald-bild { aspect-ratio: 4 / 5; overflow: hidden; background: #161617; border: 1px solid #2a2a2c; display: grid; place-items: center; text-align: center; padding: 0.8rem; }
+.bald-teil .bald-bild span { font: 900 1.25rem/1.05 var(--sans); text-transform: uppercase; color: transparent; -webkit-text-stroke: 1px #6b6762; }  /* statt verschwommener Bilder (Nicolas 2026-11-29) */
 .bald-teil img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; filter: blur(6px) brightness(0.55) grayscale(0.4); transform: scale(1.15); }
 .bald-teil b { font: 800 0.9rem var(--sans); text-transform: uppercase; margin-top: 0.3rem; }
 .bald-teil small { font: 600 0.72rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: #8a857e; }
 body.shop-dunkel .wagen { background: #f3efe8 !important; background-image: none !important; color: #0b0b0c !important; }
 body.shop-dunkel .wagen .anzahl { background: #c8603a; color: #fff; }
+@media (min-width: 700px) { .shop-held, .shop-produkt .galerie { margin-inline: 0; } .shop-produkt .galerie { padding-inline: 0; scroll-padding-inline: 0; } .shop-held .held-bild { height: 40rem; } .held-text { width: auto; left: 1.4rem; right: 1.4rem; } }
 html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dunkel .held-text p { color: #fff; }
 </style>
 <div class="wrap shop-wrap">
@@ -1736,14 +1761,15 @@ html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dun
         <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
         <ul class="details"><li>Dicker Stick auf dem Rücken</li><li>Weiche Teddy-Struktur, weiter Schnitt</li><li>Bauchtasche mit Reißverschluss</li><li>Tunnelzug an den Ärmeln</li></ul>
         <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div>
+        <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
         <button type="button" class="in-korb">In den Warenkorb</button>
-        <p class="hinweis-klein">Bestellen geht noch nicht. Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
+        <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
       </div>
     </article>
     <div class="bald-kopf" id="lifestyle"><span class="kicker">Als Nächstes</span></div>
     <div class="bald-reihe">
-      <article class="bald-teil" id="kappe"><div class="bald-bild"><img src="bilder/shop/pix_kappe.png" alt="" width="22" height="22"></div><b>MENSCH.</b><small>Kappe · bald</small></article>
-      <article class="bald-teil" id="sticker"><div class="bald-bild"><img src="bilder/shop/pix_sticker_product.png" alt="" width="22" height="22"></div><b>You are the product</b><small>Sticker · bald</small></article>
+      <article class="bald-teil" id="kappe"><div class="bald-bild"><span>MENSCH.</span></div><small>Kappe · bald</small></article>
+      <article class="bald-teil" id="sticker"><div class="bald-bild"><span>You are<br>the product</span></div><small>Sticker · bald</small></article>
     </div>
   </section>
   <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>
@@ -1751,12 +1777,14 @@ html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dun
 </div>
 <!-- AUSGABE-ENDE -->
 
+<nav class="seitenfuss" aria-label="Rechtliches"><a href="/neko.html">Über Neko</a><a href="/datenschutz.html">Datenschutz</a><a href="/impressum.html">Impressum</a><a href="mailto:neko.anfragen@gmail.com">Kontakt</a></nav>
+<div class="fussband" aria-hidden="true"></div>
 <div class="leiste" aria-label="Vorlesen und Navigation">
   <button id="btn-zurueck" type="button" hidden aria-label="Vorheriger Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/><path d="M20 6.2v11.6a1.1 1.1 0 0 1-1.72.9l-8.5-5.8a1.1 1.1 0 0 1 0-1.8l8.5-5.8A1.1 1.1 0 0 1 20 6.2z" fill="currentColor"/></svg></button>
   <button id="btn-lesen" type="button" hidden>&#x25B6;&#xFE0E; Alles anhören</button>
   <button id="btn-naechster" type="button" hidden aria-label="Nächster Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.2v11.6a1.1 1.1 0 0 0 1.72.9l8.5-5.8a1.1 1.1 0 0 0 0-1.8l-8.5-5.8A1.1 1.1 0 0 0 4 6.2z" fill="currentColor"/><rect x="16.4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/></svg></button>
   <span class="status" id="lese-status" aria-live="polite"></span>
-  <button type="button" class="hoch" aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6V5.4M5.6 11.6 12 5.2l6.4 6.4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button type="button" class="hoch" hidden aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6V5.4M5.6 11.6 12 5.2l6.4 6.4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 
 <script>
@@ -1999,7 +2027,7 @@ function mzVideoZeit(code, i) {
 (function () {
   var wrap = document.querySelector('.wrap[data-datum]'), fuss = wrap && wrap.querySelector('footer'); if (!fuss) return;
   var s = document.createElement('section'); s.className = 'mehr-news';
-  s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a></div>';
+  s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Letzte 7 Tage</a><a href="/jahr.html">Dieses Jahr</a></div>';
   wrap.insertBefore(s, fuss);
 })();
 /* Startseite (nur „/“), Konzept 2026-11-29 (Vault: Nekos News Shop.md, „Konzept Startseite“):
@@ -2032,6 +2060,12 @@ function mzVideoZeit(code, i) {
       var l = nach[k], r = (l && l.regierung) || {}, p = r.partei_mp || (r.koalition || [])[0]; return '<path d="' + K.laender[k].d + '" fill="' + (F[p] || '#9a948b') + '" fill-rule="evenodd"/>'; }).join('') + '</svg>';
   }).catch(function () {});
 })();
+/* Nach-oben-Knopf erst nach einem Bildschirm Scrollweg (UI-Runde 2026-11-29) */
+(function () { var h = document.querySelector('.leiste .hoch'), fb = document.querySelector('.fussband'), l = document.getElementById('btn-lesen'); if (!h) return;
+  var f = function () { h.hidden = scrollY < innerHeight * 0.9; if (fb) fb.style.opacity = (!h.hidden || (l && !l.hidden) || document.querySelector('.wagen')) ? '' : '0'; }; addEventListener('scroll', f, { passive: true }); f(); })();
+/* /heute: „Neu von Neko“ unter die Meldungen, damit die Artikel zuerst kommen */
+(function () { if (document.documentElement.classList.contains('start-ansicht')) return; var w = document.querySelector('.wrap[data-datum]'); if (!w) return;
+  var t = setInterval(function () { var r = w.querySelector('.reels'), f = w.querySelector('footer'), m = w.querySelector('.mehr-news'); if (!r) return; clearInterval(t); w.insertBefore(r, m || f || null); }, 200); setTimeout(function () { clearInterval(t); }, 8000); })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
 (function () {
   var letzte = -1;
@@ -2048,8 +2082,8 @@ function mzVideoZeit(code, i) {
     b.addEventListener('click', function (e) { e.stopPropagation(); zu(n); var o = n.classList.toggle('news-offen'); b.setAttribute('aria-expanded', o); });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.leiste-oben .news')) zu(null); });
-  var pfad = location.pathname.replace(/index\.html$/, '');
-  document.querySelectorAll('.news-wahl a').forEach(function (a) { if (a.getAttribute('href') === pfad) a.setAttribute('aria-current', 'page'); });
+  var norm = function (x) { return x.replace(/#.*$/, '').replace(/index\.html$/, '').replace(/\.html$/, ''); }, pfad = norm(location.pathname), schon = false;
+  document.querySelectorAll('.news-wahl a').forEach(function (a) { var h = norm(a.getAttribute('href') || ''); if (h === pfad && !(schon && h === '/wahlen')) { a.setAttribute('aria-current', 'page'); if (h === '/wahlen') schon = true; } });
 })();
 /* Burger-Menü */
 (function () {

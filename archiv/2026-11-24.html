@@ -1508,6 +1508,27 @@ html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross {
 .start-shop2 .aus-kopf, .start-shop2 .aus-los { color: #f0a07e; }
 .wrap > .start-held + .kurz { margin-top: 0; }
 html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color: #000 !important; clip-path: none; }
+
+/* ===== UI-Runde 2026-11-29 (Review): nichts verdecken, einheitliche Zustände, klarer Abschluss ===== */
+/* 1. Unten ein dunkler Verlauf hinter den festen Knöpfen, damit kein Text hart darunter verschwindet; mehr Platz am Seitenende */
+.fussband { transition: opacity 0.3s; position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: calc(6.2rem + env(safe-area-inset-bottom, 0px)); pointer-events: none;
+  background: linear-gradient(to top, rgba(5,15,39,0.97) 0%, rgba(5,15,39,0.85) 45%, rgba(5,15,39,0) 100%); }
+body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(11,11,12,0.97) 0%, rgba(11,11,12,0.85) 45%, rgba(11,11,12,0) 100%); }
+.wrap { padding-bottom: 9rem !important; }
+.leiste .hoch[hidden] { display: none !important; }
+/* 5. News-Menü: alle Einträge im gleichen Papierton, aktiv = Rost mit Häkchen */
+.news-wahl a, .news-wahl a:nth-child(n) { background-color: var(--papier-3) !important; color: var(--anthrazit) !important; }
+.news-wahl a[aria-current] { background-color: var(--rost) !important; color: var(--creme) !important; box-shadow: none; }
+.news-wahl a[aria-current]::after { content: " ✓"; }
+/* 6. Menü-Hintergrund dunkler, damit es nicht mit dem Inhalt konkurriert */
+.news-offen::before { content: ""; position: fixed; inset: 0; z-index: -1; background: rgba(3,8,22,0.82); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); pointer-events: none; }
+/* 25. Seitenfuß mit Impressum, Datenschutz, Kontakt */
+.seitenfuss { position: relative; z-index: 2; width: min(33rem, 84vw); margin: -6.5rem auto 0; padding: 0 0 8.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.1rem;
+  font: 600 0.78rem var(--sans); letter-spacing: 0.03em; }
+.zeitraum { margin: 0.2rem 0 0.4rem; text-align: center; font: 400 0.78rem var(--maschine); letter-spacing: 0.06em; color: rgba(234,223,203,0.8); }
+.seitenfuss a { color: rgba(234,223,203,0.75); text-decoration: none; }
+.seitenfuss a:hover { color: var(--creme); }
+html.start-ansicht .seitenfuss, html:not(.start-ansicht) .seitenfuss { }
 </style>
 </head>
 <body>
@@ -1791,12 +1812,14 @@ html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color
 </div>
 <!-- AUSGABE-ENDE -->
 
+<nav class="seitenfuss" aria-label="Rechtliches"><a href="/neko.html">Über Neko</a><a href="/datenschutz.html">Datenschutz</a><a href="/impressum.html">Impressum</a><a href="mailto:neko.anfragen@gmail.com">Kontakt</a></nav>
+<div class="fussband" aria-hidden="true"></div>
 <div class="leiste" aria-label="Vorlesen und Navigation">
   <button id="btn-zurueck" type="button" hidden aria-label="Vorheriger Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/><path d="M20 6.2v11.6a1.1 1.1 0 0 1-1.72.9l-8.5-5.8a1.1 1.1 0 0 1 0-1.8l8.5-5.8A1.1 1.1 0 0 1 20 6.2z" fill="currentColor"/></svg></button>
   <button id="btn-lesen" type="button" hidden>&#x25B6;&#xFE0E; Alles anhören</button>
   <button id="btn-naechster" type="button" hidden aria-label="Nächster Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.2v11.6a1.1 1.1 0 0 0 1.72.9l8.5-5.8a1.1 1.1 0 0 0 0-1.8l-8.5-5.8A1.1 1.1 0 0 0 4 6.2z" fill="currentColor"/><rect x="16.4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/></svg></button>
   <span class="status" id="lese-status" aria-live="polite"></span>
-  <button type="button" class="hoch" aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6V5.4M5.6 11.6 12 5.2l6.4 6.4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button type="button" class="hoch" hidden aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6V5.4M5.6 11.6 12 5.2l6.4 6.4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 
 <script>
@@ -2039,7 +2062,7 @@ function mzVideoZeit(code, i) {
 (function () {
   var wrap = document.querySelector('.wrap[data-datum]'), fuss = wrap && wrap.querySelector('footer'); if (!fuss) return;
   var s = document.createElement('section'); s.className = 'mehr-news';
-  s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a></div>';
+  s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Letzte 7 Tage</a><a href="/jahr.html">Dieses Jahr</a></div>';
   wrap.insertBefore(s, fuss);
 })();
 /* Startseite (nur „/“), Konzept 2026-11-29 (Vault: Nekos News Shop.md, „Konzept Startseite“):
@@ -2072,6 +2095,12 @@ function mzVideoZeit(code, i) {
       var l = nach[k], r = (l && l.regierung) || {}, p = r.partei_mp || (r.koalition || [])[0]; return '<path d="' + K.laender[k].d + '" fill="' + (F[p] || '#9a948b') + '" fill-rule="evenodd"/>'; }).join('') + '</svg>';
   }).catch(function () {});
 })();
+/* Nach-oben-Knopf erst nach einem Bildschirm Scrollweg (UI-Runde 2026-11-29) */
+(function () { var h = document.querySelector('.leiste .hoch'), fb = document.querySelector('.fussband'), l = document.getElementById('btn-lesen'); if (!h) return;
+  var f = function () { h.hidden = scrollY < innerHeight * 0.9; if (fb) fb.style.opacity = (!h.hidden || (l && !l.hidden) || document.querySelector('.wagen')) ? '' : '0'; }; addEventListener('scroll', f, { passive: true }); f(); })();
+/* /heute: „Neu von Neko“ unter die Meldungen, damit die Artikel zuerst kommen */
+(function () { if (document.documentElement.classList.contains('start-ansicht')) return; var w = document.querySelector('.wrap[data-datum]'); if (!w) return;
+  var t = setInterval(function () { var r = w.querySelector('.reels'), f = w.querySelector('footer'), m = w.querySelector('.mehr-news'); if (!r) return; clearInterval(t); w.insertBefore(r, m || f || null); }, 200); setTimeout(function () { clearInterval(t); }, 8000); })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
 (function () {
   var letzte = -1;
@@ -2088,8 +2117,8 @@ function mzVideoZeit(code, i) {
     b.addEventListener('click', function (e) { e.stopPropagation(); zu(n); var o = n.classList.toggle('news-offen'); b.setAttribute('aria-expanded', o); });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.leiste-oben .news')) zu(null); });
-  var pfad = location.pathname.replace(/index\.html$/, '');
-  document.querySelectorAll('.news-wahl a').forEach(function (a) { if (a.getAttribute('href') === pfad) a.setAttribute('aria-current', 'page'); });
+  var norm = function (x) { return x.replace(/#.*$/, '').replace(/index\.html$/, '').replace(/\.html$/, ''); }, pfad = norm(location.pathname), schon = false;
+  document.querySelectorAll('.news-wahl a').forEach(function (a) { var h = norm(a.getAttribute('href') || ''); if (h === pfad && !(schon && h === '/wahlen')) { a.setAttribute('aria-current', 'page'); if (h === '/wahlen') schon = true; } });
 })();
 /* Burger-Menü */
 (function () {

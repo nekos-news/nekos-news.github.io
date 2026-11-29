@@ -2,6 +2,7 @@
    Bestellen geht noch nicht (Zahlungsweg offen). Inhalt bleibt nur auf dem Gerät (localStorage). */
 (function () {
   var wagen = document.querySelector('.wagen'); if (!wagen) return;
+  document.body.appendChild(wagen);  /* aus .wrap lösen, sonst liegt der Verlauf unten darüber */
   var KEY = 'mz-korb', korb = [];
   try { korb = JSON.parse(localStorage.getItem('mz-korb') || '[]') || []; } catch (e) { korb = []; }
   function sichern() { try { localStorage.setItem(KEY, JSON.stringify(korb)); } catch (e) {} }
