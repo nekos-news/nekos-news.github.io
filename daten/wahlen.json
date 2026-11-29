@@ -1024,8 +1024,14 @@
    "farbe_hinweis": "Schwarz (Corporate-Farbe Türkis/Dunkelblau)",
    "quellen": [
     "https://www.cdu.de/partei/bundesvorstand/",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Christlich_Demokratische_Union_Deutschlands",
+    "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558916/christlich-demokratische-union-deutschlands/",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/cdu/"
+   ],
+   "gegruendet_text": "Erste örtliche Parteien ab 26. Juni 1945 (Gründungsaufruf in Berlin, außerdem im Rheinland). Die Bundespartei entstand erst auf dem 1. Bundesparteitag vom 20. bis 22. Oktober 1950 in Goslar.",
+   "gruender": "Erster Bundesvorsitzender: Konrad Adenauer (gewählt 1950 in Goslar).",
+   "steht_fuer": "Christdemokratische Partei der Mitte-rechts. Sie verbindet konservative, liberale und christlich-soziale Ideen, beruft sich auf das christliche Menschenbild und setzt auf Soziale Marktwirtschaft."
   },
   {
    "partei": "CSU",
@@ -1035,8 +1041,14 @@
    "farbe_hinweis": "Schwarz bzw. Hellblau",
    "quellen": [
     "https://www.zdfheute.de/politik/deutschland/markus-soeder-wiederwahl-csu-chef-parteitag-muenchen-bayern-100.html",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Christlich-Soziale_Union_in_Bayern",
+    "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/559080/christlich-soziale-union-in-bayern-e-v/",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/csu/"
+   ],
+   "gegruendet_text": "13. Oktober 1945 (Gründungsorte München und Würzburg); gesamtbayerische Gründungsversammlung am 8. Januar 1946. Ein genaues Gründungsdatum gilt als schwer festzulegen.",
+   "gruender": "Erster (amtierender) Vorsitzender: Josef Müller, gewählt am 17. Dezember 1945.",
+   "steht_fuer": "Christlich-konservative Partei, die nur in Bayern antritt. Sie sieht sich als Volkspartei mit christlichen Werten und betont Föderalismus. Im Bundestag bildet sie mit der CDU eine gemeinsame Fraktion."
   },
   {
    "partei": "SPD",
@@ -1046,8 +1058,14 @@
    "farbe_hinweis": "Rot",
    "quellen": [
     "https://www.zdfheute.de/politik/deutschland/spd-vorstand-vorschlag-kluessendorf-100.html",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Sozialdemokratische_Partei_Deutschlands",
+    "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558913/sozialdemokratische-partei-deutschlands/",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/spd/"
+   ],
+   "gegruendet_text": "23. Mai 1863 in Leipzig (Allgemeiner Deutscher Arbeiterverein); 1869 SDAP in Eisenach; Vereinigung 1875 in Gotha; Name SPD seit 1890 (Halle). Älteste noch bestehende deutsche Partei.",
+   "gruender": "ADAV: Ferdinand Lassalle; SDAP: August Bebel und Wilhelm Liebknecht.",
+   "steht_fuer": "Sozialdemokratische Partei aus der Arbeiterbewegung. Sie beruft sich auf Freiheit, Gerechtigkeit und Solidarität; ihr Kernthema ist soziale Gerechtigkeit, etwa höherer Mindestlohn und stabile Renten."
   },
   {
    "partei": "AfD",
@@ -1057,8 +1075,18 @@
    "farbe_hinweis": "Hellblau",
    "quellen": [
     "https://www.afd.de/partei/bundesvorstand/",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Alternative_für_Deutschland",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/afd/273130/etappen-der-parteigeschichte-der-afd/",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/afd/",
+    "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-koeln-13l1109-25-einstufung-afd-gesichert-rechtsextremistisch-2026-02-26",
+    "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-koeln-afd-verdachtsfall-einstufung-beschwerde-eilverfahren-2026-03-03",
+    "https://www.lto.de/recht/nachrichten/n/13l110925-vg-koeln-stoppt-hochstufung-afd-als-gesichert-rechtsextrem"
+   ],
+   "gegruendet_text": "6. Februar 2013 in Oberursel (Taunus); Gründungsparteitag am 13./14. April 2013 in Berlin.",
+   "gruender": "Erste Sprecher: Bernd Lucke, Frauke Petry und Konrad Adam.",
+   "steht_fuer": "Partei, gegründet aus Kritik an der Euro-Rettung. Die bpb beschreibt sie heute als von rechtspopulistischen bis rechtsextremen Positionen geprägt; Schwerpunkte sind Asyl und Zuwanderung sowie Kritik an Eliten.",
+   "zusatz": "Verfassungsschutz: Seit 2021 ist die Bundespartei rechtsextremistischer Verdachtsfall (gerichtlich bestätigt). Im Mai 2025 stufte das Bundesamt sie als „gesichert rechtsextremistisch“ ein. Das Verwaltungsgericht Köln untersagte das am 26. Februar 2026 vorläufig bis zum Hauptsacheverfahren (Az. 13 L 1109/25); der Bund legte keine Beschwerde ein. Stand: Verdachtsfall, Hauptsache offen."
   },
   {
    "partei": "Grüne",
@@ -1068,8 +1096,15 @@
    "farbe_hinweis": "Grün",
    "quellen": [
     "https://www.gruene.de/leute",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Bündnis_90/Die_Grünen",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/gruene/",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/gruene/42151/etappen-der-parteigeschichte-der-gruenen/",
+    "https://www.boell.de/de/2008/08/08/bundesversammlungen-buendnis-90die-gruenen"
+   ],
+   "gegruendet_text": "Die Grünen: 12./13. Januar 1980 in Karlsruhe. Bündnis 90 (aus DDR-Bürgerbewegungen): 21. September 1991 in Potsdam. Zusammenschluss zu Bündnis 90/Die Grünen am 14. Mai 1993 in Leipzig.",
+   "gruender": "Erste Bundesvorstandssprecher (März 1980, Saarbrücken): Petra Kelly, August Haußleiter, Norbert Mann.",
+   "steht_fuer": "Partei, entstanden aus Umwelt- und Friedensbewegung. Zentrales Thema ist Ökologie, also Klima- und Umweltschutz; dazu soziale Nachhaltigkeit, eine linksliberale Gesellschaftspolitik und ein enger zusammenwachsendes Europa."
   },
   {
    "partei": "Linke",
@@ -1080,8 +1115,14 @@
    "quellen": [
     "https://www.die-linke.de/partei/parteistruktur/parteivorstand/",
     "https://www.zdfheute.de/politik/deutschland/linke-vorsitz-pantisano-schwerdtner-wahl-100.html",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Die_Linke",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/die-linke/",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/die-linke/42130/etappen-der-parteigeschichte-der-linken/"
+   ],
+   "gegruendet_text": "16. Juni 2007 in Berlin: Zusammenschluss der Linkspartei.PDS (Nachfolgerin der SED-Nachfolgepartei PDS) mit der WASG (Abspaltung von der SPD).",
+   "gruender": "Erste Vorsitzende: Lothar Bisky und Oskar Lafontaine.",
+   "steht_fuer": "Demokratisch-sozialistische Partei. Laut bpb verbindet sie antikapitalistische Positionen mit sozial- und steuerpolitischen Forderungen. Wikipedia nennt außerdem Antimilitarismus und sozial-ökologische Politik."
   },
   {
    "partei": "BSW",
@@ -1093,8 +1134,14 @@
    "quellen": [
     "https://www.zdfheute.de/politik/deutschland/bsw-parteitag-amira-mohamed-ali-wahl-linke-brandmauer-100.html",
     "https://bsw-vg.de/",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Bündnis_Sahra_Wagenknecht",
+    "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558940/buendnis-sahra-wagenknecht-vernunft-und-gerechtigkeit/",
+    "https://ms-aktuell.de/welt/bsw-neuer-name-01-10-2026/"
+   ],
+   "gegruendet_text": "8. Januar 2024 in Berlin (Vorläufer-Verein seit 2023). Neuer Name beschlossen auf dem Parteitag im Dezember 2025 in Magdeburg, gültig seit 1. Oktober 2026; Kürzel BSW bleibt.",
+   "gruender": "Sahra Wagenknecht und Amira Mohamed Ali (erste Vorsitzende). Seit Dezember 2025: Amira Mohamed Ali und Fabio De Masi.",
+   "steht_fuer": "Junge Partei, wirtschaftlich eher links, gesellschaftlich teils konservativ. Sie fordert z. B. höheren Mindestlohn und Mietdeckel, eine strengere Migrationspolitik und lehnt Waffenlieferungen an die Ukraine ab."
   },
   {
    "partei": "FDP",
@@ -1104,8 +1151,13 @@
    "farbe_hinweis": "Gelb (mit Magenta)",
    "quellen": [
     "https://www.tagesspiegel.de/politik/personeller-neuanfang-der-fdp-kubicki-gewinnt-kampfabstimmung-um-fdp-vorsitz-15656209.html",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Freie_Demokratische_Partei",
+    "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558918/freie-demokratische-partei/"
+   ],
+   "gegruendet_text": "11./12. Dezember 1948 in Heppenheim (Bergstraße).",
+   "gruender": "Erster Vorsitzender: Theodor Heuss (später erster Bundespräsident), Stellvertreter Franz Blücher.",
+   "steht_fuer": "Liberale Partei der Mitte bis Mitte-rechts. Im Mittelpunkt stehen Freiheit und Selbstbestimmung des Einzelnen; sie will weniger Steuern und Bürokratie, mehr Digitalisierung und Bildung."
   },
   {
    "partei": "Freie Wähler",
@@ -1116,8 +1168,15 @@
    "farbe_hinweis": "Orange (mit Blau)",
    "quellen": [
     "https://www.infranken.de/bayern/freie-waehler-trauern-um-hubert-aiwanger-aber-was-kommt-danach-fuer-die-partei-art-6409427",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Freie_Wähler_(Partei)",
+    "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558922/freie-waehler/",
+    "https://www.boersen-zeitung.de/personen/bayerns-wirtschaftsminister-hubert-aiwanger-ploetzlich-gestorben"
+   ],
+   "gegruendet_text": "24. Januar 2009 in Würzburg als Bundeswählergruppe; am 20. Februar 2010 in die Bundesvereinigung Freie Wähler überführt. Entstanden aus dem Bundesverband kommunaler Wählergruppen (seit 1965).",
+   "gruender": "Langjähriger Bundesvorsitzender von Beginn an: Hubert Aiwanger (verstorben am 4. November 2026). Vorsitz derzeit vakant.",
+   "steht_fuer": "Liberal-konservative Partei mit Wurzeln in der Kommunalpolitik. Sie will Städte und Gemeinden stärken, solide Staatsfinanzen und verspricht Sachpolitik „ohne Parteiideologie“.",
+   "zusatz": "Nicht alle örtlichen Wählergemeinschaften namens „Freie Wähler“ gehören zur Partei (z. B. Freie Wähler Baden-Württemberg)."
   },
   {
    "partei": "SSW",
@@ -1127,8 +1186,14 @@
    "farbe_hinweis": "Blau/Gelb",
    "quellen": [
     "https://www.ssw.de/",
-    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
-   ]
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://de.wikipedia.org/wiki/Südschleswigscher_Wählerverband",
+    "https://www.bpb.de/themen/parteien/parteien-in-deutschland/42196/suedschleswigscher-waehlerverband/",
+    "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558921/suedschleswigscher-waehlerverband/"
+   ],
+   "gegruendet_text": "Juni 1948 (genauer Tag in den Quellen unterschiedlich: bpb nennt den 25. Juni, Wikipedia den 30. Juni 1948, Ort Schleswig), hervorgegangen aus dem Südschleswigschen Verein.",
+   "gruender": "Nicht sicher belegt (siehe „offen“).",
+   "steht_fuer": "Partei der dänischen Minderheit und der Friesen in Schleswig-Holstein, eher links der Mitte. Als Minderheitenpartei ist sie von der Fünf-Prozent-Hürde befreit."
   }
  ],
  "offen": [
@@ -1146,5 +1211,53 @@
   "Parteifarben sind übliche Zuordnungen, nicht aus einer Quelle geprüft.",
   "Regierungsübersicht teils nur aus Wikipedia-Tabelle 'Landesregierung (Deutschland)' (Bremen, Hamburg, Hessen, Niedersachsen, NRW, Saarland, Sachsen, Schleswig-Holstein) – keine Hinweise auf Wechsel gefunden.",
   "Wahltermine 2028-2031 nur als Jahreszeit (wahlrecht.de); Bremen 30.05.2027 und Niedersachsen 26.09.2027 laut wahlrecht.de."
+ ],
+ "statistik": [
+  {
+   "titel": "Prognose um 18 Uhr",
+   "text": "Am Wahltag befragen Institute Menschen direkt nach dem Wählen vor zufällig ausgewählten Wahllokalen – freiwillig und anonym, per Zettel. Für die ARD macht das infratest dimap (Bundestagswahl 2025: 560 Wahllokale), für das ZDF die Forschungsgruppe Wahlen. Daraus entsteht die erste Schätzung um 18 Uhr.",
+   "quellen": [
+    "https://www.infratest-dimap.de/btw/",
+    "https://www.forschungsgruppe.de/Wahlen/Methodik/Methodik_Wahlen_1.pdf",
+    "https://www.bpb.de/themen/politisches-system/wahlen-in-deutschland/335663/prognosen-hochrechnungen-umfragen/",
+    "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/22_25_prognose-hochrechnung-ergebnis.html"
+   ]
+  },
+  {
+   "titel": "Hochrechnung",
+   "text": "Nach 18 Uhr werden echte, ausgezählte Ergebnisse aus ausgewählten Stimmbezirken an die Institute gemeldet und auf ganz Deutschland hochgerechnet. Hier wird niemand befragt. Je mehr Stimmen ausgezählt sind, desto genauer wird die Hochrechnung.",
+   "quellen": [
+    "https://www.forschungsgruppe.de/Wahlen/Methodik/Methodik_Wahlen_1.pdf",
+    "https://www.infratest-dimap.de/btw/",
+    "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/22_25_prognose-hochrechnung-ergebnis.html"
+   ]
+  },
+  {
+   "titel": "Repräsentative Wahlstatistik",
+   "text": "In rund 2.500 zufällig ausgewählten Wahlbezirken (plus etwa 350 Briefwahlbezirke) haben Stimmzettel einen Aufdruck: Geschlecht und Altersgruppe. Keine Namen. Jeder Bezirk hat mindestens 400 Wahlberechtigte, Wählerverzeichnis und Stimmzettel werden nie zusammengeführt. So zeigt sich, wie z. B. junge Frauen wählten. Grundlage: Wahlstatistikgesetz.",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/glossar/w/wahlstatistik.html",
+    "https://www.gesetze-im-internet.de/wstatg/",
+    "https://bundeswahlleiterin.de/dam/jcr/fd0603eb-57ba-498d-8a13-ac6f93bd1d4f/btw25_rws_methodik.pdf"
+   ]
+  },
+  {
+   "titel": "Wählerwanderung",
+   "text": "Wie viele Wähler von einer Partei zur anderen gewechselt sind, wird geschätzt, nicht gezählt. Institute wie infratest dimap kombinieren Befragungen (heutige und frühere Wahl) mit Statistiken, z. B. über Erstwähler, Verstorbene oder Umzüge, in einem Rechenmodell. Die Zahlen sind deshalb Näherungswerte.",
+   "quellen": [
+    "https://www.infratest-dimap.de/btw/",
+    "https://de.statista.com/infografik/33990/waehlerwanderung-der-afd-bei-der-bundestagswahl-2025"
+   ]
+  },
+  {
+   "titel": "Auszählung und Ergebnis",
+   "text": "Nach 18 Uhr zählen ehrenamtliche Wahlhelfer im Wahllokal die Stimmzettel aus. Jeder darf zuschauen, die Auszählung ist öffentlich. In der Wahlnacht gibt die Bundeswahlleiterin das vorläufige Ergebnis bekannt. Das endgültige Ergebnis stellt der Bundeswahlausschuss nach Prüfung aller Niederschriften fest, meist etwa drei Wochen später.",
+   "quellen": [
+    "https://www.bpb.de/themen/bundestagswahlen/559623/wie-wird-eine-bundestagswahl-organisiert/",
+    "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/22_25_prognose-hochrechnung-ergebnis.html",
+    "https://bundeswahlleiterin.de/service/glossar/e/vorlaeufiges-ergebnis.html",
+    "https://bundeswahlleiterin.de/service/glossar/e/endgueltiges-ergebnis.html"
+   ]
+  }
  ]
 }
