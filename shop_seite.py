@@ -58,7 +58,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=6" defer></script>
+  <script src="/js/warenkorb.js?v=7" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -178,13 +178,11 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 /* ganz offen: Klappe klappt nach unten weg, Zug und Reihen verschwinden, die Tasche wird zur normalen Galerie */
 .zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
 @keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
-.zipper.offen .zip-zug, .zipper.offen .reihe-zu { opacity: 0; transition: opacity 0.3s; pointer-events: none; }
-.zipper.fertig .klappe, .zipper.fertig .zip-zug, .zipper.fertig .reihe-zu { display: none; }
-.zipper.fertig .tasche { height: auto; overflow: visible; }
-.zipper.fertig .tasche-inhalt { position: relative; inset: auto; margin-top: 1.3rem; padding-bottom: 0.2rem; }
+.zipper.offen .zip-zug { pointer-events: none; animation: none; }  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
+.zipper.fertig .klappe { display: none; }  /* Maße bleiben gleich, damit nichts springt */
 .hinter-zip { display: none; }
 .hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.7s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
-@keyframes faellt { from { transform: translateY(-2rem); opacity: 0; } to { transform: none; opacity: 1; } }
+@keyframes faellt { from { opacity: 0; } to { opacity: 1; } }
 html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip.da, html.ruhig .zipper.offen .klappe { animation: none !important; }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }

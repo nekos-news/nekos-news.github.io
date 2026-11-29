@@ -90,11 +90,11 @@
       for (var i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 3);
       var s = ac.createBufferSource(), f = ac.createBiquadFilter(), g = ac.createGain(); s.buffer = b; f.type = 'bandpass'; f.frequency.value = 2600 + Math.random() * 1800; f.Q.value = 1.4;
       g.gain.value = 0.05 + Math.random() * 0.03; s.connect(f); f.connect(g); g.connect(ac.destination); s.start(); } catch (e) {} }
-  function setze(v) { var alt = x; x = Math.max(START, Math.min(t.clientWidth, v)); var o = x - START, d = Math.min(o * 0.32, t.clientHeight * 0.55);
+  function setze(v) { var alt = x; x = Math.max(START, Math.min(t.clientWidth - 26, v)); var o = x - START, d = Math.min(o * 0.32, t.clientHeight * 0.55);
     t.style.setProperty('--x', x + 'px'); t.style.setProperty('--d', d + 'px'); t.style.setProperty('--l', Math.hypot(x, d) + 'px'); t.style.setProperty('--a', (Math.atan2(d, x) * 180 / Math.PI) + 'deg');
     weg += Math.abs(x - alt); while (weg > 7) { weg -= 7; ton(); } }
   function oeffnen() { if (fertig) return; fertig = true; zug.setAttribute('aria-expanded', 'true');
-    var ziel = t.clientWidth, von = x, t0 = null;
+    var ziel = t.clientWidth - 26, von = x, t0 = null;
     (function lauf(ts) { if (!ts) return requestAnimationFrame(lauf); if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 420); setze(von + (ziel - von) * (1 - Math.pow(1 - p, 3)));
       if (p < 1) requestAnimationFrame(lauf); else auf(); })();
   }
@@ -106,6 +106,7 @@
   function los(e) { if (!ziehen) return; ziehen = false; z.classList.remove('ziehen'); var bewegt = Math.abs(e.clientX - start) > 6;
     if (!bewegt || x / t.clientWidth > 0.55) oeffnen(); else { var von = x, t0 = null; (function zur(ts) { if (!ts) return requestAnimationFrame(zur); if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 300); setze(von + (START - von) * p); if (p < 1) requestAnimationFrame(zur); })(); } }
   zug.addEventListener('pointerup', los); zug.addEventListener('pointercancel', los);
+  zug.addEventListener('focus', function () { zug.blur(); });  /* kein Springen durch Fokus-Scrollen */
   zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); oeffnen(); } });
   addEventListener('resize', function () { if (!fertig) setze(x); });
   if (/^#(sticker|pins|kratzer|lifestyle)$/.test(location.hash)) { fertig = true; z.classList.add('offen', 'fertig'); hinter.classList.add('da'); document.body.classList.add('zip-auf'); }
