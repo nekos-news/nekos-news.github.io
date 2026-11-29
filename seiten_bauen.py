@@ -153,13 +153,11 @@ def neko():
     <article class="papier riss vita">
       <div class="vita-kopf">
         <span class="profil"><img src="bilder/profilbild.jpg" alt="Nekos Instagram-Profilbild" width="220" height="220"></span>
-        <div class="vita-gruss">
-          <h3>Hi, ich bin <span class="name">[Neko]</span></h3>
-          <span class="beruf" data-einfach="Ich habe Design studiert">Studierter Kommunikationsdesigner</span>
-        </div>
+        <span class="das-bin-ich" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M34 8 C 26 10, 16 16, 9 28 M9 28 L10 19 M9 28 L17 25" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>das bin<br>ich</span></span>
+        <h3>Hi, ich bin <span class="name">[Neko]</span></h3>
       </div>
-      <p data-einfach="Ich mache kurze Videos über Politik.">Ich mache <mark class="strich">Nekos_news</mark>, kurze Videos über Politik.</p>
-      <p data-einfach="Politik geht alle an. Aber oft wirkt sie schwer. Ich erkläre sie einfach, wie für einen Freund.">Politik betrifft jeden, fühlt sich aber oft an wie was für <mark class="kreis">Insider</mark>. Ich erklär’s so, wie ich’s einem Kumpel erklären würde.</p>
+      <p class="vita-lead" data-einfach="Politik bestimmt, wie viel Miete du zahlst und wie viel Geld dir bleibt.">Politik entscheidet, wie viel <mark class="strich">Miete</mark> du zahlst und was vom Lohn übrig bleibt.</p>
+      <p data-einfach="In meinen Videos zeige ich, wer davon etwas hat und was nicht stimmt.">In meinen Videos schau ich genau hin, wer davon <mark class="kreis">profitiert</mark> und wo was nicht zusammenpasst.</p>
     </article>
   <div class="folgen">
     <div class="kanaele vita-kanaele">KANAELEPATREON<a class="anfrage" href="mailto:neko.anfragen@gmail.com?subject=Anfrage%20an%20Neko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5 H21 A1 1 0 0 1 22 6 V18 A1 1 0 0 1 21 19 H3 A1 1 0 0 1 2 18 V6 A1 1 0 0 1 3 5 Z M4 7.2 V17 H20 V7.2 L12 12.6 Z M5.6 7 L12 11.2 L18.4 7 Z"/></svg>Anfragen</a></div>

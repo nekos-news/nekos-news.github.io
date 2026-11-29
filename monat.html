@@ -1350,6 +1350,19 @@ html.kontrast details.mehr summary { background: #000 !important; color: #fff !i
 #btn-lesen:not(.symbol) { white-space: normal !important; width: auto !important; flex: 0 1 auto !important; min-width: 0 !important; max-width: min(19rem, calc(100vw - 6.5rem)) !important; font-size: 0.8rem !important; line-height: 1.15 !important; text-align: left; padding-block: 0.5rem 0.45rem !important; }
 /* Lese-Ansicht offen: die Meldungen der Seite dahinter ausblenden, damit oben nichts durchscheint (2026-11-28) */
 body:has(.bogen-grund:not([hidden])) .w-folie > article:not(.bogen) { visibility: hidden; }
+/* Neko-Karte neu (Wunsch Nicolas 2026-11-29): ohne Berufs-Zettel, Foto groß in der Mitte, Gruß-Streifen überlappt das Foto, Handschrift „das bin ich“ */
+.vita .vita-kopf { position: relative; display: grid; justify-items: center; gap: 0; margin: 0.4rem 0 1.1rem; }
+.vita .vita-kopf .profil { width: min(11.5rem, 52vw) !important; margin: 0.2rem auto 0 !important; transform: rotate(-3deg); }
+.vita .vita-kopf h3 { position: relative; z-index: 3; justify-self: center; text-align: center; margin: -1.3rem 0 0 !important; font-size: 1.35rem; transform: rotate(-2deg); border-bottom: 0; }
+.vita .vita-kopf h3 .name { font-weight: 900; font-size: 1.22em; -webkit-text-stroke: 0.9px currentColor; paint-order: stroke fill; white-space: nowrap; }
+.das-bin-ich { position: absolute; z-index: 2; top: 0.9rem; right: -0.2rem; text-align: left; line-height: 0.95; display: flex; flex-direction: column-reverse; align-items: flex-start; pointer-events: none;
+  font: 700 1.35rem/1 "Caveat", cursive; color: var(--rost); transform: rotate(6deg); white-space: nowrap; }
+.das-bin-ich svg { width: 1.8rem; height: 1.8rem; margin: 0.1rem 0 0 -0.6rem; }
+.vita p { font-size: 1.05rem; }
+.vita p.vita-lead { font-weight: 700; font-size: 1.18rem; line-height: 1.4; margin-bottom: 0.7rem; }
+html.kontrast .das-bin-ich { color: #000; }
+html.ruhig .das-bin-ich { transform: none; }
+@media (max-width: 360px) { .das-bin-ich { font-size: 1.1rem; } }
 </style>
 </head>
 <body>
