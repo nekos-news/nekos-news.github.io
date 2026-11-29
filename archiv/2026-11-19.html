@@ -1838,7 +1838,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
   function c() { if (document.documentElement.classList.contains('ruhig')) return null;
     try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === 'suspended') ctx.resume(); return ctx.state === 'running' ? ctx : null; } catch (e) { return null; } }
   function rauschen(ac, dauer, form) {
-    var b = ac.createBuffer(1, Math.floor(ac.sampleRate * dauer), ac.sampleRate), d = b.getChannelData(0);
+    var b = ac.createBuffer(1, Math.max(1, Math.floor(ac.sampleRate * dauer)), ac.sampleRate || 44100), d = b.getChannelData(0);  /* ohne Audiogerät ist sampleRate 0 */
     for (var i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * form(i / d.length);
     var s = ac.createBufferSource(); s.buffer = b; return s;
   }
