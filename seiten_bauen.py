@@ -295,6 +295,28 @@ b .begriff, .begriff b { font-weight: inherit; }
 .partei-chip { --pf: #888; border: 0; cursor: pointer; font: 800 0.78rem var(--sans); letter-spacing: 0.03em; color: #fff; background: var(--pf); padding: 0.38rem 0.6rem 0.34rem;
   filter: drop-shadow(1px 2px 0 rgba(46,43,42,0.35)); background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; }
 .partei-chip.hell { color: var(--anthrazit); }
+.vs-marke { display: block; margin-top: 0.2rem; font: 800 0.66rem var(--sans); font-style: normal; color: #b3261e; letter-spacing: 0.02em; }
+.de-svg .vs-punkt { pointer-events: none; }
+.de-svg .vs-punkt circle { fill: #b3261e; stroke: #f4ecdc; stroke-width: 2.5; }
+.de-svg .vs-punkt text { fill: #fff; font: 900 15px var(--sans); }
+.vs-bsp { display: inline-grid; place-items: center; width: 1.1rem; height: 1.1rem; border-radius: 50%; background: #b3261e; color: #fff; font: 900 0.7rem var(--sans); vertical-align: 0.05rem; }
+.land-wort::after { content: "›"; background: none; color: var(--rost); width: auto; font-size: 0.9em; vertical-align: 0; }
+.vs-box { text-align: left; margin: 0.9rem 0 0.4rem; padding: 0.6rem 0.75rem 0.4rem; border-left: 5px solid #b3261e; background: rgba(179,38,30,0.07); }
+.vs-box .unterzeile { margin-top: 0.1rem; color: #b3261e; }
+.vs-box p { margin: 0.3rem 0; font-size: 0.9rem; line-height: 1.45; }
+.vs-box p.klein, .vs-zeile p.klein { font-size: 0.8rem; color: var(--mittelgrau); }
+.vs-zeile { display: grid; grid-template-columns: auto minmax(0,1fr); gap: 0.6rem; align-items: start; padding: 0.45rem 0; border-top: 1px dashed rgba(46,43,42,0.25); }
+.vs-zeile:first-of-type { border-top: 0; }
+.vs-zeile .partei-chip { white-space: nowrap; }
+.vs-zeile small { color: var(--mittelgrau); font-size: 0.75rem; white-space: nowrap; }
+.vs-zeile.blass .partei-chip { opacity: 0.4; filter: grayscale(0.6); }
+.vs-zeile.blass > div { opacity: 0.75; }
+.vs-im { display: inline-block; font: 800 0.62rem var(--sans); text-transform: uppercase; letter-spacing: 0.05em; background: #b3261e; color: #fff; padding: 0.1rem 0.3rem; margin-left: 0.2rem; }
+.vs-nicht { display: inline-block; font: 800 0.62rem var(--sans); text-transform: uppercase; letter-spacing: 0.05em; border: 1px solid var(--mittelgrau); color: var(--mittelgrau); padding: 0.05rem 0.3rem; margin-left: 0.2rem; }
+html.kontrast .vs-box { background: #fff; border-left-color: #000; }
+html.kontrast .vs-box .unterzeile, html.kontrast .vs-marke { color: #000; }
+html.kontrast .vs-im { background: #000; }
+@media (max-width: 520px) { .vs-zeile { grid-template-columns: minmax(0,1fr); gap: 0.3rem; } .vs-zeile .partei-chip { justify-self: start; } }
 /* Pop-up */
 .info-grund { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 4.5rem 0.9rem 1.5rem; overflow-y: auto; box-sizing: border-box; }
 .info-grund::before { content: ""; position: fixed; inset: 0; z-index: -1; background: rgba(5,14,36,0.7); -webkit-backdrop-filter: blur(16px) brightness(0.7); backdrop-filter: blur(16px) brightness(0.7); }
@@ -381,6 +403,7 @@ def wahlen():
       <p class="karte-tipp">Tipp auf ein Bundesland</p>
       <div class="de-karte" id="de-karte"></div>
       <p class="karte-erkl"><span class="streifen-bsp" aria-hidden="true"></span> gestreift = mehrere Parteien regieren zusammen</p>
+      <p class="karte-erkl vs-legende" id="vs-legende" hidden></p>
       <div class="chips" id="karte-legende"></div>
     </article>
     <article class="papier riss wahltest-karte" id="wahltest">

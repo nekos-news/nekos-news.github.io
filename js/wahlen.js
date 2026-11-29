@@ -5,7 +5,8 @@
   var wurzel = document.getElementById('wahlen'); if (!wurzel) return;
   var FARBE = { 'CDU/CSU': '#2b2b2b', 'CDU': '#2b2b2b', 'CSU': '#0f6fb4', 'SPD': '#d2232a', 'AfD': '#1d9bd7', 'Grüne': '#3f8f2f', 'Linke': '#b8336a',
     'BSW': '#7a2a5c', 'FDP': '#e9c400', 'Freie Wähler': '#e8891c', 'SSW': '#1f3f8a', 'Thüringen.Gerecht': '#9b5a86', 'fraktionslos': '#9a948b', 'Sonstige': '#b9b2a6' };
-  var NAME = { 'CDU/CSU': 'Union aus CDU und CSU', 'CDU': 'Christlich Demokratische Union Deutschlands', 'CSU': 'Christlich-Soziale Union in Bayern', 'SPD': 'Sozialdemokratische Partei Deutschlands',
+  var NAME = { 'Die Heimat': 'früher NPD', 'Der III. Weg': 'rechtsextreme Kleinpartei', 'Freie Sachsen': 'rechtsextreme Regionalpartei aus Sachsen', 'DKP': 'Deutsche Kommunistische Partei',
+    'MLPD': 'Marxistisch-Leninistische Partei Deutschlands', 'Generation Deutschland': 'Jugendorganisation der AfD', 'CDU/CSU': 'Union aus CDU und CSU', 'CDU': 'Christlich Demokratische Union Deutschlands', 'CSU': 'Christlich-Soziale Union in Bayern', 'SPD': 'Sozialdemokratische Partei Deutschlands',
     'AfD': 'Alternative für Deutschland', 'Grüne': 'Bündnis 90/Die Grünen', 'Linke': 'Die Linke', 'BSW': 'Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft',
     'FDP': 'Freie Demokratische Partei', 'Freie Wähler': 'Freie Wähler', 'SSW': 'Südschleswigscher Wählerverband', 'Thüringen.Gerecht': 'Gruppe im Thüringer Landtag',
     'fraktionslos': 'Abgeordnete ohne Fraktion' };
@@ -49,6 +50,21 @@
   function bauen(D, KARTE) {
     var bt = D.bundestag, laender = D.laender || [], parteien = {}, nachKuerzel = {};
     (D.parteien || []).forEach(function (p) { parteien[p.partei] = p; });
+    var VS = D.verfassungsschutz || { bund: [], laender: {}, begriffe: {} };
+    Object.keys(VS.begriffe || {}).forEach(function (k) { var t = VS.begriffe[k]; if (t && t.text) BEGRIFFE['vs-' + k] = [{ gesichert_extremistisch: 'Gesichert extremistisch', verdachtsfall: 'Verdachtsfall', prueffall: 'Prüffall' }[k] || k, t.text, t.quellen]; });
+    function vsBund(p) { return (VS.bund || []).filter(function (x) { return x.partei === p; })[0]; }
+    function vsLand(k) { return (VS.laender || {})[k] || []; }
+    function gesichert(e) { return /gesichert/i.test(e.einstufung || ''); }
+    function hoechste(e) { return gesichert(e) || /erheblicher Bedeutung/.test(e.einstufung || ''); }
+    function vsBegriff(e) { var t = e.einstufung || ''; var k = /gesichert/i.test(t) ? 'vs-gesichert_extremistisch' : /verdacht/i.test(t) ? 'vs-verdachtsfall' : /prüf/i.test(t) ? 'vs-prueffall' : null;
+      return k && BEGRIFFE[k] ? '<button type="button" class="begriff" data-begriff="' + k + '">' + esc(t) + '</button>' : esc(t); }
+    function vsLandHtml(k, land) { var L = vsLand(k); if (!L.length) return '';
+      var sort = L.slice().sort(function (a, b) { return (b.im_landtag ? 1 : 0) - (a.im_landtag ? 1 : 0) || (gesichert(b) ? 1 : 0) - (gesichert(a) ? 1 : 0); });
+      return '<div class="vs-box"><h4 class="unterzeile">Verfassungsschutz in ' + esc(land) + '</h4>' + sort.map(function (e) {
+        return '<div class="vs-zeile' + (e.im_landtag ? '' : ' blass') + '">' + chip(e.partei) + '<div><b>' + vsBegriff(e) + '</b>' + (e.seit ? ' <small>seit ' + esc(e.seit) + '</small>' : '') +
+          (e.im_landtag ? ' <span class="vs-im">sitzt im Landtag</span>' : ' <span class="vs-nicht">nicht im Landtag</span>') +
+          (e.teil ? '<p class="klein">Betrifft nur einen Teil: ' + esc(e.teil) + '</p>' : '') + (/erheblicher Bedeutung/.test(e.einstufung || '') ? '<p class="klein">Höchste Stufe im niedersächsischen Verfassungsschutz, laut Fachleuten vergleichbar mit ' + bg('vs-gesichert_extremistisch', '„gesichert extremistisch“') + '.</p>' : '') + (e.text ? '<p>' + esc(e.text) + '</p>' : '') + (e.gerichtlich ? '<p class="klein">' + esc(e.gerichtlich) + '</p>' : '') + '</div></div>'; }).join('') +
+        quellenHtml([].concat.apply([], L.map(function (e) { return e.quellen || []; })).filter(function (u, i, a) { return a.indexOf(u) === i; })) + '</div>'; }
     laender.forEach(function (l) { nachKuerzel[l.kuerzel] = l; });
     var ld = wurzel.querySelector('.wahl-laedt'); if (ld) ld.remove();
 
@@ -75,9 +91,13 @@
       '<div class="mh-text"><span><b>Regierung: ' + regSitze + '</b></span><span class="mh-ziel" style="left:' + mh + '%">Mehrheit ab ' + mehrheit + '</span><span><b>Opposition: ' + (gesamt - regSitze) + '</b></span></div></div>';
     var zeilen = nachGroesse.map(function (x) {
       return '<button type="button" class="partei-zeile" data-partei="' + esc(x.partei) + '" style="--pf:' + f(x.partei) + '">' +
-        '<span class="pz-farbe"></span><span class="pz-name"><b>' + esc(x.partei) + '</b><small>' + esc(NAME[x.partei] || '') + '</small></span>' +
+        '<span class="pz-farbe"></span><span class="pz-name"><b>' + esc(x.partei) + '</b><small>' + esc(NAME[x.partei] || '') + '</small>' + vsMarke(x.partei) + '</span>' +
         '<span class="pz-sitze"><b>' + x.sitze + '</b><small>' + (x.sitze === 1 ? 'Sitz' : 'Sitze') + '</small></span><span class="pz-rolle ' + (x.rolle === 'Regierung' ? 'reg' : '') + '">' + (x.rolle === 'Regierung' ? 'regiert' : 'Opposition') + '</span>' +
         '<span class="pz-pfeil" aria-hidden="true">›</span></button>'; }).join('');
+    function vsMarke(p) { var b = vsBund(p), g = [];
+      Object.keys(VS.laender || {}).forEach(function (k) { vsLand(k).forEach(function (e) { if (e.partei === p && gesichert(e)) g.push(e); }); });
+      var teile = [b ? b.einstufung : null, g.length ? g.length + (g.length === 1 ? ' Landesverband ' : ' Landesverbände ') + g[0].einstufung : null].filter(Boolean);
+      return teile.length ? '<em class="vs-marke">Verfassungsschutz: ' + esc(teile.join(' · ')) + '</em>' : ''; }
     var draussen = bt.nicht_im_bundestag ? Object.keys(bt.nicht_im_bundestag) : [];
     /* Merksatz ganz oben */
     wurzel.querySelector('#merksatz').innerHTML = 'Die letzte ' + bg('bundestag', 'Bundestagswahl') + ' war am <b>' + datum(bt.wahl_datum, true) + '</b>. Seitdem regieren ' +
@@ -116,9 +136,12 @@
         var klein = ['HB', 'HH', 'BE'].indexOf(k) >= 0;
         return '<g class="land" data-land="' + k + '" tabindex="0" role="button" aria-label="' + esc(l.land) + ': ' + esc(((l.regierung && l.regierung.koalition) || []).join(', ')) + '">' +
           '<path d="' + g.d + '" fill="' + fuellung(l) + '" fill-rule="evenodd"/>' +
+          (g.mitte && vsLand(k).some(function (e) { return e.im_landtag && hoechste(e); }) ? '<g class="vs-punkt" transform="translate(' + (g.mitte[0] + (klein ? 14 : 0)) + ',' + (g.mitte[1] - (klein ? 14 : 0)) + ')"><circle r="11"/><text y="5" text-anchor="middle">!</text></g>' : '') +
           (klein && g.mitte ? '<circle class="tipp-feld" cx="' + g.mitte[0] + '" cy="' + g.mitte[1] + '" r="16"/>' : '') + '</g>'; }).join('');
       kz.innerHTML = '<svg class="de-svg" viewBox="' + KARTE.viewBox + '" role="group" aria-label="Deutschlandkarte: Wer regiert in welchem Bundesland"><defs>' + defs + '</defs>' + flaechen + '</svg>';
       var regParteien = {}; laender.forEach(function (l) { ((l.regierung && l.regierung.koalition) || []).forEach(function (p) { regParteien[p] = 1; }); });
+      var vsAn = Object.keys(VS.laender || {}).some(function (k) { return vsLand(k).some(function (e) { return e.im_landtag && hoechste(e); }); });
+      var vl = wurzel.querySelector('#vs-legende'); if (vl) { vl.hidden = !vsAn; vl.innerHTML = '<span class="vs-bsp">!</span> = im Landtag sitzt eine Partei, die der Verfassungsschutz dort in der höchsten Stufe beobachtet (' + bg('vs-gesichert_extremistisch', 'gesichert extremistisch') + ')'; }
       wurzel.querySelector('#karte-legende').innerHTML = ordnen(Object.keys(regParteien).map(function (p) { return { partei: p }; }), 'partei').map(function (x) { return chip(x.partei); }).join('');
       kz.addEventListener('click', function (e) { var g = e.target.closest('.land'); if (g) landZeigen(g.getAttribute('data-land')); });
       kz.addEventListener('keydown', function (e) { var g = e.target.closest && e.target.closest('.land'); if (g && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); landZeigen(g.getAttribute('data-land')); } });
@@ -139,6 +162,7 @@
             '<span class="bz-balken"><i style="width:' + (100 * (e.prozent || 0) / max).toFixed(1) + '%;background:' + f(e.partei) + '"></i></span><span class="bz-zahl">' + zahl(e.prozent) + '&nbsp;%' +
             (e.sitze != null ? '<small>' + e.sitze + (e.sitze === 1 ? ' Sitz' : ' Sitze') + '</small>' : '<small>nicht drin</small>') + '</span></' + (so ? 'div' : 'button') + '>'; }).join('') + '</div>' +
         (l.sitze_gesamt ? '<p class="wahl-zeile klein">Der Landtag hat ' + l.sitze_gesamt + ' Sitze, ' + bg('mehrheit') + ' ab ' + (Math.floor(l.sitze_gesamt / 2) + 1) + '.' + (l.naechste_wahl ? ' Nächste Wahl: ' + esc(datum(l.naechste_wahl, true)) + '.' : '') + '</p>' : '') +
+        vsLandHtml(k, l.land) +
         (l.hinweis ? '<details class="wahl-mehr"><summary>Mehr zur Wahl</summary><p>' + esc(l.hinweis) + '</p></details>' : '') +
         quellenHtml(l.quellen), ko[0] ? f(ko[0]) : '#888', function () { kz.querySelectorAll('.land').forEach(function (g) { g.classList.remove('gewaehlt'); }); });
     }
@@ -164,10 +188,24 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !grund.hidden) schliessen(); });
     document.addEventListener('click', function (e) {
       if (!wurzel.contains(e.target) && !grund.contains(e.target)) return;
-      var b = e.target.closest('[data-begriff]'); if (b) { e.preventDefault(); var t = BEGRIFFE[b.getAttribute('data-begriff')]; if (t) zeigen('<h3>' + esc(t[0]) + '</h3><p class="info-text">' + esc(t[1]) + '</p>', '#C8603A'); return; }
+      var b = e.target.closest('[data-begriff]'); if (b) { e.preventDefault(); var t = BEGRIFFE[b.getAttribute('data-begriff')]; if (t) zeigen('<h3>' + esc(t[0]) + '</h3><p class="info-text">' + esc(t[1]) + '</p>' + (t[2] ? quellenHtml(t[2]) : ''), '#C8603A'); return; }
+      var lw = e.target.closest('[data-land-pop]'); if (lw) { landZeigen(lw.getAttribute('data-land-pop')); return; }
       var c = e.target.closest('[data-partei]'); if (c) parteiZeigen(c.getAttribute('data-partei'));
     });
 
+    function vsParteiHtml(basis) {
+      var b = basis.map(vsBund).filter(Boolean)[0];
+      var lv = Object.keys(VS.laender || {}).map(function (k) { return { k: k, e: vsLand(k).filter(function (e) { return basis.indexOf(e.partei) >= 0; })[0] }; }).filter(function (x) { return x.e; });
+      if (!b && !lv.length) return '';
+      var g = lv.filter(function (x) { return gesichert(x.e); }), v = lv.filter(function (x) { return !gesichert(x.e); });
+      var aktivB = b && b.aktiv === false ? ' <span class="vs-nicht">nicht mehr aktiv</span>' : '';
+      function namen(l) { return und(l.map(function (x) { return '<button type="button" class="begriff land-wort" data-land-pop="' + x.k + '">' + esc((nachKuerzel[x.k] || {}).land || x.k) + '</button>'; })); }
+      return '<div class="vs-box warn"><h4 class="unterzeile">Verfassungsschutz</h4>' +
+        (b ? '<p><b>' + (lv.length ? 'Bundespartei: ' : '') + vsBegriff(b) + '</b>' + aktivB + '</p>' + (b.text ? '<p>' + esc(b.text) + '</p>' : '') + (b.gerichtlich ? '<p class="klein">' + esc(b.gerichtlich) + '</p>' : '') : '') +
+        (g.length ? '<p><b>' + (g.length === 1 ? 'Landesverband' : g.length + ' Landesverbände') + ' ' + vsBegriff(g[0].e) + ':</b> ' + namen(g) + '</p>' : '') +
+        (v.length ? '<p class="klein">Weitere Einstufungen: ' + v.map(function (x) { return esc((nachKuerzel[x.k] || {}).land || x.k) + ' (' + esc(x.e.einstufung) + ')'; }).join(', ') + '</p>' : '') +
+        quellenHtml([].concat.apply([], (b ? [b] : []).concat(lv.map(function (x) { return x.e; })).map(function (e) { return e.quellen || []; })).filter(function (u, i, a) { return a.indexOf(u) === i; })) + '</div>';
+    }
     function parteiZeigen(name) {
       var basis = name === 'CDU/CSU' ? ['CDU', 'CSU'] : [name];
       var btf = fr.filter(function (x) { return x.partei === name || basis.indexOf(x.partei) >= 0 || (x.partei === 'CDU/CSU' && /^(CDU|CSU)$/.test(name)); })[0];
@@ -177,6 +215,7 @@
       var steck = basis.map(function (b) { return parteien[b]; }).filter(Boolean);
       var html = '<h3><span class="pf-punkt"></span>' + esc(name) + '</h3>' +
         (NAME[name] && NAME[name] !== name ? '<p class="voll-name">' + esc(NAME[name]) + '</p>' : '') +
+        vsParteiHtml(basis) +
         (ERKLAER[name] ? '<p class="info-text">' + esc(ERKLAER[name]) + '</p>' : '') +
         steck.map(function (s) { return s.steht_fuer ? '<p class="info-text">' + (steck.length > 1 ? '<b>' + esc(s.partei) + ':</b> ' : '') + esc(s.steht_fuer) + '</p>' : ''; }).join('') +
         '<dl class="steckbrief">' +
@@ -184,7 +223,7 @@
           return (s.gegruendet ? '<dt>Gegründet' + z + '</dt><dd>' + esc(s.gegruendet_text || s.gegruendet) + '</dd>' : '') +
             (s.gruender ? '<dt>Gründer' + z + '</dt><dd>' + esc(s.gruender) + '</dd>' : '') +
             (s.vorsitz || s.hinweis ? '<dt>Vorsitz' + z + '</dt><dd>' + esc(s.vorsitz || s.hinweis) + '</dd>' : '') +
-            (s.zusatz ? '<dt>Gut zu wissen' + z + '</dt><dd>' + esc(s.zusatz) + '</dd>' : ''); }).join('') +
+            (s.zusatz && !(VS.bund || []).length ? '<dt>Gut zu wissen' + z + '</dt><dd>' + esc(s.zusatz) + '</dd>' : ''); }).join('') +
         '<dt>Bundestag</dt><dd>' + (btf ? btf.sitze + ' von ' + gesamt + ' Sitzen · ' + (btf.rolle === 'Regierung' ? '<b>regiert</b>' : bg('opposition')) +
           (btf.zweitstimmen_prozent != null ? '<small>' + zahl(btf.zweitstimmen_prozent) + '&nbsp;% bei der Wahl ' + (bt.wahl_datum || '').slice(0, 4) + '</small>' : '') : 'nicht drin') + '</dd>' +
         '<dt>Regiert mit in</dt><dd>' + (regLand.length ? regLand.length + ' von 16 Ländern<small>' + esc(und(regLand.map(function (l) { return l.land; }))) + '</small>' : 'keinem Bundesland') + '</dd>' +

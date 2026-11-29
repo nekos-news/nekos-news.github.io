@@ -1259,5 +1259,621 @@
     "https://bundeswahlleiterin.de/service/glossar/e/endgueltiges-ergebnis.html"
    ]
   }
- ]
+ ],
+ "verfassungsschutz": {
+  "bund": [
+   {
+    "partei": "AfD",
+    "einstufung": "Verdachtsfall",
+    "seit": "Verdachtsfall seit Februar 2021; Hochstufung 02.05.2025, ausgesetzt (Stillhaltezusage 08.05.2025, VG Köln 26.02.2026)",
+    "gerichtlich": "Verdachtsfall rechtskräftig: VG Köln 08.03.2022, OVG NRW 13.05.2024 (5 A 1218/22), BVerwG 20.05.2025 (6 B 23.24). Hochstufung: VG Köln Eilbeschluss 26.02.2026 (13 L 1109/25), keine Beschwerde des Bundes. Hauptsache 13 K 3895/25: Verhandlung ab 10. März (2027), Siegburg.",
+    "aktiv": true,
+    "text": "Das Bundesamt führt die AfD als rechtsextremistischen Verdachtsfall. Die Einstufung als „gesichert rechtsextremistisch“ von 2025 darf es vorerst nicht verwenden. Das Gericht sah einen „starken Verdacht“, aber keine Gewissheit für die Gesamtpartei.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf",
+     "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-koeln-13l1109-25-einstufung-afd-gesichert-rechtsextremistisch-2026-02-26",
+     "https://www.zdfheute.de/politik/deutschland/afd-gericht-einstufung-rechtsextrem-100.html",
+     "https://www.beck-aktuell.de/daily/meldung/detail/vg-koeln-afd-verdachtsfall-einstufung-beschwerde-eilverfahren",
+     "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/vg-koeln-verhandlung-afd-einstufung-verfassungsschutz-2026-11-12",
+     "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/afd-rechtsextrem-einstufung-verfassungsschutz-stillhaltezusage-eilverfahren-2025-05-08"
+    ],
+    "einstufung_lang": "Verdachtsfall (Hochstufung zu „gesichert rechtsextremistisch“ vom Mai 2025 gerichtlich vorläufig gestoppt)"
+   },
+   {
+    "partei": "Generation Deutschland",
+    "einstufung": "keine eigene Einstufung durch das BfV; als Teil der AfD vom Verdachtsfall mit erfasst",
+    "seit": "gegründet 29.11.2025 (Gießen)",
+    "gerichtlich": "kein eigenes Verfahren auf Bundesebene bekannt",
+    "aktiv": true,
+    "text": "Die neue AfD-Jugend ist Teil der Partei, Mitglieder müssen AfD-Mitglied sein. Das BfV sieht große personelle und inhaltliche Nähe zur aufgelösten Jungen Alternative.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf",
+     "https://www.zdfheute.de/politik/deutschland/afd-jugend-nrw-verdachtsfall-rechtsextrem-100.html"
+    ]
+   },
+   {
+    "partei": "Junge Alternative",
+    "einstufung": "Verdachtsfall",
+    "seit": "Verdachtsfall seit 2019, gesichert extremistisch April 2023; Auflösung zum 31.03.2025",
+    "gerichtlich": "Verdachtsfall rechtskräftig (OVG NRW 13.05.2024, 5 A 1217/22); VG Köln Juni 2025: nach Auflösung kein taugliches Beobachtungsobjekt als gesichert extremistisch mehr",
+    "aktiv": false,
+    "text": "Die JA hat sich 2025 aufgelöst und besteht nur noch als Verein in Liquidation. Ehemalige Mitglieder treffen sich laut BfV weiter.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf",
+     "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/afd-jugendorganisation-ja-verfassungsschutz-eilantrag-gesichert-rechtsextremistisch-2025-06-10"
+    ],
+    "einstufung_lang": "Verdachtsfall („JA i. L.“); 2023 als gesichert extremistisch eingestuft"
+   },
+   {
+    "partei": "Die Heimat",
+    "einstufung": "gesichert rechtsextremistisch",
+    "seit": "seit Jahrzehnten Beobachtungsobjekt (Umbenennung 2023)",
+    "gerichtlich": "BVerfG 23.01.2024 (2 BvB 1/19): für sechs Jahre von der staatlichen Parteienfinanzierung ausgeschlossen",
+    "aktiv": true,
+    "text": "Rechtsextreme Kleinpartei mit rund 2.600 Mitgliedern, Sitz Berlin, 16 Landesverbände. Strebt eine ethnisch homogene „Volksgemeinschaft“ an. Keine Landtagssitze.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf",
+     "https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2024/bvg24-010.html"
+    ]
+   },
+   {
+    "partei": "Der III. Weg",
+    "einstufung": "gesichert rechtsextremistisch",
+    "seit": "seit Gründung 2013 beobachtet",
+    "gerichtlich": "kein laufendes Verfahren bekannt",
+    "aktiv": true,
+    "text": "Neonazistische Kleinpartei mit rund 1.000 Mitgliedern, Sitz Weidenthal (RLP), 4 Gebiets- und 29 Regionalverbände. Laut BfV nationalsozialistisch, antisemitisch und rassistisch. Keine Landtagssitze.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+    ]
+   },
+   {
+    "partei": "Freie Sachsen",
+    "einstufung": "gesichert rechtsextremistisch",
+    "seit": "seit Gründung 2021 beobachtet (Sachsen: seit 2021)",
+    "gerichtlich": "kein laufendes Verfahren bekannt",
+    "aktiv": true,
+    "text": "Rechtsextreme Regionalpartei aus Chemnitz mit rund 1.100 Mitgliedern, aktiv in Sachsen und Ostthüringen (Gera). Fordert den „Säxit“. Keine Landtagssitze.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf",
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-sn-2025.pdf"
+    ],
+    "einstufung_lang": "gesichert rechtsextremistisch (Regionalpartei)"
+   },
+   {
+    "partei": "DIE RECHTE",
+    "einstufung": "gesichert rechtsextremistisch",
+    "seit": "aufgelöst am 18.03.2025",
+    "gerichtlich": null,
+    "aktiv": false,
+    "text": "Die Partei hat sich im März 2025 selbst aufgelöst. Sie ist nicht in „Die Heimat“ aufgegangen; Mitglieder werden beim sonstigen rechtsextremen Potenzial gezählt.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+    ],
+    "einstufung_lang": "gesichert rechtsextremistisch (bis zur Auflösung)"
+   },
+   {
+    "partei": "DKP",
+    "einstufung": "gesichert linksextremistisch",
+    "seit": "seit Gründung 1968 beobachtet",
+    "gerichtlich": "kein laufendes Verfahren bekannt",
+    "aktiv": true,
+    "text": "Marxistisch-leninistische Partei mit rund 2.700 Mitgliedern, Sitz Essen. Sieht sich als Nachfolgerin der verbotenen KPD, will den „revolutionären Bruch“ mit dem Kapitalismus. Keine Landtagssitze.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+    ]
+   },
+   {
+    "partei": "MLPD",
+    "einstufung": "gesichert linksextremistisch",
+    "seit": "seit Gründung 1982 beobachtet",
+    "gerichtlich": "kein laufendes Verfahren bekannt",
+    "aktiv": true,
+    "text": "Maoistisch-stalinistische Partei mit rund 3.150 Mitgliedern, Sitz Gelsenkirchen, acht Landesverbände. Tritt oft als „Internationalistische Liste/MLPD“ an. Keine Landtagssitze.",
+    "quellen": [
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+    ]
+   }
+  ],
+  "laender": {
+   "BW": [
+    {
+     "partei": "AfD",
+     "einstufung": "Verdachtsfall",
+     "seit": "Juli 2022",
+     "gerichtlich": "VGH Mannheim 13.11.2024 (Eilverfahren, unanfechtbar) bestätigt; VG Stuttgart 18.03.2025 (1 K 20/25) Klage abgewiesen, Berufung zugelassen – Stand unklar",
+     "im_landtag": true,
+     "text": "Das Landesamt beobachtet den AfD-Landesverband seit 2022 als rechtsextremistischen Verdachtsfall. Gerichte haben das bisher bestätigt.",
+     "quellen": [
+      "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-stuttgart-1k2025-afd-baden-wuerttemberg-verfassungsschutz-beobachtung-2025-03-31",
+      "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vgh-mannheim-1s179823-verfassungsschutz-baden-wuerttemberg-afd-2024-11-13",
+      "https://correctiv.org/aktuelles/afd/2026/06/17/wie-stuft-der-verfassungsschutz-die-afd-in-den-bundeslaendern-ein/"
+     ]
+    }
+   ],
+   "BY": [
+    {
+     "partei": "AfD",
+     "einstufung": "Verdachtsfall",
+     "seit": "bekanntgegeben 08.09.2022",
+     "gerichtlich": "VG München 2024 Klage abgewiesen; BayVGH 16.06.2026 (10 ZB 24.2079) Berufung nicht zugelassen – rechtskräftig",
+     "im_landtag": true,
+     "text": "Der bayerische Verfassungsschutz darf die AfD als Verdachtsfall beobachten. Das ist seit Juni 2026 rechtskräftig.",
+     "quellen": [
+      "https://www.zdfheute.de/politik/deutschland/afd-bayern-verfassungsschutz-beobachtung-100.html",
+      "https://www.tagesspiegel.de/politik/entscheidung-unanfechtbar-bayerns-verfassungsschutz-darf-afd-beobachten-15722151.html"
+     ]
+    },
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Im bayerischen Bericht 2025 mit eigenem Abschnitt, rund 330 Mitglieder in Bayern.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-by-2025.pdf"
+     ]
+    },
+    {
+     "partei": "Der III. Weg",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Im bayerischen Bericht 2025 mit eigenem Abschnitt; Bayern ist einer der Schwerpunkte der Partei.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-by-2025.pdf"
+     ]
+    }
+   ],
+   "BE": [
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut Berliner Bericht 2025 rund 150 Personen; Bundessitz der Partei ist Berlin.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-be-2025.pdf"
+     ]
+    },
+    {
+     "partei": "Der III. Weg",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut Berliner Bericht 2025 rund 80 Personen, dazu die Jugend „Nationalrevolutionäre Jugend“.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-be-2025.pdf"
+     ]
+    }
+   ],
+   "BB": [
+    {
+     "partei": "AfD",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": "14.04.2025 (öffentlich ab Mai 2025, Vermerk veröffentlicht August 2025)",
+     "gerichtlich": "Eilantrag im Juli 2025 von der AfD zurückgezogen; Hauptsacheklage VG Potsdam (9 K 1582/25) anhängig",
+     "im_landtag": true,
+     "text": "Der Landesverband gilt seit April 2025 als erwiesen rechtsextremistisch. Die Klage dagegen läuft noch.",
+     "quellen": [
+      "https://www.zdfheute.de/politik/deutschland/afd-brandenburg-rechtsextrem-verfassungsschutz-innenministerium-100.html",
+      "https://www.juedische-allgemeine.de/politik/afd-zieht-antrag-gegen-einstufung-als-gesichert-extremistisch-zurueck/",
+      "https://verwaltungsgerichtsbarkeit.brandenburg.de/sixcms/media.php/9/PE%2002-01-2026.pdf",
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-bb-2025.pdf"
+     ],
+     "einstufung_lang": "gesichert rechtsextremistisch (in Brandenburg: „erwiesen extremistisch“)"
+    },
+    {
+     "partei": "Generation Deutschland",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": "Gründung Februar 2026",
+     "gerichtlich": "kein Verfahren bekannt",
+     "im_landtag": false,
+     "text": "Die AfD-Jugend in Brandenburg wird als erwiesen extremistisch beobachtet. Ihr Bundeschef ist Landtagsabgeordneter in Brandenburg.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-bb-2025.pdf"
+     ],
+     "einstufung_lang": "gesichert rechtsextremistisch (erwiesen extremistisch)"
+    },
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut Brandenburger Bericht 2025 rund 120 Anhänger; Mitgliederschwund 2025 gestoppt.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-bb-2025.pdf"
+     ]
+    }
+   ],
+   "HB": [
+    {
+     "partei": "AfD",
+     "einstufung": "Verdachtsfall",
+     "seit": "Juni 2022",
+     "gerichtlich": "laut Correctiv von der AfD nicht angefochten",
+     "im_landtag": false,
+     "text": "Das Landesamt führt den Bremer Landesverband als Verdachtsfall. Die AfD war 2023 von der Bürgerschaftswahl ausgeschlossen.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-hb-2025.pdf",
+      "https://correctiv.org/aktuelles/afd/2026/06/17/wie-stuft-der-verfassungsschutz-die-afd-in-den-bundeslaendern-ein/"
+     ]
+    },
+    {
+     "partei": "Generation Deutschland",
+     "einstufung": "Verdachtsfall",
+     "seit": "Gründung 31.01.2026",
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Die Bremer AfD-Jugend fällt laut Landesamt unter den Verdachtsfall der Partei; ihr Vorsitzender gilt als Rechtsextremist.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-hb-2025.pdf"
+     ],
+     "einstufung_lang": "Verdachtsfall (als Teil der AfD)"
+    }
+   ],
+   "HH": [],
+   "HE": [
+    {
+     "partei": "AfD",
+     "einstufung": "Verdachtsfall",
+     "seit": "2022",
+     "gerichtlich": "VGH Kassel 09/2025 (Eilverfahren) bestätigt; VG Wiesbaden Juni 2026 (6 K 1165/22.WI u. a.) Klagen im Wesentlichen abgewiesen, nicht rechtskräftig; öffentliche Bekanntgabe 2022 war rechtswidrig",
+     "im_landtag": true,
+     "text": "Der hessische Verfassungsschutz darf die AfD als Verdachtsfall beobachten. Nur die Pressemitteilung von 2022 war laut Gericht unzulässig.",
+     "quellen": [
+      "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/hessische-afd-darf-als-verdachtsfall-eingestuft-werden-2026-06-03",
+      "https://www.hessenschau.de/politik/afd-hessen-darf-vom-verfassungsschutz-beobachtet-werden-v2,afd-gericht-verdachtsfall-100.html",
+      "https://lfv.hessen.de/sites/lfv.hessen.de/files/2026-08/lfv_jahresbericht_2025_050826_barrierefrei_0.pdf"
+     ]
+    },
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Im hessischen Bericht 2025 mit eigenem Abschnitt; Kundgebungen in Hessen 2025.",
+     "quellen": [
+      "https://lfv.hessen.de/sites/lfv.hessen.de/files/2026-08/lfv_jahresbericht_2025_050826_barrierefrei_0.pdf"
+     ]
+    }
+   ],
+   "MV": [
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut Bericht MV 2025 rund 150 Personen. Die NPD saß bis 2016 im Landtag.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-mv-2025.pdf"
+     ]
+    },
+    {
+     "partei": "Der III. Weg",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut Bericht MV 2025 rund 45 Personen.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-mv-2025.pdf"
+     ]
+    }
+   ],
+   "NI": [
+    {
+     "partei": "AfD",
+     "einstufung": "Beobachtungsobjekt von erheblicher Bedeutung",
+     "seit": "17.02.2026 (vorher Verdachtsfall seit Mai 2022)",
+     "gerichtlich": "VG Hannover 01.06.2026 Eilantrag abgelehnt; OVG Lüneburg 29.10.2026 (11 ME 205/26) Beschwerde zurückgewiesen, unanfechtbar; Hauptsache VG Hannover (10 A 1104/26) offen",
+     "im_landtag": true,
+     "text": "Niedersachsen hat die AfD im Februar 2026 hochgestuft. Zwei Gerichte haben das im Eilverfahren bestätigt, die Hauptsache läuft.",
+     "quellen": [
+      "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/ovg-lueneburg-11me20526-verfassungsschutz-beobachtung-hochstufung-afd-niedersachsen-2026-11-03",
+      "https://www.zdfheute.de/politik/deutschland/afd-niedersachsen-einstufung-verfassungsschutz-extremistisch-100.html",
+      "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/vg-hannover-10B110526-verfassungsschutz-afd-niedersachsen-vorlaeufig-hochstufung-beobachtungsobjekt-2026-06-01"
+     ],
+     "einstufung_lang": "„Beobachtungsobjekt von erheblicher Bedeutung“ (entspricht gesichert extremistisch)"
+    },
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut niedersächsischem Bericht 2025 rund 170 Mitglieder.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-ni-2025.pdf"
+     ]
+    }
+   ],
+   "NW": [
+    {
+     "partei": "AfD",
+     "einstufung": "Verdachtsfall",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": true,
+     "text": "NRW beobachtet die Strukturen des früheren „Flügels“ in der AfD. Der Landesverband selbst ist nicht eigens eingestuft; zuständig für die Gesamtpartei ist das BfV in Köln.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-nw-2025.pdf",
+      "https://correctiv.org/aktuelles/afd/2026/06/17/wie-stuft-der-verfassungsschutz-die-afd-in-den-bundeslaendern-ein/"
+     ],
+     "teil": "völkisch-nationalistischer Personenzusammenschluss",
+     "einstufung_lang": "Verdachtsfall (nur dieser Teil, nicht der Landesverband insgesamt)"
+    },
+    {
+     "partei": "Generation Deutschland",
+     "einstufung": "Verdachtsfall",
+     "seit": "März 2026",
+     "gerichtlich": "kein Verfahren bekannt",
+     "im_landtag": false,
+     "text": "Das Landesamt sieht in der neuen AfD-Jugend die Fortführung der Jungen Alternative NRW.",
+     "quellen": [
+      "https://www.land.nrw/pressemitteilung/nordrhein-westfaelischer-verfassungsschutz-stuft-generation-deutschland-nrw-als",
+      "https://www.lto.de/recht/nachrichten/n/generation-deutschland-nrw-afd-rechtsextremistischer-verdachtsfall"
+     ]
+    },
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut NRW-Bericht 2025 eine rechtsextreme Kleinstpartei im Land.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-nw-2025.pdf"
+     ]
+    },
+    {
+     "partei": "DKP",
+     "einstufung": "gesichert linksextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Bundessitz Essen; laut NRW-Bericht rund 800 Anhänger im Land.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-nw-2025.pdf"
+     ]
+    },
+    {
+     "partei": "MLPD",
+     "einstufung": "gesichert linksextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Bundessitz Gelsenkirchen; laut NRW-Bericht rund 750 Anhänger im Land.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-nw-2025.pdf"
+     ]
+    }
+   ],
+   "RP": [
+    {
+     "partei": "AfD",
+     "einstufung": "beobachtet",
+     "seit": null,
+     "gerichtlich": "kein Landesverfahren bekannt",
+     "im_landtag": true,
+     "text": "Rheinland-Pfalz kennt keine Einteilung in Prüffall, Verdachtsfall und gesichert. Der Verfassungsschutz beobachtet den Landesverband als Teil der Gesamtpartei.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-rp-2025.pdf"
+     ],
+     "einstufung_lang": "beobachtet (RLP kennt keine Stufen; Grundlage: BfV-Verdachtsfall)"
+    },
+    {
+     "partei": "Generation Deutschland",
+     "einstufung": "beobachtet",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Im Bericht RLP 2025 mit eigenem Abschnitt.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-rp-2025.pdf"
+     ],
+     "einstufung_lang": "beobachtet (Teil der AfD)"
+    },
+    {
+     "partei": "Der III. Weg",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Bundessitz in Weidenthal (RLP); im Landesbericht mit eigenem Abschnitt.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-rp-2025.pdf",
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+     ]
+    }
+   ],
+   "SL": [],
+   "SN": [
+    {
+     "partei": "AfD",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": "Dezember 2023",
+     "gerichtlich": "VG Dresden 15.07.2024 (6 L 20/24) Eilantrag abgelehnt; OVG Bautzen 21.01.2025 (3 B 127/24) bestätigt, unanfechtbar",
+     "im_landtag": true,
+     "text": "Die Einstufung der sächsischen AfD als gesichert rechtsextremistisch ist im Eilverfahren endgültig bestätigt.",
+     "quellen": [
+      "https://www.lto.de/recht/nachrichten/n/3-b-127-24-ovg-sachsen-einstufung-afd-gesichert-rechtsextremistisch-verfassungsschutz-beschwerde",
+      "https://www.zdfheute.de/politik/deutschland/afd-sachsen-rechtsextrem-gericht-100.html",
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-sn-2025.pdf"
+     ],
+     "einstufung_lang": "gesichert rechtsextremistisch (in Sachsen: „erwiesen extremistisch“)"
+    },
+    {
+     "partei": "Freie Sachsen",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": "2021",
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Rechtsextreme Regionalpartei mit Sitz in Chemnitz; 2024 nicht in den Landtag gekommen.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-sn-2025.pdf",
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+     ]
+    },
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut Sachsen-Bericht 2025 rund 130 Mitglieder; JN-Sitz in Riesa.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-sn-2025.pdf"
+     ]
+    }
+   ],
+   "ST": [
+    {
+     "partei": "AfD",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": "Oktober/November 2023 (Landesbericht: Oktober 2023, öffentlich 14.11.2023)",
+     "gerichtlich": "Klage beim VG Magdeburg auf Antrag der AfD ruhend gestellt (bis zur Klärung auf Bundesebene)",
+     "im_landtag": true,
+     "text": "Der Landesverband gilt mit allen Teilorganisationen als gesichert rechtsextremistisch. Ein Gericht hat das noch nicht abschließend geprüft.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-st-2025.pdf",
+      "https://correctiv.org/aktuelles/afd/2026/06/17/wie-stuft-der-verfassungsschutz-die-afd-in-den-bundeslaendern-ein/"
+     ]
+    },
+    {
+     "partei": "Der III. Weg",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut Bericht Sachsen-Anhalt 2025 rund 110 Mitglieder, Tendenz steigend.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-st-2025.pdf"
+     ]
+    },
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Im Bericht Sachsen-Anhalt 2025 als aktive, aber schwache Partei genannt.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-st-2025.pdf"
+     ]
+    }
+   ],
+   "SH": [
+    {
+     "partei": "Die Heimat",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Im Bericht Schleswig-Holstein 2025 mit eigenem Abschnitt.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-sh-2025.pdf"
+     ]
+    }
+   ],
+   "TH": [
+    {
+     "partei": "AfD",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": "März 2021 (Verdachtsfall seit März 2020)",
+     "gerichtlich": "nicht angefochten",
+     "im_landtag": true,
+     "text": "Thüringen stufte den Landesverband unter Björn Höcke als erstes Land als gesichert rechtsextremistisch ein. Die AfD hat dagegen nicht geklagt.",
+     "quellen": [
+      "https://correctiv.org/aktuelles/afd/2026/06/17/wie-stuft-der-verfassungsschutz-die-afd-in-den-bundeslaendern-ein/",
+      "https://mediendienst-integration.de/extremismus/rechtsextremismus/ist-die-afd-rechtsextrem/"
+     ]
+    },
+    {
+     "partei": "Freie Sachsen",
+     "einstufung": "gesichert rechtsextremistisch",
+     "seit": null,
+     "gerichtlich": null,
+     "im_landtag": false,
+     "text": "Laut BfV-Bericht mit einem Kreisverband „Gera-Reuß“ in Thüringen aktiv.",
+     "quellen": [
+      "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+     ]
+    }
+   ]
+  },
+  "begriffe": {
+   "gesichert_extremistisch": {
+    "text": "Höchste Stufe: Die Hinweise auf Bestrebungen gegen die freiheitliche demokratische Grundordnung (Menschenwürde, Demokratie, Rechtsstaat) haben sich zur Gewissheit verdichtet. Geheimdienstliche Mittel sind leichter erlaubt, die Öffentlichkeit darf informiert werden. Ein Verbot folgt daraus nicht automatisch.",
+    "quellen": [
+     "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/544531/was-heisst-beobachtung-durch-den-verfassungsschutz/",
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-mv-2025.pdf"
+    ]
+   },
+   "verdachtsfall": {
+    "text": "Mittlere Stufe: Es gibt hinreichend gewichtige Hinweise auf verfassungsfeindliche Bestrebungen, bewiesen ist es aber nicht. Die Gruppe wird Beobachtungsobjekt, auch V-Leute und andere geheimdienstliche Mittel sind erlaubt. Ob öffentlich darüber informiert wird, regelt jedes Land anders.",
+    "quellen": [
+     "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/544531/was-heisst-beobachtung-durch-den-verfassungsschutz/",
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-mv-2025.pdf"
+    ]
+   },
+   "prueffall": {
+    "text": "Vorstufe: Es gibt erste, noch schwache Anhaltspunkte. Der Verfassungsschutz wertet nur offene Quellen aus, setzt keine geheimdienstlichen Mittel ein und darf die Öffentlichkeit nicht informieren.",
+    "quellen": [
+     "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/544531/was-heisst-beobachtung-durch-den-verfassungsschutz/",
+     "https://verfassungsschutzberichte.de/pdfs/vsbericht-mv-2025.pdf"
+    ]
+   }
+  },
+  "linke": {
+   "partei_selbst": "Die Partei Die Linke wird weder vom Bundesamt noch – nach den Berichten 2025 – von einem Landesamt als Ganzes beobachtet oder eingestuft, auch kein Landesverband. Die Berichte nennen nur einzelne Gruppen in oder neben der Partei sowie Linksextremisten, die versuchen, in der Partei Einfluss zu gewinnen.",
+   "gruppen": [
+    {
+     "name": "marx21",
+     "einstufung": "BfV 2025: trotzkistisches, linksextremistisches Netzwerk, das „im Bereich der Partei DIE LINKE“ Einfluss sucht (Entrismus)",
+     "quelle": "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+    },
+    {
+     "name": "Kommunistische Plattform (KPF)",
+     "einstufung": "Sachsen 2025: zu den „nicht gewaltorientierten dogmatischen Linksextremisten“ gezählt; im BfV-Bericht 2025 nicht genannt",
+     "quelle": "https://verfassungsschutzberichte.de/pdfs/vsbericht-sn-2025.pdf"
+    },
+    {
+     "name": "Linksjugend ['solid] (Bayern, NRW)",
+     "einstufung": "Bayern 2025: „offen extremistische Struktur in der Partei DIE LINKE“; NRW 2025: beobachtet, Mitglieder aber nicht zum Personenpotenzial gezählt",
+     "quelle": "https://verfassungsschutzberichte.de/pdfs/vsbericht-by-2025.pdf"
+    },
+    {
+     "name": "Die Linke.SDS – Landesverband Bayern",
+     "einstufung": "Bayern 2025: „offen extremistische Struktur“ (Studierendenverband)",
+     "quelle": "https://verfassungsschutzberichte.de/pdfs/vsbericht-by-2025.pdf"
+    },
+    {
+     "name": "Gruppen „revolutionär-marxistischer Teilstrukturen“ (Hamburg)",
+     "einstufung": "Hamburg 2025 nennt solche Teilstrukturen der Partei pauschal beim Marxismus-Leninismus, ohne eigene Einstufung der Partei",
+     "quelle": "https://verfassungsschutzberichte.de/pdfs/vsbericht-hh-2025.pdf"
+    },
+    {
+     "name": "Sozialistische Linke, Cuba Sí, Antikapitalistische Linke (AKL)",
+     "einstufung": "in den 2025er Berichten des Bundes und der ausgewerteten Länder nicht als Beobachtungsobjekt gefunden (die „Antikapitalistische Linke München“ im BfV-Bericht ist eine andere, parteiunabhängige Gruppe)",
+     "quelle": "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf"
+    }
+   ],
+   "quellen": [
+    "https://verfassungsschutzberichte.de/pdfs/vsbericht-2025.pdf",
+    "https://verfassungsschutzberichte.de/pdfs/vsbericht-sn-2025.pdf",
+    "https://verfassungsschutzberichte.de/pdfs/vsbericht-by-2025.pdf",
+    "https://verfassungsschutzberichte.de/pdfs/vsbericht-nw-2025.pdf",
+    "https://verfassungsschutzberichte.de/pdfs/vsbericht-hh-2025.pdf"
+   ]
+  },
+  "stand": "2026-11-29"
+ }
 }
