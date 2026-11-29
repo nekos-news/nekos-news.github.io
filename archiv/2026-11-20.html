@@ -1466,6 +1466,45 @@ html.kontrast .start-shop .ware, html.kontrast .start-wege .notiz { background: 
 h2.zettel, .zettel-gross { padding-top: 0.6rem !important; padding-bottom: 0.55rem !important; overflow: visible; }
 article h3, h2.zettel, .zettel-gross { font-family: "Caveat", cursive !important; font-weight: 700 !important; letter-spacing: 0.01em !important; font-size-adjust: 0.56; line-height: 1.15 !important; }
 html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross { font-family: var(--serif) !important; font-size-adjust: none; }
+
+/* ===== Startseite nach Konzept 2026-11-29 ===== */
+.start-held { display: grid; gap: 0.7rem; margin-bottom: -0.6rem; }
+.start-held h1 { margin: 0; font: 700 2.7rem/0.98 "Caveat", cursive; color: var(--creme); text-shadow: 0 2px 0 rgba(0,0,0,0.35); }
+.start-held h1 span { color: #f0a07e; }
+.start-held p { margin: 0; font: 400 1.02rem/1.45 var(--lesen); color: var(--creme); opacity: 0.92; max-width: 26rem; }
+.start-held .belege { list-style: none; margin: 0.1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+.start-held .belege li { font: 400 0.72rem var(--maschine); letter-spacing: 0.05em; color: var(--creme); opacity: 0.8; }
+.start-held .belege li::before { content: "✓ "; color: #f0a07e; }
+.start-top article { padding: 1.05rem 1.1rem 1rem; }
+.start-top .top-kopf { display: block; font: 400 0.75rem var(--maschine); letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 3px double var(--anthrazit); padding-bottom: 0.4rem; }
+.start-top ol { list-style: none; margin: 0; padding: 0; counter-reset: top; }
+.start-top li { counter-increment: top; border-bottom: 1px solid rgba(46,43,42,0.16); }
+.start-top article li a { all: unset; box-sizing: border-box; cursor: pointer; }
+.start-top article li a { display: grid; grid-template-columns: 1.6rem 1fr; grid-template-rows: auto auto; column-gap: 0.5rem; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
+.start-top li a::before { content: counter(top); grid-row: 1 / span 2; font: 700 2.1rem/1 "Caveat", cursive; color: var(--rost); }
+.start-top li small { font: 800 0.62rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
+.start-top li b { font: 700 1.02rem/1.3 var(--lesen); text-transform: none; letter-spacing: 0; }
+.start-top li small { line-height: 1.4; }
+.start-top .alle-lesen { display: block; margin: 0.9rem 0 0.2rem; text-align: center; padding: 0.75rem; font: 800 0.85rem var(--sans); letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none;
+  color: var(--creme); background-color: var(--anthrazit); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; }
+.start-top .so-entsteht { margin: 0.8rem 0 0; font: 400 0.8rem/1.45 var(--lesen); opacity: 0.75; }
+.start-ausschnitt .ausschnitt { display: grid; gap: 0.4rem; text-decoration: none; color: var(--anthrazit); padding: 1rem 1.1rem 1rem; background-color: var(--creme); background-image: var(--faser);
+  box-shadow: 0 3px 0 rgba(0,0,0,0.25), 6px 14px 20px rgba(2,6,20,0.55); transform: rotate(-0.8deg);
+  clip-path: polygon(0 2%, 8% 0, 22% 1.5%, 38% 0.3%, 55% 1.8%, 70% 0.2%, 86% 1.4%, 100% 0, 99.4% 50%, 100% 98%, 84% 100%, 66% 98.6%, 47% 100%, 30% 98.5%, 14% 100%, 0 98.4%, 0.6% 50%); }
+.start-ausschnitt .aus-kopf { font: 800 0.66rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--rost); }
+.start-ausschnitt b { font: 700 1.75rem/1.05 "Caveat", cursive; }
+.start-ausschnitt .aus-text { font: 400 0.92rem/1.45 var(--lesen); }
+.start-ausschnitt .aus-los { font: 800 0.78rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--rost); }
+.start-wahl .mini-karte { display: block; width: 62%; margin: 0.2rem auto 0.3rem; }
+.start-wahl .mini-karte svg { display: block; width: 100%; height: auto; filter: drop-shadow(1px 2px 0 rgba(46,43,42,0.3)); }
+.start-wahl .mini-karte path { stroke: #f4ecdc; stroke-width: 2; }
+.start-shop2 .ausschnitt { grid-template-columns: 42% 1fr; align-items: center; gap: 0.9rem; background-color: var(--anthrazit); color: var(--creme); transform: rotate(0.7deg); }
+.start-shop2 .polaroid { background: var(--creme); padding: 0.3rem 0.3rem 1.1rem; transform: rotate(-4deg); box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+.start-shop2 .polaroid img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; }
+.start-shop2 .aus-rechts { display: grid; gap: 0.35rem; }
+.start-shop2 .aus-kopf, .start-shop2 .aus-los { color: #f0a07e; }
+.wrap > .start-held + .kurz { margin-top: 0; }
+html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color: #000 !important; clip-path: none; }
 </style>
 </head>
 <body>
@@ -2016,21 +2055,40 @@ function mzVideoZeit(code, i) {
   s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a></div>';
   wrap.insertBefore(s, fuss);
 })();
-/* Startseite (nur „/“): Abspielen + alle Artikel, danach (Neu von Neko,) Neu im Shop und Wegweiser zu den Bereichen (Wunsch Nicolas 2026-11-29) */
+/* Startseite (nur „/“), Konzept 2026-11-29 (Vault: Nekos News Shop.md, „Konzept Startseite“):
+   Versprechen → Das Wichtigste (Hauptaktion) → Heute wichtig (Top 3 + So entsteht das) → Neu von Neko → Wahlen-Ausschnitt → Shop-Ausschnitt */
 (function () {
   var wrap = document.querySelector('.wrap[data-datum]'), kurz = document.getElementById('kurz'); if (!wrap || !kurz) return;
   var fuss = wrap.querySelector('footer');
-  var kn = document.createElement('div'); kn.className = 'start-block start-knoepfe';
-  kn.innerHTML = '<a href="/heute">Alle Artikel von heute lesen →</a>';
-  kurz.insertAdjacentElement('afterend', kn);
-  /* Abspielen übernimmt der blaue Knopf unten, kein zweiter Knopf (2026-11-29) */
-  var WAREN = [['hoodie', 'STOP – F*cking Fascists', 'Hoodie', 'hoodie/bild_1.jpg'], ['kappe', 'MENSCH.', 'Kappe', 'pix_kappe.png'], ['sticker', 'You are the product', 'Sticker', 'pix_sticker_product.png']];
-  var shop = document.createElement('section'); shop.className = 'gruppe start-block start-shop';
-  shop.innerHTML = '<h2 class="zettel">Neu im Shop</h2><div class="shop-leiste">' + WAREN.map(function (w) {
-    return '<a class="ware' + (/^pix_/.test(w[3]) ? '' : ' echt') + '" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><span class="zeile">' + w[1] + ' <i>' + w[2] + '</i></span></a>'; }).join('') +
-    '<a class="ware alle" href="/shop.html"><b>Zum Shop →</b></a></div>';
-  /* Wegweiser-Abschnitt (Widgets, Streifen, „Was du hier machen kannst“) auf Wunsch Nicolas 2026-11-29 ganz entfernt */
-  if (fuss) wrap.insertBefore(shop, fuss); else wrap.appendChild(shop);
+  function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function neu(tag, kl, html) { var x = document.createElement(tag); x.className = 'start-block ' + kl; x.innerHTML = html; return x; }
+  /* 1. Versprechen */
+  var held = neu('header', 'start-held', '<h1>Die Nachrichten des Tages.<br><span>In unter einer Minute.</span></h1>' +
+    '<p>Echte Meldungen echter Redaktionen, kurz erklärt und zum Anhören. Jeden Morgen neu.</p>' +
+    '<ul class="belege"><li>Originalquellen</li><li>kostenlos</li><li>ohne Werbung</li><li>KI-Zusammenfassung</li></ul>');
+  kurz.insertAdjacentElement('beforebegin', held);
+  /* 3. Heute wichtig: Top 3 + ehrlich, wie es entsteht */
+  var arts = Array.prototype.slice.call(wrap.querySelectorAll('section.gruppe:not(.start-block) article[id]'));
+  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute wichtig</span><ol>' +
+    arts.slice(0, 3).map(function (a) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
+      return '<li><a href="/heute#' + a.id + '"><small>' + e(r ? r.textContent.split('·')[0].trim() : '') + '</small><b>' + e(h ? h.textContent.trim() : '') + '</b></a></li>'; }).join('') +
+    '</ol><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen lesen →</a>' +
+    '<p class="so-entsteht"><b>So entsteht das:</b> Journalist:innen berichten. Eine KI fasst zusammen. Bei jeder Meldung kommst du mit einem Tipp zum Original.</p></article>');
+  kurz.insertAdjacentElement('afterend', top);
+  /* 5. Wahlen als Zeitungsausschnitt mit kleiner Karte */
+  var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html"><span class="aus-kopf">Wahlen</span><b>Wer regiert eigentlich dein Bundesland?</b>' +
+    '<span class="mini-karte" aria-hidden="true"></span><span class="aus-text">Bundestag, alle 16 Länder und ein Werte-Test, der zeigt, welche Parteien zu dir passen.</span><span class="aus-los">Zur Karte →</span></a>');
+  /* 6. Shop als ein Ausschnitt */
+  var shop = neu('section', 'start-ausschnitt start-shop2', '<a class="ausschnitt dunkel" href="/shop.html#hoodie"><span class="polaroid"><img src="/bilder/shop/hoodie/bild_1.jpg" alt="Hoodie STOP – F*cking Fascists" loading="lazy"></span>' +
+    '<span class="aus-rechts"><span class="aus-kopf">Bald im Shop</span><b>STOP – F*cking Fascists</b><span class="aus-text">Der Hoodie mit Stoppschild und Fahrbahn-Streifen.</span><span class="aus-los">Ansehen →</span></span></a>');
+  if (fuss) { wrap.insertBefore(wahl, fuss); wrap.insertBefore(shop, fuss); } else { wrap.appendChild(wahl); wrap.appendChild(shop); }
+  /* kleine Deutschlandkarte, Fläche = Partei der Regierungsspitze */
+  var F = { 'CDU': '#2b2b2b', 'CSU': '#0f6fb4', 'SPD': '#d2232a', 'Grüne': '#3f8f2f', 'Linke': '#b8336a', 'BSW': '#7a2a5c', 'FDP': '#e9c400', 'Freie Wähler': '#e8891c', 'SSW': '#1f3f8a' };
+  Promise.all([fetch('/daten/de_karte.json').then(function (r) { return r.json(); }), fetch('/daten/wahlen.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })]).then(function (x) {
+    var K = x[0], W = x[1], nach = {}; W.laender.forEach(function (l) { nach[l.kuerzel] = l; });
+    wahl.querySelector('.mini-karte').innerHTML = '<svg viewBox="' + K.viewBox + '">' + Object.keys(K.laender).sort(function (a, b) { return K.laender[b].flaeche - K.laender[a].flaeche; }).map(function (k) {
+      var l = nach[k], r = (l && l.regierung) || {}, p = r.partei_mp || (r.koalition || [])[0]; return '<path d="' + K.laender[k].d + '" fill="' + (F[p] || '#9a948b') + '" fill-rule="evenodd"/>'; }).join('') + '</svg>';
+  }).catch(function () {});
 })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
 (function () {
