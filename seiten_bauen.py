@@ -68,93 +68,13 @@ def bestenliste():
         seite("\n".join(teile), titel, datei)
 
 def shop():
-    """Shop-Vorschau (Stand 2026-11-08): kein Kopf, direkt „Kommt bald“; Bilder verpixelt wie noch nicht geladen, weißes Sprüh-„Coming Soon“ mit Tropfen und Ladebalken. Preise sind Beispielpreise."""
-    inhalt = '''<div class="wrap">
-  <section class="gruppe" id="shop">
-    <h2 class="zettel zettel-gross" id="kleidung">Kleidung</h2>
-    <article class="papier riss produkt hoodie-seite" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/hoodie/back.jpg">
-      <span class="produkt-art">Hoodie · Teddy-Fleece · Unisex</span>
-      <h3>STOP – F*cking Fascists</h3>
-      <div class="galerie" role="region" aria-label="Bilder vom Hoodie (Entwürfe)"><img src="bilder/shop/hoodie/bild_1.jpg" alt="Hoodie von hinten getragen, auf einer Treppe in der Stadt" loading="eager" width="1100" height="1100"><img src="bilder/shop/hoodie/back.jpg" alt="Rückseite mit gesticktem Stoppschild" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/backprint.jpg" alt="Stoppschild-Stick in Nahaufnahme" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/bild_2.jpg" alt="Vorderseite getragen, in einer Tiefgarage" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/front.jpg" alt="Vorderseite mit Reißverschluss-Tasche" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/bild_3.jpg" alt="Rückseite getragen, im Gehen" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/zipper.jpg" alt="Reißverschluss mit Zipper „161“" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/aermel.jpg" alt="Tunnelzug am Ärmel" loading="lazy" width="1100" height="1100"></div><div class="galerie-punkte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="slogan">Eine klare Linie. Und die überfährt man nicht.</p>
-      <p data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis. Die weißen Streifen sehen aus wie Streifen auf der Straße.">Stadt, Straße, Feierabendverkehr. Wer sich durch die City bewegt, hält an einem Schild ohne Diskussion an: STOP. Genau das trägst du auf dem Rücken, groß gestickt wie ein echtes Verkehrsschild. An Kapuze und Ärmeln laufen weiße Streifen entlang, wie die Markierung auf der Fahrbahn: eine Linie, die man nicht überfährt.</p>
-      <p class="doppelt"><b>Lies es, wie du willst.</b> „Stop f*cking fascists“ heißt: Stoppt die Faschisten. Und es heißt: Hört endlich auf, mit Faschisten ins Bett zu steigen. Beides gilt, für die Straße und für die Politik.</p>
-      <ul class="details">
-        <li>Stoppschild auf dem Rücken, dick gestickt</li>
-        <li>Fahrbahn-Streifen an Kapuze und Ärmeln</li>
-        <li>Bauchtasche mit Reißverschluss, Zipper mit „161“</li>
-        <li>Tunnelzug an den Ärmeln, weiches Teddy-Fleece</li>
-      </ul>
-      <p class="ki-bild-hinweis">Die Bilder sind Entwürfe (KI-Visualisierung). Das fertige Teil kann leicht abweichen.</p>
-      <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div><div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
-    </article>
-    <article class="papier riss produkt" id="kappe" data-name="MENSCH." data-art="Kappe" data-bild="bilder/shop/pix_kappe.png">
-      <h3>MENSCH.</h3>
-      KAPPE
-      <p class="slogan">Ein Wort. Mehr muss man nicht erklären.</p>
-      <p data-einfach="Eine schwarze Mütze mit Schirm. Darauf steht: MENSCH.">Schwarze Kappe mit weißem Schriftzug „MENSCH.“ – für alle, die nicht lange diskutieren wollen, auf welcher Seite sie stehen.</p>
-      <div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
-    </article>
-    <h2 class="zettel zettel-gross" id="lifestyle">Lifestyle</h2>
-    <article class="papier riss produkt" id="sticker" data-name="You are the product" data-art="Sticker" data-bild="bilder/shop/pix_sticker_product.png">
-      <h3>You are the product</h3>
-      STICKER
-      <p class="slogan">Kostenlos ist es nur, solange du die Ware bist.</p>
-      <p data-einfach="Ein Aufkleber. Darauf steht: Du bist das Produkt.">Schwarz-weißer Sticker mit Strichcode. Klebt auf Laptop, Laterne und Handyhülle und erinnert daran, wer bei kostenlosen Apps eigentlich verkauft wird.</p>
-      <div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
-    </article>
-  </section>
-  <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>
-  <script src="/js/warenkorb.js" defer></script>
-<style>
-/* Warenkorb zum Ausprobieren (2026-11-29) */
-.produkt .preiszeile { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; }
-button.in-korb { font: 800 0.85rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; border: 0; cursor: pointer; padding: 0.7rem 1rem 0.62rem; color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
-button.in-korb.drin { background-color: #3f7a3a; }
-.groessen { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 0.6rem 0 0.2rem; }
-.groessen span { font: 800 0.72rem var(--sans); text-transform: uppercase; letter-spacing: 0.06em; margin-right: 0.2rem; }
-.groessen button { font: 800 0.8rem var(--sans); min-width: 2.4rem; padding: 0.45rem 0.4rem; border: 2px solid var(--anthrazit); background: transparent; color: var(--anthrazit); cursor: pointer; }
-.groessen button[aria-pressed="true"] { background: var(--anthrazit); color: var(--creme); }
-.groessen.wackel { animation: korb-wackel 0.4s; }
-@keyframes korb-wackel { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
-.wagen.hopst { animation: korb-hops 0.45s; }
-@keyframes korb-hops { 40% { transform: translateY(-8px) rotate(-4deg); } }
-.korb-grund { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 1rem; background: rgba(6,14,38,0.55); -webkit-backdrop-filter: blur(14px) brightness(0.75); backdrop-filter: blur(14px) brightness(0.75); }
-.korb-grund[hidden] { display: none; }
-.korb-blatt { width: min(26rem, 100%); max-height: 85vh; overflow: auto; padding: 1.3rem 1.1rem 1.1rem; transform: rotate(-0.6deg); }
-.korb-zu { position: absolute; top: 0.5rem; right: 0.6rem; border: 0; background: none; font: 800 1.3rem var(--sans); color: var(--rost); cursor: pointer; }
-.korb-zeile { display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 0; border-bottom: 1px dashed rgba(46,43,42,0.35); }
-.korb-zeile img { width: 3rem; height: 3rem; object-fit: cover; image-rendering: pixelated; }
-.kz-name { flex: 1; display: grid; } .kz-name small { opacity: 0.75; }
-.kz-menge { display: flex; align-items: center; gap: 0.45rem; }
-.kz-menge button { width: 1.9rem; height: 1.9rem; border: 2px solid var(--anthrazit); background: transparent; font: 800 1rem var(--sans); cursor: pointer; color: var(--anthrazit); }
-.korb-summe { text-align: right; font: 700 0.85rem var(--sans); margin: 0.6rem 0 0; }
-.korb-kasse { display: block; width: 100%; margin-top: 0.9rem; font: 800 0.95rem var(--sans); text-transform: uppercase; padding: 0.8rem; border: 0; background: var(--anthrazit); color: var(--creme); opacity: 0.5; }
-.korb-hinweis { font-size: 0.8rem; margin: 0.6rem 0 0; }
-.korb-leer { font-style: italic; }
-html.info-offen { overflow: hidden; }
-/* Hoodie-Produktseite mit Bildern (2026-11-29, Bilder von Nicolas, KI-Entwürfe) */
-.hoodie-seite .produkt-art { display: block; font: 800 0.68rem var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--rost); margin-bottom: 0.3rem; }
-.hoodie-seite h3 { font-size: 2rem !important; }
-.galerie { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 0.5rem; margin: 0.9rem -0.2rem 0.3rem; scrollbar-width: none; border-radius: 2px; }
-.galerie::-webkit-scrollbar { display: none; }
-.galerie img { flex: 0 0 100%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; scroll-snap-align: center; background: #111; box-shadow: 0 3px 8px rgba(0,0,0,0.25); }
-.galerie-punkte { display: flex; justify-content: center; gap: 0.35rem; margin-bottom: 0.6rem; }
-.galerie-punkte i { width: 0.45rem; height: 0.45rem; border-radius: 50%; background: rgba(46,43,42,0.25); transition: background 0.2s, transform 0.2s; }
-.galerie-punkte i.an { background: var(--rost); transform: scale(1.25); }
-.hoodie-seite .slogan { font: 700 1.6rem/1.15 "Caveat", cursive !important; color: var(--rost); margin: 0.4rem 0 0.6rem; }
-.hoodie-seite .doppelt { background: var(--anthrazit); color: var(--creme); padding: 0.75rem 0.85rem; transform: rotate(-0.6deg); }
-.hoodie-seite .doppelt b { display: block; font: 700 1.35rem/1.1 "Caveat", cursive; color: #f0a07e; margin-bottom: 0.2rem; }
-.hoodie-seite .details { margin: 0.8rem 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
-.hoodie-seite .details li { padding-left: 1.4rem; position: relative; font: 600 0.9rem/1.35 var(--lesen); }
-.hoodie-seite .details li::before { content: ""; position: absolute; left: 0; top: 0.32rem; width: 0.85rem; height: 0.85rem; background: #b3261e; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
-.hoodie-seite .ki-bild-hinweis { font: italic 0.75rem/1.35 var(--lesen); opacity: 0.7; }
-</style>
-''' + FUSS
-    inhalt = (inhalt.replace("HOODIE", '''HOODIEBILDER''').replace("KAPPE", '''KAPPEBILDER''').replace("STICKER", '''STICKERBILDER'''))
-    inhalt = inhalt.replace("HOODIEBILDER", '<div class="produktbilder pix" role="img" aria-label="Hoodie STOP – F*cking Fascists – Vorschau folgt"><img src="bilder/shop/pix_hoodie_hinten.png" alt="" width="22" height="22"><img src="bilder/shop/pix_hoodie_vorne.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>').replace("KAPPEBILDER", '<div class="produktbilder pix eins" role="img" aria-label="Kappe MENSCH. – Vorschau folgt"><img src="bilder/shop/pix_kappe.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>').replace("STICKERBILDER", '<div class="produktbilder pix eins" role="img" aria-label="Sticker You are the product – Vorschau folgt"><img src="bilder/shop/pix_sticker_product.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>')
-    seite(inhalt, "Shop", "shop.html")
-    ohne_ki("shop.html")  # Shop ist keine KI-Zusammenfassung (Wunsch Nicolas 2026-11-08)
+    """Shop, 2. Fassung (2026-11-29): Inhalt und Stil in shop_seite.py."""
+    import shop_seite
+    seite(shop_seite.inhalt(), "Shop", "shop.html")
+    ohne_ki("shop.html")
+    pfad = os.path.join(HIER, "shop.html"); t = open(pfad, encoding="utf-8").read()
+    t = re.sub(r'\s*<img class="logo-oben"[^>]*>', "", t, count=1).replace("<body>", '<body class="shop-dunkel">', 1)
+    open(pfad, "w", encoding="utf-8").write(t)
 
 def links():
     s = vorlage()
@@ -461,6 +381,13 @@ html.ruhig .halbkreis circle, html.ruhig .de-svg .land path { transition: none; 
 .begriff::after { display: none !important; }
 .begriff:not(.partei-wort):hover { background-color: #a9452a; }
 html.kontrast .begriff:not(.partei-wort) { background: #000 !important; color: #fff !important; }
+/* Ruhiger (Nicolas 2026-11-29: „überstimulierend, zu fett, zu bunt“): alle antippbaren Wörter gleich und dezent –
+   zarter Rost-Kasten, normale Schrift; Parteien nur mit kleinem Farbpunkt statt bunter Etiketten */
+#wahlen .begriff:not(.partei-wort), .info-blatt .begriff:not(.partei-wort) { background: none !important; background-image: none !important; color: inherit !important; font-weight: inherit !important; transform: none !important; padding: 0 !important; border-bottom: 2px solid rgba(200,96,58,0.75); }
+#wahlen .begriff.partei-wort, .info-blatt .begriff.partei-wort { background: none !important; background-image: none !important; color: inherit !important; font: inherit !important; font-weight: 700 !important; letter-spacing: 0 !important;
+  transform: none !important; box-shadow: none !important; padding: 0 !important; display: inline !important; vertical-align: baseline !important; line-height: inherit !important; border-bottom: 2px solid rgba(200,96,58,0.75); }
+#wahlen .begriff.partei-wort::before, .info-blatt .begriff.partei-wort::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: var(--pf); margin-right: 0.25em; vertical-align: 0.08em; }
+.wahl-lead .lead-bsp { background: none !important; border-bottom: 2px solid #f0a07e; padding: 0 !important; }
 .begriff.partei-wort { text-decoration: none; background: var(--pf); color: #fff; font: 800 0.8em var(--sans); letter-spacing: 0.02em; padding: 0.12em 0.4em 0.08em; margin: 0 0.05em;
   background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; box-shadow: 1px 1.5px 0 rgba(46,43,42,0.35); display: inline-block; line-height: 1.35; vertical-align: 0.06em; transform: rotate(-1deg); }
 .begriff.partei-wort:nth-of-type(even) { transform: rotate(1deg); }
@@ -500,7 +427,7 @@ def wahlen():
 <div class="wrap">
   <section class="gruppe" id="wahlen">
     <h2 class="zettel zettel-gross">Wahlen</h2>
-    <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles mit <span class="lead-bsp">Kästchen</span> kannst du antippen.</p>
+    <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles <span class="lead-bsp">Unterstrichene</span> kannst du antippen.</p>
     <span id="wahl-stand"></span>
     <p class="wahl-laedt">Wahldaten werden geladen …</p>
     <article class="papier riss" id="bundestag">

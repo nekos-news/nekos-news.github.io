@@ -167,7 +167,9 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 #intro { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden;
   background: rgba(6,14,38,0.62); -webkit-backdrop-filter: blur(18px) brightness(0.7); backdrop-filter: blur(18px) brightness(0.7);
   transition: opacity 0.3s steps(3, end), visibility 0.3s; }
-#intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%), url("/bilder/halbton_hell.png") 0 0 / 420px; }  /* Halbton in der Unschärfe (Nicolas 2026-11-29) */
+#intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%); }
+#intro::after { content: ""; position: absolute; inset: 0; background: url("/bilder/halbton_hell.png") 0 0 / 420px; pointer-events: none; transition: opacity 1s ease-in, filter 1s ease-in, transform 1s ease-in; }  /* Halbton in der Unschärfe (Nicolas 2026-11-29) */
+#intro.verschwimmt::after, #intro.weg::after { opacity: 0; filter: blur(4px); transform: scale(1.06); }  /* Punkte lösen sich langsam auf, wenn das Datum an seinen Platz fliegt */
 #intro.weg { opacity: 0; visibility: hidden; }
 #intro.fliegt { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; transition: background 0.45s ease; }
 #intro.fliegt::before { opacity: 0; transition: opacity 0.45s ease; }
@@ -1328,7 +1330,7 @@ html.kontrast .zettel::before, html.kontrast article h3, html.kontrast .leiste-o
 /* Kurz-Zettel: keine zweite „57 Sek.“ neben der Überschrift; die Zahl in der Überschrift zählt beim Hören runter (Nicolas 2026-11-28: „eleganter lösen“) */
 #kurz .hoeren small { display: none !important; }
 #kurz h2.schoen .sek { display: inline-block; min-width: 1.2em; text-align: right; font-variant-numeric: tabular-nums; }
-#kurz h2.schoen.laeuft .sek-zeile { color: var(--rost); }
+#kurz h2.schoen .sek-mark { color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; padding: 0 0.18em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }  /* heutige Länge markiert (Nicolas 2026-11-29) */
 /* Archiv-Übersicht im Look der Seite (2026-11-28) */
 #archiv { display: grid !important; gap: 0.75rem !important; }
 #archiv > a.archiv-tag { margin: 0 !important; min-height: 0 !important; }
@@ -1477,11 +1479,12 @@ html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross {
 .start-held .belege li::before { content: "✓ "; color: #f0a07e; }
 .start-top article { padding: 1.05rem 1.1rem 1rem; }
 .start-top .top-kopf { display: block; font: 400 0.75rem var(--maschine); letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 3px double var(--anthrazit); padding-bottom: 0.4rem; }
-.start-top ol { list-style: none; margin: 0; padding: 0; counter-reset: top; }
-.start-top li { counter-increment: top; border-bottom: 1px solid rgba(46,43,42,0.16); }
+.start-top ul { list-style: none; margin: 0; padding: 0; }
+.start-top li { border-bottom: 1px solid rgba(46,43,42,0.16); }
 .start-top article li a { all: unset; box-sizing: border-box; cursor: pointer; }
-.start-top article li a { display: grid; grid-template-columns: 1.6rem 1fr; grid-template-rows: auto auto; column-gap: 0.5rem; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
-.start-top li a::before { content: counter(top); grid-row: 1 / span 2; font: 700 2.1rem/1 "Caveat", cursive; color: var(--rost); }
+.start-top article li a { display: grid; grid-template-columns: 1fr auto; column-gap: 0.6rem; align-items: center; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
+.start-top li a::after { content: "›"; grid-column: 2; grid-row: 1 / span 2; font: 800 1.3rem var(--sans); color: var(--rost); }
+.start-top li small, .start-top li b { grid-column: 1; }
 .start-top li small { font: 800 0.62rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
 .start-top li b { font: 700 1.02rem/1.3 var(--lesen); text-transform: none; letter-spacing: 0; }
 .start-top li small { line-height: 1.4; }
@@ -1507,7 +1510,7 @@ html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross {
 html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color: #000 !important; clip-path: none; }
 </style>
 </head>
-<body>
+<body class="shop-dunkel">
 <div class="raster-ebene" aria-hidden="true"></div>
 <div id="intro">
   <div class="buchstaben" aria-hidden="true">
@@ -1520,7 +1523,7 @@ html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color
   var bewegungAus = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || document.documentElement.classList.contains('ruhig');
   var still = bewegungAus || schonGesehen;
   var intro = document.getElementById('intro'), fertig = false;
-  function los() { if (fertig) return; fertig = true; document.body.classList.add('los', 'karten'); if (intro) { intro.classList.add('weg'); setTimeout(function () { intro.remove(); }, 400); } }
+  function los() { if (fertig) return; fertig = true; document.body.classList.add('los', 'karten'); if (intro) { intro.classList.add('weg'); setTimeout(function () { intro.remove(); }, 700); } }
   if (still) { if (intro) intro.remove(); document.addEventListener('DOMContentLoaded', function () { document.body.classList.add('los', 'karten'); }); }
   else if (intro) {
     /* Intro (Wunsch Nicolas 2026-11-08): Logo-Schrift steht sofort da -> nur die Datums-Zettel kommen dazu
@@ -1614,7 +1617,7 @@ html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
+      <span class="wahl-kopf">Nachrichten</span><a href="/" class="ein">Startseite</a><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1661,90 +1664,90 @@ html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color
   </nav>
 </div>
 <div class="oben">
-  <img class="logo-oben" src="/bilder/logo_buchstaben.png" alt="Nekos News" width="330" height="280">
 </div>
 <!-- AUSGABE-START -->
-<div class="wrap">
+<style>
+/* ===== Shop dunkel (2. Fassung 2026-11-29) ===== */
+html:has(body.shop-dunkel), body.shop-dunkel { background: #0b0b0c !important; }
+body.shop-dunkel .raster-ebene { opacity: 0.3; filter: grayscale(1) brightness(0.6); }
+body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::before { opacity: 0.25; filter: grayscale(1); }
+.shop-wrap { gap: 2.4rem; padding-top: 0; }
+.shop-wrap .kicker { display: block; font: 700 0.68rem var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: #a8a29a; }
+.shop-held { position: relative; margin-inline: calc(50% - 50vw); }
+.shop-held .held-bild { display: block; width: 100%; height: min(125vw, 48rem); object-fit: cover; object-position: 50% 18%; }
+.shop-held::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,11,12,0.55) 0, rgba(11,11,12,0) 22%, rgba(11,11,12,0) 38%, rgba(11,11,12,0.82) 62%, #0b0b0c 92%); pointer-events: none; }
+.held-text { position: absolute; z-index: 1; left: 0; right: 0; bottom: 1.4rem; width: min(33rem, 84vw); margin: 0 auto; color: #f3efe8; display: grid; gap: 0.5rem; }
+.held-text h1 { margin: 0; font: 900 4.6rem/0.9 var(--sans); letter-spacing: -0.02em; color: #f3efe8; }
+.held-text p { margin: 0; font: 400 1.05rem/1.4 var(--lesen); color: #d8d2c9; }
+.held-los { justify-self: start; margin-top: 0.5rem; padding: 0.85rem 1.4rem 0.8rem; background: #f3efe8; color: #0b0b0c; font: 800 0.8rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; }
+.shop-produkt { color: #f3efe8; display: grid; gap: 0.4rem; }
+.shop-produkt .galerie { display: flex; gap: 0.6rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0; margin-inline: calc(50% - 50vw); padding-inline: calc((100vw - min(33rem, 84vw)) / 2); scroll-padding-inline: calc((100vw - min(33rem, 84vw)) / 2); }
+.shop-produkt .galerie::-webkit-scrollbar { display: none; }
+.shop-produkt .galerie img { flex: 0 0 auto; height: min(100vw, 32rem); width: auto; max-width: none; aspect-ratio: auto; object-fit: contain; scroll-snap-align: start; background: #161617; box-shadow: none; }
+.shop-produkt .galerie-punkte { display: flex; justify-content: center; gap: 0.4rem; margin: 0.6rem 0 1.2rem; }
+.shop-produkt .galerie-punkte i { width: 0.4rem; height: 0.4rem; border-radius: 50%; background: #444; transition: background 0.2s, transform 0.2s; }
+.shop-produkt .galerie-punkte i.an { background: #f3efe8; transform: scale(1.3); }
+.produkt-text { display: grid; gap: 0.9rem; }
+.shop-produkt h2 { margin: 0; font: 900 2rem/1 var(--sans) !important; letter-spacing: -0.01em; text-transform: uppercase; color: #f3efe8; background: none !important; background-image: none !important; padding: 0 !important; transform: none !important; border: 0 !important; }
+.shop-produkt h2::before, .shop-produkt h2::after { display: none !important; }
+.produkt-text .story { margin: 0; font: 400 1.02rem/1.6 var(--lesen); color: #d8d2c9; }
+.produkt-text .lesarten { margin: 0.2rem 0; padding: 1rem 1.1rem; border-left: 3px solid #c8603a; background: #161617; font: 400 1rem/1.55 var(--lesen); color: #f3efe8; }
+.produkt-text .lesarten b { display: block; font: 700 0.7rem var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: #e48a65; margin-bottom: 0.35rem; }
+.produkt-text .details { margin: 0; padding: 0; list-style: none; border-top: 1px solid #2a2a2c; }
+.produkt-text .details li { padding: 0.65rem 0; border-bottom: 1px solid #2a2a2c; font: 500 0.92rem var(--sans); color: #d8d2c9; }
+.shop-produkt .groessen { display: flex; flex-wrap: wrap; gap: 0.45rem; align-items: center; margin: 0.4rem 0 0; }
+.shop-produkt .groessen span { width: 100%; font: 700 0.68rem var(--sans); letter-spacing: 0.2em; text-transform: uppercase; color: #a8a29a; margin: 0; }
+.shop-produkt .groessen button { min-width: 3.1rem; padding: 0.7rem 0.6rem; border: 1px solid #4a4a4d; background: transparent; color: #f3efe8; font: 700 0.85rem var(--sans); cursor: pointer; }
+.shop-produkt .groessen button[aria-pressed="true"] { background: #f3efe8; color: #0b0b0c; border-color: #f3efe8; }
+.shop-produkt button.in-korb { width: 100%; padding: 1.05rem; border: 0; background: #c8603a !important; background-image: none !important; color: #fff; font: 800 0.88rem var(--sans); letter-spacing: 0.16em; text-transform: uppercase; cursor: pointer; transform: none !important; box-shadow: none; }
+.shop-produkt button.in-korb.drin { background: #3f7a3a !important; }
+.hinweis-klein { margin: 0; font: 400 0.78rem/1.5 var(--sans); color: #8a857e; }
+.bald-kopf { margin-top: 0.6rem; border-top: 1px solid #2a2a2c; padding-top: 1.4rem; }
+.bald-reihe { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+.bald-teil { display: grid; gap: 0.3rem; color: #f3efe8; }
+.bald-teil .bald-bild { aspect-ratio: 4 / 5; overflow: hidden; background: #161617; }
+.bald-teil img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; filter: blur(6px) brightness(0.55) grayscale(0.4); transform: scale(1.15); }
+.bald-teil b { font: 800 0.9rem var(--sans); text-transform: uppercase; margin-top: 0.3rem; }
+.bald-teil small { font: 600 0.72rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: #8a857e; }
+body.shop-dunkel .wagen { background: #f3efe8 !important; background-image: none !important; color: #0b0b0c !important; }
+body.shop-dunkel .wagen .anzahl { background: #c8603a; color: #fff; }
+html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dunkel .held-text p { color: #fff; }
+</style>
+<div class="wrap shop-wrap">
+  <section class="shop-held" aria-label="Drop 01">
+    <img src="bilder/shop/hoodie/bild_3.jpg" alt="Person im STOP-Hoodie, von hinten, in einer Halle" class="held-bild">
+    <div class="held-text">
+      <span class="kicker">Drop 01 · Nekos News</span>
+      <h1>STOP</h1>
+      <p>Eine klare Linie. Und die überfährt man nicht.</p>
+      <a href="#hoodie" class="held-los">Zum Hoodie</a>
+    </div>
+  </section>
   <section class="gruppe" id="shop">
-    <h2 class="zettel zettel-gross" id="kleidung">Kleidung</h2>
-    <article class="papier riss produkt hoodie-seite" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/hoodie/back.jpg">
-      <span class="produkt-art">Hoodie · Teddy-Fleece · Unisex</span>
-      <h3>STOP – F*cking Fascists</h3>
-      <div class="galerie" role="region" aria-label="Bilder vom Hoodie (Entwürfe)"><img src="bilder/shop/hoodie/bild_1.jpg" alt="Hoodie von hinten getragen, auf einer Treppe in der Stadt" loading="eager" width="1100" height="1100"><img src="bilder/shop/hoodie/back.jpg" alt="Rückseite mit gesticktem Stoppschild" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/backprint.jpg" alt="Stoppschild-Stick in Nahaufnahme" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/bild_2.jpg" alt="Vorderseite getragen, in einer Tiefgarage" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/front.jpg" alt="Vorderseite mit Reißverschluss-Tasche" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/bild_3.jpg" alt="Rückseite getragen, im Gehen" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/zipper.jpg" alt="Reißverschluss mit Zipper „161“" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/aermel.jpg" alt="Tunnelzug am Ärmel" loading="lazy" width="1100" height="1100"></div><div class="galerie-punkte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="slogan">Eine klare Linie. Und die überfährt man nicht.</p>
-      <p data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis. Die weißen Streifen sehen aus wie Streifen auf der Straße.">Stadt, Straße, Feierabendverkehr. Wer sich durch die City bewegt, hält an einem Schild ohne Diskussion an: STOP. Genau das trägst du auf dem Rücken, groß gestickt wie ein echtes Verkehrsschild. An Kapuze und Ärmeln laufen weiße Streifen entlang, wie die Markierung auf der Fahrbahn: eine Linie, die man nicht überfährt.</p>
-      <p class="doppelt"><b>Lies es, wie du willst.</b> „Stop f*cking fascists“ heißt: Stoppt die Faschisten. Und es heißt: Hört endlich auf, mit Faschisten ins Bett zu steigen. Beides gilt, für die Straße und für die Politik.</p>
-      <ul class="details">
-        <li>Stoppschild auf dem Rücken, dick gestickt</li>
-        <li>Fahrbahn-Streifen an Kapuze und Ärmeln</li>
-        <li>Bauchtasche mit Reißverschluss, Zipper mit „161“</li>
-        <li>Tunnelzug an den Ärmeln, weiches Teddy-Fleece</li>
-      </ul>
-      <p class="ki-bild-hinweis">Die Bilder sind Entwürfe (KI-Visualisierung). Das fertige Teil kann leicht abweichen.</p>
-      <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div><div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
+    <span id="kleidung"></span>
+    <article class="produkt shop-produkt" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/hoodie/back.jpg">
+      <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen"><img src="bilder/shop/hoodie/bild_1.jpg" alt="Hoodie getragen, Rückseite, auf einer Treppe" loading="eager"><img src="bilder/shop/hoodie/back.jpg" alt="Rückseite mit gesticktem Stoppschild" loading="eager"><img src="bilder/shop/hoodie/bild_2.jpg" alt="Vorderseite getragen" loading="lazy"><img src="bilder/shop/hoodie/backprint.jpg" alt="Stick in Nahaufnahme" loading="lazy"><img src="bilder/shop/hoodie/front.jpg" alt="Vorderseite mit Bauchtasche" loading="lazy"><img src="bilder/shop/hoodie/zipper.jpg" alt="Zipper" loading="lazy"><img src="bilder/shop/hoodie/aermel.jpg" alt="Tunnelzug am Ärmel" loading="lazy"></div>
+      <div class="galerie-punkte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="produkt-text">
+        <span class="kicker">Hoodie · Teddy-Fleece · Oversized</span>
+        <h2>STOP – F*cking Fascists</h2>
+        <p class="story" data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis.">Die Stadt hat Regeln, über die keiner diskutiert. Am Achteck hältst du an, über die Linie fährst du nicht. Bei Faschismus sollte das genauso klar sein.</p>
+        <p class="story">Auf dem Rücken das Schild, an Kapuze und Ärmeln die Fahrbahnmarkierung.</p>
+        <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
+        <ul class="details"><li>Dicker Stick auf dem Rücken</li><li>Weiche Teddy-Struktur, weiter Schnitt</li><li>Bauchtasche mit Reißverschluss</li><li>Tunnelzug an den Ärmeln</li></ul>
+        <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div>
+        <button type="button" class="in-korb">In den Warenkorb</button>
+        <p class="hinweis-klein">Bestellen geht noch nicht. Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
+      </div>
     </article>
-    <article class="papier riss produkt" id="kappe" data-name="MENSCH." data-art="Kappe" data-bild="bilder/shop/pix_kappe.png">
-      <h3>MENSCH.</h3>
-      <div class="produktbilder pix eins" role="img" aria-label="Kappe MENSCH. – Vorschau folgt"><img src="bilder/shop/pix_kappe.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>
-      <p class="slogan">Ein Wort. Mehr muss man nicht erklären.</p>
-      <p data-einfach="Eine schwarze Mütze mit Schirm. Darauf steht: MENSCH.">Schwarze Kappe mit weißem Schriftzug „MENSCH.“ – für alle, die nicht lange diskutieren wollen, auf welcher Seite sie stehen.</p>
-      <div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
-    </article>
-    <h2 class="zettel zettel-gross" id="lifestyle">Lifestyle</h2>
-    <article class="papier riss produkt" id="sticker" data-name="You are the product" data-art="Sticker" data-bild="bilder/shop/pix_sticker_product.png">
-      <h3>You are the product</h3>
-      <div class="produktbilder pix eins" role="img" aria-label="Sticker You are the product – Vorschau folgt"><img src="bilder/shop/pix_sticker_product.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>
-      <p class="slogan">Kostenlos ist es nur, solange du die Ware bist.</p>
-      <p data-einfach="Ein Aufkleber. Darauf steht: Du bist das Produkt.">Schwarz-weißer Sticker mit Strichcode. Klebt auf Laptop, Laterne und Handyhülle und erinnert daran, wer bei kostenlosen Apps eigentlich verkauft wird.</p>
-      <div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
-    </article>
+    <div class="bald-kopf" id="lifestyle"><span class="kicker">Als Nächstes</span></div>
+    <div class="bald-reihe">
+      <article class="bald-teil" id="kappe"><div class="bald-bild"><img src="bilder/shop/pix_kappe.png" alt="" width="22" height="22"></div><b>MENSCH.</b><small>Kappe · bald</small></article>
+      <article class="bald-teil" id="sticker"><div class="bald-bild"><img src="bilder/shop/pix_sticker_product.png" alt="" width="22" height="22"></div><b>You are the product</b><small>Sticker · bald</small></article>
+    </div>
   </section>
   <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>
   <script src="/js/warenkorb.js" defer></script>
-<style>
-/* Warenkorb zum Ausprobieren (2026-11-29) */
-.produkt .preiszeile { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; }
-button.in-korb { font: 800 0.85rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; border: 0; cursor: pointer; padding: 0.7rem 1rem 0.62rem; color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
-button.in-korb.drin { background-color: #3f7a3a; }
-.groessen { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 0.6rem 0 0.2rem; }
-.groessen span { font: 800 0.72rem var(--sans); text-transform: uppercase; letter-spacing: 0.06em; margin-right: 0.2rem; }
-.groessen button { font: 800 0.8rem var(--sans); min-width: 2.4rem; padding: 0.45rem 0.4rem; border: 2px solid var(--anthrazit); background: transparent; color: var(--anthrazit); cursor: pointer; }
-.groessen button[aria-pressed="true"] { background: var(--anthrazit); color: var(--creme); }
-.groessen.wackel { animation: korb-wackel 0.4s; }
-@keyframes korb-wackel { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
-.wagen.hopst { animation: korb-hops 0.45s; }
-@keyframes korb-hops { 40% { transform: translateY(-8px) rotate(-4deg); } }
-.korb-grund { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 1rem; background: rgba(6,14,38,0.55); -webkit-backdrop-filter: blur(14px) brightness(0.75); backdrop-filter: blur(14px) brightness(0.75); }
-.korb-grund[hidden] { display: none; }
-.korb-blatt { width: min(26rem, 100%); max-height: 85vh; overflow: auto; padding: 1.3rem 1.1rem 1.1rem; transform: rotate(-0.6deg); }
-.korb-zu { position: absolute; top: 0.5rem; right: 0.6rem; border: 0; background: none; font: 800 1.3rem var(--sans); color: var(--rost); cursor: pointer; }
-.korb-zeile { display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 0; border-bottom: 1px dashed rgba(46,43,42,0.35); }
-.korb-zeile img { width: 3rem; height: 3rem; object-fit: cover; image-rendering: pixelated; }
-.kz-name { flex: 1; display: grid; } .kz-name small { opacity: 0.75; }
-.kz-menge { display: flex; align-items: center; gap: 0.45rem; }
-.kz-menge button { width: 1.9rem; height: 1.9rem; border: 2px solid var(--anthrazit); background: transparent; font: 800 1rem var(--sans); cursor: pointer; color: var(--anthrazit); }
-.korb-summe { text-align: right; font: 700 0.85rem var(--sans); margin: 0.6rem 0 0; }
-.korb-kasse { display: block; width: 100%; margin-top: 0.9rem; font: 800 0.95rem var(--sans); text-transform: uppercase; padding: 0.8rem; border: 0; background: var(--anthrazit); color: var(--creme); opacity: 0.5; }
-.korb-hinweis { font-size: 0.8rem; margin: 0.6rem 0 0; }
-.korb-leer { font-style: italic; }
-html.info-offen { overflow: hidden; }
-/* Hoodie-Produktseite mit Bildern (2026-11-29, Bilder von Nicolas, KI-Entwürfe) */
-.hoodie-seite .produkt-art { display: block; font: 800 0.68rem var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--rost); margin-bottom: 0.3rem; }
-.hoodie-seite h3 { font-size: 2rem !important; }
-.galerie { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 0.5rem; margin: 0.9rem -0.2rem 0.3rem; scrollbar-width: none; border-radius: 2px; }
-.galerie::-webkit-scrollbar { display: none; }
-.galerie img { flex: 0 0 100%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; scroll-snap-align: center; background: #111; box-shadow: 0 3px 8px rgba(0,0,0,0.25); }
-.galerie-punkte { display: flex; justify-content: center; gap: 0.35rem; margin-bottom: 0.6rem; }
-.galerie-punkte i { width: 0.45rem; height: 0.45rem; border-radius: 50%; background: rgba(46,43,42,0.25); transition: background 0.2s, transform 0.2s; }
-.galerie-punkte i.an { background: var(--rost); transform: scale(1.25); }
-.hoodie-seite .slogan { font: 700 1.6rem/1.15 "Caveat", cursive !important; color: var(--rost); margin: 0.4rem 0 0.6rem; }
-.hoodie-seite .doppelt { background: var(--anthrazit); color: var(--creme); padding: 0.75rem 0.85rem; transform: rotate(-0.6deg); }
-.hoodie-seite .doppelt b { display: block; font: 700 1.35rem/1.1 "Caveat", cursive; color: #f0a07e; margin-bottom: 0.2rem; }
-.hoodie-seite .details { margin: 0.8rem 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
-.hoodie-seite .details li { padding-left: 1.4rem; position: relative; font: 600 0.9rem/1.35 var(--lesen); }
-.hoodie-seite .details li::before { content: ""; position: absolute; left: 0; top: 0.32rem; width: 0.85rem; height: 0.85rem; background: #b3261e; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
-.hoodie-seite .ki-bild-hinweis { font: italic 0.75rem/1.35 var(--lesen); opacity: 0.7; }
-</style>
 </div>
 <!-- AUSGABE-ENDE -->
 
@@ -2006,18 +2009,13 @@ function mzVideoZeit(code, i) {
   var fuss = wrap.querySelector('footer');
   function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function neu(tag, kl, html) { var x = document.createElement(tag); x.className = 'start-block ' + kl; x.innerHTML = html; return x; }
-  /* 1. Versprechen */
-  var held = neu('header', 'start-held', '<h1>Die Nachrichten des Tages.<br><span>In unter einer Minute.</span></h1>' +
-    '<p>Echte Meldungen echter Redaktionen, kurz erklärt und zum Anhören. Jeden Morgen neu.</p>' +
-    '<ul class="belege"><li>Originalquellen</li><li>kostenlos</li><li>ohne Werbung</li><li>KI-Zusammenfassung</li></ul>');
-  kurz.insertAdjacentElement('beforebegin', held);
+  /* Versprechen-Kopf entfernt (Nicolas 2026-11-29: doppelt zum „Wichtigsten“) */
   /* 3. Heute wichtig: Top 3 + ehrlich, wie es entsteht */
   var arts = Array.prototype.slice.call(wrap.querySelectorAll('section.gruppe:not(.start-block) article[id]'));
-  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute wichtig</span><ol>' +
-    arts.slice(0, 3).map(function (a) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
+  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute</span><ul>' +
+    arts.slice(0, 5).map(function (a) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
       return '<li><a href="/heute#' + a.id + '"><small>' + e(r ? r.textContent.split('·')[0].trim() : '') + '</small><b>' + e(h ? h.textContent.trim() : '') + '</b></a></li>'; }).join('') +
-    '</ol><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen lesen →</a>' +
-    '<p class="so-entsteht"><b>So entsteht das:</b> Journalist:innen berichten. Eine KI fasst zusammen. Bei jeder Meldung kommst du mit einem Tipp zum Original.</p></article>');
+    '</ul><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen →</a></article>');
   kurz.insertAdjacentElement('afterend', top);
   /* 5. Wahlen als Zeitungsausschnitt mit kleiner Karte */
   var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html"><span class="aus-kopf">Wahlen</span><b>Wer regiert eigentlich dein Bundesland?</b>' +
@@ -2715,15 +2713,11 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
     /* fester Umbruch: „in“ rutschte auf dem iPhone unter Nekos Zeitung (2026-11-28) */
     /* „Das Wichtigste des Tages / in 57 Sekunden“: echte Länge der Aufnahme statt fester 30 (Nicolas 2026-11-28) */
     if (/^Das Wichtigste/i.test(h.textContent.trim())) {
-      h.innerHTML = 'Das Wichtigste des Tages<br><span class="sek-zeile">in <span class="sek"></span> Sekunden</span>';
+      h.innerHTML = 'Das Wichtigste des Tages<br><span class="sek-zeile">in <mark class="sek-mark"><span class="sek"></span> Sekunden</mark></span>';
       var setzeSek = function (s) { var z = h.querySelector('.sek-zeile'); if (!z || !s) return; z.querySelector('.sek').textContent = s; z.style.visibility = ''; if (window.mzPassen) window.mzPassen(); };
       h.querySelector('.sek-zeile').style.visibility = 'hidden';
       if (window.mzKurzDauer) setzeSek(window.mzKurzDauer); addEventListener('mz-kurz-dauer', function (e) { setzeSek(e.detail); });
-      /* beim Hören zählt die Zahl runter („in 42 Sekunden“ = noch so viel), danach wieder die ganze Länge */
-      addEventListener('mz-audio', function (e) { var d = e.detail, z = h.querySelector('.sek'); if (!z || !window.mzKurzDauer) return;
-        var fertig = d.id !== 'kurz' || !d.d || d.t >= d.d - 0.3;
-        if (fertig) { z.textContent = window.mzKurzDauer; h.classList.remove('laeuft'); return; }
-        z.textContent = Math.max(0, Math.ceil(d.d - d.t)); h.classList.toggle('laeuft', !!d.spielt); });   /* Pause: Restzeit bleibt stehen */
+      /* Zahl zählt beim Hören nicht mehr runter, bleibt die Länge von heute (Nicolas 2026-11-29) */
       setTimeout(function () { var z = h.querySelector('.sek-zeile'); if (z && z.style.visibility === 'hidden') z.remove(); }, 6000);   /* keine Aufnahme: nur „Das Wichtigste des Tages“ */
     } }
   /* Schrift so groß wie möglich, aber immer mit Abstand zu Nekos Zeitung (gemessen auf 320–430 px Breite, 2026-11-28) */

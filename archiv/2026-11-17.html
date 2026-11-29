@@ -167,7 +167,9 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 #intro { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden;
   background: rgba(6,14,38,0.62); -webkit-backdrop-filter: blur(18px) brightness(0.7); backdrop-filter: blur(18px) brightness(0.7);
   transition: opacity 0.3s steps(3, end), visibility 0.3s; }
-#intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%), url("/bilder/halbton_hell.png") 0 0 / 420px; }  /* Halbton in der Unschärfe (Nicolas 2026-11-29) */
+#intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%); }
+#intro::after { content: ""; position: absolute; inset: 0; background: url("/bilder/halbton_hell.png") 0 0 / 420px; pointer-events: none; transition: opacity 1s ease-in, filter 1s ease-in, transform 1s ease-in; }  /* Halbton in der Unschärfe (Nicolas 2026-11-29) */
+#intro.verschwimmt::after, #intro.weg::after { opacity: 0; filter: blur(4px); transform: scale(1.06); }  /* Punkte lösen sich langsam auf, wenn das Datum an seinen Platz fliegt */
 #intro.weg { opacity: 0; visibility: hidden; }
 #intro.fliegt { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; transition: background 0.45s ease; }
 #intro.fliegt::before { opacity: 0; transition: opacity 0.45s ease; }
@@ -1328,7 +1330,7 @@ html.kontrast .zettel::before, html.kontrast article h3, html.kontrast .leiste-o
 /* Kurz-Zettel: keine zweite „57 Sek.“ neben der Überschrift; die Zahl in der Überschrift zählt beim Hören runter (Nicolas 2026-11-28: „eleganter lösen“) */
 #kurz .hoeren small { display: none !important; }
 #kurz h2.schoen .sek { display: inline-block; min-width: 1.2em; text-align: right; font-variant-numeric: tabular-nums; }
-#kurz h2.schoen.laeuft .sek-zeile { color: var(--rost); }
+#kurz h2.schoen .sek-mark { color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; padding: 0 0.18em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }  /* heutige Länge markiert (Nicolas 2026-11-29) */
 /* Archiv-Übersicht im Look der Seite (2026-11-28) */
 #archiv { display: grid !important; gap: 0.75rem !important; }
 #archiv > a.archiv-tag { margin: 0 !important; min-height: 0 !important; }
@@ -1477,11 +1479,12 @@ html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross {
 .start-held .belege li::before { content: "✓ "; color: #f0a07e; }
 .start-top article { padding: 1.05rem 1.1rem 1rem; }
 .start-top .top-kopf { display: block; font: 400 0.75rem var(--maschine); letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 3px double var(--anthrazit); padding-bottom: 0.4rem; }
-.start-top ol { list-style: none; margin: 0; padding: 0; counter-reset: top; }
-.start-top li { counter-increment: top; border-bottom: 1px solid rgba(46,43,42,0.16); }
+.start-top ul { list-style: none; margin: 0; padding: 0; }
+.start-top li { border-bottom: 1px solid rgba(46,43,42,0.16); }
 .start-top article li a { all: unset; box-sizing: border-box; cursor: pointer; }
-.start-top article li a { display: grid; grid-template-columns: 1.6rem 1fr; grid-template-rows: auto auto; column-gap: 0.5rem; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
-.start-top li a::before { content: counter(top); grid-row: 1 / span 2; font: 700 2.1rem/1 "Caveat", cursive; color: var(--rost); }
+.start-top article li a { display: grid; grid-template-columns: 1fr auto; column-gap: 0.6rem; align-items: center; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
+.start-top li a::after { content: "›"; grid-column: 2; grid-row: 1 / span 2; font: 800 1.3rem var(--sans); color: var(--rost); }
+.start-top li small, .start-top li b { grid-column: 1; }
 .start-top li small { font: 800 0.62rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
 .start-top li b { font: 700 1.02rem/1.3 var(--lesen); text-transform: none; letter-spacing: 0; }
 .start-top li small { line-height: 1.4; }
@@ -1520,7 +1523,7 @@ html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color
   var bewegungAus = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || document.documentElement.classList.contains('ruhig');
   var still = bewegungAus || schonGesehen;
   var intro = document.getElementById('intro'), fertig = false;
-  function los() { if (fertig) return; fertig = true; document.body.classList.add('los', 'karten'); if (intro) { intro.classList.add('weg'); setTimeout(function () { intro.remove(); }, 400); } }
+  function los() { if (fertig) return; fertig = true; document.body.classList.add('los', 'karten'); if (intro) { intro.classList.add('weg'); setTimeout(function () { intro.remove(); }, 700); } }
   if (still) { if (intro) intro.remove(); document.addEventListener('DOMContentLoaded', function () { document.body.classList.add('los', 'karten'); }); }
   else if (intro) {
     /* Intro (Wunsch Nicolas 2026-11-08): Logo-Schrift steht sofort da -> nur die Datums-Zettel kommen dazu
@@ -1614,7 +1617,7 @@ html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
+      <span class="wahl-kopf">Nachrichten</span><a href="/" class="ein">Startseite</a><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -2051,18 +2054,13 @@ function mzVideoZeit(code, i) {
   var fuss = wrap.querySelector('footer');
   function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function neu(tag, kl, html) { var x = document.createElement(tag); x.className = 'start-block ' + kl; x.innerHTML = html; return x; }
-  /* 1. Versprechen */
-  var held = neu('header', 'start-held', '<h1>Die Nachrichten des Tages.<br><span>In unter einer Minute.</span></h1>' +
-    '<p>Echte Meldungen echter Redaktionen, kurz erklärt und zum Anhören. Jeden Morgen neu.</p>' +
-    '<ul class="belege"><li>Originalquellen</li><li>kostenlos</li><li>ohne Werbung</li><li>KI-Zusammenfassung</li></ul>');
-  kurz.insertAdjacentElement('beforebegin', held);
+  /* Versprechen-Kopf entfernt (Nicolas 2026-11-29: doppelt zum „Wichtigsten“) */
   /* 3. Heute wichtig: Top 3 + ehrlich, wie es entsteht */
   var arts = Array.prototype.slice.call(wrap.querySelectorAll('section.gruppe:not(.start-block) article[id]'));
-  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute wichtig</span><ol>' +
-    arts.slice(0, 3).map(function (a) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
+  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute</span><ul>' +
+    arts.slice(0, 5).map(function (a) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
       return '<li><a href="/heute#' + a.id + '"><small>' + e(r ? r.textContent.split('·')[0].trim() : '') + '</small><b>' + e(h ? h.textContent.trim() : '') + '</b></a></li>'; }).join('') +
-    '</ol><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen lesen →</a>' +
-    '<p class="so-entsteht"><b>So entsteht das:</b> Journalist:innen berichten. Eine KI fasst zusammen. Bei jeder Meldung kommst du mit einem Tipp zum Original.</p></article>');
+    '</ul><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen →</a></article>');
   kurz.insertAdjacentElement('afterend', top);
   /* 5. Wahlen als Zeitungsausschnitt mit kleiner Karte */
   var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html"><span class="aus-kopf">Wahlen</span><b>Wer regiert eigentlich dein Bundesland?</b>' +
@@ -2760,15 +2758,11 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
     /* fester Umbruch: „in“ rutschte auf dem iPhone unter Nekos Zeitung (2026-11-28) */
     /* „Das Wichtigste des Tages / in 57 Sekunden“: echte Länge der Aufnahme statt fester 30 (Nicolas 2026-11-28) */
     if (/^Das Wichtigste/i.test(h.textContent.trim())) {
-      h.innerHTML = 'Das Wichtigste des Tages<br><span class="sek-zeile">in <span class="sek"></span> Sekunden</span>';
+      h.innerHTML = 'Das Wichtigste des Tages<br><span class="sek-zeile">in <mark class="sek-mark"><span class="sek"></span> Sekunden</mark></span>';
       var setzeSek = function (s) { var z = h.querySelector('.sek-zeile'); if (!z || !s) return; z.querySelector('.sek').textContent = s; z.style.visibility = ''; if (window.mzPassen) window.mzPassen(); };
       h.querySelector('.sek-zeile').style.visibility = 'hidden';
       if (window.mzKurzDauer) setzeSek(window.mzKurzDauer); addEventListener('mz-kurz-dauer', function (e) { setzeSek(e.detail); });
-      /* beim Hören zählt die Zahl runter („in 42 Sekunden“ = noch so viel), danach wieder die ganze Länge */
-      addEventListener('mz-audio', function (e) { var d = e.detail, z = h.querySelector('.sek'); if (!z || !window.mzKurzDauer) return;
-        var fertig = d.id !== 'kurz' || !d.d || d.t >= d.d - 0.3;
-        if (fertig) { z.textContent = window.mzKurzDauer; h.classList.remove('laeuft'); return; }
-        z.textContent = Math.max(0, Math.ceil(d.d - d.t)); h.classList.toggle('laeuft', !!d.spielt); });   /* Pause: Restzeit bleibt stehen */
+      /* Zahl zählt beim Hören nicht mehr runter, bleibt die Länge von heute (Nicolas 2026-11-29) */
       setTimeout(function () { var z = h.querySelector('.sek-zeile'); if (z && z.style.visibility === 'hidden') z.remove(); }, 6000);   /* keine Aufnahme: nur „Das Wichtigste des Tages“ */
     } }
   /* Schrift so groß wie möglich, aber immer mit Abstand zu Nekos Zeitung (gemessen auf 320–430 px Breite, 2026-11-28) */
