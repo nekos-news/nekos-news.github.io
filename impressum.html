@@ -1346,13 +1346,6 @@ details.mehr[open] summary { transform: rotate(0.8deg); }
 html.kontrast details.mehr summary { background: #000 !important; color: #fff !important; }
 /* Unter „Heute“ / „Diese Woche“: wie viele Meldungen und wie lange zum Hören (2026-11-28) */
 .zettel-info { justify-self: center; margin: -0.9rem 0 0.2rem; font: 700 0.72rem var(--maschine); letter-spacing: 0.04em; color: var(--creme); opacity: 0.8; text-align: center; }
-/* Seitenende: Neko winkt statt leerer Fläche (2026-11-28) */
-.abschied { display: grid; justify-items: center; gap: 0.4rem; margin: 1.5rem auto 0; text-align: center; color: var(--creme); }
-.abschied img { width: 7.5rem; height: auto; filter: drop-shadow(0 6px 10px rgba(2,6,20,0.5)); }
-.abschied b { font: 800 0.95rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto;
-  padding: 0.45rem 0.8rem 0.4rem; transform: rotate(-1.5deg); clip-path: polygon(0 6%, 100% 0, 98% 100%, 2% 94%); }
-.abschied span { font: 500 0.82rem/1.45 var(--sans); opacity: 0.8; max-width: 18rem; text-wrap: balance; }
-html.kontrast .abschied b { background: #000 !important; }
 /* längerer Knopftext („Alle heutigen Artikel abspielen“) bricht auf schmalen Handys zweizeilig um statt überzustehen */
 .leiste { width: max-content; max-width: calc(100vw - 2rem); }   /* fest bei left:50% schrumpfte die Leiste auf die halbe Breite */
 #btn-lesen:not(.symbol) { white-space: normal !important; width: auto !important; flex: 0 1 auto !important; min-width: 0 !important; max-width: min(19rem, calc(100vw - 6.5rem)) !important; font-size: 0.8rem !important; line-height: 1.15 !important; text-align: left; padding-block: 0.5rem 0.45rem !important; }
@@ -2486,7 +2479,7 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
 })();
 /* Rubrik: nur das Datum behalten, wenn eins dransteht (Woche/Monat/Jahr), sonst ausgeblendet (2026-11-28) */
 (function () { document.querySelectorAll('article .rubrik').forEach(function (r) { var m = r.textContent.match(/(\d{1,2}\.\d{1,2}\.)\s*$/); if (m) { r.textContent = m[1]; r.classList.add('nur-datum'); } }); })();
-/* Info unter dem ersten Gruppen-Zettel + Abschied am Ende (2026-11-28) */
+/* Info unter dem ersten Gruppen-Zettel (2026-11-28; Abschied entfernt 2026-11-29) */
 (function () {
   var wrap = document.querySelector('.wrap[data-datum]') || (document.getElementById('liste') && document.getElementById('liste').closest('.wrap')); if (!wrap) return;
   var arts = wrap.querySelectorAll('section.gruppe > article[id], .w-folie > article[id]'), z = wrap.querySelector('section.gruppe .zettel'); if (!arts.length || !z) return;
@@ -2495,11 +2488,6 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
   function zeigen() { var sum = 0, n = 0; ids.forEach(function (i) { if (dauer[i]) { sum += dauer[i]; n++; } });
     info.textContent = arts.length + ' Meldungen' + (n ? ' · ' + Math.max(1, Math.round(sum / 60)) + ' Min. zum Hören' : ''); }
   zeigen(); addEventListener('mz-dauer', function (e) { if (ids.indexOf(e.detail.id) >= 0 && isFinite(e.detail.s)) { dauer[e.detail.id] = e.detail.s; zeigen(); } });
-  if (!document.querySelector('.wrap[data-datum]')) return;
-  var heute = /^\/(index\.html)?$/.test(location.pathname);
-  var a = document.createElement('div'); a.className = 'abschied';
-  a.innerHTML = '<img src="/bilder/neko_winken.png" alt="" loading="lazy"><b>' + (heute ? 'Das war’s für heute' : 'Das war’s') + '</b><span>' + (heute ? 'Morgen früh gibt’s die nächste Ausgabe. Bis dann!' : 'Die neueste Ausgabe findest du unter „Heute“.') + '</span>';
-  wrap.appendChild(a);
 })();
 </script>
 </body>
