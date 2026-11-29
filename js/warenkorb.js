@@ -45,3 +45,11 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !grund.hidden) zu(); });
   zaehlen();
 })();
+/* Galerie-Punkte (Hoodie-Bilder, 2026-11-29) */
+(function () {
+  document.querySelectorAll('.galerie').forEach(function (g) {
+    var punkte = g.nextElementSibling && g.nextElementSibling.classList.contains('galerie-punkte') ? g.nextElementSibling.children : [];
+    function zeig() { var i = Math.round(g.scrollLeft / Math.max(1, g.clientWidth)); for (var k = 0; k < punkte.length; k++) punkte[k].classList.toggle('an', k === i); }
+    g.addEventListener('scroll', function () { requestAnimationFrame(zeig); }, { passive: true }); zeig();
+  });
+})();

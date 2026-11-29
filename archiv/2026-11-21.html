@@ -167,7 +167,7 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 #intro { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden;
   background: rgba(6,14,38,0.62); -webkit-backdrop-filter: blur(18px) brightness(0.7); backdrop-filter: blur(18px) brightness(0.7);
   transition: opacity 0.3s steps(3, end), visibility 0.3s; }
-#intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%); }
+#intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%), url("/bilder/halbton_hell.png") 0 0 / 420px; }  /* Halbton in der Unschärfe (Nicolas 2026-11-29) */
 #intro.weg { opacity: 0; visibility: hidden; }
 #intro.fliegt { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; transition: background 0.45s ease; }
 #intro.fliegt::before { opacity: 0; transition: opacity 0.45s ease; }
@@ -1430,6 +1430,7 @@ html:not(.start-ansicht) .start-block { display: none !important; }
 .start-shop .ware:nth-child(2) { --dreh: 1deg; } .start-shop .ware:nth-child(3) { --dreh: -0.5deg; }
 .start-shop .ware .bild { position: relative; overflow: hidden; aspect-ratio: 4 / 3; background: #1b1b1b; }
 .start-shop .ware img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; filter: blur(2px) saturate(0.8); transform: scale(1.08); }
+.start-shop .ware.echt img { image-rendering: auto; filter: none; transform: none; object-position: 50% 30%; }
 .start-shop .ware .stempel-bald { position: absolute; right: 0.5rem; bottom: 0.6rem; font: 700 1.5rem/1 "Caveat", cursive; color: var(--creme); transform: rotate(-8deg); text-shadow: 0 2px 4px rgba(0,0,0,0.7); }
 .start-shop .ware .zeile { display: block; margin-top: 0.3rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font: 700 1.05rem/1.15 "Caveat", cursive; }
 .start-shop .ware .zeile i { font-style: normal; opacity: 0.6; }
@@ -1997,10 +1998,10 @@ function mzVideoZeit(code, i) {
   kn.innerHTML = '<a href="/heute">Alle Artikel von heute lesen →</a>';
   kurz.insertAdjacentElement('afterend', kn);
   /* Abspielen übernimmt der blaue Knopf unten, kein zweiter Knopf (2026-11-29) */
-  var WAREN = [['hoodie', 'STOP – F*cking Fascists', 'Hoodie', 'pix_hoodie_hinten'], ['kappe', 'MENSCH.', 'Kappe', 'pix_kappe'], ['sticker', 'You are the product', 'Sticker', 'pix_sticker_product']];
+  var WAREN = [['hoodie', 'STOP – F*cking Fascists', 'Hoodie', 'hoodie/bild_1.jpg'], ['kappe', 'MENSCH.', 'Kappe', 'pix_kappe.png'], ['sticker', 'You are the product', 'Sticker', 'pix_sticker_product.png']];
   var shop = document.createElement('section'); shop.className = 'gruppe start-block start-shop';
   shop.innerHTML = '<h2 class="zettel">Neu im Shop</h2><div class="shop-leiste">' + WAREN.map(function (w) {
-    return '<a class="ware" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '.png" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><span class="zeile">' + w[1] + ' <i>' + w[2] + '</i></span></a>'; }).join('') +
+    return '<a class="ware' + (/^pix_/.test(w[3]) ? '' : ' echt') + '" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><span class="zeile">' + w[1] + ' <i>' + w[2] + '</i></span></a>'; }).join('') +
     '<a class="ware alle" href="/shop.html"><b>Zum Shop →</b></a></div>';
   /* Wegweiser-Abschnitt (Widgets, Streifen, „Was du hier machen kannst“) auf Wunsch Nicolas 2026-11-29 ganz entfernt */
   if (fuss) wrap.insertBefore(shop, fuss); else wrap.appendChild(shop);

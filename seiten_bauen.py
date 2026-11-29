@@ -72,11 +72,20 @@ def shop():
     inhalt = '''<div class="wrap">
   <section class="gruppe" id="shop">
     <h2 class="zettel zettel-gross" id="kleidung">Kleidung</h2>
-    <article class="papier riss produkt" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/pix_hoodie_hinten.png">
+    <article class="papier riss produkt hoodie-seite" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/hoodie/back.jpg">
+      <span class="produkt-art">Hoodie · Teddy-Fleece · Unisex</span>
       <h3>STOP – F*cking Fascists</h3>
-      HOODIE
+      <div class="galerie" role="region" aria-label="Bilder vom Hoodie (Entwürfe)"><img src="bilder/shop/hoodie/bild_1.jpg" alt="Hoodie von hinten getragen, auf einer Treppe in der Stadt" loading="eager" width="1100" height="1100"><img src="bilder/shop/hoodie/back.jpg" alt="Rückseite mit gesticktem Stoppschild" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/backprint.jpg" alt="Stoppschild-Stick in Nahaufnahme" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/bild_2.jpg" alt="Vorderseite getragen, in einer Tiefgarage" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/front.jpg" alt="Vorderseite mit Reißverschluss-Tasche" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/bild_3.jpg" alt="Rückseite getragen, im Gehen" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/zipper.jpg" alt="Reißverschluss mit Zipper „161“" loading="lazy" width="1100" height="1100"><img src="bilder/shop/hoodie/aermel.jpg" alt="Tunnelzug am Ärmel" loading="lazy" width="1100" height="1100"></div><div class="galerie-punkte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <p class="slogan">Eine klare Linie. Und die überfährt man nicht.</p>
-      <p data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis. Die weißen Streifen sehen aus wie Streifen auf der Straße.">Schwarzer Hoodie mit großem Stoppschild auf dem Rücken. Die weißen Streifen an Kapuze und Ärmeln sind den Mittelstreifen auf der Straße nachempfunden: Sie markieren die Linie, die nicht überschritten wird. Dazu #NIEWIEDERISTJETZT.</p>
+      <p data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis. Die weißen Streifen sehen aus wie Streifen auf der Straße.">Stadt, Straße, Feierabendverkehr. Wer sich durch die City bewegt, hält an einem Schild ohne Diskussion an: STOP. Genau das trägst du auf dem Rücken, groß gestickt wie ein echtes Verkehrsschild. An Kapuze und Ärmeln laufen weiße Streifen entlang, wie die Markierung auf der Fahrbahn: eine Linie, die man nicht überfährt.</p>
+      <p class="doppelt"><b>Lies es, wie du willst.</b> „Stop f*cking fascists“ heißt: Stoppt die Faschisten. Und es heißt: Hört endlich auf, mit Faschisten ins Bett zu steigen. Beides gilt, für die Straße und für die Politik.</p>
+      <ul class="details">
+        <li>Stoppschild auf dem Rücken, dick gestickt</li>
+        <li>Fahrbahn-Streifen an Kapuze und Ärmeln</li>
+        <li>Bauchtasche mit Reißverschluss, Zipper mit „161“</li>
+        <li>Tunnelzug an den Ärmeln, weiches Teddy-Fleece</li>
+      </ul>
+      <p class="ki-bild-hinweis">Die Bilder sind Entwürfe (KI-Visualisierung). Das fertige Teil kann leicht abweichen.</p>
       <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div><div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
     </article>
     <article class="papier riss produkt" id="kappe" data-name="MENSCH." data-art="Kappe" data-bild="bilder/shop/pix_kappe.png">
@@ -124,6 +133,22 @@ button.in-korb.drin { background-color: #3f7a3a; }
 .korb-hinweis { font-size: 0.8rem; margin: 0.6rem 0 0; }
 .korb-leer { font-style: italic; }
 html.info-offen { overflow: hidden; }
+/* Hoodie-Produktseite mit Bildern (2026-11-29, Bilder von Nicolas, KI-Entwürfe) */
+.hoodie-seite .produkt-art { display: block; font: 800 0.68rem var(--sans); letter-spacing: 0.1em; text-transform: uppercase; color: var(--rost); margin-bottom: 0.3rem; }
+.hoodie-seite h3 { font-size: 2rem !important; }
+.galerie { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 0.5rem; margin: 0.9rem -0.2rem 0.3rem; scrollbar-width: none; border-radius: 2px; }
+.galerie::-webkit-scrollbar { display: none; }
+.galerie img { flex: 0 0 100%; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; scroll-snap-align: center; background: #111; box-shadow: 0 3px 8px rgba(0,0,0,0.25); }
+.galerie-punkte { display: flex; justify-content: center; gap: 0.35rem; margin-bottom: 0.6rem; }
+.galerie-punkte i { width: 0.45rem; height: 0.45rem; border-radius: 50%; background: rgba(46,43,42,0.25); transition: background 0.2s, transform 0.2s; }
+.galerie-punkte i.an { background: var(--rost); transform: scale(1.25); }
+.hoodie-seite .slogan { font: 700 1.6rem/1.15 "Caveat", cursive !important; color: var(--rost); margin: 0.4rem 0 0.6rem; }
+.hoodie-seite .doppelt { background: var(--anthrazit); color: var(--creme); padding: 0.75rem 0.85rem; transform: rotate(-0.6deg); }
+.hoodie-seite .doppelt b { display: block; font: 700 1.35rem/1.1 "Caveat", cursive; color: #f0a07e; margin-bottom: 0.2rem; }
+.hoodie-seite .details { margin: 0.8rem 0; padding: 0; list-style: none; display: grid; gap: 0.35rem; }
+.hoodie-seite .details li { padding-left: 1.4rem; position: relative; font: 600 0.9rem/1.35 var(--lesen); }
+.hoodie-seite .details li::before { content: ""; position: absolute; left: 0; top: 0.32rem; width: 0.85rem; height: 0.85rem; background: #b3261e; clip-path: polygon(30% 0, 70% 0, 100% 30%, 100% 70%, 70% 100%, 30% 100%, 0 70%, 0 30%); }
+.hoodie-seite .ki-bild-hinweis { font: italic 0.75rem/1.35 var(--lesen); opacity: 0.7; }
 </style>
 ''' + FUSS
     inhalt = (inhalt.replace("HOODIE", '''HOODIEBILDER''').replace("KAPPE", '''KAPPEBILDER''').replace("STICKER", '''STICKERBILDER'''))
