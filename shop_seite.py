@@ -28,11 +28,13 @@ def inhalt():
         <p class="slogan-stick">Eine klare Linie. Und die überfährt man nicht.</p>
       </div>
       <div class="zipper" role="group" aria-label="Reißverschluss: aufziehen, um den Hoodie zu sehen">
-        <div class="zip-band"><span class="zip-rest"></span><span class="zip-halb oben"></span><span class="zip-halb unten"></span>
+        <div class="zip-band"><span class="zip-spalt"></span><span class="zip-rest"></span><span class="zip-halb oben"></span><span class="zip-halb unten"></span>
           <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Aufziehen"><img src="bilder/shop/zip/zug.png" alt="" draggable="false"></button></div>
         <p class="zip-tipp">Aufziehen&nbsp;<span class="pfeil-zieh" aria-hidden="true">→</span></p>
       </div>
       <div class="hinter-zip" id="hinter-zip">
+        <span class="zip-saum saum-o" aria-hidden="true"></span>
+        <div class="hinter-innen">
         <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen">{gal}</div>
         <div class="galerie-punkte" aria-hidden="true">{punkte}</div>
         <div class="produkt-text">
@@ -44,16 +46,19 @@ def inhalt():
           <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
         </div>
         <span class="streifen" aria-hidden="true"></span>
-        <div class="bald-kopf" id="lifestyle"><span class="kicker">Als Nächstes</span></div>
-        <div class="bald-reihe">
-          <article class="bald-teil" id="kappe"><div class="bald-bild"><span>MENSCH.</span></div><small>Kappe · bald</small></article>
-          <article class="bald-teil" id="sticker"><div class="bald-bild"><span>You are<br>the product</span></div><small>Sticker · bald</small></article>
+        <div class="bald-kopf" id="lifestyle"><span class="kicker">Kommt auch in Drop 01</span></div>
+        <div class="bald-reihe drei">
+          <article class="bald-teil" id="sticker"><div class="bald-bild"><span>Sticker</span></div><small>Mehrere Motive · bald</small></article>
+          <article class="bald-teil" id="pins"><div class="bald-bild"><span>Pins</span></div><small>Anstecker · bald</small></article>
+          <article class="bald-teil" id="kratzer"><div class="bald-bild"><span>Kratzer</span></div><small>Gegen Nazi-Sticker · bald</small></article>
         </div>
+        </div>
+        <span class="zip-saum saum-u" aria-hidden="true"></span>
       </div>
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=3" defer></script>
+  <script src="/js/warenkorb.js?v=4" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -66,7 +71,8 @@ body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::
 .shop-held { position: relative; margin-inline: calc(50% - 50vw); }
 .shop-held .held-bild { display: block; width: 100%; height: min(118vw, 46rem); object-fit: cover; object-position: 50% 14%; }
 .shop-held::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,11,12,0.85) 0, rgba(11,11,12,0) 24%, rgba(11,11,12,0) 55%, rgba(11,11,12,0.85) 85%, #0b0b0c 100%); height: min(118vw, 46rem); bottom: auto; pointer-events: none; }
-.shop-produkt { color: #f3efe8; display: grid; gap: 0.4rem; }
+.shop-produkt { color: #f3efe8; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.4rem; }
+.hinter-zip, .hinter-innen { min-width: 0; }
 .shop-produkt .galerie { display: flex; gap: 0.6rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0; margin-inline: calc(50% - 50vw); padding-inline: calc((100vw - min(33rem, 84vw)) / 2); scroll-padding-inline: calc((100vw - min(33rem, 84vw)) / 2); }
 .shop-produkt .galerie::-webkit-scrollbar { display: none; }
 .shop-produkt .galerie img { flex: 0 0 auto; height: min(100vw, 32rem); width: auto; max-width: none; aspect-ratio: auto; object-fit: contain; scroll-snap-align: start; background: #161617; box-shadow: none; }
@@ -92,6 +98,8 @@ body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::
 .hinweis-klein { margin: 0; font: 400 0.78rem/1.5 var(--sans); color: #8a857e; }
 .bald-kopf { margin-top: 0.6rem; border-top: 1px solid #2a2a2c; padding-top: 1.4rem; }
 .bald-reihe { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
+.bald-reihe.drei { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
+.bald-reihe.drei .bald-bild span { font-size: 0.95rem !important; }
 .bald-teil { display: grid; gap: 0.3rem; color: #f3efe8; }
 .bald-teil .bald-bild { aspect-ratio: 4 / 5; overflow: hidden; background: #161617; border: 1px solid #2a2a2c; display: grid; place-items: center; text-align: center; padding: 0.8rem; }
 .bald-teil .bald-bild span { font: 900 1.25rem/1.05 var(--sans); text-transform: uppercase; color: transparent; -webkit-text-stroke: 1px #6b6762; }  /* statt verschwommener Bilder (Nicolas 2026-11-29) */
@@ -163,13 +171,21 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zip-tipp .pfeil-zieh { display: inline-block; animation: pfeil-zieh 1.3s ease-in-out infinite; }
 @keyframes pfeil-zieh { 50% { transform: translateX(6px); } }
 .zipper.offen .zip-tipp { opacity: 0; }
-.zipper.offen { margin-top: 0.6rem; }
-.zipper.offen .zip-band { opacity: 0; height: 0; transition: opacity 0.35s ease, height 0.4s ease 0.3s; }
-.zipper.offen .zip-tipp { height: 0; margin: 0; overflow: hidden; }
-.zip-band::before { content: ""; position: absolute; left: 0; top: 50%; height: 0; width: var(--x, 0px); box-shadow: 0 0 0 calc(var(--g, 0px)) rgba(0,0,0,0.9); clip-path: polygon(0 -40px, 100% 0, 0 40px); }
+.zip-spalt { position: absolute; left: 0; top: 0; bottom: 0; width: var(--x, 0px); background: #050505; box-shadow: inset 0 0 12px #000; clip-path: polygon(0 calc(50% - var(--g, 0px)), 100% 50%, 0 calc(50% + var(--g, 0px))); }
+/* Offen: oberes Band bleibt oben, unteres fällt mit dem Inhalt nach unten – der Inhalt liegt zwischen den Bändern wie in einer offenen Tasche */
+.zipper.offen { display: none; }
 .hinter-zip { display: none; }
-.hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.75s cubic-bezier(0.2, 1.2, 0.35, 1) both; transform-origin: 50% 0; }
-@keyframes faellt { from { transform: translateY(-2.5rem) scaleY(0.92); opacity: 0; } to { transform: none; opacity: 1; } }
+.hinter-zip.da { display: block; margin-inline: calc(50% - 50vw); }
+@media (min-width: 700px) { .hinter-zip.da { margin-inline: 0; } }
+.hinter-innen { overflow: hidden; max-height: 0; transition: max-height 0.9s cubic-bezier(0.3, 0.9, 0.3, 1); background: rgba(0,0,0,0.35); box-shadow: inset 0 14px 18px -10px #000, inset 0 -14px 18px -10px #000; }
+.hinter-zip.auf .hinter-innen { max-height: var(--h, 400rem); }
+.hinter-innen > * { margin-inline: calc((100vw - min(33rem, 84vw)) / 2); }
+.hinter-innen > .galerie, .hinter-innen > .streifen { margin-inline: 0; }
+@media (min-width: 700px) { .hinter-innen > * { margin-inline: 0; } }
+.hinter-innen > .galerie { margin-top: 1rem; }
+.hinter-innen > :last-child { margin-bottom: 1.4rem; }
+.zip-saum { display: block; height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 0 / auto 200% repeat-x; box-shadow: 0 3px 6px rgba(0,0,0,0.7); }
+.zip-saum.saum-u { background-position: 0 100%; }
 html.ruhig .zipper .zip-zug, html.ruhig .zip-tipp .pfeil-zieh, html.ruhig .hinter-zip.da { animation: none; }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }

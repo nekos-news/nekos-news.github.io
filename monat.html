@@ -1534,6 +1534,12 @@ html.start-ansicht .seitenfuss, html:not(.start-ansicht) .seitenfuss { }
 h2.zettel.neu-neko { text-transform: none !important; letter-spacing: 0 !important; font-size: 1.9rem !important; }
 h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px currentColor; paint-order: stroke fill; }
 .start-shop2 .ausschnitt { background-color: #0b0b0c !important; background-image: none !important; }
+
+/* Shop-Menü: nur der aktuelle Drop (Nicolas 2026-11-29) */
+.news-wahl a.drop-link { display: grid; gap: 0.15rem; }
+.news-wahl a.drop-link small { font: 700 0.6rem var(--sans); letter-spacing: 0.16em; color: var(--rost); }
+.news-wahl a.drop-link[aria-current] small { color: var(--creme); opacity: 0.8; }
+.news-wahl a.drop-link[aria-current]::after { content: none; }
 </style>
 </head>
 <body>
@@ -1649,7 +1655,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 <div class="news shop-menue">
     <button class="news-knopf" type="button" aria-expanded="false">Shop ▾</button>
     <div class="news-wahl">
-      <a href="/shop.html">Alle Produkte</a><a href="/shop.html#kleidung">Kleidung</a><a href="/shop.html#lifestyle">Lifestyle</a>
+      <a href="/shop.html" class="drop-link"><small>Drop 01</small>STOP – F*cking Fascists</a>
     </div>
   </div>
 </div>
@@ -1683,9 +1689,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
     <a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a>
     <a href="/wahlen.html#wahltest">Was soll ich wählen?</a>
     <b class="menue-kopf">Shop</b>
-    <a href="/shop.html">Alle Produkte</a>
-    <a href="/shop.html#kleidung">Kleidung</a>
-    <a href="/shop.html#lifestyle">Lifestyle</a>
+    <a href="/shop.html">Drop 01 · STOP – F*cking Fascists</a>
     <span class="menue-klein"><a href="/datenschutz.html">Datenschutz</a> · <a href="/impressum.html">Impressum</a></span>
   </nav>
 </div>

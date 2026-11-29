@@ -83,13 +83,17 @@
   var band = z.querySelector('.zip-band'), zug = z.querySelector('.zip-zug'), ziehen = false, start = 0, x0 = 0, x = 0, fertig = false;
   function breite() { return band.clientWidth; }
   function setze(v) { x = Math.max(0, Math.min(breite(), v)); var w = x > 4 ? Math.min(14, Math.atan2(30, x) * 180 / Math.PI) : 0;
-    band.style.setProperty('--x', x + 'px'); band.style.setProperty('--w', w + 'deg'); }
-  function oeffnen(weich) { if (fertig) return; fertig = true; zug.setAttribute('aria-expanded', 'true');
-    var ziel = breite() + 30, t0 = null, von = x;
+    band.style.setProperty('--x', x + 'px'); band.style.setProperty('--w', w + 'deg'); band.style.setProperty('--g', (x * Math.tan(w * Math.PI / 180)) + 'px'); }
+  function oeffnen(weich) { if (fertig) return; fertig = true; zug.setAttribute('aria-expanded', 'true'); zug.blur();
+    var ziel = breite() - 24, t0 = null, von = x;
     function lauf(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 380); setze(von + (ziel - von) * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(lauf); else fallen(); }
     if (weich) requestAnimationFrame(lauf); else { setze(ziel); fallen(); }
   }
-  function fallen() { z.classList.add('offen'); hinter.classList.add('da'); document.body.classList.add('zip-auf'); }
+  function fallen() { for (var e = z; e; e = e.parentElement) if (e.scrollLeft) e.scrollLeft = 0;  /* Fokus auf dem Zipper hatte die Seite seitlich verschoben */
+    z.classList.add('offen'); hinter.classList.add('da'); document.body.classList.add('zip-auf');
+    var innen = hinter.querySelector('.hinter-innen'); hinter.style.setProperty('--h', (innen.scrollHeight + 40) + 'px');
+    requestAnimationFrame(function () { requestAnimationFrame(function () { hinter.classList.add('auf'); }); });
+    innen.addEventListener('transitionend', function f() { innen.style.maxHeight = 'none'; innen.removeEventListener('transitionend', f); }); }
   zug.style.left = ''; setze(30);
   zug.addEventListener('pointerdown', function (e) { if (fertig) return; ziehen = true; start = e.clientX; x0 = x; zug.setPointerCapture(e.pointerId); e.preventDefault(); });
   zug.addEventListener('pointermove', function (e) { if (!ziehen) return; setze(x0 + e.clientX - start); });
@@ -97,5 +101,5 @@
     if (!bewegt || x / breite() > 0.6) oeffnen(true); else { var von = x, t0 = null; requestAnimationFrame(function zur(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 300); setze(von + (30 - von) * p); if (p < 1) requestAnimationFrame(zur); }); } });
   zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); oeffnen(true); } });
   /* Immer zu beim Laden (Nicolas 2026-11-29: Zipper fehlte, weil er in der Sitzung schon offen war) */
-  if (location.hash === '#kappe' || location.hash === '#sticker' || location.hash === '#lifestyle') oeffnen(false);
+  if (/^#(sticker|pins|kratzer|lifestyle)$/.test(location.hash)) oeffnen(false);
 })();
