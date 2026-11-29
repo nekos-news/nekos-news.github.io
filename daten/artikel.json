@@ -1717,5 +1717,86 @@
     "fakt": "Beim Parteitag des BSW in Dresden hat die Mehrheit der rund 600 Delegierten am Samstag einen Antrag abgelehnt, der eine schärfere Abgrenzung von der AfD verlangt hat. Laut ZDF haben danach 30 Mitglieder ihren Austritt erklärt, und auch Mitgründer Klaus Ernst will die Partei verlassen.",
     "quellen_html": "<a href=\"https://www.zdfheute.de/politik/bsw-afd-sachsen-anhalt-100.html\">ZDFheute</a> · <a href=\"https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101550914/bsw-lehnt-harte-abgrenzung-gegen-afd-auf-parteitag-ab.html\">t-online</a> · <a href=\"https://www.stuttgarter-zeitung.de/politik/bsw-parteitag-bsw-lehnt-schaerfere-abgrenzung-gegen-afd-ab-79793944.html\">Stuttgarter Zeitung</a>",
     "krass": 6
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m1",
+    "rubrik": "Umfrage",
+    "titel": "AfD bei 28 Prozent, und der Kanzler landet fast ganz unten",
+    "fakt": "Im neuen Politbarometer vom ZDF kommt die AfD auf 28 Prozent, und damit liegt sie 7 Punkte vor CDU und CSU mit 21. Die Union hat zum zweiten Mal hintereinander einen Punkt verloren, und Kanzler Friedrich Merz steht in der Liste der 10 wichtigsten Politiker auf dem vorletzten Platz.",
+    "quellen_html": "<a href=\"https://presseportal.zdf.de/pressemitteilung/zdf-politbarometer-november-ii-2026\">ZDF</a> · <a href=\"https://www.rechtundpolitik.com/politik/zdf-politbarometer-afd-bei-28-prozent-union-verliert-weiter-spd-legt-zu/\">Recht &amp; Politik</a>",
+    "krass": 6
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m2",
+    "rubrik": "Minijobs",
+    "titel": "Der Minijob soll bleiben, aber dir bleibt dann weniger übrig",
+    "fakt": "Im Entwurf von Arbeitsminister Alexander Schweitzer für die Rentenreform steht, dass ab 2028 fast alle Minijobber Beiträge zur Rente zahlen müssen. Laut einer Rechnung von t-online bleiben von 633 Euro dann nur noch gut 605 übrig, und die Grenze für Minijobs soll nicht mehr mit dem Mindestlohn steigen. Beschlossen ist der Entwurf noch nicht.",
+    "quellen_html": "<a href=\"https://www.t-online.de/finanzen/ratgeber/beruf-karriere/id_101550146/minijob-aus-regierung-plant-weniger-gehalt-fuer-millionen.html\">t-online</a> · <a href=\"https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101550180/arbeitsminister-legt-rentenentwurf-vor-ein-alleingang-nach-dem-anderen.html\">t-online</a> · <a href=\"https://www.schwaebische-post.de/welt/politik/rente-mit-63-jusos-attackieren-minister-schweitzer-zr-94612585.html\">Schwäbische Post</a>",
+    "krass": 6
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m3",
+    "rubrik": "SPD",
+    "titel": "Heil will SPD-Chef werden, und die Jusos grillen ihn erstmal",
+    "fakt": "Hubertus Heil war früher Arbeitsminister, und am Samstag hat er beim Kongress der Jusos in Bochum um den SPD-Vorsitz geworben. Er hat Fehler eingeräumt und sagt, die SPD muss wieder erkennbarer werden, aber die Delegierten haben ihn hart kritisiert, zum Beispiel für seine Stimme beim Aussetzen des Familiennachzugs.",
+    "quellen_html": "<a href=\"https://www.t-online.de/nachrichten/deutschland/parteien/id_101550760/ex-minister-heil-bei-den-jusos-sein-groesster-trump-er-ist-nicht-klingbeil.html\">t-online</a> · <a href=\"https://www.schwaebische-post.de/welt/politik/rente-mit-63-jusos-attackieren-minister-schweitzer-zr-94612585.html\">Schwäbische Post</a>",
+    "krass": 4
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m4",
+    "rubrik": "Jobs",
+    "titel": "Pleite in Heiligenhaus: Jetzt übernimmt ein Rüstungsmilliardär den Autozulieferer Kiekert",
+    "fakt": "Der insolvente Autozulieferer Kiekert aus Heiligenhaus bekommt einen neuen Besitzer. Die Gruppe Akipia des tschechischen Milliardärs Michal Strnad soll 10 der 11 Standorte übernehmen, nur das Werk in Russland ist nicht dabei. Für rund 4.000 Beschäftigte weltweit gibt es damit wieder eine Perspektive.",
+    "quellen_html": "<a href=\"https://www.wiwo.de/unternehmen/industrie/kiekert-uebernahme-tschechischer-milliardaer-kauft-zulieferer/100273289.html\">WirtschaftsWoche</a> · <a href=\"https://newstime.joyn.de/themen/insolvenz/ruestungsmilliardaer-uebernimmt-deutschen-weltmarktfuehrer-kiekert-224116\">Joyn</a> · <a href=\"https://www.der-indat.de/dr-beck-partner-einigung-mit-investor-bei-kiekert/\">INDat</a>",
+    "krass": 4
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m5",
+    "rubrik": "Zölle",
+    "titel": "Schon wieder Zollstreit: Trumps Regierung plant 15 Prozent auf Waren aus der EU",
+    "fakt": "Die Regierung von Donald Trump hat am Mittwoch neue Zölle gegen die EU und 13 weitere Handelspartner vorgeschlagen, und für Waren aus der EU sollen 15 Prozent gelten. Die EU-Kommission sagt, dass diese Grenze laut der Abmachung von 2025 für alles zusammen gilt, also auch mit den Zöllen, die es schon gibt.",
+    "quellen_html": "<a href=\"https://taz.de/Zollstreit-flammt-wieder-auf/!6233451/\">taz</a> · <a href=\"https://www.pbs.org/newshour/politics/trump-administration-to-raise-tariffs-on-china-eu-brazil-and-others\">AP (PBS)</a> · <a href=\"https://www.brecorder.com/news/40450714/us-must-respect-15-tariff-ceiling-for-eu-european-commission-says\">Reuters (Business Recorder)</a>",
+    "krass": 5
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m6",
+    "rubrik": "Spanien",
+    "titel": "Spanien wählt heute, und zum ersten Mal seit Franco könnte die extreme Rechte im ganzen Land mitregieren",
+    "fakt": "In Spanien wird heute ein neues Parlament gewählt. Die Konservativen liegen in den Umfragen vorn, und ein Bündnis mit der Partei Vox ganz rechts außen schließen sie nicht mehr aus. Laut einer Politologin im ZDF könnte damit zum ersten Mal seit dem Ende der Franco-Diktatur die extreme Rechte in der Regierung für das ganze Land sitzen.",
+    "quellen_html": "<a href=\"https://zdfheute.de/politik/ausland/spanien-parlamentswahl-sanchez-feijoo-extreme-rechte-100.html\">ZDFheute</a> · <a href=\"https://www.tagesspiegel.de/internationales/dpa-parlamentswahl-rechtsruck-in-spanien-sanchez-droht-die-abwahl-16341708.html\">dpa (Tagesspiegel)</a> · <a href=\"https://de.euronews.com/2026/11/27/spanien-wahl-vox-als-moglicher-zunglein-an-der-waage-wohnungsnot-im-fokus\">Euronews</a>",
+    "krass": 6
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m7",
+    "rubrik": "Israel",
+    "titel": "Netanjahu bietet seinem Rivalen an, zuerst Regierungschef zu sein, und die Opposition spricht von einem Trick",
+    "fakt": "Israels Regierungschef Benjamin Netanjahu hat am Samstagabend angeboten, dass sein Rivale Gadi Eisenkot in einer gemeinsamen Regierung zuerst Ministerpräsident wird, und er selbst wäre am Anfang sein Stellvertreter. Eisenkot hat das Angebot noch nicht angenommen, und Oppositionspolitiker Jair Lapid nennt es einen durchschaubaren Trick.",
+    "quellen_html": "<a href=\"https://www.timesofisrael.com/liveblog-november-28-2026/amp/\">Times of Israel</a> · <a href=\"https://vinnews.com/2026/11/28/netanyahu-offers-eisenkot-first-turn-as-prime-minister-in-unity-government/\">VINnews</a>",
+    "krass": 5
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m8",
+    "rubrik": "Gaza",
+    "titel": "Israelischer Angriff in Gaza: Ärzte ohne Grenzen verliert 2 Wachleute",
+    "fakt": "In Gaza-Stadt sind am Freitag bei einem israelischen Luftangriff 2 Wachleute von Ärzte ohne Grenzen getötet worden. Die Hilfsorganisation sagt, ihre Klinik ist direkt getroffen worden, obwohl sie gekennzeichnet war. Israels Armee sagt, beide Männer seien Mitglieder der Hamas gewesen, und das lässt sich bisher nicht unabhängig prüfen.",
+    "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/aerzte-ohne-grenzen-gaza-israel-tote-100.html\">ZDFheute</a> · <a href=\"https://taz.de/Aerzte-ohne-Grenzen-im-Gazastreifen/!6234031/\">taz</a> · <a href=\"https://www.tagesspiegel.de/internationales/afp-israel-totet-im-gazastreifen-zwei-wachleute-von-arzte-ohne-grenzen-laut-armee-hamas-mitglieder-16337562.html\">AFP (Tagesspiegel)</a>",
+    "krass": 5
+  },
+  {
+    "datum": "2026-11-29",
+    "id": "m9",
+    "rubrik": "Gesundheit",
+    "titel": "Gute Nachricht: Uganda testet als erstes Land in Afrika einen mRNA-Impfstoff gegen Ebola",
+    "fakt": "In Uganda hat am Freitag der erste Test in Afrika mit einem mRNA-Impfstoff gegen eine bestimmte Form von Ebola begonnen. Der Impfstoff von Moderna soll gegen eine Form des Virus schützen, gegen die es bisher keine zugelassene Impfung gibt, und er wird zum ersten Mal auch an Kindern ab 1 Jahr getestet.",
+    "quellen_html": "<a href=\"https://www.euronews.com/2026/11/27/uganda-begins-africas-first-mrna-ebola-vaccine-trial\">Euronews</a> · <a href=\"https://www.yahoo.com/news/science/articles/uganda-launches-africas-first-trial-160854919.html\">Reuters (Yahoo)</a>",
+    "krass": 4
   }
 ]
