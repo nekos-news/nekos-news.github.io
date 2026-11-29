@@ -111,7 +111,8 @@ body.shop-dunkel .kopfband::before, body.shop-dunkel .kopfband::after { display:
 body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(8,8,8,0.9), rgba(8,8,8,0)) !important; }
 .shop-held { margin-top: 1.2rem; display: grid; place-items: center; }
 .shop-held::after { background: linear-gradient(180deg, rgba(14,14,14,0.9) 0, rgba(14,14,14,0) 22%, rgba(14,14,14,0) 70%, rgba(14,14,14,0.6) 100%) !important; height: auto !important; bottom: 0 !important; }
-.shop-held .held-bild { width: min(75%, 26rem) !important; height: auto !important; aspect-ratio: 1; cursor: zoom-in; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
+.shop-held .held-bild { width: min(75%, 26rem) !important; height: auto !important; aspect-ratio: 1; cursor: zoom-in; clip-path: polygon(30% 0, 70% 0, 97% 27%, 97% 69%, 70% 97%, 30% 97%, 3% 69%, 3% 27%); }  /* Achteck ausgeschnitten statt Rand ausblenden: das Weiß bleibt weiß (Nicolas 2026-11-29) */
+.shop-held { filter: drop-shadow(0 8px 14px rgba(0,0,0,0.75)); }
 .shop-held::after { display: none !important; }
 .produkt-kopf { display: grid; gap: 0.5rem; text-align: center; justify-items: center; margin-top: -1rem; }
 .shop-wrap { gap: 0 !important; }
