@@ -67,6 +67,8 @@
         quellenHtml([].concat.apply([], L.map(function (e) { return e.quellen || []; })).filter(function (u, i, a) { return a.indexOf(u) === i; })) + '</div>'; }
     laender.forEach(function (l) { nachKuerzel[l.kuerzel] = l; });
     var ld = wurzel.querySelector('.wahl-laedt'); if (ld) ld.remove();
+    /* Sprung aus dem Menü (#bundestag, #wahltest) erst nach dem Aufbau, sonst landet man zu weit oben (2026-11-29) */
+    setTimeout(function () { var z = location.hash && document.getElementById(location.hash.slice(1)); if (z) z.scrollIntoView({ block: 'start' }); }, 0);
 
     /* ---------- Bundestag ---------- */
     var fr = ordnen(bt.fraktionen, 'partei'), nachGroesse = bt.fraktionen.slice().sort(function (a, b) { return b.sitze - a.sitze; });

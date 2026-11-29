@@ -19,9 +19,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nekos News">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#081636">
+<meta name="theme-color" content="#050f27">
 <meta name="color-scheme" content="dark">
-<style>html, body { background: #081636; }</style><!-- sofort dunkel, kein Weißblitz (2026-11-08) -->
+<style>html, body { background: #050f27; }</style><!-- sofort dunkel, kein Weißblitz (2026-11-08) -->
 <style>html { touch-action: manipulation; }</style><!-- kein Zoomen aus Versehen durch Doppeltippen, Zwei-Finger-Zoom bleibt (Wunsch Nicolas 2026-11-10) -->
 <!-- Startbildschirm der Home-Bildschirm-App: dunkelblau mit Logo statt Weiß -->
 <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/bilder/start/start2_750x1334.png">
@@ -47,7 +47,7 @@ try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k
    Dunkelblaues Papier als Grund, jede Meldung ein leicht schräger Zeitungsschnipsel. Bewusst ein einziges Farbschema. */
 :root {
   color-scheme: light;
-  --grund: #081636;
+  --grund: #050f27;
   --rost: #C8603A;
   --ocker: #D99A4E;
   --braun: #7A4B32;
@@ -69,7 +69,7 @@ html { background-color: var(--grund); padding-top: env(safe-area-inset-top, 0px
 /* Karo-Raster als feste Ebene, schiebt sich dauerhaft langsam vorbei (Wunsch Nicolas 2026-11-08); im Migräne-Modus steht es */
 .raster-ebene { position: fixed; z-index: -1; top: 0; left: 0; width: calc(100vw + 460px); height: 100vh; pointer-events: none;
   background-image: repeating-linear-gradient(0deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px), repeating-linear-gradient(90deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px),
-    repeating-linear-gradient(0deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), repeating-linear-gradient(90deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), url("/bilder/halbton_hell.png"); background-size: auto, auto, auto, auto, 420px; -webkit-animation: raster-zieht 84s linear infinite; animation: raster-zieht 84s linear infinite; will-change: transform; }
+    repeating-linear-gradient(0deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), repeating-linear-gradient(90deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), url("/bilder/halbton_hell.png"); background-size: auto, auto, auto, auto, 420px; -webkit-animation: raster-zieht 84s linear infinite; animation: raster-zieht 84s linear infinite; will-change: transform; filter: blur(0.6px) brightness(0.82); }
 @-webkit-keyframes raster-zieht { from { -webkit-transform: translate3d(0,0,0); } to { -webkit-transform: translate3d(-420px,0,0); } }
 @keyframes raster-zieht { from { transform: translate3d(0,0,0); } to { transform: translate3d(-420px,0,0); } }
 body { margin: 0; }
@@ -84,7 +84,7 @@ body { background: transparent; color: var(--anthrazit); font-family: var(--lese
 
 /* Papierstück: Faser, Knitterlicht, gerissene Kante per clip-path, Schatten auf dem Blau */
 .papier { position: relative; isolation: isolate; --pc: var(--creme);
-  filter: drop-shadow(0 4px 0 rgba(0,0,0,0.28)) drop-shadow(6px 16px 18px rgba(2,6,20,0.62)); }
+  filter: drop-shadow(0 4px 0 rgba(0,0,0,0.28)) drop-shadow(6px 16px 18px rgba(2,6,20,0.62)) drop-shadow(0 0 26px rgba(1,4,14,0.55)); }
 .papier::before { content: ""; position: absolute; inset: 0; z-index: -1; background-color: var(--pc);
   background-image: var(--faser), linear-gradient(115deg, rgba(255,255,255,0.18), transparent 40%, rgba(0,0,0,0.05) 70%, transparent); }
 .riss::before { clip-path: polygon(0 1.2%, 6% 0, 14% 0.9%, 23% 0.2%, 31% 1%, 42% 0, 51% 0.8%, 63% 0.1%, 72% 1.1%, 84% 0.2%, 93% 0.9%, 100% 0,
@@ -340,7 +340,8 @@ html.ruhig #intro { display: none !important; }
 .hoeren small { font: italic 0.7rem var(--sans); color: var(--mittelgrau); }
 /* Kopfband: dunkler Verlauf hinter Leiste und Burger, beim Runterscrollen ausgeblendet */
 .kopfband { position: fixed; z-index: 5; left: 0; right: 0; top: 0; height: calc(4.4rem + env(safe-area-inset-top, 0px)); pointer-events: none;
-  background: linear-gradient(to bottom, rgba(12,26,61,0.96) 0%, rgba(12,26,61,0.85) 60%, rgba(12,26,61,0) 100%); }
+  background: linear-gradient(to bottom, rgba(2,6,18,0.78) 0%, rgba(2,6,18,0.5) 60%, rgba(2,6,18,0) 100%);
+  -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent); }  /* 2026-11-29: Struktur scheint durch, dunkler (Nicolas) */
 .kopfband, .leiste-oben, .menue-knopf { transition: transform 0.28s ease, opacity 0.28s ease; }
 body.versteckt .kopfband, body.versteckt .leiste-oben, body.versteckt .menue-knopf { transform: translateY(-120%); opacity: 0; }
 .hoeren button, .leiste button { white-space: nowrap; }
@@ -1512,7 +1513,7 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <span class="wahl-kopf">Nachrichten</span><a href="/" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html" class="ein wahlen-link">Wer regiert?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+      <span class="wahl-kopf">Nachrichten</span><a href="/" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1548,7 +1549,8 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
     <a href="/jahr.html">Dieses Jahr</a>
     <a href="/archiv/">Archiv</a>
     <b class="menue-kopf">Wahlen</b>
-    <a href="/wahlen.html">Wer regiert?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+    <a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a>
+    <a href="/wahlen.html#wahltest">Was soll ich wählen?</a>
     <b class="menue-kopf">Shop</b>
     <a href="/shop.html">Alle Produkte</a>
     <a href="/shop.html#kleidung">Kleidung</a>
