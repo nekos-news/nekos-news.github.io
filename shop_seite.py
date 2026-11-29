@@ -185,7 +185,8 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 /* offen: untere Zahnreihe liegt sichtbar getrennt unter der oberen, mit dunklem Spalt – sieht klar geöffnet aus (Nicolas 2026-11-30) */
 .reihe-unten-offen { display: none; position: absolute; z-index: 3; left: 0; right: 0; top: calc(100% - 1.3rem); height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
 .zipper.offen .reihe-unten-offen { display: block; animation: reihe-faellt 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) both; }
-@keyframes reihe-faellt { from { top: 1.3rem; } to { top: calc(100% - 1.3rem); } }  /* die untere Zahnreihe fällt mit der Klappe nach unten und bleibt dort (Nicolas 2026-11-30) */
+.zipper.fertig .reihe-unten-offen { display: none; }  /* nach dem Fallen weg, keine untere Linie (Nicolas 2026-11-30) */
+@keyframes reihe-faellt { from { top: 1.3rem; opacity: 1; } 70% { opacity: 1; } to { top: 100%; opacity: 0; } }  /* die untere Zahnreihe fällt mit der Klappe nach unten und bleibt dort (Nicolas 2026-11-30) */
 .zipper.offen .klappe { animation: klappe-blass 0.5s ease forwards !important; }
 @keyframes klappe-blass { to { opacity: 0; } }
 .zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
