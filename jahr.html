@@ -1590,6 +1590,11 @@ html.ruhig .meldung-streifen { transform: none; }
 /* Shop-Menü: Stopp-Patch flach und breit */
 .news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { width: 15rem !important; height: 5.6rem !important; padding: 0.5rem !important; }
 .news-wahl a.drop-link img { width: auto !important; height: 4.6rem !important; max-width: none; }
+
+/* Mehr Luft zwischen Artikeln und über den orangen Überschriften (Nicolas 2026-11-30) */
+.wrap { gap: 3.1rem !important; }
+.gruppe > .zettel { margin-top: 1.2rem; }
+.gruppe > article + article { margin-top: 0.6rem; }
 </style>
 </head>
 <body>
@@ -1620,6 +1625,8 @@ html.ruhig .meldung-streifen { transform: none; }
       /* Logo + Datum als EINE Gruppe waagerecht und senkrecht mittig (Wunsch Nicolas 2026-11-08) */
       var g = gruppe.getBoundingClientRect(); /* Logo bleibt stehen, nur das Datum wird darunter gesetzt */
       datum.style.top = g.bottom + 'px'; intro.appendChild(datum);
+      /* Start genau so breit wie das Handy (minus Rand), Ende genau so groß wie das echte Datum (Nicolas 2026-11-30) */
+      var roh = datum.getBoundingClientRect().width / 1.85; if (roh > 0) { gross = Math.min(3.2, (innerWidth * 0.86) / roh); datum.style.transform = 'translateX(-50%) scale(' + gross + ') rotate(-2deg)'; }
       var d0 = datum.getBoundingClientRect(), oben = g.bottom + 46 - d0.top; /* Abstand Logo–Datum (Nicolas 2026-11-08: etwas tiefer) */
       var hoehe = d0.bottom + oben - g.top, shift = Math.round((innerHeight - hoehe) / 2 - g.top);
       datum.style.top = (g.bottom + oben) + 'px';
@@ -1634,10 +1641,10 @@ html.ruhig .meldung-streifen { transform: none; }
       document.body.classList.add('karten'); /* Zettel fliegen hinter dem Dunklen schon an ihren Platz */
       setTimeout(function () {
         var c = datum.getBoundingClientRect(), z = echt.getBoundingClientRect();
-        var dx = (z.left + z.width / 2) - (c.left + c.width / 2), dy = (z.top + z.height / 2) - (c.top + c.height / 2);
+        var dx = (z.left + z.width / 2) - (c.left + c.width / 2), dy = (z.top + z.height / 2) - (c.top + c.height / 2), ende = roh > 0 ? z.width / roh : 1;
         intro.classList.add('verschwimmt');
         datum.animate([{ transform: 'translateX(-50%) scale(' + gross + ') rotate(-2deg)' },
-                       { transform: 'translate(calc(-50% + ' + dx + 'px), ' + dy + 'px) scale(1) rotate(0deg)' }],
+                       { transform: 'translate(calc(-50% + ' + dx + 'px), ' + dy + 'px) scale(' + ende.toFixed(3) + ') rotate(0deg)' }],
           { duration: 650, easing: 'cubic-bezier(0.5, 0, 0.2, 1)', fill: 'forwards' }).onfinish = los;
       }, 2250);
     });

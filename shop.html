@@ -1590,6 +1590,11 @@ html.ruhig .meldung-streifen { transform: none; }
 /* Shop-Menü: Stopp-Patch flach und breit */
 .news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { width: 15rem !important; height: 5.6rem !important; padding: 0.5rem !important; }
 .news-wahl a.drop-link img { width: auto !important; height: 4.6rem !important; max-width: none; }
+
+/* Mehr Luft zwischen Artikeln und über den orangen Überschriften (Nicolas 2026-11-30) */
+.wrap { gap: 3.1rem !important; }
+.gruppe > .zettel { margin-top: 1.2rem; }
+.gruppe > article + article { margin-top: 0.6rem; }
 </style>
 </head>
 <body class="shop-dunkel">
@@ -1620,6 +1625,8 @@ html.ruhig .meldung-streifen { transform: none; }
       /* Logo + Datum als EINE Gruppe waagerecht und senkrecht mittig (Wunsch Nicolas 2026-11-08) */
       var g = gruppe.getBoundingClientRect(); /* Logo bleibt stehen, nur das Datum wird darunter gesetzt */
       datum.style.top = g.bottom + 'px'; intro.appendChild(datum);
+      /* Start genau so breit wie das Handy (minus Rand), Ende genau so groß wie das echte Datum (Nicolas 2026-11-30) */
+      var roh = datum.getBoundingClientRect().width / 1.85; if (roh > 0) { gross = Math.min(3.2, (innerWidth * 0.86) / roh); datum.style.transform = 'translateX(-50%) scale(' + gross + ') rotate(-2deg)'; }
       var d0 = datum.getBoundingClientRect(), oben = g.bottom + 46 - d0.top; /* Abstand Logo–Datum (Nicolas 2026-11-08: etwas tiefer) */
       var hoehe = d0.bottom + oben - g.top, shift = Math.round((innerHeight - hoehe) / 2 - g.top);
       datum.style.top = (g.bottom + oben) + 'px';
@@ -1634,10 +1641,10 @@ html.ruhig .meldung-streifen { transform: none; }
       document.body.classList.add('karten'); /* Zettel fliegen hinter dem Dunklen schon an ihren Platz */
       setTimeout(function () {
         var c = datum.getBoundingClientRect(), z = echt.getBoundingClientRect();
-        var dx = (z.left + z.width / 2) - (c.left + c.width / 2), dy = (z.top + z.height / 2) - (c.top + c.height / 2);
+        var dx = (z.left + z.width / 2) - (c.left + c.width / 2), dy = (z.top + z.height / 2) - (c.top + c.height / 2), ende = roh > 0 ? z.width / roh : 1;
         intro.classList.add('verschwimmt');
         datum.animate([{ transform: 'translateX(-50%) scale(' + gross + ') rotate(-2deg)' },
-                       { transform: 'translate(calc(-50% + ' + dx + 'px), ' + dy + 'px) scale(1) rotate(0deg)' }],
+                       { transform: 'translate(calc(-50% + ' + dx + 'px), ' + dy + 'px) scale(' + ende.toFixed(3) + ') rotate(0deg)' }],
           { duration: 650, easing: 'cubic-bezier(0.5, 0, 0.2, 1)', fill: 'forwards' }).onfinish = los;
       }, 2250);
     });
@@ -1857,7 +1864,7 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .klappe-tipp { position: absolute; left: 0; right: 0; top: 42%; text-align: center; font: 700 0.8rem var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: #cfc9c0; text-shadow: 0 1px 3px #000; }
 .klappe-tipp .pfeil-zieh { display: inline-block; animation: pfeil-zieh 1.3s ease-in-out infinite; }
 @keyframes pfeil-zieh { 50% { transform: translateX(6px); } }
-.zip-zug { position: absolute; z-index: 4; top: -0.35rem; left: var(--x, 0px); width: 2.5rem; height: 5.6rem; margin-left: -1.25rem; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; filter: drop-shadow(0 5px 6px rgba(0,0,0,0.85)); }
+.zip-zug { position: absolute; z-index: 4; top: 0.2rem; left: var(--x, 0px); width: 2.34rem; height: 5.2rem; margin-left: -1.17rem;  /* Schieber sitzt mittig auf der Zahnreihe (Nicolas 2026-11-30) */ padding: 0; border: 0; background: none; cursor: grab; touch-action: none; filter: drop-shadow(0 5px 6px rgba(0,0,0,0.85)); }
 .zip-zug img { width: 100%; height: 100%; object-fit: contain; object-position: top; pointer-events: none; user-select: none; -webkit-user-drag: none; }
 .zipper:not(.ziehen):not(.offen) .zip-zug { animation: zug-schubs 2.6s ease-in-out 1.5s infinite; }
 @keyframes zug-schubs { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 14px 0; } 90% { translate: 0 0; } }
@@ -1868,10 +1875,13 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper.offen .reihe-zu { display: none; }
 .zipper.offen .reihe-oben { width: 100%; }
 /* offen: untere Zahnreihe liegt sichtbar getrennt unter der oberen, mit dunklem Spalt – sieht klar geöffnet aus (Nicolas 2026-11-30) */
-.reihe-unten-offen { display: none; position: absolute; z-index: 3; left: 0; right: 0; top: 2.1rem; height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
-.zipper.offen .reihe-unten-offen { display: block; }
+.reihe-unten-offen { display: none; position: absolute; z-index: 3; left: 0; right: 0; top: calc(100% - 1.3rem); height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
+.zipper.offen .reihe-unten-offen { display: block; animation: reihe-faellt 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) both; }
+@keyframes reihe-faellt { from { top: 1.3rem; } to { top: calc(100% - 1.3rem); } }  /* die untere Zahnreihe fällt mit der Klappe nach unten und bleibt dort (Nicolas 2026-11-30) */
+.zipper.offen .klappe { animation: klappe-blass 0.5s ease forwards !important; }
+@keyframes klappe-blass { to { opacity: 0; } }
 .zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
-.zip-zug img.koerper { top: 0; height: 32%; z-index: 2; }
+.zip-zug img.koerper { top: 0; height: 35.3%; z-index: 2; }
 .zip-zug img.lasche { top: 22%; height: 78%; z-index: 1; transform-origin: 50% 2%; will-change: transform; }  /* nur der Anhänger schwingt (Nicolas 2026-11-29) */  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
 .zipper.fertig .klappe { display: none; }  /* Maße bleiben gleich, damit nichts springt */
 .hinter-zip { display: none; }
@@ -1940,7 +1950,7 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
           </div>
           <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
           <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-unten-offen" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
-          <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img class="lasche" src="bilder/shop/zip/zug_lasche.png" alt="" draggable="false"><img class="koerper" src="bilder/shop/zip/zug_koerper.png" alt="" draggable="false"></button>
+          <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img class="lasche" src="bilder/shop/zip/zug_lasche.png?v=2" alt="" draggable="false"><img class="koerper" src="bilder/shop/zip/zug_koerper.png?v=2" alt="" draggable="false"></button>
         </div>
       </div>
       <div class="hinter-zip" id="hinter-zip">
@@ -1964,7 +1974,7 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
     </article>
   </section>
   <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>
-  <script src="/js/warenkorb.js?v=13" defer></script>
+  <script src="/js/warenkorb.js?v=14" defer></script>
 </div>
 <!-- AUSGABE-ENDE -->
 
