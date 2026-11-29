@@ -19,9 +19,9 @@ for l in D["laender"]:
     mp = r.get("ministerpraesident") or ""
     r["titel"] = TITEL.get(l["kuerzel"], "Ministerpräsidentin" if mp in FRAUEN else "Ministerpräsident")
     st = (r.get("status") or "").strip()
-    m = re.match(r"^im Amt\s*\((.*)\)\s*$", st)
-    r["laeuft"] = not st.startswith("im Amt")          # Regierungsbildung o. Ä.
-    r["hinweis"] = (m.group(1) if m else st) if st else ""
+    r["laeuft"] = not st.startswith("im Amt") and st.startswith("Regierungsbildung")   # Regierungsbildung läuft
+    h = re.sub(r"^im Amt\s*\(([^)]*)\)\s*;?\s*", r"\1; ", st).strip().strip(";").strip()
+    r["hinweis"] = re.sub(r"^im Amt\s*", "", h)
     for e in l["ergebnis"]:
         e["partei"] = NAMEN.get(e["partei"], e["partei"])
         if e["partei"] == "Sonstige": e["sitze"] = None

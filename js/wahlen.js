@@ -1,87 +1,118 @@
-/* Wahlen-Seite (Wunsch Nicolas 2026-11-29): Bundestag als Halbkreis, Länder als Kachel-Karte, Parteien antippbar.
+/* Wahlen-Seite, Neufassung für Einsteiger (Nicolas 2026-11-29: „Abkürzungen versteht keiner, nicht übersichtlich“).
+   Aufbau: Fragen als Überschriften, Ländernamen ausgeschrieben, Parteien mit vollem Namen, Begriffe kurz erklärt.
    Daten: /daten/wahlen.json (recherchiert mit Quellen, Stand steht in der Datei). */
 (function () {
   var wurzel = document.getElementById('wahlen'); if (!wurzel) return;
   var FARBE = { 'CDU/CSU': '#2b2b2b', 'CDU': '#2b2b2b', 'CSU': '#0f6fb4', 'SPD': '#d2232a', 'AfD': '#1d9bd7', 'Grüne': '#3f8f2f', 'Linke': '#b8336a',
     'BSW': '#7a2a5c', 'FDP': '#e9c400', 'Freie Wähler': '#e8891c', 'SSW': '#1f3f8a', 'Thüringen.Gerecht': '#9b5a86', 'fraktionslos': '#9a948b', 'Sonstige': '#b9b2a6' };
+  /* Volle Namen (offizielle Parteinamen) */
+  var NAME = { 'CDU/CSU': 'Union aus CDU und CSU', 'CDU': 'Christlich Demokratische Union', 'CSU': 'Christlich-Soziale Union in Bayern', 'SPD': 'Sozialdemokratische Partei Deutschlands',
+    'AfD': 'Alternative für Deutschland', 'Grüne': 'Bündnis 90/Die Grünen', 'Linke': 'Die Linke', 'BSW': 'Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft',
+    'FDP': 'Freie Demokratische Partei', 'Freie Wähler': 'Freie Wähler', 'SSW': 'Südschleswigscher Wählerverband', 'Thüringen.Gerecht': 'frühere BSW-Abgeordnete in Thüringen',
+    'fraktionslos': 'Abgeordnete ohne Fraktion' };
+  var ERKLAER = { 'CDU/CSU': 'CDU und CSU sind zwei Parteien, arbeiten im Bundestag aber als eine Gruppe zusammen. Die CSU tritt nur in Bayern an, die CDU in allen anderen Ländern.',
+    'CDU': 'Tritt in allen Bundesländern an außer Bayern. Im Bundestag eine Gruppe mit der CSU.', 'CSU': 'Tritt nur in Bayern an. Im Bundestag eine Gruppe mit der CDU.',
+    'SSW': 'Partei der dänischen Minderheit und der Friesen in Schleswig-Holstein. Muss die 5-%-Hürde nicht schaffen.',
+    'fraktionslos': 'Abgeordnete, die keiner Fraktion (mehr) angehören.', 'Thüringen.Gerecht': 'Gruppe im Thüringer Landtag aus früheren BSW-Abgeordneten.' };
   var LINKS_RECHTS = ['Linke', 'BSW', 'Thüringen.Gerecht', 'SSW', 'Grüne', 'SPD', 'FDP', 'Freie Wähler', 'CDU/CSU', 'CDU', 'CSU', 'AfD', 'fraktionslos'];
-  var KACHEL = { SH: [2, 0], HB: [1, 1], HH: [2, 1], MV: [3, 1], NW: [0, 2], NI: [1, 2], ST: [2, 2], BE: [3, 2], BB: [4, 2], RP: [0, 3], HE: [1, 3], TH: [2, 3], SN: [3, 3], SL: [0, 4], BW: [1, 4], BY: [2, 4] };
   function f(p) { return FARBE[p] || FARBE.Sonstige; }
   function hell(p) { return ['FDP', 'Freie Wähler', 'Sonstige', 'fraktionslos'].indexOf(p) >= 0; }
   function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  function zahl(x) { return x == null ? '–' : String(Math.round(x * 100) / 100).replace('.', ','); }
+  function zahl(x) { if (x == null) return '–'; var r = Math.round(x * 10) / 10; if (x < 5 && r >= 5) r = Math.floor(x * 100) / 100; return String(r).replace('.', ','); } /* 4,981 nicht als „5 %“ zeigen */
   function datum(d) { if (!d) return '–'; var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d); return m ? +m[3] + '.' + +m[2] + '.' + m[1] : d; }
   function ordnen(liste, key) { return liste.slice().sort(function (a, b) { var x = LINKS_RECHTS.indexOf(a[key]), y = LINKS_RECHTS.indexOf(b[key]); return (x < 0 ? 50 : x) - (y < 0 ? 50 : y); }); }
   function chip(p, extra) { return '<button type="button" class="partei-chip' + (hell(p) ? ' hell' : '') + '" data-partei="' + esc(p) + '" style="--pf:' + f(p) + '">' + esc(p) + (extra ? ' <b>' + extra + '</b>' : '') + '</button>'; }
+  function und(liste) { return liste.length < 2 ? liste.join('') : liste.slice(0, -1).join(', ') + ' und ' + liste[liste.length - 1]; }
+  function sanft() { return document.documentElement.classList.contains('ruhig') ? 'auto' : 'smooth'; }
+  function speicher(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
 
-  fetch('/daten/wahlen.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(bauen).catch(function () {
-    wurzel.querySelector('.wahl-laedt').textContent = 'Die Wahldaten konnten gerade nicht geladen werden.'; });
+  fetch('/daten/wahlen.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(bauen).catch(function (e) {
+    var l = wurzel.querySelector('.wahl-laedt'); if (l) l.textContent = 'Die Wahldaten konnten gerade nicht geladen werden.'; if (window.console) console.error(e); });
 
   function bauen(D) {
-    var bt = D.bundestag, laender = D.laender || [], parteien = {};
+    var bt = D.bundestag, laender = (D.laender || []).slice().sort(function (a, b) { return a.land.localeCompare(b.land, 'de'); }), parteien = {};
     (D.parteien || []).forEach(function (p) { parteien[p.partei] = p; });
-    wurzel.querySelector('.wahl-laedt').remove();
+    var ld = wurzel.querySelector('.wahl-laedt'); if (ld) ld.remove();
 
-    /* ---------- Bundestag ---------- */
-    var fr = ordnen(bt.fraktionen, 'partei'), gesamt = bt.sitze_gesamt, mehrheit = Math.floor(gesamt / 2) + 1;
-    var reihen = 12, r0 = 0.36, punkte = [];
-    var proReihe = [], summe = 0; for (var i = 0; i < reihen; i++) { var rr = r0 + (1 - r0) * i / (reihen - 1); proReihe.push(rr); summe += rr; }
+    /* ---------- Bundestag: Wer regiert Deutschland? ---------- */
+    var fr = ordnen(bt.fraktionen, 'partei'), nachGroesse = bt.fraktionen.slice().sort(function (a, b) { return b.sitze - a.sitze; }), gesamt = bt.sitze_gesamt, mehrheit = Math.floor(gesamt / 2) + 1;
+    var reihen = 12, r0 = 0.36, punkte = [], proReihe = [], summe = 0;
+    for (var i = 0; i < reihen; i++) { var rr = r0 + (1 - r0) * i / (reihen - 1); proReihe.push(rr); summe += rr; }
     var verteilt = 0; proReihe = proReihe.map(function (rr, i) { var n = i === reihen - 1 ? gesamt - verteilt : Math.round(gesamt * rr / summe); verteilt += n; return { r: rr, n: n }; });
     proReihe.forEach(function (z) { for (var k = 0; k < z.n; k++) { var w = Math.PI * (1 - (z.n === 1 ? 0.5 : k / (z.n - 1))); punkte.push({ w: w, x: 50 + 46 * z.r * Math.cos(w), y: 50 - 46 * z.r * Math.sin(w) }); } });
     punkte.sort(function (a, b) { return b.w - a.w; });
     var farben = []; fr.forEach(function (x) { for (var k = 0; k < x.sitze; k++) farben.push(x.partei); });
-    var svg = '<svg class="halbkreis" viewBox="0 0 100 54" role="img" aria-label="Sitzverteilung im Bundestag">' + punkte.map(function (p, i) {
+    var svg = '<svg class="halbkreis" viewBox="0 0 100 52" role="img" aria-label="Sitzverteilung im Bundestag, ' + gesamt + ' Sitze">' + punkte.map(function (p, i) {
       var pa = farben[i] || 'Sonstige'; return '<circle cx="' + p.x.toFixed(2) + '" cy="' + p.y.toFixed(2) + '" r="0.92" fill="' + f(pa) + '" data-p="' + esc(pa) + '"/>'; }).join('') +
-      '<text x="50" y="46" text-anchor="middle" class="hk-zahl">' + gesamt + '</text><text x="50" y="51.5" text-anchor="middle" class="hk-klein">Sitze · Mehrheit ab ' + mehrheit + '</text></svg>';
-    var reg = bt.regierung || {};
-    var regSitze = fr.filter(function (x) { return x.rolle === 'Regierung'; }).reduce(function (s, x) { return s + x.sitze; }, 0);
-    wurzel.querySelector('#bt-inhalt').innerHTML = svg +
-      '<div class="chips">' + fr.map(function (x) { return chip(x.partei, x.sitze); }).join('') + '</div>' +
-      '<p class="wahl-zeile"><b>Regierung:</b> ' + esc(reg.koalition || '–') + (regSitze ? ' (' + regSitze + ' von ' + gesamt + ' Sitzen)' : '') + (reg.kanzler ? ' · Kanzler: ' + esc(reg.kanzler) : '') + '</p>' +
-      (bt.nicht_im_bundestag ? '<p class="wahl-zeile klein">Knapp unter 5 %: ' + Object.keys(bt.nicht_im_bundestag).map(function (k) { return esc(k) + ' ' + zahl(bt.nicht_im_bundestag[k]) + ' %'; }).join(', ') + '</p>' : '') +
-      '<p class="wahl-zeile klein">Gewählt am ' + datum(bt.wahl_datum) + (bt.naechste_wahl ? ' · nächste Wahl: ' + esc(bt.naechste_wahl) : '') + '</p>' +
-      (bt.aenderungen_seit_wahl ? '<details class="wahl-mehr"><summary>Was sich seit der Wahl geändert hat</summary><p>' + esc(bt.aenderungen_seit_wahl) + '</p></details>' : '') +
-      '<p class="einfach-hinweis">Der Bundestag macht die Gesetze für ganz Deutschland. Wer mehr als die Hälfte der Sitze hat, kann regieren.</p>';
+      '<text x="50" y="44" text-anchor="middle" class="hk-zahl">' + gesamt + '</text><text x="50" y="50" text-anchor="middle" class="hk-klein">Sitze im Bundestag</text></svg>';
+    var reg = bt.regierung || {}, regFr = nachGroesse.filter(function (x) { return x.rolle === 'Regierung'; });
+    var regSitze = regFr.reduce(function (s, x) { return s + x.sitze; }, 0);
+    var kanzler = (reg.kanzler || '').replace(/\s*\(.*\)\s*$/, ''), kanzlerPartei = (/\(([^)]*)\)/.exec(reg.kanzler || '') || [])[1];
+    var balken = '<div class="mehrheit" role="img" aria-label="Regierung ' + regSitze + ' von ' + gesamt + ' Sitzen, Mehrheit ab ' + mehrheit + '">' +
+      '<div class="mh-leiste">' + fr.slice().sort(function (a, b) { return (a.rolle === 'Regierung' ? 0 : 1) - (b.rolle === 'Regierung' ? 0 : 1); }).map(function (x) {
+        return '<i class="' + (x.rolle === 'Regierung' ? 'reg' : 'opp') + '" style="width:' + (100 * x.sitze / gesamt).toFixed(2) + '%;background:' + f(x.partei) + '"></i>'; }).join('') +
+      '<span class="mh-linie" style="left:' + (100 * mehrheit / gesamt).toFixed(2) + '%"></span></div>' +
+      '<div class="mh-text"><span><b>Regierung: ' + regSitze + '</b></span><span class="mh-ziel" style="left:' + (100 * mehrheit / gesamt).toFixed(2) + '%">Mehrheit ab ' + mehrheit + '</span><span><b>Opposition: ' + (gesamt - regSitze) + '</b></span></div></div>';
+    var zeilen = nachGroesse.map(function (x) {
+      return '<button type="button" class="partei-zeile" data-partei="' + esc(x.partei) + '" style="--pf:' + f(x.partei) + '">' +
+        '<span class="pz-farbe"></span><span class="pz-name"><b>' + esc(x.partei) + '</b><small>' + esc(NAME[x.partei] || '') + '</small></span>' +
+        '<span class="pz-sitze"><b>' + x.sitze + '</b><small>' + (x.sitze === 1 ? 'Sitz' : 'Sitze') + '</small></span><span class="pz-rolle ' + (x.rolle === 'Regierung' ? 'reg' : '') + '">' + (x.rolle === 'Regierung' ? 'regiert' : 'Opposition') + '</span>' +
+        '<span class="pz-pfeil" aria-hidden="true">›</span></button>'; }).join('');
+    var draussen = bt.nicht_im_bundestag ? Object.keys(bt.nicht_im_bundestag) : [];
+    wurzel.querySelector('#bt-inhalt').innerHTML =
+      '<p class="antwort">' + regFr.map(function (x) { return chip(x.partei); }).join('<span class="plus">+</span>') + '</p>' +
+      '<p class="antwort-text">' + und(regFr.map(function (x) { return '<b>' + esc(x.partei) + '</b>'; })) + ' regieren zusammen (eine <a href="#wort-koalition" class="wort">Koalition</a>).' +
+        (kanzler ? ' Bundeskanzler ist <b>' + esc(kanzler) + '</b>' + (kanzlerPartei ? ' (' + esc(kanzlerPartei) + ')' : '') + '.' : '') + '</p>' +
+      svg + balken +
+      '<p class="wahl-zeile erkl">Damit ein Gesetz durchkommt, braucht es mehr als die Hälfte der ' + gesamt + ' Sitze, also mindestens ' + mehrheit + '. Die Regierung hat ' + regSitze + '.</p>' +
+      '<h4 class="unterzeile">Wer sitzt drin? <small>antippen für mehr</small></h4><div class="partei-liste">' + zeilen + '</div>' +
+      (draussen.length ? '<p class="wahl-zeile klein">Knapp nicht reingekommen: ' + draussen.map(function (k) { return '<b>' + esc(k) + '</b> mit ' + zahl(bt.nicht_im_bundestag[k]) + ' %'; }).join(', ') +
+        '. Eine Partei braucht mindestens 5 % der Stimmen (<a href="#wort-huerde" class="wort">5-%-Hürde</a>).</p>' : '') +
+      '<p class="wahl-zeile klein">Gewählt am ' + datum(bt.wahl_datum) + (bt.naechste_wahl ? ' · nächste Bundestagswahl: ' + esc(bt.naechste_wahl) : '') + '</p>' +
+      (bt.aenderungen_seit_wahl ? '<details class="wahl-mehr"><summary>Was sich seit der Wahl geändert hat</summary><p>' + esc(bt.aenderungen_seit_wahl) + '</p></details>' : '');
     var hk = wurzel.querySelector('.halbkreis');
     function markieren(p) { hk.classList.toggle('fokus', !!p); hk.querySelectorAll('circle').forEach(function (c) { c.classList.toggle('an', c.getAttribute('data-p') === p); }); }
 
-    /* ---------- Länder ---------- */
-    var ansicht = 'staerkste';
-    var karte = wurzel.querySelector('#karte');
-    function kachelFarbe(l) { if (ansicht === 'staerkste') return f(l.staerkste_partei); var k = (l.regierung && l.regierung.koalition) || []; return k.length ? f(k[0]) : FARBE.Sonstige; }
-    function kachelStreifen(l) { if (ansicht !== 'regierung') return ''; var k = (l.regierung && l.regierung.koalition) || []; return '<span class="streifen">' + k.map(function (p) { return '<i style="background:' + f(p) + '"></i>'; }).join('') + '</span>'; }
-    function karteZeichnen() {
-      karte.innerHTML = laender.map(function (l) { var pos = KACHEL[l.kuerzel] || [0, 0], p = ansicht === 'staerkste' ? l.staerkste_partei : ((l.regierung && l.regierung.koalition) || [])[0];
-        return '<button type="button" class="kachel' + (hell(p) ? ' hell' : '') + '" data-land="' + esc(l.kuerzel) + '" style="grid-column:' + (pos[0] + 1) + ';grid-row:' + (pos[1] + 1) + ';--kf:' + kachelFarbe(l) + '" aria-label="' + esc(l.land) + '">' +
-          '<b>' + esc(l.kuerzel) + '</b>' + kachelStreifen(l) + '</button>'; }).join('');
-      var leg = {}; laender.forEach(function (l) { (ansicht === 'staerkste' ? [l.staerkste_partei] : ((l.regierung && l.regierung.koalition) || [])).forEach(function (p) { if (p) leg[p] = (leg[p] || 0) + 1; }); });
-      wurzel.querySelector('#karte-legende').innerHTML = ordnen(Object.keys(leg).map(function (p) { return { partei: p }; }), 'partei').map(function (x) {
-        return chip(x.partei, leg[x.partei] + (ansicht === 'staerkste' ? '× stärkste' : '× in Regierung')); }).join('');
-    }
-    wurzel.querySelectorAll('[data-ansicht]').forEach(function (b) { b.addEventListener('click', function () { ansicht = b.getAttribute('data-ansicht');
-      wurzel.querySelectorAll('[data-ansicht]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); }); karteZeichnen(); }); });
-    karteZeichnen();
-
-    var land = wurzel.querySelector('#land-info');
-    function landZeigen(k) {
-      var l = laender.filter(function (x) { return x.kuerzel === k; })[0]; if (!l) return;
-      karte.querySelectorAll('.kachel').forEach(function (b) { b.classList.toggle('gewaehlt', b.getAttribute('data-land') === k); });
-      var erg = (l.ergebnis || []).slice().sort(function (a, b) { var x = a.partei === 'Sonstige', y = b.partei === 'Sonstige'; return x !== y ? (x ? 1 : -1) : (b.prozent || 0) - (a.prozent || 0); }), max = Math.max.apply(null, erg.map(function (e) { return e.prozent || 0; }).concat([1]));
-      var r = l.regierung || {};
-      land.innerHTML = '<h3>' + esc(l.land) + '</h3>' +
-        '<p class="wahl-zeile klein">Landtagswahl am ' + datum(l.letzte_wahl) + (l.naechste_wahl ? ' · nächste: ' + esc(l.naechste_wahl) : '') + '</p>' +
-        '<div class="balken-liste">' + erg.map(function (e) { return '<button type="button" class="balken-zeile" data-partei="' + esc(e.partei) + '"><span class="bz-name">' + esc(e.partei) + '</span>' +
-          '<span class="bz-balken"><i style="width:' + (100 * (e.prozent || 0) / max).toFixed(1) + '%;background:' + f(e.partei) + '"></i></span><span class="bz-zahl">' + zahl(e.prozent) + ' %' + (e.sitze != null ? '<small>' + e.sitze + ' Sitze</small>' : '') + '</span></button>'; }).join('') + '</div>' +
-        '<p class="wahl-zeile"><b>Regierung:</b> ' + ((r.koalition || []).length ? (r.koalition || []).map(function (p) { return chip(p); }).join(' ') : '–') + '</p>' +
-        (r.ministerpraesident ? '<p class="wahl-zeile">' + esc(r.titel || 'Ministerpräsident') + ': ' + esc(r.ministerpraesident) + (r.partei_mp ? ' (' + esc(r.partei_mp) + ')' : '') + '</p>' : '') +
+    /* ---------- Länder: Wer regiert mein Bundesland? ---------- */
+    var auswahl = wurzel.querySelector('#land-wahl'), land = wurzel.querySelector('#land-info'), liste = wurzel.querySelector('#laender-liste');
+    auswahl.innerHTML = '<option value="">Auswählen …</option>' + laender.map(function (l) { return '<option value="' + esc(l.kuerzel) + '">' + esc(l.land) + '</option>'; }).join('');
+    function mpText(l) { var r = l.regierung || {}; return r.ministerpraesident ? esc(r.titel || 'Ministerpräsident') + ': <b>' + esc(r.ministerpraesident) + '</b>' + (r.partei_mp ? ' (' + esc(r.partei_mp) + ')' : '') : ''; }
+    liste.innerHTML = laender.map(function (l) { var k = (l.regierung && l.regierung.koalition) || [];
+      return '<button type="button" class="land-zeile" data-land="' + esc(l.kuerzel) + '"><span class="lz-name">' + esc(l.land) + (l.regierung && l.regierung.laeuft ? ' <em>Regierung wird gebildet</em>' : '') + '</span>' +
+        '<span class="lz-reg">' + k.map(function (p) { return '<span class="mini' + (hell(p) ? ' hell' : '') + '" style="--pf:' + f(p) + '">' + esc(p) + '</span>'; }).join('') + '</span><span class="pz-pfeil" aria-hidden="true">›</span></button>'; }).join('');
+    function landZeigen(k, scrollen) {
+      var l = laender.filter(function (x) { return x.kuerzel === k; })[0];
+      liste.querySelectorAll('.land-zeile').forEach(function (b) { b.classList.toggle('gewaehlt', b.getAttribute('data-land') === k); });
+      if (!l) { land.hidden = true; return; }
+      auswahl.value = k; speicher('mz-land', k);
+      var erg = (l.ergebnis || []).slice().sort(function (a, b) { var x = a.partei === 'Sonstige', y = b.partei === 'Sonstige'; return x !== y ? (x ? 1 : -1) : (b.prozent || 0) - (a.prozent || 0); });
+      var max = Math.max.apply(null, erg.map(function (e) { return e.prozent || 0; }).concat([1])), r = l.regierung || {}, ko = r.koalition || [];
+      land.innerHTML = '<h4 class="land-titel">' + esc(l.land) + '</h4>' +
+        '<p class="antwort">' + (ko.length ? ko.map(function (p) { return chip(p); }).join('<span class="plus">+</span>') : '–') + '</p>' +
+        '<p class="antwort-text">' + (ko.length === 1 ? '<b>' + esc(ko[0]) + '</b> regiert allein.' : und(ko.map(function (p) { return '<b>' + esc(p) + '</b>'; })) + ' regieren zusammen.') + (mpText(l) ? ' ' + mpText(l) + '.' : '') + '</p>' +
         (r.hinweis ? (r.laeuft ? '<p class="wahl-hinweis">' + esc(r.hinweis) + '</p>' : '<p class="wahl-zeile klein">' + esc(r.hinweis) + '</p>') : '') +
+        '<h4 class="unterzeile">So wurde gewählt <small>Landtagswahl am ' + datum(l.letzte_wahl) + '</small></h4>' +
+        '<div class="balken-liste">' + erg.map(function (e) { var so = e.partei === 'Sonstige';
+          return '<' + (so ? 'div' : 'button type="button"') + ' class="balken-zeile"' + (so ? '' : ' data-partei="' + esc(e.partei) + '"') + '><span class="bz-name">' + esc(so ? 'Andere' : e.partei) + '</span>' +
+            '<span class="bz-balken"><i style="width:' + (100 * (e.prozent || 0) / max).toFixed(1) + '%;background:' + f(e.partei) + '"></i></span><span class="bz-zahl">' + zahl(e.prozent) + ' %' +
+            (e.sitze != null ? '<small>' + e.sitze + ' Sitze</small>' : '<small>nicht drin</small>') + '</span></' + (so ? 'div' : 'button') + '>'; }).join('') + '</div>' +
+        (l.sitze_gesamt ? '<p class="wahl-zeile klein">Der Landtag hat ' + l.sitze_gesamt + ' Sitze, Mehrheit ab ' + (Math.floor(l.sitze_gesamt / 2) + 1) + '.' + (l.naechste_wahl ? ' Nächste Wahl: ' + esc(l.naechste_wahl) + '.' : '') + '</p>' : '') +
+        (l.hinweis ? '<details class="wahl-mehr"><summary>Mehr zur Wahl</summary><p>' + esc(l.hinweis) + '</p></details>' : '') +
         quellenHtml(l.quellen);
       land.hidden = false;
-      if (window.innerWidth < 760) land.scrollIntoView({ behavior: document.documentElement.classList.contains('ruhig') ? 'auto' : 'smooth', block: 'nearest' });
+      if (scrollen) land.scrollIntoView({ behavior: sanft(), block: 'start' });
     }
-    karte.addEventListener('click', function (e) { var b = e.target.closest('.kachel'); if (b) landZeigen(b.getAttribute('data-land')); });
+    auswahl.addEventListener('change', function () { landZeigen(auswahl.value, false); });
+    liste.addEventListener('click', function (e) { var b = e.target.closest('.land-zeile'); if (b) landZeigen(b.getAttribute('data-land'), true); });
+    var gemerkt = speicher('mz-land'); if (gemerkt) landZeigen(gemerkt, false);
 
-    /* ---------- Parteien ---------- */
+    /* Wer regiert wo mit? */
+    var mit = {}; laender.forEach(function (l) { ((l.regierung && l.regierung.koalition) || []).forEach(function (p) { (mit[p] = mit[p] || { n: 0, spitze: 0 }).n++; if (l.regierung.partei_mp === p) mit[p].spitze++; }); });
+    wurzel.querySelector('#mit-liste').innerHTML = Object.keys(mit).sort(function (a, b) { return mit[b].n - mit[a].n || mit[b].spitze - mit[a].spitze; }).map(function (p) {
+      return '<button type="button" class="balken-zeile" data-partei="' + esc(p) + '"><span class="bz-name">' + esc(p) + '</span><span class="bz-balken"><i style="width:' + (100 * mit[p].n / 16).toFixed(1) + '%;background:' + f(p) + '"></i></span>' +
+        '<span class="bz-zahl">' + mit[p].n + ' von 16' + '' + '</span></button>'; }).join('');
+
+    /* ---------- Partei-Blatt ---------- */
     var pInfo = wurzel.querySelector('#partei-info');
     function parteiZeigen(name) {
       var basis = name === 'CDU/CSU' ? ['CDU', 'CSU'] : [name];
@@ -92,13 +123,17 @@
       var steck = basis.map(function (b) { return parteien[b]; }).filter(Boolean);
       pInfo.style.setProperty('--pf', f(name));
       pInfo.innerHTML = '<button type="button" class="zu" aria-label="Schließen">✕</button><h3><span class="pf-punkt"></span>' + esc(name) + '</h3>' +
-        (btf ? '<p class="wahl-zeile"><b>Bundestag:</b> ' + btf.sitze + ' von ' + gesamt + ' Sitzen' + (btf.zweitstimmen_prozent != null ? ' · ' + zahl(btf.zweitstimmen_prozent) + ' % der Zweitstimmen' : '') + ' · ' + esc(btf.rolle || '') + '</p>' +
-          (btf.fraktionsvorsitz ? '<p class="wahl-zeile klein">Fraktionsvorsitz: ' + esc(btf.fraktionsvorsitz) + '</p>' : '') : '<p class="wahl-zeile">Nicht im Bundestag.</p>') +
-        '<p class="wahl-zeile"><b>Landtage:</b> in ' + inLand.length + ' von 16 vertreten' + (inLand.length ? ' (' + inLand.map(function (l) { return l.kuerzel; }).join(', ') + ')' : '') + '</p>' +
-        '<p class="wahl-zeile"><b>Regiert mit in:</b> ' + (regLand.length ? regLand.map(function (l) { return esc(l.land); }).join(', ') : 'keinem Land') + '</p>' +
-        (mpLand.length ? '<p class="wahl-zeile klein">Stellt die Regierungsspitze in: ' + mpLand.map(function (l) { return esc(l.land); }).join(', ') + '</p>' : '') +
-        steck.map(function (s) { return '<p class="wahl-zeile klein">' + (steck.length > 1 ? '<b>' + esc(s.partei) + ':</b> ' : '') + (s.vorsitz ? 'Vorsitz: ' + esc(s.vorsitz) : '') + (s.gegruendet ? ' · gegründet ' + s.gegruendet : '') +
-          (s.website ? ' · <a href="' + esc(s.website) + '" rel="noopener">Website</a>' : '') + '</p>'; }).join('');
+        (NAME[name] && NAME[name] !== name ? '<p class="voll-name">' + esc(NAME[name]) + '</p>' : '') +
+        (ERKLAER[name] ? '<p class="wahl-zeile">' + esc(ERKLAER[name]) + '</p>' : '') +
+        '<dl class="steckbrief">' +
+        '<dt>Bundestag</dt><dd>' + (btf ? btf.sitze + ' von ' + gesamt + ' Sitzen · ' + (btf.rolle === 'Regierung' ? '<b>regiert</b>' : 'Opposition') +
+          (btf.zweitstimmen_prozent != null ? '<small>' + zahl(btf.zweitstimmen_prozent) + ' % bei der Wahl ' + (bt.wahl_datum || '').slice(0, 4) + '</small>' : '') : 'nicht drin') + '</dd>' +
+        '<dt>Regiert mit in</dt><dd>' + (regLand.length ? regLand.length + ' von 16 Ländern<small>' + esc(und(regLand.map(function (l) { return l.land; }))) + '</small>' : 'keinem Bundesland') + '</dd>' +
+        (mpLand.length ? '<dt>Stellt den Chef in</dt><dd>' + esc(und(mpLand.map(function (l) { return l.land; }))) + '</dd>' : '') +
+        '<dt>In Landtagen</dt><dd>' + inLand.length + ' von 16</dd>' +
+        steck.map(function (s) { return (s.vorsitz || s.hinweis ? '<dt>Vorsitz' + (steck.length > 1 ? ' ' + esc(s.partei) : '') + '</dt><dd>' + esc(s.vorsitz || s.hinweis) + '</dd>' : '') +
+          (s.gegruendet ? '<dt>Gegründet' + (steck.length > 1 ? ' ' + esc(s.partei) : '') + '</dt><dd>' + s.gegruendet + '</dd>' : ''); }).join('') + '</dl>' +
+        steck.filter(function (s) { return s.website; }).map(function (s) { return '<a class="partei-web" href="' + esc(s.website) + '" rel="noopener">Website ' + esc(s.partei) + ' ›</a>'; }).join(' ');
       pInfo.hidden = false; grund.hidden = false; pInfo.scrollTop = 0; markieren(fr.some(function (x) { return x.partei === name; }) ? name : (btf ? btf.partei : null));
       var z = pInfo.querySelector('.zu'); if (z) z.focus({ preventScroll: true });
     }
@@ -108,6 +143,8 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pInfo.hidden) zu(); });
     pInfo.addEventListener('click', function (e) { if (e.target.closest('.zu')) zu(); });
     document.addEventListener('click', function (e) { var c = e.target.closest('[data-partei]'); if (!c || !wurzel.contains(c) && !pInfo.contains(c)) return; parteiZeigen(c.getAttribute('data-partei')); });
+    /* Begriffe: Link öffnet die Erklärung unten */
+    wurzel.addEventListener('click', function (e) { var a = e.target.closest('a.wort'); if (!a) return; var d = document.querySelector(a.getAttribute('href')); if (!d) return; e.preventDefault(); d.open = true; d.scrollIntoView({ behavior: sanft(), block: 'center' }); });
 
     function quellenHtml(q) { if (!q || !q.length) return ''; var zaehl = {}, gesehen = {};
       q.forEach(function (u) { var h = host(u); zaehl[h] = (zaehl[h] || 0) + 1; });
