@@ -1436,35 +1436,30 @@ html:not(.start-ansicht) .start-block { display: none !important; }
 .start-shop .ware.alle b { font: 700 1.25rem/1.05 "Caveat", cursive; }
 .start-shop .ware.alle { place-content: center; text-align: center; background-color: var(--rost); color: var(--creme); }
 .start-shop .ware.alle b { font-size: 2rem; }
-/* Wegweiser als Widgets wie auf dem iPhone-Homescreen, mit echtem Inhalt (3. Fassung 2026-11-29, Wunsch Nicolas) */
-.start-wege .widgets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
-.widget { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 0.4rem; min-height: 9.6rem; padding: 0.9rem 0.95rem 0.85rem;
-  border-radius: 1.35rem; text-decoration: none; color: var(--creme); background-color: var(--wf, var(--rost)); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto;
-  box-shadow: 0 2px 0 rgba(0,0,0,0.25), 0 12px 24px rgba(1,4,14,0.55); transition: transform 0.18s ease; -webkit-tap-highlight-color: transparent; }
-.widget:active { transform: scale(0.96); }
-.widget.breit { grid-column: span 2; }
-.widget .w-kopf { display: flex; align-items: center; gap: 0.4rem; font: 800 0.68rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
-.widget .w-kopf .punkt { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: currentColor; }
-.widget .w-gross { font: 700 1.55rem/1.08 "Caveat", cursive; }
-.widget .w-klein { font: 700 0.78rem/1.3 var(--sans); opacity: 0.85; }
-.widget.nachrichten { --wf: var(--rost); }
-.widget.nachrichten .w-gross { font-size: 1.75rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.widget.wahlen { --wf: var(--creme); color: var(--anthrazit); }
-.widget.wahlen .sitze { display: flex; height: 0.7rem; border-radius: 0.35rem; overflow: hidden; gap: 1.5px; }
-.widget.wahlen .sitze i { display: block; height: 100%; }
-.widget.wahlen .sitze i.opp { opacity: 0.28; }
-.widget.neko { --wf: var(--anthrazit); background-size: cover; background-position: center; }
-.widget.neko::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,18,17,0.25), rgba(20,18,17,0.9) 75%); z-index: 0; }
-.widget.neko > * { position: relative; z-index: 1; }
-.widget.neko .profil-klein { width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 2px solid var(--creme); object-fit: cover; }
-.widget.shop { --wf: var(--ocker); color: var(--anthrazit); flex-direction: row; align-items: center; min-height: 7.5rem; }
-.widget.shop .w-text { display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
-.widget.shop .w-bilder { display: flex; }
-.widget.shop .w-bilder img { width: 3.6rem; height: 3.6rem; object-fit: cover; image-rendering: pixelated; filter: blur(1.5px); border: 0.25rem solid var(--creme); box-shadow: 0 3px 6px rgba(0,0,0,0.35); transform: rotate(-6deg); }
-.widget.shop .w-bilder img + img { margin-left: -1.3rem; transform: rotate(5deg); }
-.widget .w-pfeil { position: absolute; right: 0.9rem; top: 0.75rem; font: 800 1rem var(--sans); opacity: 0.7; }
-html.ruhig .widget { transition: none; }
-html.kontrast .start-shop .ware, html.kontrast .widget { background: #fff !important; color: #000 !important; }
+/* „Was du hier machen kannst“ – Entwurf a: Inhaltsverzeichnis wie in einer Zeitung */
+.start-wege .inhalt { padding: 1.1rem 1.1rem 1rem; }
+.start-wege .inhalt-kopf { display: block; font: 400 0.75rem var(--maschine); letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 3px double var(--anthrazit); padding-bottom: 0.45rem; margin-bottom: 0.2rem; }
+.start-wege .inhalt ol { list-style: none; margin: 0; padding: 0; counter-reset: tun; }
+.start-wege .inhalt li { counter-increment: tun; border-bottom: 1px solid rgba(46,43,42,0.18); }
+.start-wege .inhalt li:last-child { border-bottom: 0; }
+.start-wege .inhalt a { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "nr it" "nr ziel"; gap: 0 0.75rem; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
+.start-wege .inhalt a::before { grid-area: nr; content: counter(tun); font: 700 2rem/1 "Caveat", cursive; color: var(--rost); width: 1.3rem; padding-top: 0.15rem; }
+.start-wege .inhalt .it { grid-area: it; display: grid; gap: 0.1rem; }
+.start-wege .inhalt b { font: 700 1.35rem/1.1 "Caveat", cursive; }
+.start-wege .inhalt small { font: 400 0.82rem/1.35 var(--lesen); opacity: 0.75; }
+.start-wege .inhalt .leiter { display: none; }
+.start-wege .inhalt .ziel { grid-area: ziel; justify-self: start; margin-top: 0.3rem; font: 800 0.66rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
+/* Entwurf b: handgeschriebener Notizzettel mit Haken */
+.start-wege .notiz { position: relative; display: grid; padding: 1.4rem 1.1rem 1.1rem 2.6rem; background-color: #f6e6b8; background-image: repeating-linear-gradient(transparent 0 2.9rem, rgba(31,95,173,0.18) 2.9rem calc(2.9rem + 1px)), var(--faser);
+  box-shadow: 0 3px 0 rgba(0,0,0,0.2), 6px 14px 18px rgba(2,6,20,0.55); transform: rotate(-0.8deg); }
+.start-wege .notiz::before { content: ""; position: absolute; top: 0; bottom: 0; left: 1.9rem; width: 2px; background: rgba(200,60,50,0.45); }
+.start-wege .notiz::after { content: ""; position: absolute; top: -0.6rem; left: 50%; width: 4.5rem; height: 1.3rem; margin-left: -2.25rem; background: rgba(217,154,78,0.8); transform: rotate(-3deg); }
+.start-wege .tun { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem; align-items: start; padding: 0.55rem 0 0.6rem; text-decoration: none; color: var(--anthrazit); }
+.start-wege .tun .haken { width: 1.25rem; height: 1.25rem; margin-top: 0.25rem; border: 2px solid var(--anthrazit); border-radius: 0.2rem; transform: rotate(-4deg); position: relative; }
+.start-wege .tun .haken::after { content: "\2713"; position: absolute; left: 0.1rem; top: -0.65rem; font: 700 1.6rem/1 "Caveat", cursive; color: var(--rost); }
+.start-wege .tun b { display: block; font: 700 1.45rem/1.1 "Caveat", cursive; }
+.start-wege .tun small { display: block; font: 700 1.02rem/1.2 "Caveat", cursive; color: #5b544d; }
+html.kontrast .start-shop .ware, html.kontrast .start-wege .notiz { background: #fff !important; color: #000 !important; }
 
 /* Überschriften in Handschrift (Wunsch Nicolas 2026-11-29, Vorbild: handgeschriebene Instagram-Kacheln); Kontrast-Modus bleibt bei Druckschrift */
 h2.zettel, .zettel-gross { padding-top: 0.6rem !important; padding-bottom: 0.55rem !important; overflow: visible; }
@@ -1909,35 +1904,18 @@ function mzVideoZeit(code, i) {
   shop.innerHTML = '<h2 class="zettel">Neu im Shop</h2><div class="shop-leiste">' + WAREN.map(function (w) {
     return '<a class="ware" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '.png" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><span class="zeile">' + w[1] + ' <i>' + w[2] + '</i></span></a>'; }).join('') +
     '<a class="ware alle" href="/shop.html"><b>Zum Shop →</b></a></div>';
-  var wege = document.createElement('section'); wege.className = 'gruppe start-block start-wege';
-  var arts = wrap.querySelectorAll('section.gruppe:not(.start-block) article'), erste = arts[0] && arts[0].querySelector('h3');
-  function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
-  wege.innerHTML = '<h2 class="zettel">Wohin willst du?</h2><nav class="widgets" aria-label="Bereiche">' +
-    '<a class="widget breit nachrichten" href="/heute"><span class="w-kopf"><span class="punkt"></span>Nachrichten · heute</span><span class="w-pfeil" aria-hidden="true">↗</span>' +
-      '<span class="w-gross">' + e(erste ? erste.textContent.trim() : 'Die Nachrichten von heute') + '</span>' +
-      '<span class="w-klein w-meld">' + (arts.length ? arts.length + ' Meldungen' : 'Alle Meldungen') + '</span></a>' +
-    '<a class="widget wahlen" href="/wahlen.html"><span class="w-kopf"><span class="punkt"></span>Wahlen</span><span class="w-gross w-wahl">Wer regiert?</span><span class="sitze" aria-hidden="true"></span><span class="w-klein w-wahl2">Bundestag &amp; Länder</span></a>' +
-    '<a class="widget neko" href="/neko.html"><span class="w-kopf"><img class="profil-klein" src="/bilder/profilbild.jpg" alt="">Neko</span><span class="w-gross w-neko">Videos, FAQ &amp; ich</span><span class="w-klein w-neko2">Über mich</span></a>' +
-    '<a class="widget breit shop" href="/shop.html"><span class="w-text"><span class="w-kopf"><span class="punkt"></span>Shop</span><span class="w-gross">' + WAREN.length + ' Teile kommen bald</span><span class="w-klein">' + WAREN.map(function (w) { return w[2]; }).join(' · ') + '</span></span>' +
-      '<span class="w-bilder" aria-hidden="true">' + WAREN.slice(0, 2).map(function (w) { return '<img src="/bilder/shop/' + w[3] + '.png" alt="">'; }).join('') + '</span></a></nav>';
-  /* Sekunden erst nehmen, wenn die Seite sie aus der Aufnahme gesetzt hat */
-  var h2k = kurz.querySelector('h2'), meld = function () { var m = ((h2k || {}).textContent || '').match(/(\d+)\s*Sekunden/); wege.querySelector('.w-meld').textContent = (arts.length ? arts.length + ' Meldungen' : 'Alle Meldungen') + (m ? ' · das Wichtigste in ' + m[1] + ' Sek.' : ''); };
-  meld(); if (h2k) new MutationObserver(meld).observe(h2k, { childList: true, subtree: true, characterData: true });
-  /* Wahlen-Widget: Kanzler und Sitzverteilung aus daten/wahlen.json */
-  fetch('/daten/wahlen.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
-    var b = d.bundestag, F = { 'CDU/CSU': '#2b2b2b', 'SPD': '#d2232a', 'AfD': '#1d9bd7', 'Grüne': '#3f8f2f', 'Linke': '#b8336a', 'SSW': '#1f3f8a' };
-    var fr = b.fraktionen.slice().sort(function (x, y) { return (x.rolle === 'Regierung' ? 0 : 1) - (y.rolle === 'Regierung' ? 0 : 1) || y.sitze - x.sitze; });
-    wege.querySelector('.sitze').innerHTML = fr.map(function (x) { return '<i class="' + (x.rolle === 'Regierung' ? 'reg' : 'opp') + '" style="flex:' + x.sitze + ';background:' + (F[x.partei] || '#9a948b') + '"></i>'; }).join('');
-    var k = (b.regierung.kanzler || '').replace(/\s*\(.*\)$/, '').split(' ').pop();
-    if (k) wege.querySelector('.w-wahl').textContent = 'Kanzler ' + k;
-    wege.querySelector('.w-wahl2').textContent = b.regierung.koalition || '';
-  }).catch(function () {});
-  /* Neko-Widget: neuestes Video als Hintergrund */
-  fetch('/daten/content.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (alle) {
-    var neu = alle.map(function (x, i) { return { x: x, t: window.mzVideoZeit ? mzVideoZeit(x.code, i) : -i }; }).sort(function (p, q) { return q.t - p.t; })[0]; if (!neu) return;
-    var w = wege.querySelector('.widget.neko'); w.style.backgroundImage = 'url("/' + neu.x.bild + '")';
-    wege.querySelector('.w-neko').textContent = neu.x.titel; wege.querySelector('.w-neko2').textContent = 'Neues Video';
-  }).catch(function () {});
+  /* „Was du hier machen kannst“: erklärt die Seite, statt nur zu verlinken (4. Fassung 2026-11-29, Nicolas: Widgets/Streifen „kacke“, soll erklären, was alles geht) */
+  var TUN = [['/heute', 'Nachrichten hören statt lesen', 'Jeden Morgen neu, kurz erklärt, auch zum Anhören', 'Heute'],
+    ['/wahlen.html#bundestag', 'Verstehen, wer dich regiert', 'Bundestag und alle 16 Länder, einfach zum Antippen', 'Wahlen'],
+    ['/wahlen.html#wahltest', 'Rausfinden, was zu dir passt', 'Werte-Test mit Alltagsfragen, ca. 10 Minuten', 'Test'],
+    ['/woche.html', 'Die Woche nachholen', 'Die wichtigsten Meldungen der letzten 7 Tage', '7 Tage'],
+    ['/shop.html', 'Klamotten mit Haltung', 'Hoodie, Kappe und Sticker, bald bestellbar', 'Shop'],
+    ['/neko.html', 'Wissen, wer dahintersteckt', 'Wer Neko ist und warum es diese Seite gibt', 'Über mich']];
+  var wege = document.createElement('section'), art = (location.search.match(/wege=(\w)/) || [])[1] || 'a';
+  wege.className = 'gruppe start-block start-wege wege-' + art;
+  wege.innerHTML = '<h2 class="zettel">Was du hier machen kannst</h2>' + (art === 'b'
+    ? '<div class="notiz" role="list">' + TUN.map(function (t) { return '<a role="listitem" class="tun" href="' + t[0] + '"><span class="haken" aria-hidden="true"></span><span><b>' + t[1] + '</b><small>' + t[2] + '</small></span></a>'; }).join('') + '</div>'
+    : '<article class="papier riss inhalt"><span class="inhalt-kopf">In dieser Zeitung</span><ol>' + TUN.map(function (t) { return '<li><a href="' + t[0] + '"><span class="it"><b>' + t[1] + '</b><small>' + t[2] + '</small></span><span class="leiter" aria-hidden="true"></span><span class="ziel">' + t[3] + ' →</span></a></li>'; }).join('') + '</ol></article>');
   if (fuss) { wrap.insertBefore(shop, fuss); wrap.insertBefore(wege, fuss); } else { wrap.appendChild(shop); wrap.appendChild(wege); }
 })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
