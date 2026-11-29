@@ -1,0 +1,1150 @@
+{
+ "stand": "2026-11-29",
+ "bundestag": {
+  "wahl_datum": "2025-02-23",
+  "sitze_gesamt": 630,
+  "wahlbeteiligung_prozent": 82.5,
+  "fraktionen": [
+   {
+    "partei": "CDU/CSU",
+    "sitze": 208,
+    "zweitstimmen_prozent": 28.6,
+    "zweitstimmen_detail": {
+     "CDU": 22.6,
+     "CSU": 6.0
+    },
+    "rolle": "Regierung",
+    "fraktionsvorsitz": "Thorsten Frei (seit 29.07.2026; Nachfolger von Jens Spahn)"
+   },
+   {
+    "partei": "AfD",
+    "sitze": 150,
+    "sitze_bei_wahl": 152,
+    "zweitstimmen_prozent": 20.8,
+    "rolle": "Opposition",
+    "fraktionsvorsitz": "Alice Weidel und Tino Chrupalla"
+   },
+   {
+    "partei": "SPD",
+    "sitze": 120,
+    "zweitstimmen_prozent": 16.4,
+    "rolle": "Regierung",
+    "fraktionsvorsitz": "Matthias Miersch"
+   },
+   {
+    "partei": "Grüne",
+    "sitze": 85,
+    "zweitstimmen_prozent": 11.6,
+    "rolle": "Opposition",
+    "fraktionsvorsitz": "Katharina Dröge und Britta Haßelmann"
+   },
+   {
+    "partei": "Linke",
+    "sitze": 64,
+    "zweitstimmen_prozent": 8.8,
+    "rolle": "Opposition",
+    "fraktionsvorsitz": "Heidi Reichinnek und Sören Pellmann"
+   },
+   {
+    "partei": "SSW",
+    "sitze": 1,
+    "zweitstimmen_prozent": 0.2,
+    "rolle": "Opposition",
+    "fraktionsvorsitz": null,
+    "hinweis": "fraktionslos, Abgeordneter Stefan Seidler; von 5-%-Hürde befreit"
+   },
+   {
+    "partei": "fraktionslos",
+    "sitze": 2,
+    "zweitstimmen_prozent": null,
+    "rolle": "Opposition",
+    "fraktionsvorsitz": null,
+    "hinweis": "Sieghard Knodel (Austritt aus Partei und Fraktion zum 05.05.2025) und Jan Wenzel Schmidt (am 03.03.2026 aus der AfD-Fraktion ausgeschlossen; Organklage 2 BvE 2/26 beim BVerfG anhängig)"
+   }
+  ],
+  "nicht_im_bundestag": {
+   "BSW": 4.981,
+   "FDP": 4.3
+  },
+  "aenderungen_seit_wahl": "AfD-Fraktion von 152 auf 150 Sitze geschrumpft: Sieghard Knodel trat zum 05.05.2025 aus Partei und Fraktion aus, Jan Wenzel Schmidt wurde am 03.03.2026 aus der Fraktion ausgeschlossen; beide fraktionslos. Damit 3 fraktionslose Abgeordnete inkl. SSW. Übrige Wechsel waren Nachrücker ohne Änderung der Sitzzahlen (u. a. Baerbock, Habeck verließen den Bundestag). Unionsfraktion wählte am 29.07.2026 Thorsten Frei (170 von 185 Stimmen) zum Vorsitzenden nach dem Rücktritt von Jens Spahn; Fraktion hat 208 Mitglieder. Wahlprüfungsbeschwerde des BSW (Neuauszählung) vom BVerfG mit Beschluss vom 20.10.2026 (2 BvC 4/26, veröffentlicht 18.11.2026) verworfen – Ergebnis bleibt unverändert.",
+  "regierung": {
+   "koalition": "CDU/CSU und SPD",
+   "kanzler": "Friedrich Merz (CDU)",
+   "vizekanzler": "Lars Klingbeil (SPD)"
+  },
+  "naechste_wahl": "regulär 2029 (Winter/Frühjahr 2029)",
+  "quellen": [
+   "https://www.bundeswahlleiterin.de/info/presse/mitteilungen/bundestagswahl-2025/29_25_endgueltiges-ergebnis.html",
+   "https://de.wikipedia.org/wiki/Liste_der_Mitglieder_des_Deutschen_Bundestages_(21._Wahlperiode)",
+   "https://www.bundestag.de/dokumente/textarchiv/2026/kw31-fraktionsvorsitz-1200664",
+   "https://www.bundestag.de/abgeordnete/biografien/S/schmidt_jan-1047146",
+   "https://www.bundestag.de/abgeordnete/biografien/K/knodel_sieghard-1045460",
+   "https://www.zdfheute.de/politik/deutschland/afd-abgeordneter-austritt-fraktion-partei-sieghard-knodel-100.html",
+   "https://www.bundestag.de/dokumente/textarchiv/2026/kw47-bundesverfassungsgericht-1233738",
+   "https://www.wahlrecht.de/termine.htm"
+  ]
+ },
+ "laender": [
+  {
+   "land": "Baden-Württemberg",
+   "kuerzel": "BW",
+   "letzte_wahl": "2026-03-08",
+   "ergebnis": [
+    {
+     "partei": "Grüne",
+     "prozent": 30.2,
+     "sitze": 56
+    },
+    {
+     "partei": "CDU",
+     "prozent": 29.7,
+     "sitze": 56
+    },
+    {
+     "partei": "AfD",
+     "prozent": 18.8,
+     "sitze": 35
+    },
+    {
+     "partei": "SPD",
+     "prozent": 5.5,
+     "sitze": 10
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 15.8,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 157,
+   "staerkste_partei": "Grüne",
+   "regierung": {
+    "koalition": [
+     "Grüne",
+     "CDU"
+    ],
+    "ministerpraesident": "Cem Özdemir",
+    "partei_mp": "Grüne",
+    "status": "im Amt (gewählt 13.05.2026, Nachfolger von Winfried Kretschmann)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "gewählt 13.05.2026, Nachfolger von Winfried Kretschmann"
+   },
+   "naechste_wahl": "Frühjahr 2031",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-8.html",
+    "https://im.baden-wuerttemberg.de/de/service/presse-und-oeffentlichkeitsarbeit/pressemitteilung/pid/endgueltiges-landesergebnis-der-landtagswahl-2026-festgestellt",
+    "https://www.baden-wuerttemberg.de/de/service/alle-meldungen/meldung/pid/cem-oezdemir-ist-neuer-ministerpraesident",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Grüne und CDU je 56 Sitze; Grüne nach Zweitstimmen knapp vorn. Nicht im Landtag: Linke 4,4 %, FDP 4,4 %, Freie Wähler 1,9 %, BSW 1,4 % (in 'Sonstige' enthalten). Endergebnis festgestellt 27.03.2026."
+  },
+  {
+   "land": "Bayern",
+   "kuerzel": "BY",
+   "letzte_wahl": "2023-10-08",
+   "ergebnis": [
+    {
+     "partei": "CSU",
+     "prozent": 37.0,
+     "sitze": 85
+    },
+    {
+     "partei": "Freie Wähler",
+     "prozent": 15.8,
+     "sitze": 37
+    },
+    {
+     "partei": "AfD",
+     "prozent": 14.6,
+     "sitze": 32
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 14.4,
+     "sitze": 32
+    },
+    {
+     "partei": "SPD",
+     "prozent": 8.4,
+     "sitze": 17
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 9.8,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 203,
+   "staerkste_partei": "CSU",
+   "regierung": {
+    "koalition": [
+     "CSU",
+     "Freie Wähler"
+    ],
+    "ministerpraesident": "Markus Söder",
+    "partei_mp": "CSU",
+    "status": "im Amt (Kabinett Söder III); FW-Chef und Vize-MP Hubert Aiwanger am 04.11.2026 verstorben, Nachfolge offen",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "im Amt (Kabinett Söder III); FW-Chef und Vize-MP Hubert Aiwanger am 04.11.2026 verstorben, Nachfolge offen"
+   },
+   "naechste_wahl": "Herbst 2028",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-9.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm",
+    "https://www.stuttgarter-zeitung.de/politik/hubert-aiwanger-wer-uebernimmt-seine-aufgaben-in-bayern-79667717.html"
+   ],
+   "hinweis": "Nicht im Landtag: FDP 3,0 %, ÖDP 1,8 %, Linke 1,5 %."
+  },
+  {
+   "land": "Berlin",
+   "kuerzel": "BE",
+   "letzte_wahl": "2026-09-20",
+   "ergebnis": [
+    {
+     "partei": "Linke",
+     "prozent": 25.7,
+     "sitze": 45
+    },
+    {
+     "partei": "CDU",
+     "prozent": 18.8,
+     "sitze": 33
+    },
+    {
+     "partei": "AfD",
+     "prozent": 16.3,
+     "sitze": 29
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 14.3,
+     "sitze": 25
+    },
+    {
+     "partei": "SPD",
+     "prozent": 12.1,
+     "sitze": 21
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 12.8,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 153,
+   "staerkste_partei": "Linke",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "SPD"
+    ],
+    "ministerpraesident": "Kai Wegner",
+    "partei_mp": "CDU",
+    "status": "Regierungsbildung läuft: Wegner (CDU) mit CDU-SPD-Senat geschäftsführend im Amt; Koalitionsverhandlungen Linke-Grüne-SPD laufen seit Anfang November 2026, Koalitionsvertrag laut Tagesspiegel für Anfang Januar 2027 angepeilt; Kandidatin Elif Eralp (Linke)",
+    "titel": "Regierender Bürgermeister",
+    "laeuft": true,
+    "hinweis": "Regierungsbildung läuft: Wegner (CDU) mit CDU-SPD-Senat geschäftsführend im Amt; Koalitionsverhandlungen Linke-Grüne-SPD laufen seit Anfang November 2026, Koalitionsvertrag laut Tagesspiegel für Anfang Januar 2027 angepeilt; Kandidatin Elif Eralp (Linke)"
+   },
+   "naechste_wahl": "Herbst 2031",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-11.html",
+    "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/581533/wahl-zum-abgeordnetenhaus-berlin-2026-die-linke-wird-erstmals-staerkste-kraft/",
+    "https://www.tagesspiegel.de/berlin/liveblog/nach-treffen-der-chefverhandler-eralp-sieht-rot-grun-rot-in-berlin-auf-einem-gutem-weg-16053722.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Linke erstmals stärkste Kraft. Nicht im Abgeordnetenhaus: BSW 4,7 %, FDP 2,5 %. Bei Berlin heißt das Amt 'Regierender Bürgermeister'."
+  },
+  {
+   "land": "Brandenburg",
+   "kuerzel": "BB",
+   "letzte_wahl": "2024-09-22",
+   "ergebnis": [
+    {
+     "partei": "SPD",
+     "prozent": 30.9,
+     "sitze": 32
+    },
+    {
+     "partei": "AfD",
+     "prozent": 29.2,
+     "sitze": 30
+    },
+    {
+     "partei": "BSW",
+     "prozent": 13.5,
+     "sitze": 14
+    },
+    {
+     "partei": "CDU",
+     "prozent": 12.1,
+     "sitze": 12
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 14.3,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 88,
+   "staerkste_partei": "SPD",
+   "regierung": {
+    "koalition": [
+     "SPD",
+     "CDU"
+    ],
+    "ministerpraesident": "Dietmar Woidke",
+    "partei_mp": "SPD",
+    "status": "im Amt (Kabinett Woidke V seit 18.03.2026; SPD-BSW-Koalition am 06.01.2026 zerbrochen)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "Kabinett Woidke V seit 18.03.2026; SPD-BSW-Koalition am 06.01.2026 zerbrochen"
+   },
+   "naechste_wahl": "Herbst 2029",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-12.html",
+    "https://www.zdfheute.de/politik/deutschland/brandenburg-spd-cdu-koalition-minister-vereidigung-100.html",
+    "https://www.nordkurier.de/regional/brandenburg/rot-schwarz-startet-in-brandenburg-nach-dem-spdbsw-bruch-4442007",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Sitze = Wahlergebnis 2024. Seitdem mehrere Austritte aus der BSW-Fraktion; zwei Ex-BSW-Abgeordnete in die SPD-Fraktion gewechselt, SPD+CDU haben laut Berichten zwei Stimmen Mehrheit. Aktuelle Fraktionsstärken nicht einzeln geprüft."
+  },
+  {
+   "land": "Bremen",
+   "kuerzel": "HB",
+   "letzte_wahl": "2023-05-14",
+   "ergebnis": [
+    {
+     "partei": "SPD",
+     "prozent": 29.8,
+     "sitze": 27
+    },
+    {
+     "partei": "CDU",
+     "prozent": 26.2,
+     "sitze": 24
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 11.9,
+     "sitze": 11
+    },
+    {
+     "partei": "Linke",
+     "prozent": 10.9,
+     "sitze": 10
+    },
+    {
+     "partei": "Bürger in Wut",
+     "prozent": 9.4,
+     "sitze": 10
+    },
+    {
+     "partei": "FDP",
+     "prozent": 5.1,
+     "sitze": 5
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 6.7,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 87,
+   "staerkste_partei": "SPD",
+   "regierung": {
+    "koalition": [
+     "SPD",
+     "Grüne",
+     "Linke"
+    ],
+    "ministerpraesident": "Andreas Bovenschulte",
+    "partei_mp": "SPD",
+    "status": "im Amt (Senat Bovenschulte II); Amtsbezeichnung Präsident des Senats und Bürgermeister",
+    "titel": "Bürgermeister",
+    "laeuft": false,
+    "hinweis": "im Amt (Senat Bovenschulte II); Amtsbezeichnung Präsident des Senats und Bürgermeister"
+   },
+   "naechste_wahl": "2027-05-30",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-4.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ]
+  },
+  {
+   "land": "Hamburg",
+   "kuerzel": "HH",
+   "letzte_wahl": "2025-03-02",
+   "ergebnis": [
+    {
+     "partei": "SPD",
+     "prozent": 33.5,
+     "sitze": 45
+    },
+    {
+     "partei": "CDU",
+     "prozent": 19.8,
+     "sitze": 26
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 18.5,
+     "sitze": 25
+    },
+    {
+     "partei": "Linke",
+     "prozent": 11.2,
+     "sitze": 15
+    },
+    {
+     "partei": "AfD",
+     "prozent": 7.5,
+     "sitze": 10
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 9.5,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 121,
+   "staerkste_partei": "SPD",
+   "regierung": {
+    "koalition": [
+     "SPD",
+     "Grüne"
+    ],
+    "ministerpraesident": "Peter Tschentscher",
+    "partei_mp": "SPD",
+    "status": "im Amt (Senat Tschentscher III seit 07.05.2025); Amtsbezeichnung Erster Bürgermeister",
+    "titel": "Erster Bürgermeister",
+    "laeuft": false,
+    "hinweis": "im Amt (Senat Tschentscher III seit 07.05.2025); Amtsbezeichnung Erster Bürgermeister"
+   },
+   "naechste_wahl": "2030 (Winter/Frühjahr)",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-2.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Prozent = Gesamtstimmen Landesliste. Nicht in der Bürgerschaft: Volt 3,2 %, FDP 2,3 %, BSW 1,8 %."
+  },
+  {
+   "land": "Hessen",
+   "kuerzel": "HE",
+   "letzte_wahl": "2023-10-08",
+   "ergebnis": [
+    {
+     "partei": "CDU",
+     "prozent": 34.6,
+     "sitze": 52
+    },
+    {
+     "partei": "AfD",
+     "prozent": 18.4,
+     "sitze": 28
+    },
+    {
+     "partei": "SPD",
+     "prozent": 15.1,
+     "sitze": 23
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 14.8,
+     "sitze": 22
+    },
+    {
+     "partei": "FDP",
+     "prozent": 5.0,
+     "sitze": 8
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 12.1,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 133,
+   "staerkste_partei": "CDU",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "SPD"
+    ],
+    "ministerpraesident": "Boris Rhein",
+    "partei_mp": "CDU",
+    "status": "im Amt (Kabinett Rhein II seit 18.01.2024)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "Kabinett Rhein II seit 18.01.2024"
+   },
+   "naechste_wahl": "Herbst 2028",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-6.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Nicht im Landtag: Freie Wähler 3,5 %, Linke 3,1 %."
+  },
+  {
+   "land": "Mecklenburg-Vorpommern",
+   "kuerzel": "MV",
+   "letzte_wahl": "2026-09-20",
+   "ergebnis": [
+    {
+     "partei": "AfD",
+     "prozent": 38.2,
+     "sitze": 32
+    },
+    {
+     "partei": "SPD",
+     "prozent": 35.5,
+     "sitze": 29
+    },
+    {
+     "partei": "Linke",
+     "prozent": 6.5,
+     "sitze": 5
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 5.7,
+     "sitze": 5
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 14.1,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 71,
+   "staerkste_partei": "AfD",
+   "regierung": {
+    "koalition": [
+     "SPD",
+     "Linke",
+     "Grüne"
+    ],
+    "ministerpraesident": "Manuela Schwesig",
+    "partei_mp": "SPD",
+    "status": "im Amt (am 16.11.2026 wiedergewählt, Kabinett Schwesig III, erstes rot-rot-grünes Bündnis im Land)",
+    "titel": "Ministerpräsidentin",
+    "laeuft": false,
+    "hinweis": "am 16.11.2026 wiedergewählt, Kabinett Schwesig III, erstes rot-rot-grünes Bündnis im Land"
+   },
+   "naechste_wahl": "Herbst 2031",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-13.html",
+    "https://www.zdfheute.de/politik/deutschland/cdu-fuenf-prozent-huerde-mecklenburg-vorpommern-wahl-100.html",
+    "https://www.volksstimme.de/deutschland-und-welt/deutschland/schwesig-erneut-zur-ministerprasidentin-gewahlt-4357241",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "AfD stärkste Kraft. CDU mit 4,9 % erstmals bei einer Landtagswahl an der 5-%-Hürde gescheitert; BSW 4,8 %, FDP 1,0 % ebenfalls nicht im Landtag."
+  },
+  {
+   "land": "Niedersachsen",
+   "kuerzel": "NI",
+   "letzte_wahl": "2022-10-09",
+   "ergebnis": [
+    {
+     "partei": "SPD",
+     "prozent": 33.4,
+     "sitze": 57
+    },
+    {
+     "partei": "CDU",
+     "prozent": 28.1,
+     "sitze": 47
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 14.5,
+     "sitze": 24
+    },
+    {
+     "partei": "AfD",
+     "prozent": 11.0,
+     "sitze": 18
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 13.0,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 146,
+   "staerkste_partei": "SPD",
+   "regierung": {
+    "koalition": [
+     "SPD",
+     "Grüne"
+    ],
+    "ministerpraesident": "Olaf Lies",
+    "partei_mp": "SPD",
+    "status": "im Amt (Kabinett Lies seit 20.05.2025, Nachfolger von Stephan Weil)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "Kabinett Lies seit 20.05.2025, Nachfolger von Stephan Weil"
+   },
+   "naechste_wahl": "2027-09-26",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-3.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Nicht im Landtag: FDP 4,7 %, Linke 2,7 %. Wahltermin 26.09.2027 laut wahlrecht.de; Bundesrat nennt nur 'Herbst 2027'."
+  },
+  {
+   "land": "Nordrhein-Westfalen",
+   "kuerzel": "NW",
+   "letzte_wahl": "2022-05-15",
+   "ergebnis": [
+    {
+     "partei": "CDU",
+     "prozent": 35.7,
+     "sitze": 76
+    },
+    {
+     "partei": "SPD",
+     "prozent": 26.7,
+     "sitze": 56
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 18.2,
+     "sitze": 39
+    },
+    {
+     "partei": "FDP",
+     "prozent": 5.9,
+     "sitze": 12
+    },
+    {
+     "partei": "AfD",
+     "prozent": 5.4,
+     "sitze": 12
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 8.1,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 195,
+   "staerkste_partei": "CDU",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "Grüne"
+    ],
+    "ministerpraesident": "Hendrik Wüst",
+    "partei_mp": "CDU",
+    "status": "im Amt (Kabinett Wüst II)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "Kabinett Wüst II"
+   },
+   "naechste_wahl": "2027-04-25",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-5.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.land.nrw/pressemitteilung/kabinett-setzt-landtagswahl-2027-auf-den-25-april-fest"
+   ],
+   "hinweis": "Nicht im Landtag: Linke 2,1 %."
+  },
+  {
+   "land": "Rheinland-Pfalz",
+   "kuerzel": "RP",
+   "letzte_wahl": "2026-03-22",
+   "ergebnis": [
+    {
+     "partei": "CDU",
+     "prozent": 33.9,
+     "sitze": 39
+    },
+    {
+     "partei": "SPD",
+     "prozent": 28.4,
+     "sitze": 32
+    },
+    {
+     "partei": "AfD",
+     "prozent": 21.3,
+     "sitze": 24
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 8.6,
+     "sitze": 10
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 7.8,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 105,
+   "staerkste_partei": "CDU",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "SPD"
+    ],
+    "ministerpraesident": "Gordon Schnieder",
+    "partei_mp": "CDU",
+    "status": "im Amt (gewählt 18.05.2026; erster CDU-Regierungschef seit 35 Jahren, Nachfolger von Alexander Schweitzer)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "gewählt 18.05.2026; erster CDU-Regierungschef seit 35 Jahren, Nachfolger von Alexander Schweitzer"
+   },
+   "naechste_wahl": "Frühjahr 2031",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-7.html",
+    "https://www.zdfheute.de/politik/deutschland/gordon-schnieder-cdu-ministerpraesident-rheinland-pfalz-100.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Nicht im Landtag: Linke 4,8 %, Freie Wähler 4,6 % (FW damit nicht mehr im Landtag), FDP 2,3 %, BSW 2,0 %."
+  },
+  {
+   "land": "Saarland",
+   "kuerzel": "SL",
+   "letzte_wahl": "2022-03-27",
+   "ergebnis": [
+    {
+     "partei": "SPD",
+     "prozent": 43.5,
+     "sitze": 29
+    },
+    {
+     "partei": "CDU",
+     "prozent": 28.5,
+     "sitze": 19
+    },
+    {
+     "partei": "AfD",
+     "prozent": 5.7,
+     "sitze": 3
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 22.3,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 51,
+   "staerkste_partei": "SPD",
+   "regierung": {
+    "koalition": [
+     "SPD"
+    ],
+    "ministerpraesident": "Anke Rehlinger",
+    "partei_mp": "SPD",
+    "status": "im Amt (SPD-Alleinregierung)",
+    "titel": "Ministerpräsidentin",
+    "laeuft": false,
+    "hinweis": "SPD-Alleinregierung"
+   },
+   "naechste_wahl": "2027-04-18",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-10.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Grüne scheiterten mit 4,995 % knapp; FDP 4,8 %, Linke 2,6 %."
+  },
+  {
+   "land": "Sachsen",
+   "kuerzel": "SN",
+   "letzte_wahl": "2024-09-01",
+   "ergebnis": [
+    {
+     "partei": "CDU",
+     "prozent": 31.9,
+     "sitze": 41
+    },
+    {
+     "partei": "AfD",
+     "prozent": 30.6,
+     "sitze": 40
+    },
+    {
+     "partei": "BSW",
+     "prozent": 11.8,
+     "sitze": 15
+    },
+    {
+     "partei": "SPD",
+     "prozent": 7.3,
+     "sitze": 10
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 5.1,
+     "sitze": 7
+    },
+    {
+     "partei": "Linke",
+     "prozent": 4.5,
+     "sitze": 6
+    },
+    {
+     "partei": "Freie Wähler",
+     "prozent": 2.3,
+     "sitze": 1
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 6.5,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 120,
+   "staerkste_partei": "CDU",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "SPD"
+    ],
+    "ministerpraesident": "Michael Kretschmer",
+    "partei_mp": "CDU",
+    "status": "im Amt (Minderheitsregierung, Kabinett Kretschmer III seit 18.12.2024)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "Minderheitsregierung, Kabinett Kretschmer III seit 18.12.2024"
+   },
+   "naechste_wahl": "Herbst 2029",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-14.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Linke über zwei Direktmandate im Landtag, Freie Wähler mit einem Direktmandat. Prozent = Listenstimmen."
+  },
+  {
+   "land": "Sachsen-Anhalt",
+   "kuerzel": "ST",
+   "letzte_wahl": "2026-09-06",
+   "ergebnis": [
+    {
+     "partei": "AfD",
+     "prozent": 43.8,
+     "sitze": 39
+    },
+    {
+     "partei": "CDU",
+     "prozent": 17.2,
+     "sitze": 15
+    },
+    {
+     "partei": "SPD",
+     "prozent": 9.3,
+     "sitze": 8
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 8.9,
+     "sitze": 8
+    },
+    {
+     "partei": "Linke",
+     "prozent": 8.6,
+     "sitze": 8
+    },
+    {
+     "partei": "BSW",
+     "prozent": 5.3,
+     "sitze": 5
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 6.9,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 83,
+   "staerkste_partei": "AfD",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "SPD",
+     "FDP"
+    ],
+    "ministerpraesident": "Sven Schulze",
+    "partei_mp": "CDU",
+    "status": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. BSW (5) will sich enthalten, CDU erwägt, den Saal zu verlassen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD).",
+    "titel": "Ministerpräsident",
+    "laeuft": true,
+    "hinweis": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. BSW (5) will sich enthalten, CDU erwägt, den Saal zu verlassen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD)."
+   },
+   "naechste_wahl": "Herbst 2031",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
+    "https://www.t-online.de/nachrichten/deutschland/id_101538350/sachsen-anhalt-so-will-ulrich-siegmund-ministerpraesident-werden.html",
+    "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-siegmund-100.html",
+    "https://www.lto.de/recht/nachrichten/n/landtagswahl-sachsen-anhalt-ueberblick",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "AfD mit 43,8 % stärkste Kraft, absolute Mehrheit (42 Sitze) um drei Sitze verpasst. Wahlbeteiligung 77,8 % (endgültig). Nicht im Landtag: FDP 2,6 %."
+  },
+  {
+   "land": "Schleswig-Holstein",
+   "kuerzel": "SH",
+   "letzte_wahl": "2022-05-08",
+   "ergebnis": [
+    {
+     "partei": "CDU",
+     "prozent": 43.4,
+     "sitze": 34
+    },
+    {
+     "partei": "Grüne",
+     "prozent": 18.3,
+     "sitze": 14
+    },
+    {
+     "partei": "SPD",
+     "prozent": 16.0,
+     "sitze": 12
+    },
+    {
+     "partei": "FDP",
+     "prozent": 6.4,
+     "sitze": 5
+    },
+    {
+     "partei": "SSW",
+     "prozent": 5.7,
+     "sitze": 4
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 10.2,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 69,
+   "staerkste_partei": "CDU",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "Grüne"
+    ],
+    "ministerpraesident": "Daniel Günther",
+    "partei_mp": "CDU",
+    "status": "im Amt (Kabinett Günther II)",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "Kabinett Günther II"
+   },
+   "naechste_wahl": "2027-04-18",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-1.html",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "AfD mit 4,4 % nicht im Landtag. SSW ist von der 5-%-Hürde befreit."
+  },
+  {
+   "land": "Thüringen",
+   "kuerzel": "TH",
+   "letzte_wahl": "2024-09-01",
+   "ergebnis": [
+    {
+     "partei": "AfD",
+     "prozent": 32.8,
+     "sitze": 32
+    },
+    {
+     "partei": "CDU",
+     "prozent": 23.6,
+     "sitze": 23
+    },
+    {
+     "partei": "BSW",
+     "prozent": 15.8,
+     "sitze": 15
+    },
+    {
+     "partei": "Linke",
+     "prozent": 13.1,
+     "sitze": 12
+    },
+    {
+     "partei": "SPD",
+     "prozent": 6.1,
+     "sitze": 6
+    },
+    {
+     "partei": "Sonstige",
+     "prozent": 8.6,
+     "sitze": null
+    }
+   ],
+   "sitze_gesamt": 88,
+   "staerkste_partei": "AfD",
+   "regierung": {
+    "koalition": [
+     "CDU",
+     "Thüringen.Gerecht",
+     "SPD"
+    ],
+    "ministerpraesident": "Mario Voigt",
+    "partei_mp": "CDU",
+    "status": "im Amt (Kabinett Voigt seit 12.12.2024); Koalition ohne eigene Mehrheit (44 von 88), BSW-Fraktion hat sich 2026 aufgelöst, Abgeordnete als Fraktion 'Thüringen.Gerecht' ohne BSW-Parteibuch neu gegründet",
+    "titel": "Ministerpräsident",
+    "laeuft": false,
+    "hinweis": "im Amt (Kabinett Voigt seit 12.12.2024); Koalition ohne eigene Mehrheit (44 von 88), BSW-Fraktion hat sich 2026 aufgelöst, Abgeordnete als Fraktion 'Thüringen.Gerecht' ohne BSW-Parteibuch neu gegründet"
+   },
+   "naechste_wahl": "Herbst 2029",
+   "quellen": [
+    "https://bundeswahlleiterin.de/service/landtagswahlen/land-16.html",
+    "https://www.zdfheute.de/politik/deutschland/bsw-fraktion-thueringen-aufloesung-neugruendung-100.html",
+    "https://www.nordkurier.de/politik/aus-fuer-bsw-fraktion-in-thueringen-neugruendung-erfolgt-4842459",
+    "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
+    "https://www.wahlrecht.de/termine.htm"
+   ],
+   "hinweis": "Sitze = Wahlergebnis 2024 (BSW 15). Seit Herbst 2026 sitzen die früheren BSW-Abgeordneten (Zahl nicht einzeln geprüft) als Fraktion Thüringen.Gerecht im Landtag. Nicht im Landtag: Grüne 3,2 %."
+  }
+ ],
+ "parteien": [
+  {
+   "partei": "CDU",
+   "vorsitz": "Friedrich Merz",
+   "gegruendet": 1950,
+   "website": "https://www.cdu.de",
+   "farbe_hinweis": "Schwarz (Corporate-Farbe Türkis/Dunkelblau)",
+   "quellen": [
+    "https://www.cdu.de/partei/bundesvorstand/",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "CSU",
+   "vorsitz": "Markus Söder",
+   "gegruendet": 1946,
+   "website": "https://www.csu.de",
+   "farbe_hinweis": "Schwarz bzw. Hellblau",
+   "quellen": [
+    "https://www.zdfheute.de/politik/deutschland/markus-soeder-wiederwahl-csu-chef-parteitag-muenchen-bayern-100.html",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "SPD",
+   "vorsitz": "Lars Klingbeil (nach Rücktritt von Bärbel Bas Mitte Oktober 2026; gesamte Spitze wird auf dem Parteitag 16./17.01.2027 in Bremen neu gewählt)",
+   "gegruendet": 1863,
+   "website": "https://www.spd.de",
+   "farbe_hinweis": "Rot",
+   "quellen": [
+    "https://www.zdfheute.de/politik/deutschland/spd-vorstand-vorschlag-kluessendorf-100.html",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "AfD",
+   "vorsitz": "Alice Weidel und Tino Chrupalla",
+   "gegruendet": 2013,
+   "website": "https://www.afd.de",
+   "farbe_hinweis": "Hellblau",
+   "quellen": [
+    "https://www.afd.de/partei/bundesvorstand/",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "Grüne",
+   "vorsitz": "Franziska Brantner und Felix Banaszak",
+   "gegruendet": 1980,
+   "website": "https://www.gruene.de",
+   "farbe_hinweis": "Grün",
+   "quellen": [
+    "https://www.gruene.de/leute",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "Linke",
+   "vorsitz": "Ines Schwerdtner und Luigi Pantisano (seit Juni 2026, Nachfolger von Jan van Aken)",
+   "gegruendet": 2007,
+   "website": "https://www.die-linke.de",
+   "farbe_hinweis": "Rot/Magenta (Purpur)",
+   "quellen": [
+    "https://www.die-linke.de/partei/parteistruktur/parteivorstand/",
+    "https://www.zdfheute.de/politik/deutschland/linke-vorsitz-pantisano-schwerdtner-wahl-100.html",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "BSW",
+   "vorsitz": "Fabio De Masi und Amira Mohamed Ali",
+   "gegruendet": 2024,
+   "website": "https://bsw-vg.de",
+   "farbe_hinweis": "Orange/Violett (Lila)",
+   "hinweis": "Seit 01.10.2026 offizieller Name 'Bündnis Soziale Gerechtigkeit und Wirtschaftliche Vernunft', Kürzel BSW bleibt",
+   "quellen": [
+    "https://www.zdfheute.de/politik/deutschland/bsw-parteitag-amira-mohamed-ali-wahl-linke-brandmauer-100.html",
+    "https://bsw-vg.de/",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "FDP",
+   "vorsitz": "Wolfgang Kubicki (gewählt Mai 2026, Nachfolger von Christian Dürr)",
+   "gegruendet": 1948,
+   "website": "https://www.fdp.de",
+   "farbe_hinweis": "Gelb (mit Magenta)",
+   "quellen": [
+    "https://www.tagesspiegel.de/politik/personeller-neuanfang-der-fdp-kubicki-gewinnt-kampfabstimmung-um-fdp-vorsitz-15656209.html",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "Freie Wähler",
+   "vorsitz": null,
+   "hinweis": "Bundesvorsitzender Hubert Aiwanger am 04.11.2026 verstorben; Nachfolge offen, Bundesparteitag vom 14.11.2026 abgesagt",
+   "gegruendet": 2009,
+   "website": "https://www.freiewaehler.eu",
+   "farbe_hinweis": "Orange (mit Blau)",
+   "quellen": [
+    "https://www.infranken.de/bayern/freie-waehler-trauern-um-hubert-aiwanger-aber-was-kommt-danach-fuer-die-partei-art-6409427",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  },
+  {
+   "partei": "SSW",
+   "vorsitz": "Sybilla Nitsch (Landesvorsitzende)",
+   "gegruendet": 1948,
+   "website": "https://www.ssw.de",
+   "farbe_hinweis": "Blau/Gelb",
+   "quellen": [
+    "https://www.ssw.de/",
+    "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland"
+   ]
+  }
+ ],
+ "offen": [
+  "Bundestag Sonstige-Anteil nicht aus Quelle übernommen (Pressemitteilung lieferte einen unplausiblen Wert); rechnerisch ca. 4,3 %.",
+  "Sachsen-Anhalt: Ergebnis der MP-Wahl am 08.12.2026 steht noch aus; Stand der Sondierungen Siegmunds unklar. Bundeswahlleiterin-Seite kennzeichnet das Ergebnis nicht ausdrücklich als 'endgültig' (Wahlbeteiligung laut Bericht endgültig 77,8 %).",
+  "Mecklenburg-Vorpommern: Prozentwerte von der Bundeswahlleiterin; Feststellung des endgültigen Ergebnisses nicht separat geprüft.",
+  "Berlin: Koalitionsvertrag Linke-Grüne-SPD und Wahl von Elif Eralp noch offen (angepeilt Anfang 2027); Endgültigkeit des Ergebnisses nicht separat geprüft.",
+  "Thüringen und Brandenburg: aktuelle Fraktionsstärken nach BSW-Austritten nicht einzeln geprüft; Sitze im JSON = Wahlergebnis.",
+  "Freie Wähler: Bundesvorsitz nach Aiwangers Tod unbesetzt/unklar; Nachfolger als Bayerns Vize-MP und Wirtschaftsminister offen.",
+  "SPD: Doppelspitze vakant (Bas zurückgetreten), Neuwahl 16./17.01.2027.",
+  "Grüne: Vorstandswahl nach zweijähriger Amtszeit (gewählt Nov. 2024) könnte Ende 2026 anstehen – keine Meldung gefunden, gruene.de nennt weiter Brantner/Banaszak.",
+  "CSU: Söder zuletzt im Dezember 2025 bestätigt; csu.de nicht erreichbar (HTTP 500).",
+  "FDP: genaues Datum des Parteitags mit Kubicki-Wahl (Mai 2026) nicht geprüft.",
+  "Gründungsjahre aus Wikipedia-Liste: CDU 1950 = Gründung der Bundespartei (Landesverbände ab 1945); SPD 1863 = Gründung des ADAV; Grüne 1980 (Fusion mit Bündnis 90 1993); Freie Wähler 2009 = Bundesvereinigung als Partei.",
+  "Parteifarben sind übliche Zuordnungen, nicht aus einer Quelle geprüft.",
+  "Regierungsübersicht teils nur aus Wikipedia-Tabelle 'Landesregierung (Deutschland)' (Bremen, Hamburg, Hessen, Niedersachsen, NRW, Saarland, Sachsen, Schleswig-Holstein) – keine Hinweise auf Wechsel gefunden.",
+  "Wahltermine 2028-2031 nur als Jahreszeit (wahlrecht.de); Bremen 30.05.2027 und Niedersachsen 26.09.2027 laut wahlrecht.de."
+ ]
+}

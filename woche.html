@@ -1371,7 +1371,6 @@ h2.zettel a.zettel-link { color: inherit !important; text-decoration: none !impo
 h2.zettel a.zettel-link .pfeil { font-size: 0.9em; opacity: 0.75; transform: translateY(-0.04em); }
 h2.zettel a.zettel-link:focus-visible { outline: 2px solid var(--creme); outline-offset: 4px; }
 /* Wahlen im News-Menü (2026-11-29) */
-a[href="/wahlen.html"] { display: none !important; }   /* VORLÄUFIG bis die Wahlen-Seite online ist */
 .news-wahl a:nth-child(6) { background-color: var(--rost); color: var(--creme); transition-delay: 0.25s; }
 .news-wahl a.wahlen-link .hand-rot { color: var(--creme) !important; margin-left: 0.7rem; transform: rotate(-3deg) translateY(-0.18rem); }
 /* Leisten-Symbole gezeichnet statt Schriftzeichen: fetter und genau mittig (Wunsch Nicolas 2026-11-29) */
@@ -1384,6 +1383,19 @@ html body #btn-zurueck, html body #btn-naechster { background-image: var(--raste
 html.kontrast body #btn-zurueck, html.kontrast body #btn-naechster { background-image: none !important; }
 html.kontrast .leiste .ikon { filter: none; }
 html.kontrast #btn-zurueck, html.kontrast #btn-naechster, html.kontrast #btn-lesen.symbol, html.kontrast .leiste .hoch { color: #fff !important; }
+/* Großprüfung 2026-11-29: kleine Handys (320 px) */
+.hilfe-feld { box-sizing: border-box; max-width: calc(100vw - 1.6rem) !important; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; }
+.hilfe-feld button { min-width: 0; overflow-wrap: anywhere; }
+html.gross .wrap > * { min-width: 0; max-width: 100%; }
+html.gross .wrap { overflow-wrap: break-word; hyphens: auto; -webkit-hyphens: auto; }
+body { overflow-x: clip; }
+html.gross .gruppe { grid-template-columns: minmax(0, 1fr); }
+html.gross a.archiv-tag { flex-wrap: wrap; gap: 0.2rem 1rem; }
+.lesefluss .punkte { flex-wrap: nowrap; justify-content: center; max-width: 100%; min-width: 0; }
+.lesefluss .punkte button { flex: 0 1 1.05rem; min-width: 0.35rem; }
+.lesefluss .punkte button.jetzt { flex-basis: 1.7rem; min-width: 0.9rem; }
+html.gross .quelle a, html.gross .partei-chip { hyphens: manual; -webkit-hyphens: manual; }
+html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0; }
 </style>
 </head>
 <body>

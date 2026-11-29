@@ -273,12 +273,24 @@ html.leicht .einfach-hinweis { display: block; font-weight: 600; }
 .bz-balken i { display: block; height: 100%; background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; }
 .bz-zahl { font: 800 0.8rem var(--maschine); text-align: right; min-width: 4.4rem; }
 .bz-zahl small { display: block; font: 600 0.66rem var(--sans); color: var(--mittelgrau); }
-#partei-info { position: sticky; bottom: 4.6rem; z-index: 4; border-left: 6px solid var(--pf); }
+#partei-info { position: fixed; z-index: 40; left: 50%; bottom: 0.8rem; width: min(31rem, calc(100vw - 1.6rem)); max-height: min(70vh, 34rem); overflow-y: auto; box-sizing: border-box;
+  transform: translateX(-50%) rotate(-0.6deg) !important; border-left: 6px solid var(--pf); margin: 0 !important; padding: 1.1rem 1.2rem 1.2rem !important; box-shadow: 0 12px 40px rgba(2,6,20,0.6); }
+#partei-info[hidden], .partei-grund[hidden] { display: none !important; }
+.partei-grund { position: fixed; inset: 0; z-index: 39; background: rgba(5,14,36,0.62); -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+#partei-info a { color: var(--rost); font-weight: 700; }
+.wahltest-karte { position: relative; }
+.wahltest-tipp { position: absolute; top: -1.1rem; right: 0.6rem; font-size: 1.7rem !important; transform: rotate(-8deg) !important; margin: 0 !important; z-index: 3; }
+html.kontrast #partei-info a { color: #000 !important; }
 #partei-info .zu { position: absolute; top: 0.6rem; right: 0.7rem; border: 0; background: none; font-size: 1.1rem; cursor: pointer; color: var(--anthrazit); }
-#partei-info h3 { display: flex; align-items: center; gap: 0.5rem; padding-right: 2rem; }
+#partei-info h3 { display: inline-flex !important; align-items: center; gap: 0.5rem; margin: 0.2rem 2.2rem 0.7rem 0 !important; position: relative !important; top: 0 !important; left: 0 !important; transform: rotate(-1.5deg) !important; max-width: calc(100% - 2.4rem); }
+#partei-info h3::before, #partei-info h3::after { display: none !important; }
+#partei-info .pf-punkt { box-shadow: 0 0 0 2px var(--creme); }
 .pf-punkt { width: 0.9rem; height: 0.9rem; border-radius: 50%; background: var(--pf); flex: none; }
 .wahl-quelle { margin-top: 0.7rem !important; font-size: 0.72rem; }
-#wahl-stand { display: block; text-align: center; color: var(--creme); opacity: 0.8; font: 700 0.72rem var(--maschine); margin: -0.6rem 0 0.4rem; }
+.wahl-mehr { margin: 0.5rem 0 0.2rem; font-size: 0.86rem; }
+.wahl-mehr summary { cursor: pointer; font: 700 0.8rem var(--sans); color: var(--rost); }
+.wahl-mehr p { margin: 0.35rem 0 0; color: var(--anthrazit); }
+#wahl-stand { display: block; text-align: center; color: var(--creme); opacity: 0.8; font: 700 0.72rem var(--maschine); margin: -1.9rem 0 0; }
 html.kontrast .partei-chip, html.kontrast .kachel { outline: 2px solid #fff; }
 html.kontrast .hk-zahl { fill: #000; }
 html.ruhig .kachel, html.ruhig .partei-chip { transform: none !important; transition: none; }
@@ -293,7 +305,8 @@ def wahlen():
     <h2 class="zettel zettel-gross">Wahlen</h2>
     <span id="wahl-stand"></span>
     <article class="papier riss wahltest-karte" id="wahltest">
-      <h3>Was soll ich wählen?<span class="hand-rot">interaktiv!</span></h3>
+      <span class="hand-rot wahltest-tipp" aria-hidden="true">interaktiv!</span>
+      <h3>Was soll ich wählen?</h3>
       <p>39 Fragen: Alltagsszenen statt Politik-Thesen, dazu echte Zitate aus der Politik, bei denen du erst nach deiner Antwort erfährst, wer sie gesagt hat. Du antwortest nur mit Regler oder Ja/Nein und siehst am Ende, was dir wirklich wichtig ist und welche Parteien von ihren Grundwerten her zu dir passen könnten. Dauert ca. 10 Minuten, deine Antworten bleiben auf deinem Gerät.</p>
       <button type="button" class="werte-los" data-wertetest>Test starten</button>
       <p class="werte-hinweis">Keine Wahlwerbung und keine Wahlempfehlung: Die Auswertung ist ausschließlich eine KI-Einschätzung.</p>
