@@ -80,7 +80,7 @@
 (function () {
   var z = document.getElementById('zipper'), hinter = document.getElementById('hinter-zip'); if (!z || !hinter) return;
   var t = z.querySelector('.tasche'), zug = z.querySelector('.zip-zug'), ziehen = false, start = 0, x0 = 0, x = 0, fertig = false, weg = 0;
-  var START = 30, ac = null;
+  var START = Math.max(56, Math.round(innerWidth * 0.16)), ac = null;  /* nicht am Rand, sonst greift auf dem iPhone die Zurück-Wischgeste */
   /* Seitenbreite in CSS-Pixeln (am Desktop ist die Seite gezoomt, dann stimmt 100vw nicht) */
   function vb() { var zm = parseFloat(getComputedStyle(document.documentElement).zoom) || 1; document.documentElement.style.setProperty('--vb', (document.documentElement.clientWidth / zm) + 'px'); }
   vb(); addEventListener('resize', vb);
@@ -93,17 +93,23 @@
   function setze(v) { var alt = x; x = Math.max(START, Math.min(t.clientWidth - 26, v)); var o = x - START, d = Math.min(o * 0.32, t.clientHeight * 0.55);
     t.style.setProperty('--x', x + 'px'); t.style.setProperty('--d', d + 'px'); t.style.setProperty('--l', Math.hypot(x, d) + 'px'); t.style.setProperty('--a', (Math.atan2(d, x) * 180 / Math.PI) + 'deg');
     weg += Math.abs(x - alt); while (weg > 7) { weg -= 7; ton(); } }
+  /* Pendel: der Anhänger schwingt nach, wenn man schnell zieht (Nicolas 2026-11-29) */
+  var img = zug.querySelector('img'), w = 0, wv = 0, ziel = 0, lx = null, lt = 0, schwingt = false;
+  function schwung(vx) { ziel = Math.max(-38, Math.min(38, -vx * 22)); if (!schwingt) { schwingt = true; requestAnimationFrame(pendel); } }
+  function pendel() { ziel *= 0.86; var a = -0.09 * (w - ziel) - 0.12 * wv; wv += a; w += wv; img.style.transform = 'rotate(' + w.toFixed(2) + 'deg)';
+    if (Math.abs(w) < 0.05 && Math.abs(wv) < 0.05 && Math.abs(ziel) < 0.05) { schwingt = false; w = wv = 0; img.style.transform = ''; return; } requestAnimationFrame(pendel); }
+  function bewegung(cx) { var now = performance.now(); if (lx !== null && now > lt) schwung((cx - lx) / (now - lt)); lx = cx; lt = now; }
   function oeffnen() { if (fertig) return; fertig = true; zug.setAttribute('aria-expanded', 'true');
     var ziel = t.clientWidth - 26, von = x, t0 = null;
     (function lauf(ts) { if (!ts) return requestAnimationFrame(lauf); if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 420); setze(von + (ziel - von) * (1 - Math.pow(1 - p, 3)));
       if (p < 1) requestAnimationFrame(lauf); else auf(); })();
   }
-  function auf() { z.classList.add('offen'); document.body.classList.add('zip-auf');
+  function auf() { schwung(1.4); z.classList.add('offen'); document.body.classList.add('zip-auf');
     setTimeout(function () { z.classList.add('fertig'); hinter.classList.add('da'); }, 750); }
   setze(START); weg = 0;
-  zug.addEventListener('pointerdown', function (e) { if (fertig) return; ziehen = true; z.classList.add('ziehen'); start = e.clientX; x0 = x; zug.setPointerCapture(e.pointerId); e.preventDefault(); });
-  zug.addEventListener('pointermove', function (e) { if (ziehen) setze(x0 + e.clientX - start); });
-  function los(e) { if (!ziehen) return; ziehen = false; z.classList.remove('ziehen'); var bewegt = Math.abs(e.clientX - start) > 6;
+  zug.addEventListener('pointerdown', function (e) { ziehen = true; lx = null; z.classList.add('ziehen'); start = e.clientX; x0 = x; zug.setPointerCapture(e.pointerId); e.preventDefault(); });
+  zug.addEventListener('pointermove', function (e) { if (!ziehen) return; var alt = x; setze(x0 + e.clientX - start); if (x !== alt) bewegung(e.clientX); });
+  function los(e) { if (!ziehen) return; ziehen = false; z.classList.remove('ziehen'); var bewegt = Math.abs(e.clientX - start) > 6; if (fertig) return;
     if (!bewegt || x / t.clientWidth > 0.55) oeffnen(); else { var von = x, t0 = null; (function zur(ts) { if (!ts) return requestAnimationFrame(zur); if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 300); setze(von + (START - von) * p); if (p < 1) requestAnimationFrame(zur); })(); } }
   zug.addEventListener('pointerup', los); zug.addEventListener('pointercancel', los);
   zug.addEventListener('focus', function () { zug.blur(); });  /* kein Springen durch Fokus-Scrollen */

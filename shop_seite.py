@@ -58,7 +58,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=8" defer></script>
+  <script src="/js/warenkorb.js?v=9" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -158,8 +158,8 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
    Ziehen öffnet die Klappe V-förmig hinter dem Zug, durch den Spalt sieht man die Fotos; ganz auf = Klappe fällt weg, dann kommt der Rest. */
 .zipper { position: relative; margin: 1.6rem 0 0 calc(50% - var(--vb, 100vw) / 2); width: var(--vb, 100vw); }
 #hoodie.shop-produkt { transform: none !important; }  /* sonst kippt die Tasche schief */
-.tasche { position: relative; height: calc(min(var(--vb, 100vw), 32rem) + 3.4rem); overflow: hidden; touch-action: pan-y; }
-.tasche-inhalt { position: absolute; inset: 1.3rem 0 0; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px;  /* Teddy statt Schwarz (Nicolas 2026-11-29) */ box-shadow: inset 0 18px 22px -12px #000; padding-top: 0.6rem; }
+.tasche { position: relative; height: calc(min(var(--vb, 100vw), 32rem) + 5rem); overflow: hidden; touch-action: pan-y; }
+.tasche-inhalt { position: absolute; inset: 1.3rem 0 0; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px;  /* Teddy statt Schwarz (Nicolas 2026-11-29) */ box-shadow: inset 0 18px 22px -12px #000; padding-top: 2.2rem; }  /* mehr Luft unter dem Zipper (Nicolas 2026-11-29) */
 .tasche-inhalt .galerie { padding-inline: calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2); scroll-padding-inline: calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2); margin: 0 !important; }
 .klappe, .tasche { -webkit-user-select: none; user-select: none; }
 .klappe { position: absolute; inset: 1.3rem 0 0; z-index: 2; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px; box-shadow: inset 0 10px 14px -8px rgba(0,0,0,0.9);
@@ -178,7 +178,10 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 /* ganz offen: Klappe klappt nach unten weg, Zug und Reihen verschwinden, die Tasche wird zur normalen Galerie */
 .zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
 @keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
-.zipper.offen .zip-zug { pointer-events: none; animation: none; }  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
+.zipper.offen .zip-zug { animation: none; }
+.zipper.offen .reihe-zu { display: none; }
+.zipper.offen .reihe-oben { width: 100%; }
+.zip-zug img { transform-origin: 50% 9%; will-change: transform; }  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
 .zipper.fertig .klappe { display: none; }  /* Maße bleiben gleich, damit nichts springt */
 .hinter-zip { display: none; }
 .hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.7s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
