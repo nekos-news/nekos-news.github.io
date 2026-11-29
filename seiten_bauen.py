@@ -293,7 +293,7 @@ b .begriff, .begriff b { font-weight: inherit; }
 .de-svg .land path.flaeche, .de-svg .land path.lage { stroke: none !important; }
 .de-svg .land path.rand { pointer-events: none; }
 .wahl-lead { margin: -0.6rem 0 0; color: var(--creme); font: 600 1.02rem/1.5 var(--lesen); text-shadow: 0 1px 2px rgba(0,0,0,0.5); }
-.wahl-lead .lead-bsp { text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.wahl-lead .lead-bsp { background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; padding: 0.04em 0.32em 0.02em; }
 .karte-schluessel { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; }
 .karte-schluessel span { display: inline-flex; align-items: center; gap: 0.35rem; }
 .karte-schluessel i { display: inline-block; width: 1.2rem; height: 0.9rem; border: 1.5px solid var(--anthrazit); background: #8a8178; }
@@ -430,6 +430,12 @@ html.ruhig .halbkreis circle, html.ruhig .de-svg .land path { transition: none; 
 .begriff { background: none; text-decoration: underline 1.5px dotted var(--rost); text-underline-offset: 0.25em; padding: 0; }
 .begriff::after { width: 0.85em; height: 0.85em; line-height: 0.85em; font-size: 0.55em; vertical-align: 0.6em; margin-left: 0.1em; opacity: 0.85; }
 /* Parteien im Text als kleine Papier-Etiketten */
+/* 2026-11-29 (Nicolas): kein „?“ mehr; antippbare Begriffe als kleiner Kasten wie die Überschriften (Rost, helle Schrift) */
+.begriff:not(.partei-wort) { text-decoration: none; background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; color: var(--creme);
+  font-weight: 700; padding: 0.04em 0.32em 0.02em; margin: 0 0.04em; -webkit-box-decoration-break: clone; box-decoration-break: clone; transform: rotate(-0.6deg); display: inline; }
+.begriff::after { display: none !important; }
+.begriff:not(.partei-wort):hover { background-color: #a9452a; }
+html.kontrast .begriff:not(.partei-wort) { background: #000 !important; color: #fff !important; }
 .begriff.partei-wort { text-decoration: none; background: var(--pf); color: #fff; font: 800 0.8em var(--sans); letter-spacing: 0.02em; padding: 0.12em 0.4em 0.08em; margin: 0 0.05em;
   background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; box-shadow: 1px 1.5px 0 rgba(46,43,42,0.35); display: inline-block; line-height: 1.35; vertical-align: 0.06em; transform: rotate(-1deg); }
 .begriff.partei-wort:nth-of-type(even) { transform: rotate(1deg); }
@@ -469,7 +475,7 @@ def wahlen():
 <div class="wrap">
   <section class="gruppe" id="wahlen">
     <h2 class="zettel zettel-gross">Wahlen</h2>
-    <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles <span class="lead-bsp">Unterstrichene</span> kannst du antippen.</p>
+    <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles mit <span class="lead-bsp">Kästchen</span> kannst du antippen.</p>
     <span id="wahl-stand"></span>
     <p class="wahl-laedt">Wahldaten werden geladen …</p>
     <article class="papier riss" id="bundestag">

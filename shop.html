@@ -21,7 +21,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#050f27">
 <meta name="color-scheme" content="dark">
-<style>html, body { background: #050f27; }</style><!-- sofort dunkel, kein Weißblitz (2026-11-08) -->
+<style>html, body { background: #050f27; }</style><script>/* Startseite „/“ = Wegweiser, „/heute“ = alle Artikel (gleiche Datei, Wunsch Nicolas 2026-11-29) */if (location.pathname === '/') document.documentElement.classList.add('start-ansicht');</script><!-- sofort dunkel, kein Weißblitz (2026-11-08) -->
 <style>html { touch-action: manipulation; }</style><!-- kein Zoomen aus Versehen durch Doppeltippen, Zwei-Finger-Zoom bleibt (Wunsch Nicolas 2026-11-10) -->
 <!-- Startbildschirm der Home-Bildschirm-App: dunkelblau mit Logo statt Weiß -->
 <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/bilder/start/start2_750x1334.png">
@@ -63,7 +63,7 @@ try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k
   --fett: "Abril Fatface", "Bodoni 72", Georgia, serif;
   --maschine: "Special Elite", "Courier New", monospace;
   --korn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
-  --faser: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.18 0 0 0 -1.1 0.62'/%3E%3C/filter%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.011' numOctaves='3' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.32 0 0 0 0 0.2 0 0 0 -0.9 0.5'/%3E%3C/filter%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.05 0.11' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 1.6 -0.95'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23w%29' opacity='0.5'/%3E%3Crect width='100%25' height='100%25' filter='url%28%23k%29' opacity='0.55'/%3E%3Crect width='100%25' height='100%25' filter='url%28%23f%29' opacity='0.35'/%3E%3C/svg%3E");
+  --faser: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.18 0 0 0 -1.1 0.62'/%3E%3C/filter%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.011' numOctaves='3' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.32 0 0 0 0 0.2 0 0 0 -0.9 0.5'/%3E%3C/filter%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.05 0.11' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 1.6 -0.95'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23w%29' opacity='0.3'/%3E%3Crect width='100%25' height='100%25' filter='url%28%23k%29' opacity='0.32'/%3E%3Crect width='100%25' height='100%25' filter='url%28%23f%29' opacity='0.18'/%3E%3C/svg%3E");
 }
 html { background-color: var(--grund); padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 /* Karo-Raster als feste Ebene, schiebt sich dauerhaft langsam vorbei (Wunsch Nicolas 2026-11-08); im Migräne-Modus steht es */
@@ -271,7 +271,7 @@ details.mehr[open] summary::after { content: " ▴"; }
 .news-wahl a:nth-child(5) { background-color: var(--ocker); transition-delay: 0.2s; } /* Archiv gelb statt „Dieses Jahr“ (Wunsch Nicolas 2026-11-10) */
 .news-offen .news-wahl { pointer-events: auto; }
 /* Nachrichten und Wahlen als eigene Themen, Unterpunkte eingerückt (Wunsch Nicolas 2026-11-29) */
-.news-wahl .wahl-kopf { font: 800 0.66rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--creme); padding: 0.35rem 0.2rem 0; opacity: 0; transition: opacity 0.2s; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
+.news-wahl .wahl-kopf { font: 800 1.08rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--creme); padding: 0.35rem 0.2rem 0; opacity: 0; transition: opacity 0.2s; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
 .news-wahl .wahl-kopf + a { margin-top: -0.1rem; }
 .news-wahl a.ein { margin-left: 0.9rem; }
 .news-offen .news-wahl .wahl-kopf { opacity: 1; }
@@ -844,7 +844,7 @@ article.papier > .hoeren { order: -1; }
 article .hoeren .rubrik { position: static !important; margin: 0 0 0 auto !important; transform: rotate(1.5deg); max-width: 55%; text-align: right; }
 article:has(.hoeren) { padding-top: 1.2rem; }
 /* Burger-Menü = dieselben Ziele wie oben, ohne Kanäle und Hinweis (2026-11-08) */
-.menue nav .menue-kopf { font: 800 0.66rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); margin: 0.7rem 0 -0.2rem; }
+.menue nav .menue-kopf { font: 800 0.95rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); margin: 0.7rem 0 -0.2rem; }
 .menue nav .menue-kopf:first-of-type { margin-top: 0; }
 .menue nav .menue-klein { margin-top: 0.9rem; font: 0.75rem var(--sans); color: var(--mittelgrau); }
 .menue nav .menue-klein a { display: inline; padding: 0; background: none; font: inherit; color: inherit; text-decoration: underline; transform: none; }
@@ -1032,8 +1032,9 @@ html.startseite:not(.ruhig):not(.lesen-geklickt) #btn-lesen:not(.symbol):not([hi
 .lesefluss .punkte button { width: 1.05rem; height: 0.32rem; padding: 0; border: 0; cursor: pointer; border-radius: 2px; background: rgba(244,236,220,0.28); transform: rotate(-4deg); transition: background 0.25s, width 0.25s; }
 .lesefluss .punkte button.jetzt { width: 1.7rem; background: var(--creme); } /* nur die aktuelle Meldung leuchtet (Nicolas 2026-11-08) */
 .lesefluss .durch { justify-self: center; font: 700 1.6rem/1.1 "Caveat", cursive; color: var(--anthrazit); background: var(--ocker); background-image: var(--faser); padding: 0.55rem 1rem 0.5rem; transform: rotate(-2deg); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(4px 10px 12px rgba(2,6,20,0.5)); text-align: center; animation: durch-rein 0.4s cubic-bezier(0.2, 0.9, 0.25, 1.3) both; }
-.lesefluss:has(.durch) { margin-bottom: 7.5rem; } /* „Du bist durch“ ganz lesbar über der Abspiel-Leiste hochschieben (Nicolas 2026-11-08) */
+.lesefluss:has(.durch) { margin-bottom: 4.2rem; }  /* 2026-11-29: 7,5 → 4,2 rem, ließ sich zu weit hochschieben (Nicolas) */ /* „Du bist durch“ ganz lesbar über der Abspiel-Leiste hochschieben (Nicolas 2026-11-08) */
 .lesefluss .durch { margin-top: 2.6rem; } /* tiefer (Nicolas 2026-11-08) */
+.lesefluss .durch { background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; }  /* Papierstruktur auch hier (Nicolas 2026-11-29) */
 .lesefluss .durch small { display: block; font: 400 0.68rem var(--maschine); letter-spacing: 0.04em; margin-top: 0.2rem; }
 @keyframes durch-rein { from { opacity: 0; transform: rotate(-8deg) scale(0.8); } }
 html.ruhig .lesefluss .durch { animation: none; }
@@ -1404,6 +1405,32 @@ html.gross a.archiv-tag { flex-wrap: wrap; gap: 0.2rem 1rem; }
 .lesefluss .punkte button.jetzt { flex-basis: 1.7rem; min-width: 0.9rem; }
 html.gross .quelle a, html.gross .partei-chip { hyphens: manual; -webkit-hyphens: manual; }
 html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0; }
+
+/* ===== Startseite als Wegweiser (Wunsch Nicolas 2026-11-29) ===== */
+html.start-ansicht .wrap[data-datum] > section.gruppe:not(.start-block), html.start-ansicht .mehr-news { display: none !important; }
+html:not(.start-ansicht) .start-block { display: none !important; }
+.start-knoepfe { display: grid; gap: 0.6rem; justify-items: center; margin-top: -1.2rem; }
+.start-knoepfe a, .start-knoepfe button { font: 800 0.9rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; border: 0; cursor: pointer; padding: 0.8rem 1.2rem 0.72rem;
+  color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
+.start-knoepfe a { background-color: var(--creme); color: var(--anthrazit); transform: rotate(1deg); }
+.start-shop .shop-leiste { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.7rem; }
+.start-shop .ware { display: grid; gap: 0.35rem; text-decoration: none; color: var(--anthrazit); padding: 0.4rem 0.4rem 0.55rem; background-color: var(--creme); background-image: var(--faser);
+  box-shadow: 0 3px 0 rgba(0,0,0,0.25), 4px 10px 14px rgba(2,6,20,0.5); transform: rotate(var(--dreh, -1.5deg)); }
+.start-shop .ware:nth-child(2) { --dreh: 1.2deg; } .start-shop .ware:nth-child(3) { --dreh: -0.6deg; }
+.start-shop .ware img { width: 100%; aspect-ratio: 1; object-fit: cover; image-rendering: pixelated; filter: blur(1.5px); }
+.start-shop .ware b { font: 800 0.72rem/1.2 var(--sans); text-transform: uppercase; }
+.start-shop .ware small { font: 700 0.62rem var(--sans); color: var(--rost); text-transform: uppercase; letter-spacing: 0.05em; }
+.start-shop .zum-shop, .start-wege .zum-shop { display: block; text-align: center; margin-top: 0.9rem; font: 800 0.8rem var(--sans); text-transform: uppercase; letter-spacing: 0.05em; color: var(--creme); }
+.start-wege .wege { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.8rem; }
+.start-wege .weg { position: relative; display: grid; align-content: start; gap: 0.3rem; padding: 0.9rem 0.8rem 0.8rem; color: var(--anthrazit); background-color: var(--creme); background-image: var(--faser);
+  box-shadow: 0 3px 0 rgba(0,0,0,0.25), 4px 10px 14px rgba(2,6,20,0.5); transform: rotate(var(--dreh, -1deg)); }
+.start-wege .weg:nth-child(2) { --dreh: 1.3deg; } .start-wege .weg:nth-child(3) { --dreh: 0.8deg; } .start-wege .weg:nth-child(4) { --dreh: -1.4deg; }
+.start-wege .weg .icon { font-size: 1.7rem; line-height: 1; }
+.start-wege .weg h3 { margin: 0.1rem 0 0.2rem; font: 800 1rem var(--sans); text-transform: uppercase; letter-spacing: 0.03em; }
+.start-wege .weg a { font: 700 0.86rem/1.35 var(--lesen); color: var(--anthrazit); text-decoration: underline; text-decoration-color: var(--rost); text-underline-offset: 3px; }
+.start-wege .weg a::before { content: "→ "; color: var(--rost); font-weight: 800; }
+@media (max-width: 360px) { .start-wege .wege { grid-template-columns: 1fr; } }
+html.kontrast .start-shop .ware, html.kontrast .start-wege .weg { background: #fff !important; }
 </style>
 </head>
 <body>
@@ -1513,7 +1540,7 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <span class="wahl-kopf">Nachrichten</span><a href="/" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
+      <span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1544,7 +1571,8 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
     <a href="/neko.html#content">Videos</a>
     <a href="/neko.html#faq">FAQ</a>
     <b class="menue-kopf">Nachrichten</b>
-    <a href="/">Heute</a>
+    <a href="/">Startseite</a>
+    <a href="/heute">Heute</a>
     <a href="/woche.html">Letzte 7 Tage</a>
     <a href="/jahr.html">Dieses Jahr</a>
     <a href="/archiv/">Archiv</a>
@@ -1717,7 +1745,7 @@ function mzVideoZeit(code, i) {
       a.innerHTML = '<img loading="lazy" alt="' + x.titel.replace(/"/g, '&quot;') + '" src="/' + x.bild + '">' + (x.aufrufe ? '<span class="aufrufe">' + x.aufrufe + '</span>' : '');
       leiste.appendChild(a);
     });
-    kurz.insertAdjacentElement('afterend', sek);
+    (kurz.nextElementSibling && kurz.nextElementSibling.classList.contains('start-knoepfe') ? kurz.nextElementSibling : kurz).insertAdjacentElement('afterend', sek);
     document.dispatchEvent(new Event('mz-neu'));
     /* seitliches Nachziehen: beim Wischen bleiben die Videos kurz zurück */
     (function () {
@@ -1871,6 +1899,29 @@ function mzVideoZeit(code, i) {
   var s = document.createElement('section'); s.className = 'mehr-news';
   s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a></div>';
   wrap.insertBefore(s, fuss);
+})();
+/* Startseite (nur „/“): Abspielen + alle Artikel, danach (Neu von Neko,) Neu im Shop und Wegweiser zu den Bereichen (Wunsch Nicolas 2026-11-29) */
+(function () {
+  var wrap = document.querySelector('.wrap[data-datum]'), kurz = document.getElementById('kurz'); if (!wrap || !kurz) return;
+  var fuss = wrap.querySelector('footer');
+  var kn = document.createElement('div'); kn.className = 'start-block start-knoepfe';
+  kn.innerHTML = '<button type="button" class="start-abspielen" hidden>▶︎ Alle heutigen Artikel abspielen</button><a href="/heute">Alle Artikel von heute lesen →</a>';
+  kurz.insertAdjacentElement('afterend', kn);
+  var ab = kn.querySelector('.start-abspielen'), lesen = document.getElementById('btn-lesen');
+  if (lesen) { var zeig = function () { ab.hidden = lesen.hidden; }; zeig(); new MutationObserver(zeig).observe(lesen, { attributes: true, attributeFilter: ['hidden'] });
+    ab.addEventListener('click', function () { lesen.click(); }); }
+  var WAREN = [['hoodie', 'STOP – F*cking Fascists', 'Hoodie', 'pix_hoodie_hinten'], ['kappe', 'MENSCH.', 'Kappe', 'pix_kappe'], ['sticker', 'You are the product', 'Sticker', 'pix_sticker_product']];
+  var shop = document.createElement('section'); shop.className = 'start-block start-shop';
+  shop.innerHTML = '<h2 class="zettel">Neu im Shop</h2><div class="shop-leiste">' + WAREN.map(function (w) {
+    return '<a class="ware" href="/shop.html#' + w[0] + '"><img src="/bilder/shop/' + w[3] + '.png" alt="" loading="lazy"><b>' + w[1] + '</b><small>' + w[2] + ' · bald</small></a>'; }).join('') +
+    '</div><a class="zum-shop" href="/shop.html">Zum Shop →</a>';
+  var wege = document.createElement('section'); wege.className = 'start-block start-wege';
+  wege.innerHTML = '<h2 class="zettel">Wohin willst du?</h2><div class="wege">' +
+    '<div class="weg"><span class="icon" aria-hidden="true">📰</span><h3>Nachrichten</h3><a href="/heute">Heute</a><a href="/woche.html">Letzte 7 Tage</a><a href="/jahr.html">Dieses Jahr</a></div>' +
+    '<div class="weg"><span class="icon" aria-hidden="true">🗳️</span><h3>Wahlen</h3><a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest">Was soll ich wählen?</a></div>' +
+    '<div class="weg"><span class="icon" aria-hidden="true">👋</span><h3>Neko</h3><a href="/neko.html#neko">Über mich</a><a href="/neko.html#content">Meine Videos</a><a href="/neko.html#faq">FAQ</a></div>' +
+    '<div class="weg"><span class="icon" aria-hidden="true">🛍️</span><h3>Shop</h3><a href="/shop.html#kleidung">Kleidung</a><a href="/shop.html#lifestyle">Lifestyle</a></div></div>';
+  if (fuss) { wrap.insertBefore(shop, fuss); wrap.insertBefore(wege, fuss); } else { wrap.appendChild(shop); wrap.appendChild(wege); }
 })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
 (function () {
