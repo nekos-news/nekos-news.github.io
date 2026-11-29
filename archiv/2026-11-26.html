@@ -1436,19 +1436,35 @@ html:not(.start-ansicht) .start-block { display: none !important; }
 .start-shop .ware.alle b { font: 700 1.25rem/1.05 "Caveat", cursive; }
 .start-shop .ware.alle { place-content: center; text-align: center; background-color: var(--rost); color: var(--creme); }
 .start-shop .ware.alle b { font-size: 2rem; }
-/* Wegweiser: vier große Papierstreifen untereinander statt Kachelraster (2. Fassung 2026-11-29) */
-.start-wege .wege { display: grid; gap: 0.9rem; }
-.start-wege .weg { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 0.8rem; padding: 0.85rem 1.1rem 0.8rem; text-decoration: none;
-  color: var(--creme); background-color: var(--f, var(--rost)); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto;
-  box-shadow: 0 3px 0 rgba(0,0,0,0.3), 5px 12px 16px rgba(2,6,20,0.55); transform: rotate(var(--dreh, -1deg)); }
-.start-wege .weg:nth-child(1) { --f: var(--rost); --dreh: -1.2deg; }
-.start-wege .weg:nth-child(2) { --f: var(--creme); --dreh: 0.9deg; color: var(--anthrazit); }
-.start-wege .weg:nth-child(3) { --f: var(--anthrazit); --dreh: -0.6deg; }
-.start-wege .weg:nth-child(4) { --f: var(--ocker); --dreh: 1.1deg; color: var(--anthrazit); }
-.start-wege .weg b { font: 700 2.1rem/1 "Caveat", cursive; }
-.start-wege .weg small { grid-column: 1; font: 600 0.88rem/1.3 var(--lesen); opacity: 0.85; }
-.start-wege .weg .pfeil-r { grid-column: 2; grid-row: 1 / span 2; font: 800 1.6rem var(--sans); }
-html.kontrast .start-shop .ware, html.kontrast .start-wege .weg { background: #fff !important; color: #000 !important; }
+/* Wegweiser als Widgets wie auf dem iPhone-Homescreen, mit echtem Inhalt (3. Fassung 2026-11-29, Wunsch Nicolas) */
+.start-wege .widgets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.85rem; }
+.widget { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 0.4rem; min-height: 9.6rem; padding: 0.9rem 0.95rem 0.85rem;
+  border-radius: 1.35rem; text-decoration: none; color: var(--creme); background-color: var(--wf, var(--rost)); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto;
+  box-shadow: 0 2px 0 rgba(0,0,0,0.25), 0 12px 24px rgba(1,4,14,0.55); transition: transform 0.18s ease; -webkit-tap-highlight-color: transparent; }
+.widget:active { transform: scale(0.96); }
+.widget.breit { grid-column: span 2; }
+.widget .w-kopf { display: flex; align-items: center; gap: 0.4rem; font: 800 0.68rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.85; }
+.widget .w-kopf .punkt { width: 0.55rem; height: 0.55rem; border-radius: 50%; background: currentColor; }
+.widget .w-gross { font: 700 1.55rem/1.08 "Caveat", cursive; }
+.widget .w-klein { font: 700 0.78rem/1.3 var(--sans); opacity: 0.85; }
+.widget.nachrichten { --wf: var(--rost); }
+.widget.nachrichten .w-gross { font-size: 1.75rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.widget.wahlen { --wf: var(--creme); color: var(--anthrazit); }
+.widget.wahlen .sitze { display: flex; height: 0.7rem; border-radius: 0.35rem; overflow: hidden; gap: 1.5px; }
+.widget.wahlen .sitze i { display: block; height: 100%; }
+.widget.wahlen .sitze i.opp { opacity: 0.28; }
+.widget.neko { --wf: var(--anthrazit); background-size: cover; background-position: center; }
+.widget.neko::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,18,17,0.25), rgba(20,18,17,0.9) 75%); z-index: 0; }
+.widget.neko > * { position: relative; z-index: 1; }
+.widget.neko .profil-klein { width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 2px solid var(--creme); object-fit: cover; }
+.widget.shop { --wf: var(--ocker); color: var(--anthrazit); flex-direction: row; align-items: center; min-height: 7.5rem; }
+.widget.shop .w-text { display: flex; flex-direction: column; gap: 0.35rem; flex: 1; }
+.widget.shop .w-bilder { display: flex; }
+.widget.shop .w-bilder img { width: 3.6rem; height: 3.6rem; object-fit: cover; image-rendering: pixelated; filter: blur(1.5px); border: 0.25rem solid var(--creme); box-shadow: 0 3px 6px rgba(0,0,0,0.35); transform: rotate(-6deg); }
+.widget.shop .w-bilder img + img { margin-left: -1.3rem; transform: rotate(5deg); }
+.widget .w-pfeil { position: absolute; right: 0.9rem; top: 0.75rem; font: 800 1rem var(--sans); opacity: 0.7; }
+html.ruhig .widget { transition: none; }
+html.kontrast .start-shop .ware, html.kontrast .widget { background: #fff !important; color: #000 !important; }
 
 /* Überschriften in Handschrift (Wunsch Nicolas 2026-11-29, Vorbild: handgeschriebene Instagram-Kacheln); Kontrast-Modus bleibt bei Druckschrift */
 h2.zettel, .zettel-gross { padding-top: 0.6rem !important; padding-bottom: 0.55rem !important; overflow: visible; }
@@ -1988,11 +2004,34 @@ function mzVideoZeit(code, i) {
     return '<a class="ware" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '.png" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><span class="zeile">' + w[1] + ' <i>' + w[2] + '</i></span></a>'; }).join('') +
     '<a class="ware alle" href="/shop.html"><b>Zum Shop →</b></a></div>';
   var wege = document.createElement('section'); wege.className = 'gruppe start-block start-wege';
-  wege.innerHTML = '<h2 class="zettel">Wohin willst du?</h2><nav class="wege" aria-label="Bereiche">' +
-    '<a class="weg" href="/heute"><b>Nachrichten</b><small>Alles von heute, die letzten 7 Tage und das Jahr</small><span class="pfeil-r" aria-hidden="true">→</span></a>' +
-    '<a class="weg" href="/wahlen.html"><b>Wahlen</b><small>Wer regiert? Und was soll ich wählen?</small><span class="pfeil-r" aria-hidden="true">→</span></a>' +
-    '<a class="weg" href="/neko.html"><b>Neko</b><small>Wer ich bin, meine Videos, FAQ</small><span class="pfeil-r" aria-hidden="true">→</span></a>' +
-    '<a class="weg" href="/shop.html"><b>Shop</b><small>Kleidung und Sticker</small><span class="pfeil-r" aria-hidden="true">→</span></a></nav>';
+  var arts = wrap.querySelectorAll('section.gruppe:not(.start-block) article'), erste = arts[0] && arts[0].querySelector('h3');
+  function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  wege.innerHTML = '<h2 class="zettel">Wohin willst du?</h2><nav class="widgets" aria-label="Bereiche">' +
+    '<a class="widget breit nachrichten" href="/heute"><span class="w-kopf"><span class="punkt"></span>Nachrichten · heute</span><span class="w-pfeil" aria-hidden="true">↗</span>' +
+      '<span class="w-gross">' + e(erste ? erste.textContent.trim() : 'Die Nachrichten von heute') + '</span>' +
+      '<span class="w-klein w-meld">' + (arts.length ? arts.length + ' Meldungen' : 'Alle Meldungen') + '</span></a>' +
+    '<a class="widget wahlen" href="/wahlen.html"><span class="w-kopf"><span class="punkt"></span>Wahlen</span><span class="w-gross w-wahl">Wer regiert?</span><span class="sitze" aria-hidden="true"></span><span class="w-klein w-wahl2">Bundestag &amp; Länder</span></a>' +
+    '<a class="widget neko" href="/neko.html"><span class="w-kopf"><img class="profil-klein" src="/bilder/profilbild.jpg" alt="">Neko</span><span class="w-gross w-neko">Videos, FAQ &amp; ich</span><span class="w-klein w-neko2">Über mich</span></a>' +
+    '<a class="widget breit shop" href="/shop.html"><span class="w-text"><span class="w-kopf"><span class="punkt"></span>Shop</span><span class="w-gross">' + WAREN.length + ' Teile kommen bald</span><span class="w-klein">' + WAREN.map(function (w) { return w[2]; }).join(' · ') + '</span></span>' +
+      '<span class="w-bilder" aria-hidden="true">' + WAREN.slice(0, 2).map(function (w) { return '<img src="/bilder/shop/' + w[3] + '.png" alt="">'; }).join('') + '</span></a></nav>';
+  /* Sekunden erst nehmen, wenn die Seite sie aus der Aufnahme gesetzt hat */
+  var h2k = kurz.querySelector('h2'), meld = function () { var m = ((h2k || {}).textContent || '').match(/(\d+)\s*Sekunden/); wege.querySelector('.w-meld').textContent = (arts.length ? arts.length + ' Meldungen' : 'Alle Meldungen') + (m ? ' · das Wichtigste in ' + m[1] + ' Sek.' : ''); };
+  meld(); if (h2k) new MutationObserver(meld).observe(h2k, { childList: true, subtree: true, characterData: true });
+  /* Wahlen-Widget: Kanzler und Sitzverteilung aus daten/wahlen.json */
+  fetch('/daten/wahlen.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (d) {
+    var b = d.bundestag, F = { 'CDU/CSU': '#2b2b2b', 'SPD': '#d2232a', 'AfD': '#1d9bd7', 'Grüne': '#3f8f2f', 'Linke': '#b8336a', 'SSW': '#1f3f8a' };
+    var fr = b.fraktionen.slice().sort(function (x, y) { return (x.rolle === 'Regierung' ? 0 : 1) - (y.rolle === 'Regierung' ? 0 : 1) || y.sitze - x.sitze; });
+    wege.querySelector('.sitze').innerHTML = fr.map(function (x) { return '<i class="' + (x.rolle === 'Regierung' ? 'reg' : 'opp') + '" style="flex:' + x.sitze + ';background:' + (F[x.partei] || '#9a948b') + '"></i>'; }).join('');
+    var k = (b.regierung.kanzler || '').replace(/\s*\(.*\)$/, '').split(' ').pop();
+    if (k) wege.querySelector('.w-wahl').textContent = 'Kanzler ' + k;
+    wege.querySelector('.w-wahl2').textContent = b.regierung.koalition || '';
+  }).catch(function () {});
+  /* Neko-Widget: neuestes Video als Hintergrund */
+  fetch('/daten/content.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (alle) {
+    var neu = alle.map(function (x, i) { return { x: x, t: window.mzVideoZeit ? mzVideoZeit(x.code, i) : -i }; }).sort(function (p, q) { return q.t - p.t; })[0]; if (!neu) return;
+    var w = wege.querySelector('.widget.neko'); w.style.backgroundImage = 'url("/' + neu.x.bild + '")';
+    wege.querySelector('.w-neko').textContent = neu.x.titel; wege.querySelector('.w-neko2').textContent = 'Neues Video';
+  }).catch(function () {});
   if (fuss) { wrap.insertBefore(shop, fuss); wrap.insertBefore(wege, fuss); } else { wrap.appendChild(shop); wrap.appendChild(wege); }
 })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
