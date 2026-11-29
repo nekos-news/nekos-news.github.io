@@ -109,7 +109,7 @@ body.shop-dunkel .oben { display: none !important; }
 body.shop-dunkel .kopfband { background: linear-gradient(to bottom, rgba(8,8,8,0.7), rgba(8,8,8,0)) !important; }
 body.shop-dunkel .kopfband::before, body.shop-dunkel .kopfband::after { display: none; }
 body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(8,8,8,0.9), rgba(8,8,8,0)) !important; }
-.shop-held { margin-top: 3.6rem; display: grid; place-items: center; }  /* mehr Luft nach oben, Logo liegt unter dem dunklen Kopfband (Nicolas 2026-11-29) */
+.shop-held { margin-top: 6rem; display: grid; place-items: center; }  /* mehr Luft nach oben, Logo liegt unter dem dunklen Kopfband (Nicolas 2026-11-29) */
 .shop-held::after { background: linear-gradient(180deg, rgba(14,14,14,0.9) 0, rgba(14,14,14,0) 22%, rgba(14,14,14,0) 70%, rgba(14,14,14,0.6) 100%) !important; height: auto !important; bottom: 0 !important; }
 .shop-held .held-bild { width: min(75%, 26rem) !important; height: auto !important; aspect-ratio: 1; cursor: zoom-in; clip-path: polygon(30% 0, 70% 0, 97% 27%, 97% 69%, 70% 97%, 30% 97%, 3% 69%, 3% 27%); }  /* Achteck ausgeschnitten statt Rand ausblenden: das Weiß bleibt weiß (Nicolas 2026-11-29) */
 .shop-held { filter: drop-shadow(0 8px 14px rgba(0,0,0,0.75)); }
