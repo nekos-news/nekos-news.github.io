@@ -440,7 +440,6 @@ def wahlen():
   <section class="gruppe" id="wahlen">
     <h2 class="zettel zettel-gross">Wahlen</h2>
     <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles <span class="lead-bsp">Unterstrichene</span> kannst du antippen.</p>
-    <nav class="wahl-sprung"><a href="#bundestag">Bundestag</a><a href="#laender">Wahlergebnisse (Karte)</a><a href="#wahltest">Werte-Test starten</a></nav>
     <span id="wahl-stand"></span>
     <p class="wahl-laedt">Wahldaten werden geladen …</p>
     <article class="papier riss" id="bundestag">
