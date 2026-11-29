@@ -174,6 +174,7 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 #intro.fliegt { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; transition: background 0.45s ease; }
 #intro.fliegt::before { opacity: 0; transition: opacity 0.45s ease; }
 body:not(.los) .logo-oben { opacity: 0; }
+body:not(.los) .kopfband { opacity: 0; }  /* dunkles Band oben schimmerte durch das Intro (Nicolas 2026-11-29) */
 #intro .buchstaben { position: relative; width: min(55vw, 240px); aspect-ratio: 330 / 280; will-change: transform; translate: 0 -50px; } /* fest: Logo bewegt sich nicht mehr (Nicolas 2026-11-08), gleiche Stelle wie Startbildschirm; 25 % kleiner, vorab schon etwas hoch, damit nichts springt */
 #intro .buchstaben img { position: absolute; opacity: 0;
   animation: buchstabe-plopp 0.45s steps(1, end) forwards; animation-delay: calc(var(--i) * 0.08s); }
