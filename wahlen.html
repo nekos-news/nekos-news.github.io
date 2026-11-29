@@ -1419,18 +1419,21 @@ html:not(.start-ansicht) .start-block { display: none !important; }
   color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
 .start-knoepfe a { background-color: var(--creme); color: var(--anthrazit); transform: rotate(1deg); }
 .start-block.gruppe { gap: 0.9rem !important; }
+.wrap > .start-shop + .start-wege { margin-top: -1rem !important; }
+.wrap > .reels + .start-shop { margin-top: -1.6rem !important; }  /* weniger Luft unter dem Shop (Nicolas 2026-11-29) */
 .start-block.gruppe > .zettel { justify-self: center; }
 /* Neu im Shop: wischbare Leiste wie „Neu von Neko“, große Polaroids (2. Fassung 2026-11-29) */
-.start-shop .shop-leiste { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(50% - 50vw); padding: 0.5rem calc((100vw - min(33rem, 84vw)) / 2) 1rem; scroll-padding-inline: calc((100vw - min(33rem, 84vw)) / 2); }
+.start-shop .shop-leiste { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(50% - 50vw); padding: 0.4rem calc((100vw - min(33rem, 84vw)) / 2) 0.5rem; scroll-padding-inline: calc((100vw - min(33rem, 84vw)) / 2); }
 .start-shop .shop-leiste::-webkit-scrollbar { display: none; }
-.start-shop .ware { flex: 0 0 min(12rem, 46vw); scroll-snap-align: start; position: relative; display: grid; gap: 0.15rem; text-decoration: none; color: var(--anthrazit); padding: 0.5rem 0.5rem 0.8rem;
+.start-shop .ware { flex: 0 0 min(13.5rem, 56vw); scroll-snap-align: start; position: relative; display: grid; gap: 0; text-decoration: none; color: var(--anthrazit); padding: 0.45rem 0.45rem 0.4rem;
   background-color: var(--creme); background-image: var(--faser); box-shadow: 0 3px 0 rgba(0,0,0,0.25), 4px 12px 16px rgba(2,6,20,0.55); transform: rotate(var(--dreh, -1.2deg)); }
 .start-shop .ware:nth-child(2) { --dreh: 1deg; } .start-shop .ware:nth-child(3) { --dreh: -0.5deg; }
 .start-shop .ware .bild { position: relative; overflow: hidden; aspect-ratio: 4 / 3; background: #1b1b1b; }
 .start-shop .ware img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; filter: blur(2px) saturate(0.8); transform: scale(1.08); }
 .start-shop .ware .stempel-bald { position: absolute; right: 0.5rem; bottom: 0.6rem; font: 700 1.5rem/1 "Caveat", cursive; color: var(--creme); transform: rotate(-8deg); text-shadow: 0 2px 4px rgba(0,0,0,0.7); }
-.start-shop .ware b { font: 700 1.25rem/1.05 "Caveat", cursive; margin-top: 0.45rem; }
-.start-shop .ware small { font: 800 0.66rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; opacity: 0.6; }
+.start-shop .ware .zeile { display: block; margin-top: 0.3rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font: 700 1.05rem/1.15 "Caveat", cursive; }
+.start-shop .ware .zeile i { font-style: normal; opacity: 0.6; }
+.start-shop .ware.alle b { font: 700 1.25rem/1.05 "Caveat", cursive; }
 .start-shop .ware.alle { place-content: center; text-align: center; background-color: var(--rost); color: var(--creme); }
 .start-shop .ware.alle b { font-size: 2rem; }
 /* Wegweiser: vier große Papierstreifen untereinander statt Kachelraster (2. Fassung 2026-11-29) */
@@ -2115,7 +2118,7 @@ function mzVideoZeit(code, i) {
   var WAREN = [['hoodie', 'STOP – F*cking Fascists', 'Hoodie', 'pix_hoodie_hinten'], ['kappe', 'MENSCH.', 'Kappe', 'pix_kappe'], ['sticker', 'You are the product', 'Sticker', 'pix_sticker_product']];
   var shop = document.createElement('section'); shop.className = 'gruppe start-block start-shop';
   shop.innerHTML = '<h2 class="zettel">Neu im Shop</h2><div class="shop-leiste">' + WAREN.map(function (w) {
-    return '<a class="ware" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '.png" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><b>' + w[1] + '</b><small>' + w[2] + '</small></a>'; }).join('') +
+    return '<a class="ware" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '.png" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><span class="zeile">' + w[1] + ' <i>' + w[2] + '</i></span></a>'; }).join('') +
     '<a class="ware alle" href="/shop.html"><b>Zum Shop →</b></a></div>';
   var wege = document.createElement('section'); wege.className = 'gruppe start-block start-wege';
   wege.innerHTML = '<h2 class="zettel">Wohin willst du?</h2><nav class="wege" aria-label="Bereiche">' +
