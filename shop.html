@@ -1702,10 +1702,6 @@ body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::
 .shop-held { position: relative; margin-inline: calc(50% - 50vw); }
 .shop-held .held-bild { display: block; width: 100%; height: min(118vw, 46rem); object-fit: cover; object-position: 50% 14%; }
 .shop-held::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(11,11,12,0.85) 0, rgba(11,11,12,0) 24%, rgba(11,11,12,0) 55%, rgba(11,11,12,0.85) 85%, #0b0b0c 100%); height: min(118vw, 46rem); bottom: auto; pointer-events: none; }
-.held-text { position: relative; z-index: 1; margin-top: -5.5rem !important; width: min(33rem, 84vw); margin: 0 auto; color: #f3efe8; display: grid; gap: 0.5rem; }
-.held-text h1 { margin: 0; font: 900 4.6rem/0.9 var(--sans); letter-spacing: -0.02em; color: #f3efe8; }
-.held-text p { margin: 0; font: 400 1.05rem/1.4 var(--lesen); color: #d8d2c9; }
-.held-los { justify-self: start; margin-top: 0.5rem; padding: 0.85rem 1.4rem 0.8rem; background: #f3efe8; color: #0b0b0c; font: 800 0.8rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; }
 .shop-produkt { color: #f3efe8; display: grid; gap: 0.4rem; }
 .shop-produkt .galerie { display: flex; gap: 0.6rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0; margin-inline: calc(50% - 50vw); padding-inline: calc((100vw - min(33rem, 84vw)) / 2); scroll-padding-inline: calc((100vw - min(33rem, 84vw)) / 2); }
 .shop-produkt .galerie::-webkit-scrollbar { display: none; }
@@ -1741,66 +1737,105 @@ body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::
 body.shop-dunkel .wagen { background: #f3efe8 !important; background-image: none !important; color: #0b0b0c !important; }
 body.shop-dunkel .wagen .anzahl { background: #c8603a; color: #fff; }
 @media (min-width: 700px) { .shop-held, .shop-produkt .galerie { margin-inline: 0; } .shop-produkt .galerie { padding-inline: 0; scroll-padding-inline: 0; } .shop-held .held-bild { height: 40rem; } .held-text { width: auto; left: 1.4rem; right: 1.4rem; } }
-html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dunkel .held-text p { color: #fff; }
-
-/* Kopf blendet weich ins Menü über: Bild beginnt ganz oben */
+html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dunkel 
+/* ===== Teddy-Fassung (Nicolas 2026-11-29): alles Schwarze ist Teddy-Fleece, Schrift wirkt hineingestickt ===== */
+html:has(body.shop-dunkel), body.shop-dunkel { background: #0e0e0e url("/bilder/shop/teddy.jpg") 0 0 / 360px !important; }
+body.shop-dunkel .raster-ebene { display: none; }
 body.shop-dunkel .oben { display: none !important; }
+body.shop-dunkel .kopfband { background: linear-gradient(to bottom, rgba(8,8,8,0.92), rgba(8,8,8,0.5) 60%, rgba(8,8,8,0)) !important; }
+body.shop-dunkel .kopfband::before, body.shop-dunkel .kopfband::after { display: none; }
+body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(8,8,8,0.9), rgba(8,8,8,0)) !important; }
 .shop-held { margin-top: -2.2rem; }
-.shop-held .kicker { color: #f3efe8 !important; text-shadow: 0 1px 6px rgba(0,0,0,0.9); }
-body.shop-dunkel .kopfband { background: linear-gradient(to bottom, rgba(11,11,12,0.95), rgba(11,11,12,0.6) 60%, rgba(11,11,12,0)) !important; }
-body.shop-dunkel .kopfband::before { display: none; }
-/* Titel: das Emblem wie auf dem Hoodie (schwarzes Achteck, weißer Rand, Label), das Label klebt sich drauf */
-.schild-titel { position: relative; width: 10rem; margin: 0.2rem auto 0.4rem; }
-.held-text { text-align: center; justify-items: center; }
-.held-los { justify-self: center !important; }
-.schild-titel .emblem { display: block; width: 100%; height: auto; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.7)); }
-.schild-titel .okt { animation: emblem-rein 0.6s cubic-bezier(0.2, 1.3, 0.4, 1) both; transform-origin: 100px 100px; transform-box: view-box; }
-.schild-titel .label { transform-origin: 100px 144px; transform-box: view-box; animation: label-drauf 0.4s cubic-bezier(0.3, 1.5, 0.5, 1) 0.7s both; }
-.schild-titel .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-@keyframes emblem-rein { from { transform: scale(0.85); opacity: 0; } to { transform: scale(1); opacity: 1; } }
-@keyframes label-drauf { 0% { transform: scale(1.9) rotate(-8deg); opacity: 0; } 60% { opacity: 1; } 100% { transform: scale(1) rotate(0); opacity: 1; } }
-/* Fahrbahnlinie: groß, blass, fährt beim Scrollen mit */
-.fahrbahn { position: fixed; z-index: 0; inset: 0; width: 100vw; height: 100vh; pointer-events: none; opacity: 0.07; }
-.shop-wrap { position: relative; z-index: 2; }
-/* Halbton auf Galerie und Lesarten-Kasten */
-.produkt-text .lesarten { background-image: url("/bilder/halbton_hell.png"); background-size: 300px; }
-html.ruhig .schild-titel .okt, html.ruhig .schild-titel .label { animation: none; }
-@media (prefers-reduced-motion: reduce) { .schild-titel .okt, .schild-titel .label { animation: none; } }
+.shop-held::after { background: linear-gradient(180deg, rgba(14,14,14,0.9) 0, rgba(14,14,14,0) 22%, rgba(14,14,14,0) 70%, rgba(14,14,14,0.6) 100%) !important; height: auto !important; bottom: 0 !important; }
+.shop-held .held-bild { height: auto !important; aspect-ratio: 1; object-position: 50% 50% !important; cursor: zoom-in; -webkit-mask-image: linear-gradient(#000 72%, transparent 100%); mask-image: linear-gradient(#000 72%, transparent 100%); }
+.shop-held::after { display: none !important; }
+.produkt-kopf { display: grid; gap: 0.5rem; text-align: center; justify-items: center; margin-top: -1.2rem; }
+/* gestickte Schrift: hell, leicht erhaben, mit feiner Stichkante */
+.stick, .shop-produkt h1.stick { margin: 0; font: 900 2.3rem/1.02 var(--sans) !important; text-transform: uppercase; color: #ece8e1 !important; letter-spacing: 0.01em;
+  text-shadow: 0 1px 0 #bdb7ae, 0 2px 0 #8d877f, 0 3px 1px rgba(0,0,0,0.6), 0 6px 10px rgba(0,0,0,0.7); background: none !important; padding: 0 !important; transform: none !important; }
+.stick::before, .stick::after { display: none !important; }
+.slogan-stick { margin: 0; font: italic 400 1.05rem/1.4 var(--lesen); color: #d9d3ca; text-shadow: 0 1px 2px rgba(0,0,0,0.8); }
+.shop-wrap .kicker { color: #bdb7ae !important; text-shadow: 0 1px 2px rgba(0,0,0,0.9); }
+.produkt-text .story, .bald-info, .hinweis-klein { text-shadow: 0 1px 2px rgba(0,0,0,0.9); }
+/* Flächen wie aufgenähte Patches: Teddy mit gestrichelter Naht */
+.produkt-text .lesarten { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 360px !important; border: 2px dashed rgba(236,232,225,0.4) !important; border-radius: 10px; padding: 1rem 1.1rem !important; box-shadow: inset 0 0 18px rgba(0,0,0,0.7); }
+.shop-produkt .groessen button { border: 2px dashed rgba(236,232,225,0.45) !important; border-radius: 8px; background: rgba(0,0,0,0.3) !important; }
+.shop-produkt .groessen button[aria-pressed="true"] { background: #ece8e1 !important; color: #111 !important; border-style: solid !important; }
+.shop-produkt button.in-korb { border-radius: 10px; box-shadow: inset 0 0 0 3px #c8603a, inset 0 0 0 5px rgba(255,255,255,0.55), 0 6px 14px rgba(0,0,0,0.6) !important; }
+.shop-produkt .galerie img { cursor: zoom-in; border-radius: 6px; }
+.bald-teil .bald-bild { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 360px !important; border: 2px dashed rgba(236,232,225,0.3) !important; border-radius: 10px; }
+.bald-teil .bald-bild span { -webkit-text-stroke: 0 !important; color: #c9c3ba !important; text-shadow: 0 1px 0 #8d877f, 0 2px 3px rgba(0,0,0,0.8); }
+.bald-kopf { border-top: 2px dashed rgba(236,232,225,0.2) !important; }
+/* Warenkorb als runder Teddy-Patch */
+body.shop-dunkel .wagen { width: 3.6rem; height: 3.6rem; padding: 0 !important; border-radius: 50% !important; justify-content: center; clip-path: none !important; transform: none !important;
+  background: #151515 url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; color: #ece8e1 !important; border: 2px dashed rgba(236,232,225,0.55) !important; box-shadow: 0 6px 16px rgba(0,0,0,0.7) !important; }
+body.shop-dunkel .wagen svg { width: 1.55rem; height: 1.55rem; }
+body.shop-dunkel .wagen .anzahl { position: absolute; top: -0.25rem; right: -0.25rem; width: 1.35rem; height: 1.35rem; background: #c8603a !important; color: #fff !important; font: 800 0.72rem var(--sans); border-radius: 50%; display: grid; place-items: center; }
+body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
+/* Fahrbahn-Streifen wie an Kapuze und Ärmeln, als Trenner (Nicolas 2026-11-29: „gestrichelte Linie für ein einheitliches Design“) */
+.streifen { display: block; height: 0.55rem; margin: 0.4rem calc(50% - 50vw); background: repeating-linear-gradient(90deg, #ece8e1 0 2.2rem, transparent 2.2rem 3.4rem);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.6); opacity: 0.92; }
+@media (min-width: 700px) { .streifen { margin-inline: 0; } }
+/* Zipper: Größen und Warenkorb liegen in der Tasche, aufziehen mit dem echten „161“-Zipper */
+.zip-tasche { display: grid; gap: 0.5rem; margin-top: 0.4rem; }
+.zip-leiste { position: relative; height: 2.9rem; margin: 1.4rem 0.6rem 0 0; touch-action: pan-y; }
+.zip-zaehne { position: absolute; inset: 0; background: url("/bilder/shop/zip/zaehne.png") 0 50% / auto 100% repeat-x; border-radius: 3px; box-shadow: 0 3px 8px rgba(0,0,0,0.7); }
+.zip-offen { position: absolute; left: 0; top: 0; bottom: 0; width: 0; overflow: visible; background: rgba(0,0,0,0.85); box-shadow: inset 0 0 10px #000; }
+.zip-offen::before, .zip-offen::after { content: ""; position: absolute; left: 0; right: 0; height: 50%; background: url("/bilder/shop/zip/zaehne.png") 0 0 / auto 200% repeat-x; }
+.zip-offen::before { top: -0.8rem; background-position: 0 0; }
+.zip-offen::after { bottom: -0.8rem; background-position: 0 100%; }
+.zip-zug { position: absolute; top: -0.55rem; left: 0; width: 3.1rem; height: 6.5rem; margin-left: -0.6rem; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; z-index: 2; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.8)); }
+.zip-zug img { width: 100%; height: 100%; object-fit: contain; object-position: top; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+.zip-zug:active { cursor: grabbing; }
+.zip-tipp { margin: 3.3rem 0 0; text-align: center; font: 700 0.7rem var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: #bdb7ae; text-shadow: 0 1px 2px #000; transition: opacity 0.3s; }
+.zip-inhalt { display: grid; gap: 0.9rem; max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.6s ease, opacity 0.4s ease; }
+.zip-tasche.offen .zip-inhalt { max-height: 40rem; opacity: 1; }
+.zip-tasche.offen .zip-tipp { opacity: 0; height: 0; margin: 0; }
+html.ruhig .zip-inhalt { transition: none; }
+/* Bild-Zoom */
+.zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }
+.zoom-grund[hidden] { display: none; }
+.zoom-flaeche { width: 100vw; height: 100vh; overflow: auto; display: grid; place-items: center; -webkit-overflow-scrolling: touch; }
+.zoom-flaeche img { max-width: 100vw; max-height: 100vh; object-fit: contain; cursor: zoom-in; transition: none; }
+.zoom-flaeche.gross { place-items: start; }
+.zoom-flaeche.gross img { max-width: none; max-height: none; width: 250vw; cursor: zoom-out; }
+.zoom-zu, .zoom-pfeil { position: fixed; z-index: 61; border: 0; background: rgba(20,20,20,0.75); color: #ece8e1; width: 2.8rem; height: 2.8rem; border-radius: 50%; font: 700 1.3rem var(--sans); cursor: pointer; }
+.zoom-zu { top: calc(env(safe-area-inset-top, 0px) + 0.8rem); right: 0.8rem; }
+.zoom-pfeil { top: 50%; margin-top: -1.4rem; } .zoom-pfeil.l { left: 0.6rem; } .zoom-pfeil.r { right: 0.6rem; }
+.zoom-tipp { position: fixed; z-index: 61; bottom: calc(env(safe-area-inset-bottom, 0px) + 1rem); left: 0; right: 0; text-align: center; font: 600 0.78rem var(--sans); color: #aaa; }
 </style>
-<svg class="fahrbahn" viewBox="0 0 400 1600" preserveAspectRatio="none" aria-hidden="true"><path id="fahrbahn-pfad" d="M300 -40 C 360 200, 40 300, 120 520 S 380 760, 260 980 S 20 1260, 200 1640" fill="none" stroke="#f3efe8" stroke-width="16" stroke-dasharray="70 52" stroke-linecap="butt"/></svg>
 <div class="wrap shop-wrap">
-  <section class="shop-held" aria-label="Drop 01">
-    <img src="bilder/shop/hoodie/bild_3.jpg" alt="Person im STOP-Hoodie, von hinten, in einer Halle" class="held-bild">
-    <div class="held-text">
-      <span class="kicker">Drop 01 · Nekos News</span>
-      <h1 class="schild-titel"><svg class="emblem" viewBox="0 0 200 200" aria-hidden="true">
-        <polygon class="okt" points="58.6,6 141.4,6 194,58.6 194,141.4 141.4,194 58.6,194 6,141.4 6,58.6" fill="#111" stroke="#f3efe8" stroke-width="9"/>
-        <polygon points="62,17 138,17 183,62 183,138 138,183 62,183 17,138 17,62" fill="none" stroke="#f3efe8" stroke-width="1.6" stroke-dasharray="3 3" opacity="0.55"/>
-        <text x="100" y="108" text-anchor="middle" font-family="Libre Franklin, Arial Black, sans-serif" font-weight="900" font-size="47" fill="#f3efe8" letter-spacing="0.5">STOP</text>
-        <g class="label"><rect x="50" y="124" width="100" height="40" rx="6" fill="#d9d4cc" stroke="#f3efe8" stroke-width="3"/>
-        <text x="100" y="141" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-weight="800" font-size="12.5" letter-spacing="0.6" fill="#111">F*CKING</text>
-        <text x="100" y="157" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-weight="800" font-size="12.5" letter-spacing="0.6" fill="#111">FASCISTS</text></g>
-      </svg><span class="sr">STOP – F*cking Fascists</span></h1>
-      <p>Eine klare Linie. Und die überfährt man nicht.</p>
-      <a href="#hoodie" class="held-los">Zum Hoodie</a>
-    </div>
+  <section class="shop-held" aria-label="STOP – F*cking Fascists">
+    <img src="bilder/shop/hoodie/backprint_gross.jpg" alt="Gesticktes Stoppschild „STOP – F*cking Fascists“ auf Teddy-Fleece, Nahaufnahme" class="held-bild zoombar">
   </section>
+  <span class="streifen" aria-hidden="true"></span>
   <section class="gruppe" id="shop">
     <span id="kleidung"></span>
     <article class="produkt shop-produkt" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/hoodie/back.jpg">
-      <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen"><img src="bilder/shop/hoodie/bild_1.jpg" alt="Hoodie getragen, Rückseite, auf einer Treppe" loading="eager"><img src="bilder/shop/hoodie/back.jpg" alt="Rückseite mit gesticktem Stoppschild" loading="eager"><img src="bilder/shop/hoodie/bild_2.jpg" alt="Vorderseite getragen" loading="lazy"><img src="bilder/shop/hoodie/backprint.jpg" alt="Stick in Nahaufnahme" loading="lazy"><img src="bilder/shop/hoodie/front.jpg" alt="Vorderseite mit Bauchtasche" loading="lazy"><img src="bilder/shop/hoodie/zipper.jpg" alt="Zipper" loading="lazy"><img src="bilder/shop/hoodie/aermel.jpg" alt="Tunnelzug am Ärmel" loading="lazy"></div>
+      <div class="produkt-kopf">
+        <span class="kicker">Drop 01 · Hoodie · Teddy-Fleece</span>
+        <h1 class="stick">STOP – F*cking Fascists</h1>
+        <p class="slogan-stick">Eine klare Linie. Und die überfährt man nicht.</p>
+      </div>
+      <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen"><img class="zoombar" src="bilder/shop/hoodie/bild_1.jpg" alt="Hoodie getragen, Rückseite, auf einer Treppe" loading="eager"><img class="zoombar" src="bilder/shop/hoodie/back.jpg" alt="Rückseite mit gesticktem Stoppschild" loading="eager"><img class="zoombar" src="bilder/shop/hoodie/bild_2.jpg" alt="Vorderseite getragen" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/backprint.jpg" alt="Stick in Nahaufnahme" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/front.jpg" alt="Vorderseite mit Bauchtasche" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/zipper.jpg" alt="Zipper" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/aermel.jpg" alt="Tunnelzug am Ärmel" loading="lazy"></div>
       <div class="galerie-punkte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       <div class="produkt-text">
-        <span class="kicker">Hoodie · Teddy-Fleece · Oversized</span>
-        <h2>STOP – F*cking Fascists</h2>
         <p class="story" data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis.">Die Stadt hat Regeln, über die keiner diskutiert. Am Achteck hältst du an, über die Linie fährst du nicht. Bei Faschismus sollte das genauso klar sein.</p>
         <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
-        <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div>
-        <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
-        <button type="button" class="in-korb">In den Warenkorb</button>
+        <div class="zip-tasche">
+          <div class="zip-leiste"><span class="zip-zaehne"></span><span class="zip-offen" aria-hidden="true"></span>
+            <button type="button" class="zip-zug" aria-expanded="false" aria-controls="zip-inhalt" aria-label="Aufziehen: Größe wählen und in den Warenkorb"><img src="bilder/shop/zip/zug.png" alt="" draggable="false"></button></div>
+          <p class="zip-tipp">Zipper aufziehen → Größe wählen</p>
+          <div class="zip-inhalt" id="zip-inhalt">
+            <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div>
+            <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
+            <button type="button" class="in-korb">In den Warenkorb</button>
+          </div>
+        </div>
         <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
       </div>
     </article>
+    <span class="streifen" aria-hidden="true"></span>
     <div class="bald-kopf" id="lifestyle"><span class="kicker">Als Nächstes</span></div>
     <div class="bald-reihe">
       <article class="bald-teil" id="kappe"><div class="bald-bild"><span>MENSCH.</span></div><small>Kappe · bald</small></article>

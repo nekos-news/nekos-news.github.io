@@ -55,8 +55,38 @@
   });
 })();
 
-/* Fahrbahnlinie zieht beim Scrollen mit (Nicolas 2026-11-29) */
-  (function () { var p = document.getElementById('fahrbahn-pfad'); if (!p || matchMedia('(prefers-reduced-motion: reduce)').matches || document.documentElement.classList.contains('ruhig')) return;
-    var l = p.getTotalLength(); p.style.strokeDasharray = '70 52'; var an = false;
-    function z() { an = false; var max = Math.max(1, document.documentElement.scrollHeight - innerHeight); p.style.strokeDashoffset = String(-scrollY * 0.6); p.parentNode.style.transform = 'translateY(' + (-(scrollY / max) * 18) + 'vh)'; }
-    addEventListener('scroll', function () { if (!an) { an = true; requestAnimationFrame(z); } }, { passive: true }); z(); })();
+/* Bilder antippen: groß öffnen, nochmal tippen = hineinzoomen, Pfeile/Wischen zum Blättern (Nicolas 2026-11-29) */
+(function () {
+  var bilder = Array.prototype.slice.call(document.querySelectorAll('img.zoombar')); if (!bilder.length) return;
+  var g = document.createElement('div'); g.className = 'zoom-grund'; g.hidden = true; g.setAttribute('role', 'dialog'); g.setAttribute('aria-label', 'Bild groß');
+  g.innerHTML = '<div class="zoom-flaeche"><img alt=""></div><button type="button" class="zoom-zu" aria-label="Schließen">✕</button><button type="button" class="zoom-pfeil l" aria-label="Vorheriges Bild">‹</button><button type="button" class="zoom-pfeil r" aria-label="Nächstes Bild">›</button><p class="zoom-tipp">Tippen zum Zoomen</p>';
+  document.body.appendChild(g);
+  var fl = g.querySelector('.zoom-flaeche'), im = fl.querySelector('img'), i = 0, x0 = null;
+  function zeig(n) { i = (n + bilder.length) % bilder.length; fl.classList.remove('gross'); im.src = bilder[i].currentSrc || bilder[i].src; im.alt = bilder[i].alt; }
+  function auf(n) { zeig(n); g.hidden = false; document.documentElement.classList.add('info-offen'); }
+  function zu() { g.hidden = true; document.documentElement.classList.remove('info-offen'); }
+  bilder.forEach(function (b, n) { b.addEventListener('click', function () { auf(n); }); });
+  im.addEventListener('click', function (e) { e.stopPropagation(); var r = im.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+    var gross = fl.classList.toggle('gross'); if (gross) requestAnimationFrame(function () { fl.scrollLeft = px * im.offsetWidth - innerWidth / 2; fl.scrollTop = py * im.offsetHeight - innerHeight / 2; }); });
+  g.querySelector('.zoom-zu').addEventListener('click', zu);
+  g.querySelector('.l').addEventListener('click', function () { zeig(i - 1); });
+  g.querySelector('.r').addEventListener('click', function () { zeig(i + 1); });
+  fl.addEventListener('click', function (e) { if (e.target === fl) zu(); });
+  fl.addEventListener('touchstart', function (e) { x0 = fl.classList.contains('gross') || e.touches.length > 1 ? null : e.touches[0].clientX; }, { passive: true });
+  fl.addEventListener('touchend', function (e) { if (x0 === null) return; var d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) zeig(i + (d < 0 ? 1 : -1)); x0 = null; });
+  document.addEventListener('keydown', function (e) { if (g.hidden) return; if (e.key === 'Escape') zu(); if (e.key === 'ArrowLeft') zeig(i - 1); if (e.key === 'ArrowRight') zeig(i + 1); });
+})();
+/* Zipper aufziehen (Nicolas 2026-11-29): ziehen oder antippen; ab 65 % öffnet die Tasche ganz */
+(function () {
+  var t = document.querySelector('.zip-tasche'); if (!t) return;
+  var leiste = t.querySelector('.zip-leiste'), zug = t.querySelector('.zip-zug'), offen = t.querySelector('.zip-offen'), ziehen = false, start = 0, x0 = 0, x = 0;
+  function breite() { return leiste.clientWidth - 30; }
+  function setze(v, weich) { x = Math.max(0, Math.min(breite(), v)); zug.style.transition = offen.style.transition = weich ? 'left 0.45s ease, width 0.45s ease' : 'none'; zug.style.left = x + 'px'; offen.style.width = x + 'px'; }
+  function auf() { t.classList.add('offen'); zug.setAttribute('aria-expanded', 'true'); setze(breite(), true); }
+  zug.addEventListener('pointerdown', function (e) { ziehen = true; start = e.clientX; x0 = x; zug.setPointerCapture(e.pointerId); e.preventDefault(); });
+  zug.addEventListener('pointermove', function (e) { if (!ziehen) return; setze(x0 + e.clientX - start, false); if (x / breite() > 0.65) t.classList.add('offen'); });
+  zug.addEventListener('pointerup', function (e) { if (!ziehen) return; ziehen = false; var bewegt = Math.abs(e.clientX - start) > 6;
+    if (!bewegt || x / breite() > 0.65) auf(); else if (!t.classList.contains('offen')) setze(0, true); });
+  zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); auf(); } });
+  addEventListener('resize', function () { if (t.classList.contains('offen')) setze(breite(), false); });
+})();
