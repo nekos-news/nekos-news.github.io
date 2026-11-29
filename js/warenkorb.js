@@ -109,5 +109,23 @@
   zug.addEventListener('focus', function () { zug.blur(); });  /* kein Springen durch Fokus-Scrollen */
   zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); oeffnen(); } });
   addEventListener('resize', function () { if (!fertig) setze(x); });
-  if (/^#(sticker|pins|kratzer|lifestyle)$/.test(location.hash)) { fertig = true; z.classList.add('offen', 'fertig'); hinter.classList.add('da'); document.body.classList.add('zip-auf'); }
+  if (/^#(sticker|pins|kratzer|lifestyle)$/.test(location.hash)) { fertig = true; setze(t.clientWidth - 26); z.classList.add('offen', 'fertig'); hinter.classList.add('da'); document.body.classList.add('zip-auf'); }
+})();
+/* Galerie am Desktop: Pfeile und mit der Maus ziehen (Nicolas 2026-11-29) */
+(function () {
+  document.querySelectorAll('.tasche-inhalt .galerie').forEach(function (g) {
+    var box = g.parentElement, l = document.createElement('button'), r = document.createElement('button');
+    l.type = r.type = 'button'; l.className = 'gal-pfeil l'; r.className = 'gal-pfeil r'; l.textContent = '‹'; r.textContent = '›'; l.setAttribute('aria-label', 'Vorheriges Bild'); r.setAttribute('aria-label', 'Nächstes Bild');
+    box.appendChild(l); box.appendChild(r);
+    function schritt() { var b = g.querySelector('img'); return b ? b.getBoundingClientRect().width + 10 : g.clientWidth * 0.8; }
+    function stand() { l.disabled = g.scrollLeft < 5; r.disabled = g.scrollLeft > g.scrollWidth - g.clientWidth - 5; }
+    l.addEventListener('click', function () { g.scrollBy({ left: -schritt(), behavior: 'smooth' }); });
+    r.addEventListener('click', function () { g.scrollBy({ left: schritt(), behavior: 'smooth' }); });
+    g.addEventListener('scroll', function () { requestAnimationFrame(stand); }, { passive: true }); addEventListener('resize', stand); setTimeout(stand, 300);
+    var x0 = null, s0 = 0, bewegt = false;
+    g.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') return; x0 = e.clientX; s0 = g.scrollLeft; bewegt = false; });
+    addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0; if (Math.abs(d) > 5) { bewegt = true; g.classList.add('zieht'); } if (bewegt) g.scrollLeft = s0 - d; });
+    addEventListener('pointerup', function () { if (x0 === null) return; x0 = null; if (bewegt) { g.classList.remove('zieht'); var b = schritt(); g.scrollTo({ left: Math.round(g.scrollLeft / b) * b, behavior: 'smooth' }); } });
+    g.addEventListener('click', function (e) { if (bewegt) { e.stopPropagation(); e.preventDefault(); bewegt = false; } }, true);
+  });
 })();

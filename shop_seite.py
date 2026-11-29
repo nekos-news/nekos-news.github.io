@@ -58,7 +58,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=7" defer></script>
+  <script src="/js/warenkorb.js?v=8" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -184,6 +184,16 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.7s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
 @keyframes faellt { from { opacity: 0; } to { opacity: 1; } }
 html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip.da, html.ruhig .zipper.offen .klappe { animation: none !important; }
+/* Pfeile für die Galerie, vor allem am Desktop (Nicolas 2026-11-29) */
+.gal-pfeil { position: absolute; z-index: 1; top: calc(0.6rem + min(var(--vb, 100vw), 32rem) / 2); margin-top: -1.6rem; width: 3.2rem; height: 3.2rem; border-radius: 50%; border: 2px dashed rgba(236,232,225,0.6);
+  background: #111 url("/bilder/shop/teddy.jpg") 0 0 / 200px; color: #ece8e1; font: 700 1.6rem/1 var(--sans); cursor: pointer; box-shadow: 0 6px 14px rgba(0,0,0,0.7); transition: opacity 0.2s, transform 0.15s; }
+.gal-pfeil:hover { transform: scale(1.08); }
+.gal-pfeil.l { left: max(0.8rem, calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2 - 4rem)); }
+.gal-pfeil.r { right: 0.8rem; }
+.gal-pfeil[disabled] { opacity: 0; pointer-events: none; }
+@media (hover: none) and (pointer: coarse) { .gal-pfeil { display: none; } }
+.galerie.zieht { cursor: grabbing; scroll-snap-type: none !important; }
+.galerie.zieht img { pointer-events: none; }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }
 .zoom-grund[hidden] { display: none; }
