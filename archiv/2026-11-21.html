@@ -1345,7 +1345,6 @@ details.mehr summary { border: 0 !important; color: var(--creme) !important; bac
 details.mehr[open] summary { transform: rotate(0.8deg); }
 html.kontrast details.mehr summary { background: #000 !important; color: #fff !important; }
 /* Unter „Heute“ / „Diese Woche“: wie viele Meldungen und wie lange zum Hören (2026-11-28) */
-.zettel-info { justify-self: center; margin: -0.9rem 0 0.2rem; font: 700 0.72rem var(--maschine); letter-spacing: 0.04em; color: var(--creme); opacity: 0.8; text-align: center; }
 /* längerer Knopftext („Alle heutigen Artikel abspielen“) bricht auf schmalen Handys zweizeilig um statt überzustehen */
 .leiste { width: max-content; max-width: calc(100vw - 2rem); }   /* fest bei left:50% schrumpfte die Leiste auf die halbe Breite */
 #btn-lesen:not(.symbol) { white-space: normal !important; width: auto !important; flex: 0 1 auto !important; min-width: 0 !important; max-width: min(19rem, calc(100vw - 6.5rem)) !important; font-size: 0.8rem !important; line-height: 1.15 !important; text-align: left; padding-block: 0.5rem 0.45rem !important; }
@@ -2582,16 +2581,6 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
 })();
 /* Rubrik: nur das Datum behalten, wenn eins dransteht (Woche/Monat/Jahr), sonst ausgeblendet (2026-11-28) */
 (function () { document.querySelectorAll('article .rubrik').forEach(function (r) { var m = r.textContent.match(/(\d{1,2}\.\d{1,2}\.)\s*$/); if (m) { r.textContent = m[1]; r.classList.add('nur-datum'); } }); })();
-/* Info unter dem ersten Gruppen-Zettel (2026-11-28; Abschied entfernt 2026-11-29) */
-(function () {
-  var wrap = document.querySelector('.wrap[data-datum]') || (document.getElementById('liste') && document.getElementById('liste').closest('.wrap')); if (!wrap) return;
-  var arts = wrap.querySelectorAll('section.gruppe > article[id], .w-folie > article[id]'), z = wrap.querySelector('section.gruppe .zettel'); if (!arts.length || !z) return;
-  var info = document.createElement('p'); info.className = 'zettel-info'; z.insertAdjacentElement('afterend', info);
-  var ids = Array.prototype.map.call(arts, function (a) { return a.id; }), dauer = {};
-  function zeigen() { var sum = 0, n = 0; ids.forEach(function (i) { if (dauer[i]) { sum += dauer[i]; n++; } });
-    info.textContent = arts.length + ' Meldungen' + (n ? ' · ' + Math.max(1, Math.round(sum / 60)) + ' Min. zum Hören' : ''); }
-  zeigen(); addEventListener('mz-dauer', function (e) { if (ids.indexOf(e.detail.id) >= 0 && isFinite(e.detail.s)) { dauer[e.detail.id] = e.detail.s; zeigen(); } });
-})();
 </script>
 </body>
 </html>
