@@ -1537,7 +1537,9 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 .start-shop2 .ausschnitt { background-color: #0b0b0c !important; background-image: none !important; }
 
 /* Shop-Menü: nur der aktuelle Drop (Nicolas 2026-11-29) */
-.news-wahl a.drop-link { display: grid; gap: 0.15rem; }
+.news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { display: grid; place-items: center; width: 9rem; height: 9rem; padding: 0.8rem !important; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 160px !important; box-shadow: inset 0 0 14px rgba(0,0,0,0.8); }
+.news-wahl a.drop-link img { width: 100%; height: auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.7)); }
+.news-wahl a.drop-link::after { content: none !important; }
 .news-wahl a.drop-link small { font: 700 0.6rem var(--sans); letter-spacing: 0.16em; color: var(--rost); }
 .news-wahl a.drop-link[aria-current] small { color: var(--creme); opacity: 0.8; }
 .news-wahl a.drop-link[aria-current]::after { content: none; }
@@ -1680,7 +1682,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 <div class="news shop-menue">
     <button class="news-knopf" type="button" aria-expanded="false">Shop ▾</button>
     <div class="news-wahl">
-      <a href="/shop.html" class="drop-link"><small>Drop 01</small>STOP – F*cking Fascists</a>
+      <a href="/shop.html" class="drop-link" aria-label="STOP – F*cking Fascists ansehen"><img src="/bilder/shop/stop_patch.png" alt="" width="120" height="120"></a>
     </div>
   </div>
 </div>
@@ -1715,7 +1717,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
     <a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a>
     <a href="/wahlen.html#wahltest">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     <b class="menue-kopf">Shop</b>
-    <a href="/shop.html">Drop 01 · STOP – F*cking Fascists</a>
+    <a href="/shop.html">STOP – F*cking Fascists</a>
     <span class="menue-klein"><a href="/datenschutz.html">Datenschutz</a> · <a href="/impressum.html">Impressum</a></span>
   </nav>
 </div>
@@ -1840,8 +1842,8 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
 @keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
 .zipper.offen .zip-zug { animation: none; }
-.zipper.offen .reihe-zu { display: none; }
-.zipper.offen .reihe-oben { width: 100%; }
+.zipper.offen .reihe-zu { left: 0 !important; background-position: 0 50% !important; }  /* offen: ganze Zahnreihe sichtbar, nicht nur die obere Hälfte */
+.zipper.offen .reihe-oben { display: none; }
 .zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
 .zip-zug img.koerper { top: 0; height: 32%; z-index: 2; }
 .zip-zug img.lasche { top: 22%; height: 78%; z-index: 1; transform-origin: 50% 2%; will-change: transform; }  /* nur der Anhänger schwingt (Nicolas 2026-11-29) */  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
@@ -1860,6 +1862,10 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
 @media (hover: none) and (pointer: coarse) { .gal-pfeil { display: none; } }
 .galerie.zieht { cursor: grabbing; scroll-snap-type: none !important; }
 .galerie.zieht img { pointer-events: none; }
+.groessen-tabelle { margin-top: -0.2rem; }
+.groessen-tabelle summary { cursor: pointer; font: 700 0.75rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #bdb7ae; text-decoration: underline dashed rgba(236,232,225,0.4); text-underline-offset: 4px; list-style: none; }
+.groessen-tabelle summary::-webkit-details-marker { display: none; }
+.groessen-tabelle p { margin: 0.5rem 0 0; font: 400 0.85rem/1.5 var(--sans); color: #d8d2c9; }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }
 .zoom-grund[hidden] { display: none; }
@@ -1900,6 +1906,7 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
           <p class="story" data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis.">Die Stadt hat Regeln, über die keiner diskutiert. Am Achteck hältst du an, über die Linie fährst du nicht. Bei Faschismus sollte das genauso klar sein.</p>
           <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
           <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div>
+          <details class="groessen-tabelle"><summary>Größentabelle</summary><p>Kommt, sobald die genauen Maße feststehen.</p></details>
           <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
           <button type="button" class="in-korb">In den Warenkorb</button>
           <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
@@ -1915,7 +1922,7 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
     </article>
   </section>
   <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>
-  <script src="/js/warenkorb.js?v=10" defer></script>
+  <script src="/js/warenkorb.js?v=11" defer></script>
 </div>
 <!-- AUSGABE-ENDE -->
 

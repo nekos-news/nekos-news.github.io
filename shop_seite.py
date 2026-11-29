@@ -43,6 +43,7 @@ def inhalt():
           <p class="story" data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis.">Die Stadt hat Regeln, über die keiner diskutiert. Am Achteck hältst du an, über die Linie fährst du nicht. Bei Faschismus sollte das genauso klar sein.</p>
           <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
           <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span>{GROESSEN}</div>
+          <details class="groessen-tabelle"><summary>Größentabelle</summary><p>Kommt, sobald die genauen Maße feststehen.</p></details>
           <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
           <button type="button" class="in-korb">In den Warenkorb</button>
           <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
@@ -58,7 +59,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=10" defer></script>
+  <script src="/js/warenkorb.js?v=11" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -179,8 +180,8 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
 @keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
 .zipper.offen .zip-zug { animation: none; }
-.zipper.offen .reihe-zu { display: none; }
-.zipper.offen .reihe-oben { width: 100%; }
+.zipper.offen .reihe-zu { left: 0 !important; background-position: 0 50% !important; }  /* offen: ganze Zahnreihe sichtbar, nicht nur die obere Hälfte */
+.zipper.offen .reihe-oben { display: none; }
 .zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
 .zip-zug img.koerper { top: 0; height: 32%; z-index: 2; }
 .zip-zug img.lasche { top: 22%; height: 78%; z-index: 1; transform-origin: 50% 2%; will-change: transform; }  /* nur der Anhänger schwingt (Nicolas 2026-11-29) */  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
@@ -199,6 +200,10 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
 @media (hover: none) and (pointer: coarse) { .gal-pfeil { display: none; } }
 .galerie.zieht { cursor: grabbing; scroll-snap-type: none !important; }
 .galerie.zieht img { pointer-events: none; }
+.groessen-tabelle { margin-top: -0.2rem; }
+.groessen-tabelle summary { cursor: pointer; font: 700 0.75rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: #bdb7ae; text-decoration: underline dashed rgba(236,232,225,0.4); text-underline-offset: 4px; list-style: none; }
+.groessen-tabelle summary::-webkit-details-marker { display: none; }
+.groessen-tabelle p { margin: 0.5rem 0 0; font: 400 0.85rem/1.5 var(--sans); color: #d8d2c9; }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }
 .zoom-grund[hidden] { display: none; }
