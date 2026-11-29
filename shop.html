@@ -1947,19 +1947,8 @@ function mzVideoZeit(code, i) {
   shop.innerHTML = '<h2 class="zettel">Neu im Shop</h2><div class="shop-leiste">' + WAREN.map(function (w) {
     return '<a class="ware" href="/shop.html#' + w[0] + '"><span class="bild"><img src="/bilder/shop/' + w[3] + '.png" alt="" loading="lazy"><span class="stempel-bald">bald!</span></span><span class="zeile">' + w[1] + ' <i>' + w[2] + '</i></span></a>'; }).join('') +
     '<a class="ware alle" href="/shop.html"><b>Zum Shop →</b></a></div>';
-  /* „Was du hier machen kannst“: erklärt die Seite, statt nur zu verlinken (4. Fassung 2026-11-29, Nicolas: Widgets/Streifen „kacke“, soll erklären, was alles geht) */
-  var TUN = [['/heute', 'Nachrichten hören statt lesen', 'Jeden Morgen neu, kurz erklärt, auch zum Anhören', 'Heute'],
-    ['/wahlen.html#bundestag', 'Verstehen, wer dich regiert', 'Bundestag und alle 16 Länder, einfach zum Antippen', 'Wahlen'],
-    ['/wahlen.html#wahltest', 'Rausfinden, was zu dir passt', 'Werte-Test mit Alltagsfragen, ca. 10 Minuten', 'Test'],
-    ['/woche.html', 'Die Woche nachholen', 'Die wichtigsten Meldungen der letzten 7 Tage', '7 Tage'],
-    ['/shop.html', 'Klamotten mit Haltung', 'Hoodie, Kappe und Sticker, bald bestellbar', 'Shop'],
-    ['/neko.html', 'Wissen, wer dahintersteckt', 'Wer Neko ist und warum es diese Seite gibt', 'Über mich']];
-  var wege = document.createElement('section'), art = (location.search.match(/wege=(\w)/) || [])[1] || 'a';
-  wege.className = 'gruppe start-block start-wege wege-' + art;
-  wege.innerHTML = '<h2 class="zettel">Was du hier machen kannst</h2>' + (art === 'b'
-    ? '<div class="notiz" role="list">' + TUN.map(function (t) { return '<a role="listitem" class="tun" href="' + t[0] + '"><span class="haken" aria-hidden="true"></span><span><b>' + t[1] + '</b><small>' + t[2] + '</small></span></a>'; }).join('') + '</div>'
-    : '<article class="papier riss inhalt"><span class="inhalt-kopf">In dieser Zeitung</span><ol>' + TUN.map(function (t) { return '<li><a href="' + t[0] + '"><span class="it"><b>' + t[1] + '</b><small>' + t[2] + '</small></span><span class="leiter" aria-hidden="true"></span><span class="ziel">' + t[3] + ' →</span></a></li>'; }).join('') + '</ol></article>');
-  if (fuss) { wrap.insertBefore(shop, fuss); wrap.insertBefore(wege, fuss); } else { wrap.appendChild(shop); wrap.appendChild(wege); }
+  /* Wegweiser-Abschnitt (Widgets, Streifen, „Was du hier machen kannst“) auf Wunsch Nicolas 2026-11-29 ganz entfernt */
+  if (fuss) wrap.insertBefore(shop, fuss); else wrap.appendChild(shop);
 })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
 (function () {
