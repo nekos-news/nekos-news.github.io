@@ -1366,6 +1366,24 @@ html.kontrast.leicht article .einfach > b.ki-zsf { color: #000 !important; }
 html.kontrast .archiv-info, html.kontrast .archiv-info a { color: #fff !important; }
 html.kontrast article .quelle a { border: 0 !important; background: none !important; padding: 0 !important; }
 html.gross .kurz .neko-wrap { width: 8.5rem !important; top: -3.2rem !important; }   /* Größer: Neko bleibt gleich groß, damit die Überschrift Platz hat */
+/* „Heute“ führt ins Archiv */
+h2.zettel a.zettel-link { color: inherit !important; text-decoration: none !important; display: inline-flex; align-items: baseline; gap: 0.35em; }
+h2.zettel a.zettel-link .pfeil { font-size: 0.9em; opacity: 0.75; transform: translateY(-0.04em); }
+h2.zettel a.zettel-link:focus-visible { outline: 2px solid var(--creme); outline-offset: 4px; }
+/* Wahlen im News-Menü (2026-11-29) */
+a[href="/wahlen.html"] { display: none !important; }   /* VORLÄUFIG bis die Wahlen-Seite online ist */
+.news-wahl a:nth-child(6) { background-color: var(--rost); color: var(--creme); transition-delay: 0.25s; }
+.news-wahl a.wahlen-link .hand-rot { color: var(--creme) !important; margin-left: 0.7rem; transform: rotate(-3deg) translateY(-0.18rem); }
+/* Leisten-Symbole gezeichnet statt Schriftzeichen: fetter und genau mittig (Wunsch Nicolas 2026-11-29) */
+.leiste .ikon { display: block; width: 1.45rem; height: 1.45rem; margin: auto; flex: none; filter: drop-shadow(0 1px 0 rgba(0,0,0,0.25)); }
+#btn-zurueck, #btn-naechster, #btn-lesen.symbol, .leiste .hoch { display: inline-flex !important; align-items: center !important; justify-content: center !important;
+  width: 2.9rem !important; min-width: 2.9rem !important; height: 2.6rem !important; padding: 0 !important; line-height: 1 !important; -webkit-text-stroke: 0 !important; color: var(--creme) !important; }
+#btn-zurueck[hidden], #btn-naechster[hidden], #btn-lesen[hidden] { display: none !important; }
+.leiste .hoch .ikon { width: 1.45rem; height: 1.45rem; }
+html body #btn-zurueck, html body #btn-naechster { background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; }   /* gleiche Rasterfläche wie Play und Hoch */
+html.kontrast body #btn-zurueck, html.kontrast body #btn-naechster { background-image: none !important; }
+html.kontrast .leiste .ikon { filter: none; }
+html.kontrast #btn-zurueck, html.kontrast #btn-naechster, html.kontrast #btn-lesen.symbol, html.kontrast .leiste .hoch { color: #fff !important; }
 </style>
 </head>
 <body>
@@ -1469,13 +1487,13 @@ html.gross .kurz .neko-wrap { width: 8.5rem !important; top: -3.2rem !important;
 <div class="news neko-menue">
     <button class="news-knopf" type="button" aria-expanded="false">Neko ▾</button>
     <div class="news-wahl">
-      <a href="/neko.html#neko">Über mich</a><a href="/neko.html#content">Videos</a><a href="/neko.html#faq">FAQ<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+      <a href="/neko.html#neko">Über mich</a><a href="/neko.html#content">Videos</a><a href="/neko.html#faq">FAQ</a>
     </div>
   </div>
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <a href="/">Heute</a><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a><a href="/archiv/">Archiv</a>
+      <a href="/">Heute</a><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a><a href="/archiv/">Archiv</a><a href="/wahlen.html" class="wahlen-link">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1504,13 +1522,14 @@ html.gross .kurz .neko-wrap { width: 8.5rem !important; top: -3.2rem !important;
     <b class="menue-kopf">Neko</b>
     <a href="/neko.html#neko">Über mich</a>
     <a href="/neko.html#content">Videos</a>
-    <a href="/neko.html#faq">FAQ<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+    <a href="/neko.html#faq">FAQ</a>
     <b class="menue-kopf">News</b>
     <a href="/">Heute</a>
     <a href="/woche.html">Diese Woche</a>
     <a href="/monat.html">Dieser Monat</a>
     <a href="/jahr.html">Dieses Jahr</a>
     <a href="/archiv/">Archiv</a>
+    <a href="/wahlen.html">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     <b class="menue-kopf">Shop</b>
     <a href="/shop.html">Alle Produkte</a>
     <a href="/shop.html#kleidung">Kleidung</a>
@@ -1534,11 +1553,11 @@ html.gross .kurz .neko-wrap { width: 8.5rem !important; top: -3.2rem !important;
 <!-- AUSGABE-ENDE -->
 
 <div class="leiste" aria-label="Vorlesen und Navigation">
-  <button id="btn-zurueck" type="button" hidden aria-label="Vorheriger Artikel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><rect x="4" y="5" width="3" height="14" fill="currentColor"/><path d="M20 5v14L8.5 12z" fill="currentColor"/></svg></button>
+  <button id="btn-zurueck" type="button" hidden aria-label="Vorheriger Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/><path d="M20 6.2v11.6a1.1 1.1 0 0 1-1.72.9l-8.5-5.8a1.1 1.1 0 0 1 0-1.8l8.5-5.8A1.1 1.1 0 0 1 20 6.2z" fill="currentColor"/></svg></button>
   <button id="btn-lesen" type="button" hidden>&#x25B6;&#xFE0E; Alles anhören</button>
-  <button id="btn-naechster" type="button" hidden aria-label="Nächster Artikel"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 5v14l11.5-7z" fill="currentColor"/><rect x="17" y="5" width="3" height="14" fill="currentColor"/></svg></button>
+  <button id="btn-naechster" type="button" hidden aria-label="Nächster Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.2v11.6a1.1 1.1 0 0 0 1.72.9l8.5-5.8a1.1 1.1 0 0 0 0-1.8l-8.5-5.8A1.1 1.1 0 0 0 4 6.2z" fill="currentColor"/><rect x="16.4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/></svg></button>
   <span class="status" id="lese-status" aria-live="polite"></span>
-  <button type="button" class="hoch" aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+  <button type="button" class="hoch" aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6V5.4M5.6 11.6 12 5.2l6.4 6.4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 
 <script>
@@ -1862,8 +1881,8 @@ function mzVideoZeit(code, i) {
      ⏮ bei der ersten Meldung = von vorn. Nur das automatische Weiterlaufen bei „Alles anhören“ überspringt schon Gehörtes. */
   function nochEiner() { return pos >= 0 && pos + 1 < liste.length; }
   function knoepfeLeiste() { zurueckBtn.hidden = pos < 0; naechsterBtn.hidden = pos < 0; naechsterBtn.disabled = !nochEiner(); }
-  function zeigeLaeuft() { btn.textContent = 'Ⅱ'; btn.classList.add('symbol'); btn.setAttribute('aria-label', 'Pause'); knoepfeLeiste(); }
-  function zeigePause() { btn.textContent = '\u25B6\uFE0E'; btn.classList.add('symbol'); btn.setAttribute('aria-label', 'Weiter'); knoepfeLeiste(); }
+  function zeigeLaeuft() { btn.innerHTML = '<svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><rect x="5.6" y="4.8" width="4.6" height="14.4" rx="1.4" fill="currentColor"/><rect x="13.8" y="4.8" width="4.6" height="14.4" rx="1.4" fill="currentColor"/></svg>'; btn.classList.add('symbol'); btn.setAttribute('aria-label', 'Pause'); knoepfeLeiste(); }
+  function zeigePause() { btn.innerHTML = '<svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7.2 5.6v12.8a1.1 1.1 0 0 0 1.68.93l10.1-6.4a1.1 1.1 0 0 0 0-1.86L8.88 4.67A1.1 1.1 0 0 0 7.2 5.6z" fill="currentColor"/></svg>'; btn.classList.add('symbol'); btn.setAttribute('aria-label', 'Weiter'); knoepfeLeiste(); }
   var teile = Array.prototype.slice.call(document.querySelectorAll('#kurz, article[id]'));
   function knoepfe(aktiv) { liste.forEach(function (x, i) { x.knopf.setAttribute('aria-pressed', i === aktiv); x.knopf.setAttribute('aria-label', i === aktiv ? 'Pause' : 'Anhören'); x.el.classList.toggle('liest', i === aktiv); }); }
   function stimme() { clearTimeout(dingUhr); dingt = false; var x = liste[pos]; if (!x) return; startZeit = Date.now(); player.src = url(x); player.play().catch(function () {}); }
@@ -2494,6 +2513,9 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
 })();
 /* Rubrik: nur das Datum behalten, wenn eins dransteht (Woche/Monat/Jahr), sonst ausgeblendet (2026-11-28) */
 (function () { document.querySelectorAll('article .rubrik').forEach(function (r) { var m = r.textContent.match(/(\d{1,2}\.\d{1,2}\.)\s*$/); if (m) { r.textContent = m[1]; r.classList.add('nur-datum'); } }); })();
+/* „Heute“-Zettel antippen = Archiv (Wunsch Nicolas 2026-11-29: nicht erst über das Menü oben) */
+(function () { document.querySelectorAll('h2.zettel').forEach(function (h) { if (h.textContent.trim() !== 'Heute' || h.querySelector('a')) return;
+  h.innerHTML = '<a class="zettel-link" href="/archiv/" title="Zum Archiv: frühere Ausgaben">Heute<span class="pfeil" aria-hidden="true">›</span></a>'; }); })();
 </script>
 </body>
 </html>

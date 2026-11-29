@@ -137,7 +137,7 @@ PATREON = "https://www.patreon.com/Nekos_News"  # Link zu Nekos Patreon (von Nic
 FOLGEN_TIPP = '<span class="folgen-tipp" aria-hidden="true"><span>Folgen!</span><svg viewBox="0 0 40 40"><path d="M6 6 C 10 18, 18 28, 31 34 M31 34 L22 34.5 M31 34 L28.5 25.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
 
 # Werte-Test (2026-11-09): erst online, wenn Nicolas die Partei-Werte in daten/parteien.json freigegeben hat
-WERTETEST = True  # Nicolas 2026-11-09: als erste FAQ-Frage „Was soll ich wählen? (interaktiv)“
+WERTETEST = False  # 2026-11-29: Test ist auf die Wahlen-Seite umgezogen (Wunsch Nicolas); vorher erste FAQ-Frage
 WERTETEST_HTML = '''      <details class="faq-frage werte-frage"><summary><span>Was soll ich wählen?<span class="hand-rot">interaktiv!</span></span></summary>
         <p>39 Fragen: Alltagsszenen statt Politik-Thesen, dazu echte Zitate aus der Politik, bei denen du erst nach deiner Antwort erfährst, wer sie gesagt hat. Du antwortest nur mit Regler oder Ja/Nein und siehst am Ende, was dir wirklich wichtig ist und welche Parteien von ihren Grundwerten her zu dir passen könnten. Dauert ca. 10 Minuten, deine Antworten bleiben auf deinem Gerät.</p>
         <button type="button" class="werte-los" data-wertetest>Test starten</button>
@@ -198,7 +198,7 @@ def datenschutz():
     abschnitte = [
         ("Kurz gesagt", "Diese Seite setzt keine Cookies, nutzt kein Tracking und keine Analyse-Werkzeuge. Schriften, Bilder und Audios liegen auf dieser Seite selbst. Daten an Dritte gehen nur, wenn du selbst etwas antippst, das ausdrücklich zu einem anderen Anbieter führt."),
         ("Verantwortlich", "Verantwortlich für diese Seite ist der Betreiber, siehe Impressum. Kontakt: <a href=\"mailto:neko.anfragen@gmail.com\">neko.anfragen@gmail.com</a>."),
-        ("Hosting", "Die Seite und die Audiodateien liegen bei Cloudflare Pages (Cloudflare Inc., USA). Wer noch die alte Adresse nekos-news.github.io aufruft, wird über GitHub Pages (GitHub Inc., USA) einmal hierher weitergeleitet. Beim Aufruf verarbeiten diese Anbieter technisch nötige Daten wie IP-Adresse, Zeitpunkt und aufgerufene Datei, um die Seite auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, funktionierenden Seite). Für die Übermittlung in die USA stützen sich die Anbieter auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln."),
+        ("Hosting", "Die Seite und die Audiodateien liegen bei Cloudflare Pages (Cloudflare Inc., USA). Beim Aufruf verarbeitet Cloudflare technisch nötige Daten wie IP-Adresse, Zeitpunkt und aufgerufene Datei, um die Seite auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren, funktionierenden Seite). Für die Übermittlung in die USA stützt sich Cloudflare auf das EU-US Data Privacy Framework bzw. Standardvertragsklauseln."),
         ("Einstellungen im Browser", "Was du im Hilfe-Menü einstellst (z. B. Größer, Kontrast, Migräne-Modus) und ob du das Intro schon gesehen hast, wird nur in deinem eigenen Browser gespeichert (localStorage/sessionStorage) und nicht an uns übertragen. Das ist für die von dir gewünschte Funktion unbedingt nötig (§ 25 Abs. 2 Nr. 2 TDDDG). Du kannst es jederzeit in deinem Browser löschen."),
         ("YouTube-Video (Gen Z)", "Das Gameplay-Video im Hilfe-Menü lädt erst, wenn du nach einem Hinweis auf „Video laden“ tippst. Dann wird es über youtube-nocookie.com von Google Ireland Ltd. geladen; dabei gehen Daten wie deine IP-Adresse an Google, auch in die USA. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), die du durch das Antippen erteilst. Schließt du das Fenster, wird nichts weiter geladen."),
         ("Links zu anderen Seiten", "Links zu Instagram, TikTok, YouTube und zu den Originalartikeln der Medien führen auf deren Seiten. Erst dort gelten deren Datenschutzregeln."),
@@ -228,6 +228,98 @@ def impressum():
     seite(inhalt, "Impressum", "impressum.html")
     ohne_ki("impressum.html")
 
+WAHLEN_CSS = """<style>
+/* Wahlen-Seite (2026-11-29) */
+#wahlen .papier { overflow: visible; }
+#wahlen h3 { margin-bottom: 0.5rem; }
+.wahl-laedt { color: var(--creme); text-align: center; font: 600 0.9rem var(--sans); }
+.wahltest-karte { text-align: center; }
+.wahltest-karte p { text-align: left; }
+.wahltest-karte .werte-los { margin: 0.6rem auto 0.2rem; }
+.wahltest-karte .werte-hinweis { font-size: 0.74rem; color: var(--mittelgrau); }
+.halbkreis { display: block; width: 100%; max-width: 30rem; margin: 0.2rem auto 0.4rem; overflow: visible; }
+.halbkreis circle { transition: opacity 0.25s; }
+.halbkreis.fokus circle:not(.an) { opacity: 0.18; }
+.hk-zahl { font: 800 7px var(--serif); fill: var(--anthrazit); }
+.hk-klein { font: 600 2.6px var(--sans); fill: var(--mittelgrau); letter-spacing: 0.05px; }
+.chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; margin: 0.5rem 0 0.7rem; }
+.partei-chip { --pf: #888; border: 0; cursor: pointer; font: 800 0.74rem var(--sans); letter-spacing: 0.03em; color: #fff; background: var(--pf); padding: 0.38rem 0.6rem 0.34rem;
+  transform: rotate(-1deg); filter: drop-shadow(1px 2px 0 rgba(46,43,42,0.35)); background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; }
+.partei-chip:nth-child(even) { transform: rotate(1.2deg); }
+.partei-chip b { font-weight: 900; margin-left: 0.25rem; opacity: 0.9; }
+.partei-chip.hell { color: var(--anthrazit); }
+.wahl-zeile { margin: 0.35rem 0; }
+.wahl-zeile.klein { font-size: 0.86rem; color: var(--mittelgrau); }
+.wahl-hinweis { border-left: 3px solid var(--rost); padding-left: 0.6rem; font-size: 0.9rem; }
+.einfach-hinweis { display: none; }
+html.leicht .einfach-hinweis { display: block; font-weight: 600; }
+.ansicht-wahl { display: flex; justify-content: center; gap: 0.4rem; margin: 0.2rem 0 0.8rem; }
+.ansicht-wahl button { border: 2px solid var(--anthrazit); background: none; font: 800 0.74rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; padding: 0.4rem 0.65rem; cursor: pointer; color: var(--anthrazit); }
+.ansicht-wahl button[aria-pressed="true"] { background: var(--anthrazit); color: var(--creme); }
+.karte { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0.35rem; max-width: 20rem; margin: 0 auto; }
+.kachel { --kf: #888; aspect-ratio: 1; border: 0; cursor: pointer; position: relative; background: var(--kf); color: #fff; font: 900 0.95rem var(--sans); letter-spacing: 0.02em;
+  background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; filter: drop-shadow(1px 2px 0 rgba(46,43,42,0.35)); display: grid; place-items: center; transition: transform 0.2s; }
+.kachel.hell { color: var(--anthrazit); }
+.kachel:nth-child(3n) { transform: rotate(1.5deg); } .kachel:nth-child(3n+1) { transform: rotate(-1.2deg); }
+.kachel.gewaehlt { outline: 3px solid var(--anthrazit); outline-offset: 2px; transform: scale(1.08) rotate(-2deg); z-index: 2; }
+.kachel .streifen { position: absolute; left: 12%; right: 12%; bottom: 10%; display: flex; gap: 2px; height: 0.32rem; }
+.kachel .streifen i { flex: 1; border: 1px solid rgba(255,255,255,0.85); }
+#karte-legende { margin-top: 0.8rem; }
+#land-info { margin-top: 0.9rem; border-top: 2px dashed rgba(46,43,42,0.35); padding-top: 0.8rem; }
+.balken-liste { display: grid; gap: 0.3rem; margin: 0.5rem 0 0.6rem; }
+.balken-zeile { display: grid; grid-template-columns: 6.2rem 1fr auto; align-items: center; gap: 0.5rem; border: 0; background: none; padding: 0; cursor: pointer; text-align: left; font: 700 0.82rem var(--sans); color: var(--anthrazit); }
+.bz-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bz-balken { height: 0.85rem; background: rgba(46,43,42,0.08); }
+.bz-balken i { display: block; height: 100%; background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; }
+.bz-zahl { font: 800 0.8rem var(--maschine); text-align: right; min-width: 4.4rem; }
+.bz-zahl small { display: block; font: 600 0.66rem var(--sans); color: var(--mittelgrau); }
+#partei-info { position: sticky; bottom: 4.6rem; z-index: 4; border-left: 6px solid var(--pf); }
+#partei-info .zu { position: absolute; top: 0.6rem; right: 0.7rem; border: 0; background: none; font-size: 1.1rem; cursor: pointer; color: var(--anthrazit); }
+#partei-info h3 { display: flex; align-items: center; gap: 0.5rem; padding-right: 2rem; }
+.pf-punkt { width: 0.9rem; height: 0.9rem; border-radius: 50%; background: var(--pf); flex: none; }
+.wahl-quelle { margin-top: 0.7rem !important; font-size: 0.72rem; }
+#wahl-stand { display: block; text-align: center; color: var(--creme); opacity: 0.8; font: 700 0.72rem var(--maschine); margin: -0.6rem 0 0.4rem; }
+html.kontrast .partei-chip, html.kontrast .kachel { outline: 2px solid #fff; }
+html.kontrast .hk-zahl { fill: #000; }
+html.ruhig .kachel, html.ruhig .partei-chip { transform: none !important; transition: none; }
+@media (min-width: 760px) { .karte { max-width: 24rem; } }
+</style>"""
+
+def wahlen():
+    """Wahlen-Reiter im News-Menü (Wunsch Nicolas 2026-11-29): Wahl-Test, Bundestag, Länder, Parteien. Daten: daten/wahlen.json"""
+    inhalt = WAHLEN_CSS + '''
+<div class="wrap">
+  <section class="gruppe" id="wahlen">
+    <h2 class="zettel zettel-gross">Wahlen</h2>
+    <span id="wahl-stand"></span>
+    <article class="papier riss wahltest-karte" id="wahltest">
+      <h3>Was soll ich wählen?<span class="hand-rot">interaktiv!</span></h3>
+      <p>39 Fragen: Alltagsszenen statt Politik-Thesen, dazu echte Zitate aus der Politik, bei denen du erst nach deiner Antwort erfährst, wer sie gesagt hat. Du antwortest nur mit Regler oder Ja/Nein und siehst am Ende, was dir wirklich wichtig ist und welche Parteien von ihren Grundwerten her zu dir passen könnten. Dauert ca. 10 Minuten, deine Antworten bleiben auf deinem Gerät.</p>
+      <button type="button" class="werte-los" data-wertetest>Test starten</button>
+      <p class="werte-hinweis">Keine Wahlwerbung und keine Wahlempfehlung: Die Auswertung ist ausschließlich eine KI-Einschätzung.</p>
+    </article>
+    <p class="wahl-laedt">Wahldaten werden geladen …</p>
+    <article class="papier riss" id="bundestag">
+      <h3>Bundestag</h3>
+      <div id="bt-inhalt"></div>
+      <div id="bt-quellen"></div>
+    </article>
+    <article class="papier riss" id="laender">
+      <h3>Die Länder</h3>
+      <p class="wahl-zeile klein">Tipp ein Bundesland an: Ergebnis der letzten Landtagswahl und wer regiert.</p>
+      <div class="ansicht-wahl" role="group" aria-label="Karte zeigt"><button type="button" data-ansicht="staerkste" aria-pressed="true">Stärkste Partei</button><button type="button" data-ansicht="regierung" aria-pressed="false">Wer regiert</button></div>
+      <div class="karte" id="karte"></div>
+      <div class="chips" id="karte-legende"></div>
+      <div id="land-info" hidden></div>
+    </article>
+    <article class="papier riss" id="partei-info" hidden></article>
+  </section>
+</div>
+<script src="/js/wertetest.js" defer></script>
+<script src="/js/wahlen.js" defer></script>'''
+    seite(inhalt, "Wahlen", "wahlen.html")
+    ohne_ki("wahlen.html")
+
 if __name__ == "__main__":
-    bestenliste(); shop(); neko(); datenschutz(); impressum()
-    print("Seiten gebaut: woche, monat, jahr, shop, neko")
+    bestenliste(); shop(); neko(); datenschutz(); impressum(); wahlen()
+    print("Seiten gebaut: woche, monat, jahr, shop, neko, wahlen")
