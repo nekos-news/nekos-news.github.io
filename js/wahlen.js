@@ -77,7 +77,7 @@
     proReihe.forEach(function (z) { for (var k = 0; k < z.n; k++) { var w = Math.PI * (1 - (z.n === 1 ? 0.5 : k / (z.n - 1))); punkte.push({ w: w, x: 50 + 46 * z.r * Math.cos(w), y: 50 - 46 * z.r * Math.sin(w) }); } });
     punkte.sort(function (a, b) { return b.w - a.w; });
     var farben = []; fr.forEach(function (x) { for (var k = 0; k < x.sitze; k++) farben.push(x.partei); });
-    var svg = '<svg class="halbkreis" viewBox="0 0 100 52" role="img" aria-label="Sitzverteilung im Bundestag, ' + gesamt + ' Sitze">' + punkte.map(function (p, i) {
+    var svg = '<svg class="halbkreis" viewBox="0 0 100 52" role="img" aria-label="Sitzverteilung im Bundestag, ' + gesamt + ' Sitze"><defs><filter id="hk-unscharf" x="-1" y="-1" width="3" height="3"><feGaussianBlur stdDeviation="0.45"/></filter></defs>' + punkte.map(function (p, i) {
       var pa = farben[i] || 'Sonstige'; return '<circle cx="' + p.x.toFixed(2) + '" cy="' + p.y.toFixed(2) + '" r="0.92" fill="' + f(pa) + '" data-p="' + esc(pa) + '"/>'; }).join('') +
       '<text x="50" y="44" text-anchor="middle" class="hk-zahl">' + gesamt + '</text><text x="50" y="50" text-anchor="middle" class="hk-klein">Sitze im Bundestag</text></svg>';
     var reg = bt.regierung || {}, regFr = nachGroesse.filter(function (x) { return x.rolle === 'Regierung'; });
@@ -114,28 +114,41 @@
         quellenHtml([].concat.apply([], st.map(function (s) { return s.quellen || []; })).filter(function (u, i, a) { return a.indexOf(u) === i; })) : '');
     wurzel.querySelector('#bt-inhalt').innerHTML = svg + balken +
       '<p class="wahl-zeile erkl">Für die ' + bg('mehrheit') + ' braucht es mehr als die Hälfte der ' + gesamt + ' Sitze, also mindestens ' + mehrheit + '. Die Regierung hat ' + regSitze + ', der Rest ist ' + bg('opposition') + '.</p>' +
-      '<h4 class="unterzeile">Wer sitzt im Bundestag? <small>antippen für mehr</small></h4><div class="partei-liste">' + zeilen + '</div>' +
+      '<details class="wahl-mehr bt-liste"><summary>Wer sitzt im Bundestag? <small>' + fr.length + ' Fraktionen</small></summary><div class="partei-liste">' + zeilen + '</div></details>' +
       (draussen.length ? '<p class="wahl-zeile klein">Knapp nicht reingekommen: ' + draussen.map(function (k) { return pw(k) + ' mit ' + zahl(bt.nicht_im_bundestag[k]) + '&nbsp;%'; }).join(', ') +
         '. Eine Partei braucht mindestens 5 % der Stimmen <span class="nw">(' + bg('huerde') + ')</span>.</p>' : '') +
       (bt.aenderungen_seit_wahl ? '<details class="wahl-mehr"><summary>Was sich seit der Wahl geändert hat</summary><p>' + verlinken(bt.aenderungen_seit_wahl) + '</p></details>' : '');
     var hk = wurzel.querySelector('.halbkreis');
-    function markieren(p) { hk.classList.toggle('fokus', !!p); hk.querySelectorAll('circle').forEach(function (c) { c.classList.toggle('an', c.getAttribute('data-p') === p); }); }
+    function markieren(p) { hk.classList.toggle('fokus', !!p); hk.querySelectorAll('circle').forEach(function (c) { c.classList.toggle('an', c.getAttribute('data-p') === p); }); schild(p); }
+    /* Halbkreis: Partei überfahren/antippen hebt ihre Sitze an, der Rest wird unscharf; nochmal tippen öffnet die Partei (Wunsch Nicolas 2026-11-29) */
+    var hkZahl = hk.querySelector('.hk-zahl'), hkKlein = hk.querySelector('.hk-klein'), hkAkt = null;
+    function schild(p) { var x = p && fr.filter(function (y) { return y.partei === p; })[0]; hkAkt = x ? p : null;
+      hkZahl.textContent = x ? x.sitze : gesamt; hkKlein.textContent = x ? (p === 'fraktionslos' ? 'fraktionslos' : p + ' · ' + (x.sitze === 1 ? 'Sitz' : 'Sitze')) + ' · antippen' : 'Sitze im Bundestag';
+      hkZahl.style.fill = x ? f(p) : ''; }
+    hk.addEventListener('pointerover', function (e) { if (e.pointerType !== 'mouse') return; var c = e.target.closest('circle[data-p]'); if (c) markieren(c.getAttribute('data-p')); });
+    hk.addEventListener('pointerleave', function (e) { if (e.pointerType === 'mouse' && grund.hidden) markieren(null); });
+    hk.addEventListener('click', function (e) { var c = e.target.closest('circle[data-p]'); if (!c) { markieren(null); return; } var p = c.getAttribute('data-p');
+      if (hkAkt === p) parteiZeigen(p); else markieren(p); });
 
     /* ---------- Deutschlandkarte ---------- */
     var kz = wurzel.querySelector('#de-karte');
     if (KARTE && kz) {
       var muster = {}, defs = '';
-      var fuellung = function (l) { var k = (l.regierung && l.regierung.koalition) || []; if (!k.length) return FARBE.Sonstige; if (k.length === 1) return f(k[0]);
-        var id = 'm-' + k.map(function (p) { return p.replace(/[^A-Za-z]/g, ''); }).join('-');
-        if (!muster[id]) { muster[id] = 1; var b = 9;
-          defs += '<pattern id="' + id + '" patternUnits="userSpaceOnUse" width="' + b * k.length + '" height="' + b * k.length + '" patternTransform="rotate(45)">' +
-            k.map(function (p, i) { return '<rect x="' + i * b + '" y="0" width="' + b + '" height="' + b * k.length + '" fill="' + f(p) + '"/>'; }).join('') + '</pattern>'; }
-        return 'url(#' + id + ')'; };
+      /* Neu 2026-11-29 (Nicolas: Streifen zu unübersichtlich): volle Fläche = Partei der Regierungsspitze, 1. Partner = Punkte, 2. Partner = Streifen */
+      var reihe = function (l) { var r = l.regierung || {}, k = (r.koalition || []).slice(), c = r.partei_mp && k.indexOf(r.partei_mp) >= 0 ? r.partei_mp : k[0];
+        return c ? [c].concat(k.filter(function (p) { return p !== c; })) : []; };
+      var punkteM = function (p) { var id = 'pk-' + p.replace(/[^A-Za-z]/g, ''); if (!muster[id]) { muster[id] = 1;
+        defs += '<pattern id="' + id + '" patternUnits="userSpaceOnUse" width="24" height="24"><circle cx="6" cy="6" r="3.6" fill="' + f(p) + '" stroke="#f4ecdc" stroke-width="1.3"/><circle cx="18" cy="18" r="3.6" fill="' + f(p) + '" stroke="#f4ecdc" stroke-width="1.3"/></pattern>'; } return 'url(#' + id + ')'; };
+      var streifen = function (p) { var id = 'st-' + p.replace(/[^A-Za-z]/g, ''); if (!muster[id]) { muster[id] = 1;
+        defs += '<pattern id="' + id + '" patternUnits="userSpaceOnUse" width="20" height="20" patternTransform="rotate(-35)"><rect x="0" y="0" width="20" height="1.3" fill="#f4ecdc"/><rect x="0" y="1.3" width="20" height="4" fill="' + f(p) + '"/><rect x="0" y="5.3" width="20" height="1.3" fill="#f4ecdc"/></pattern>'; } return 'url(#' + id + ')'; };
+      var fuellung = function (l) { var k = reihe(l); return k.length ? f(k[0]) : FARBE.Sonstige; };
+      var lagen = function (g, l) { var k = reihe(l); return (k[1] ? '<path class="lage" d="' + g.d + '" fill="' + punkteM(k[1]) + '" fill-rule="evenodd"/>' : '') +
+        (k[2] ? '<path class="lage" d="' + g.d + '" fill="' + streifen(k[2]) + '" fill-rule="evenodd"/>' : '') + (k[3] ? '<path class="lage" d="' + g.d + '" fill="' + streifen(k[3]) + '" fill-rule="evenodd" transform="scale(1)" style="opacity:.7"/>' : ''); };
       var flaechen = Object.keys(KARTE.laender).sort(function (a, b) { return KARTE.laender[b].flaeche - KARTE.laender[a].flaeche; }).map(function (k) {
         var g = KARTE.laender[k], l = nachKuerzel[k]; if (!l) return '';
         var klein = ['HB', 'HH', 'BE'].indexOf(k) >= 0;
         return '<g class="land" data-land="' + k + '" tabindex="0" role="button" aria-label="' + esc(l.land) + ': ' + esc(((l.regierung && l.regierung.koalition) || []).join(', ')) + '">' +
-          '<path d="' + g.d + '" fill="' + fuellung(l) + '" fill-rule="evenodd"/>' +
+          '<path class="flaeche" d="' + g.d + '" fill="' + fuellung(l) + '" fill-rule="evenodd"/>' + lagen(g, l) + '<path class="rand" d="' + g.d + '" fill="none" fill-rule="evenodd"/>' +
           (g.mitte && vsLand(k).some(function (e) { return e.im_landtag && hoechste(e); }) ? '<g class="vs-punkt" transform="translate(' + (g.mitte[0] + (klein ? 14 : 0)) + ',' + (g.mitte[1] - (klein ? 14 : 0)) + ')"><circle r="11"/><text y="5" text-anchor="middle">!</text></g>' : '') +
           (klein && g.mitte ? '<circle class="tipp-feld" cx="' + g.mitte[0] + '" cy="' + g.mitte[1] + '" r="16"/>' : '') + '</g>'; }).join('');
       kz.innerHTML = '<svg class="de-svg" viewBox="' + KARTE.viewBox + '" role="group" aria-label="Deutschlandkarte: Wer regiert in welchem Bundesland"><defs>' + defs + '</defs>' + flaechen + '</svg>';

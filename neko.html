@@ -51,7 +51,7 @@ try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k
   --rost: #C8603A;
   --ocker: #D99A4E;
   --braun: #7A4B32;
-  --creme: #E8DCC6;
+  --creme: #EADFCB;
   --hellgrau: #B9B2A8;
   --mittelgrau: #7D7A78;
   --anthrazit: #2E2B2A;
@@ -63,15 +63,15 @@ try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k
   --fett: "Abril Fatface", "Bodoni 72", Georgia, serif;
   --maschine: "Special Elite", "Courier New", monospace;
   --korn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
-  --faser: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02 0.6' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.22 0 0 0 0 0.15 0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  --faser: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.18 0 0 0 -1.1 0.62'/%3E%3C/filter%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.011' numOctaves='3' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.32 0 0 0 0 0.2 0 0 0 -0.9 0.5'/%3E%3C/filter%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.05 0.11' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 1.6 -0.95'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23w%29' opacity='0.5'/%3E%3Crect width='100%25' height='100%25' filter='url%28%23k%29' opacity='0.55'/%3E%3Crect width='100%25' height='100%25' filter='url%28%23f%29' opacity='0.35'/%3E%3C/svg%3E");
 }
 html { background-color: var(--grund); padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 /* Karo-Raster als feste Ebene, schiebt sich dauerhaft langsam vorbei (Wunsch Nicolas 2026-11-08); im Migräne-Modus steht es */
-.raster-ebene { position: fixed; z-index: -1; top: 0; left: 0; width: calc(100vw + 280px); height: 100vh; pointer-events: none;
+.raster-ebene { position: fixed; z-index: -1; top: 0; left: 0; width: calc(100vw + 460px); height: 100vh; pointer-events: none;
   background-image: repeating-linear-gradient(0deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px), repeating-linear-gradient(90deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px),
-    repeating-linear-gradient(0deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), repeating-linear-gradient(90deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px); -webkit-animation: raster-zieht 28s linear infinite; animation: raster-zieht 28s linear infinite; will-change: transform; }
-@-webkit-keyframes raster-zieht { from { -webkit-transform: translate3d(0,0,0); } to { -webkit-transform: translate3d(-140px,0,0); } }
-@keyframes raster-zieht { from { transform: translate3d(0,0,0); } to { transform: translate3d(-140px,0,0); } }
+    repeating-linear-gradient(0deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), repeating-linear-gradient(90deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), url("/bilder/halbton_hell.png"); background-size: auto, auto, auto, auto, 420px; -webkit-animation: raster-zieht 84s linear infinite; animation: raster-zieht 84s linear infinite; will-change: transform; }
+@-webkit-keyframes raster-zieht { from { -webkit-transform: translate3d(0,0,0); } to { -webkit-transform: translate3d(-420px,0,0); } }
+@keyframes raster-zieht { from { transform: translate3d(0,0,0); } to { transform: translate3d(-420px,0,0); } }
 body { margin: 0; }
 [hidden] { display: none !important; }
 img { max-width: 100%; }
@@ -270,6 +270,11 @@ details.mehr[open] summary::after { content: " ▴"; }
 .news-wahl a:nth-child(4) { background-color: var(--papier-2); transition-delay: 0.15s; }
 .news-wahl a:nth-child(5) { background-color: var(--ocker); transition-delay: 0.2s; } /* Archiv gelb statt „Dieses Jahr“ (Wunsch Nicolas 2026-11-10) */
 .news-offen .news-wahl { pointer-events: auto; }
+/* Nachrichten und Wahlen als eigene Themen, Unterpunkte eingerückt (Wunsch Nicolas 2026-11-29) */
+.news-wahl .wahl-kopf { font: 800 0.66rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--creme); padding: 0.35rem 0.2rem 0; opacity: 0; transition: opacity 0.2s; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
+.news-wahl .wahl-kopf + a { margin-top: -0.1rem; }
+.news-wahl a.ein { margin-left: 0.9rem; }
+.news-offen .news-wahl .wahl-kopf { opacity: 1; }
 .news-offen .news-wahl a { opacity: 1; }
 .news-offen .news-wahl a:nth-child(odd) { transform: rotate(-1.2deg); }
 .news-offen .news-wahl a:nth-child(even) { transform: rotate(1deg); }
@@ -375,6 +380,8 @@ article.angepinnt .rubrik::before { content: "Angepinnt · "; color: var(--anthr
 .raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.55rem; }
 .raster .reel { flex: none; opacity: 1; transform: none; }
 .raster .reel[hidden] { display: none; }
+.raster .reel.weg { display: none; }
+.videos-mehr { display: block; margin: 1rem auto 0; font: 800 0.85rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; border: 0; cursor: pointer; padding: 0.7rem 1.1rem 0.62rem; color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
 .reel .pin { position: absolute; top: -0.45rem; left: 50%; width: 0.9rem; height: 0.9rem; margin-left: -0.45rem; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f08a6a, var(--rost) 55%, #7a2f18); box-shadow: 0 2px 3px rgba(0,0,0,0.45); }
 .filter { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .filter button { font: 800 0.72rem var(--sans); border: 0; cursor: pointer; padding: 0.42rem 0.6rem 0.36rem; color: var(--anthrazit); background-color: var(--papier-2); background-image: var(--faser); transform: rotate(-1deg); }
@@ -1505,7 +1512,7 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <a href="/">Heute</a><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a><a href="/wahlen.html" class="wahlen-link">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+      <span class="wahl-kopf">Nachrichten</span><a href="/" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html" class="ein wahlen-link">Wer regiert?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1535,13 +1542,13 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
     <a href="/neko.html#neko">Über mich</a>
     <a href="/neko.html#content">Videos</a>
     <a href="/neko.html#faq">FAQ</a>
-    <b class="menue-kopf">News</b>
+    <b class="menue-kopf">Nachrichten</b>
     <a href="/">Heute</a>
-    <a href="/woche.html">Diese Woche</a>
-    <a href="/monat.html">Dieser Monat</a>
+    <a href="/woche.html">Letzte 7 Tage</a>
     <a href="/jahr.html">Dieses Jahr</a>
     <a href="/archiv/">Archiv</a>
-    <a href="/wahlen.html">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+    <b class="menue-kopf">Wahlen</b>
+    <a href="/wahlen.html">Wer regiert?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     <b class="menue-kopf">Shop</b>
     <a href="/shop.html">Alle Produkte</a>
     <a href="/shop.html#kleidung">Kleidung</a>
@@ -1563,7 +1570,7 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
       <p data-einfach="Darum zeige ich in meinen Videos, was Politik mit deinem Alltag zu tun hat.">Darum zeig ich in meinen Videos, was Politik mit deinem <mark class="kreis">Alltag</mark> zu tun hat.</p>
     </article>
   <div class="folgen">
-    <div class="kanaele vita-kanaele"><span class="folgen-anker"><span class="folgen-tipp" aria-hidden="true"><span>Folgen!</span><svg viewBox="0 0 40 40"><path d="M6 6 C 10 18, 18 28, 31 34 M31 34 L22 34.5 M31 34 L28.5 25.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><a class="ig" href="https://www.instagram.com/nekos_news/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a></span><a class="tt" href="https://www.tiktok.com/@nekos_news" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a><a class="yt" href="https://www.youtube.com/@nekos_news" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</a><a class="patreon" href="https://www.patreon.com/Nekos_News" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="15" cy="9.5" r="6.5"/><rect x="2.5" y="3" width="3.6" height="18"/></svg>Patreon</a><a class="anfrage" href="mailto:neko.anfragen@gmail.com?subject=Anfrage%20an%20Neko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5 H21 A1 1 0 0 1 22 6 V18 A1 1 0 0 1 21 19 H3 A1 1 0 0 1 2 18 V6 A1 1 0 0 1 3 5 Z M4 7.2 V17 H20 V7.2 L12 12.6 Z M5.6 7 L12 11.2 L18.4 7 Z"/></svg>Anfragen</a></div>
+    <div class="kanaele vita-kanaele"><a class="patreon" href="https://www.patreon.com/Nekos_News" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="15" cy="9.5" r="6.5"/><rect x="2.5" y="3" width="3.6" height="18"/></svg>Patreon</a><span class="folgen-anker"><span class="folgen-tipp" aria-hidden="true"><span>Folgen!</span><svg viewBox="0 0 40 40"><path d="M6 6 C 10 18, 18 28, 31 34 M31 34 L22 34.5 M31 34 L28.5 25.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><a class="ig" href="https://www.instagram.com/nekos_news/" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>Instagram</a></span><a class="tt" href="https://www.tiktok.com/@nekos_news" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>TikTok</a><a class="yt" href="https://www.youtube.com/@nekos_news" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</a><a class="anfrage" href="mailto:neko.anfragen@gmail.com?subject=Anfrage%20an%20Neko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5 H21 A1 1 0 0 1 22 6 V18 A1 1 0 0 1 21 19 H3 A1 1 0 0 1 2 18 V6 A1 1 0 0 1 3 5 Z M4 7.2 V17 H20 V7.2 L12 12.6 Z M5.6 7 L12 11.2 L18.4 7 Z"/></svg>Anfragen</a></div>
   </div>
   </section>
   <section class="gruppe" id="content">
@@ -1574,14 +1581,14 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   <section class="gruppe" id="faq">
     <h2 class="zettel zettel-gross">FAQ</h2>
     <article class="papier riss faq">
-      <details class="faq-frage"><summary>Wer steckt hinter Nekos_news?</summary><p>Ich, Neko. Ich bin studierter Kommunikationsdesigner und mache politische Kurzvideos auf Social Media.</p></details>
-      <details class="faq-frage"><summary>Wie entstehen deine Videos?</summary><p>Ich setze mich an ein Thema und überlege mir, wie man es kreativ umsetzen kann, damit die Hürde möglichst klein ist, sich für komplexe Themen zu interessieren. Dann recherchiere ich die Fakten und baue das Video in meinem Papier-Look.</p></details>
-      <details class="faq-frage"><summary>Sind die News auf dieser Seite von dir?</summary><p>Nein. Die News-Seite stellt eine KI automatisch zusammen: Sie fasst Berichte echter Journalist:innen zusammen und verlinkt die Originalartikel. Anders als meine Videos prüfe ich das nicht selbst.</p></details>
-      <details class="faq-frage"><summary>Warum findest du KI dafür okay?</summary><p>Nicht jeder von uns kann es sich leisten, sich jeden Tag umfangreich zu informieren. Und nicht jeder kann sich ein teures KI-Abo leisten, das einem die Arbeit abnimmt. Ich verstehe die ökologische Kritik an KI. Aber hier finde ich das Pragmatische wichtiger: Du bekommst echte Infos aus echten Nachrichtenquellen, einfach zusammengefasst, auf Wunsch in einfacher Sprache und ohne Werbung. Genau deswegen finde ich das in Ordnung.</p></details>
-      <details class="faq-frage"><summary>Wie oft gibt es neue News?</summary><p>Jeden Morgen gegen 7 Uhr eine neue Ausgabe. Gegen 17 Uhr wird nur ergänzt, wenn tagsüber etwas Großes passiert ist.</p></details>
-      <details class="faq-frage"><summary>Kann ich dir ein Thema vorschlagen?</summary><p>Klar, schreib mir an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>. Ich kann nicht jedes Thema machen, aber ich lese alles.</p></details>
-      <details class="faq-frage"><summary>Kooperationen und Anfragen?</summary><p>Bitte per Mail an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>, kurz mit Worum geht’s, Zeitraum und Ansprechperson.</p></details>
-      <details class="faq-frage"><summary>Wann kommt der Shop?</summary><p>Bald. Hoodie, Kappe und Sticker sind schon zu sehen, bestellen kann man noch nicht.</p></details>
+      <details class="faq-frage"><summary>👋 Wer steckt hinter Nekos_news?</summary><p>Ich bin studierter Kommunikationsdesigner und mache politische Kurzvideos auf Social Media.</p></details>
+      <details class="faq-frage"><summary>✂️ Wie entstehen deine Videos?</summary><p>Ich setze mich an ein Thema und überlege mir, wie man es kreativ umsetzen kann, damit die Hürde möglichst klein ist, sich für komplexe Themen zu interessieren. Dann recherchiere ich die Fakten und baue das Video in meinem Papier-Look.</p></details>
+      <details class="faq-frage"><summary>📰 Sind die News auf dieser Seite von dir?</summary><p>Nein. Die News-Seite stellt eine KI automatisch zusammen: Sie fasst Berichte echter Journalist:innen zusammen und verlinkt die Originalartikel. Anders als meine Videos prüfe ich das nicht selbst.</p></details>
+      <details class="faq-frage"><summary>🤖 Warum findest du KI dafür okay?</summary><p>Nicht jeder von uns kann es sich leisten, sich jeden Tag umfangreich zu informieren. Und nicht jeder kann sich ein teures KI-Abo leisten, das einem die Arbeit abnimmt. Ich verstehe die ökologische Kritik an KI. Aber hier finde ich das Pragmatische wichtiger: Du bekommst echte Infos aus echten Nachrichtenquellen, einfach zusammengefasst, auf Wunsch in einfacher Sprache und ohne Werbung. Genau deswegen finde ich das in Ordnung.</p></details>
+      <details class="faq-frage"><summary>⏰ Wie oft gibt es neue News?</summary><p>Jeden Morgen gegen 7 Uhr eine neue Ausgabe. Gegen 17 Uhr wird nur ergänzt, wenn tagsüber etwas Großes passiert ist.</p></details>
+      <details class="faq-frage"><summary>💡 Kann ich dir ein Thema vorschlagen?</summary><p>Klar, schreib mir an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>. Ich kann nicht jedes Thema machen, aber ich lese alles.</p></details>
+      <details class="faq-frage"><summary>🤝 Kooperationen und Anfragen?</summary><p>Bitte per Mail an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>, kurz mit Worum geht’s, Zeitraum und Ansprechperson.</p></details>
+      <details class="faq-frage"><summary>🛍️ Wann kommt der Shop?</summary><p>Bald. Hoodie, Kappe und Sticker sind schon zu sehen, bestellen kann man noch nicht.</p></details>
     </article>
   </section>
 </div>
@@ -1715,6 +1722,7 @@ function mzVideoZeit(code, i) {
       b.addEventListener('click', function () {
         filter.querySelectorAll('button').forEach(function (y) { y.setAttribute('aria-pressed', y === b); });
         raster.querySelectorAll('.reel').forEach(function (a) { a.hidden = !(t === 'Alle' || a.dataset.themen.split('|').indexOf(t) >= 0); });
+        kuerzen();
       });
       filter.appendChild(b);
     });
@@ -1731,8 +1739,17 @@ function mzVideoZeit(code, i) {
     function sortiere(nach) {
       sort.querySelectorAll('button').forEach(function (y) { y.setAttribute('aria-pressed', y.dataset.nach === nach); });
       Array.prototype.slice.call(raster.querySelectorAll('.reel')).sort(function (p, q) { return q.dataset[nach] - p.dataset[nach]; }).forEach(function (r) { raster.appendChild(r); });
+      kuerzen();
     }
     sort.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) sortiere(b.dataset.nach); });
+    /* Nur 2 Reihen, darunter „Mehr anzeigen“ (Wunsch Nicolas 2026-11-29) */
+    var mehrV = document.createElement('button'); mehrV.type = 'button'; mehrV.className = 'videos-mehr'; mehrV.textContent = 'Mehr Videos anzeigen';
+    raster.insertAdjacentElement('afterend', mehrV); var offenV = false;
+    mehrV.addEventListener('click', function () { offenV = !offenV; kuerzen(); if (!offenV) raster.scrollIntoView({ block: 'start' }); });
+    function kuerzen() {
+      var n = 0, mehr = 0; raster.querySelectorAll('.reel').forEach(function (r) { if (r.hidden) { r.classList.remove('weg'); return; } n++; var w = !offenV && n > 6; r.classList.toggle('weg', w); if (w) mehr++; });
+      mehrV.hidden = n <= 6; mehrV.textContent = offenV ? 'Weniger anzeigen' : 'Mehr Videos anzeigen (' + mehr + ')';
+    }
     sortiere('klicks');
     /* Sprungziel (z. B. neko.html#faq aus dem Menü) erst nach dem Aufbau des Rasters anspringen, sonst schieben die Videos die FAQ weg (Fehler gemeldet 2026-11-08) */
     var ziel = location.hash && document.getElementById(location.hash.slice(1));
@@ -2048,7 +2065,7 @@ function mzVideoZeit(code, i) {
   g.addEventListener('click', function (e) { if (e.target === g || e.target.closest('.zu') || e.target === gross) zu(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zu(); });
   var w = document.querySelector('.wagen');
-  if (w) w.addEventListener('click', function () { var i = w.querySelector('.wagen-info'); i.hidden = !i.hidden; });
+  if (w) w.addEventListener('click', function () { var i = w.querySelector('.wagen-info'); if (i) i.hidden = !i.hidden; });
 })();
 /* „Gen Z?“ mit Pfeil zum Hilfe-Knopf, nur solange man ganz oben ist */
 (function () {

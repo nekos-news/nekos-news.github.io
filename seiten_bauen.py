@@ -40,7 +40,7 @@ def bestenliste():
     if not alle: return
     heute = max(datetime.date.fromisoformat(a["datum"]) for a in alle)
     for datei, tage, anzahl, titel, unter in (
-        ("woche.html", 7, 7, "Diese Woche", "Die krassesten Meldungen der letzten 7 Tage"),
+        ("woche.html", 7, 7, "Letzte 7 Tage", "Die krassesten Meldungen der letzten 7 Tage"),
         ("monat.html", 31, 10, "Dieser Monat", "Die krassesten Meldungen der letzten 30 Tage"),
         ("jahr.html", 366, 20, "Dieses Jahr", "Die krassesten Meldungen der letzten 12 Monate"),
     ):
@@ -72,30 +72,59 @@ def shop():
     inhalt = '''<div class="wrap">
   <section class="gruppe" id="shop">
     <h2 class="zettel zettel-gross" id="kleidung">Kleidung</h2>
-    <article class="papier riss produkt" id="hoodie">
+    <article class="papier riss produkt" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/pix_hoodie_hinten.png">
       <h3>STOP – F*cking Fascists</h3>
       HOODIE
       <p class="slogan">Eine klare Linie. Und die überfährt man nicht.</p>
       <p data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis. Die weißen Streifen sehen aus wie Streifen auf der Straße.">Schwarzer Hoodie mit großem Stoppschild auf dem Rücken. Die weißen Streifen an Kapuze und Ärmeln sind den Mittelstreifen auf der Straße nachempfunden: Sie markieren die Linie, die nicht überschritten wird. Dazu #NIEWIEDERISTJETZT.</p>
-      <div class="preiszeile"><span class="marke" data-einfach="Kann man noch nicht kaufen">Noch nicht bestellbar</span></div>
+      <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span><button type="button" aria-pressed="false">S</button><button type="button" aria-pressed="false">M</button><button type="button" aria-pressed="false">L</button><button type="button" aria-pressed="false">XL</button><button type="button" aria-pressed="false">XXL</button></div><div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
     </article>
-    <article class="papier riss produkt" id="kappe">
+    <article class="papier riss produkt" id="kappe" data-name="MENSCH." data-art="Kappe" data-bild="bilder/shop/pix_kappe.png">
       <h3>MENSCH.</h3>
       KAPPE
       <p class="slogan">Ein Wort. Mehr muss man nicht erklären.</p>
       <p data-einfach="Eine schwarze Mütze mit Schirm. Darauf steht: MENSCH.">Schwarze Kappe mit weißem Schriftzug „MENSCH.“ – für alle, die nicht lange diskutieren wollen, auf welcher Seite sie stehen.</p>
-      <div class="preiszeile"><span class="marke" data-einfach="Kann man noch nicht kaufen">Noch nicht bestellbar</span></div>
+      <div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
     </article>
     <h2 class="zettel zettel-gross" id="lifestyle">Lifestyle</h2>
-    <article class="papier riss produkt" id="sticker">
+    <article class="papier riss produkt" id="sticker" data-name="You are the product" data-art="Sticker" data-bild="bilder/shop/pix_sticker_product.png">
       <h3>You are the product</h3>
       STICKER
       <p class="slogan">Kostenlos ist es nur, solange du die Ware bist.</p>
       <p data-einfach="Ein Aufkleber. Darauf steht: Du bist das Produkt.">Schwarz-weißer Sticker mit Strichcode. Klebt auf Laptop, Laterne und Handyhülle und erinnert daran, wer bei kostenlosen Apps eigentlich verkauft wird.</p>
-      <div class="preiszeile"><span class="marke" data-einfach="Kann man noch nicht kaufen">Noch nicht bestellbar</span></div>
+      <div class="preiszeile"><button type="button" class="in-korb">In den Warenkorb</button><span class="marke" data-einfach="Kann man noch nicht kaufen">Bestellen noch nicht möglich</span></div>
     </article>
   </section>
-  <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span><span class="wagen-info" hidden>Bald bestellbar</span></button>
+  <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>
+  <script src="/js/warenkorb.js" defer></script>
+<style>
+/* Warenkorb zum Ausprobieren (2026-11-29) */
+.produkt .preiszeile { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.8rem; }
+button.in-korb { font: 800 0.85rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; border: 0; cursor: pointer; padding: 0.7rem 1rem 0.62rem; color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
+button.in-korb.drin { background-color: #3f7a3a; }
+.groessen { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; margin: 0.6rem 0 0.2rem; }
+.groessen span { font: 800 0.72rem var(--sans); text-transform: uppercase; letter-spacing: 0.06em; margin-right: 0.2rem; }
+.groessen button { font: 800 0.8rem var(--sans); min-width: 2.4rem; padding: 0.45rem 0.4rem; border: 2px solid var(--anthrazit); background: transparent; color: var(--anthrazit); cursor: pointer; }
+.groessen button[aria-pressed="true"] { background: var(--anthrazit); color: var(--creme); }
+.groessen.wackel { animation: korb-wackel 0.4s; }
+@keyframes korb-wackel { 25% { transform: translateX(-5px); } 75% { transform: translateX(5px); } }
+.wagen.hopst { animation: korb-hops 0.45s; }
+@keyframes korb-hops { 40% { transform: translateY(-8px) rotate(-4deg); } }
+.korb-grund { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; padding: 1rem; background: rgba(6,14,38,0.55); -webkit-backdrop-filter: blur(14px) brightness(0.75); backdrop-filter: blur(14px) brightness(0.75); }
+.korb-grund[hidden] { display: none; }
+.korb-blatt { width: min(26rem, 100%); max-height: 85vh; overflow: auto; padding: 1.3rem 1.1rem 1.1rem; transform: rotate(-0.6deg); }
+.korb-zu { position: absolute; top: 0.5rem; right: 0.6rem; border: 0; background: none; font: 800 1.3rem var(--sans); color: var(--rost); cursor: pointer; }
+.korb-zeile { display: flex; align-items: center; gap: 0.7rem; padding: 0.6rem 0; border-bottom: 1px dashed rgba(46,43,42,0.35); }
+.korb-zeile img { width: 3rem; height: 3rem; object-fit: cover; image-rendering: pixelated; }
+.kz-name { flex: 1; display: grid; } .kz-name small { opacity: 0.75; }
+.kz-menge { display: flex; align-items: center; gap: 0.45rem; }
+.kz-menge button { width: 1.9rem; height: 1.9rem; border: 2px solid var(--anthrazit); background: transparent; font: 800 1rem var(--sans); cursor: pointer; color: var(--anthrazit); }
+.korb-summe { text-align: right; font: 700 0.85rem var(--sans); margin: 0.6rem 0 0; }
+.korb-kasse { display: block; width: 100%; margin-top: 0.9rem; font: 800 0.95rem var(--sans); text-transform: uppercase; padding: 0.8rem; border: 0; background: var(--anthrazit); color: var(--creme); opacity: 0.5; }
+.korb-hinweis { font-size: 0.8rem; margin: 0.6rem 0 0; }
+.korb-leer { font-style: italic; }
+html.info-offen { overflow: hidden; }
+</style>
 ''' + FUSS
     inhalt = (inhalt.replace("HOODIE", '''HOODIEBILDER''').replace("KAPPE", '''KAPPEBILDER''').replace("STICKER", '''STICKERBILDER'''))
     inhalt = inhalt.replace("HOODIEBILDER", '<div class="produktbilder pix" role="img" aria-label="Hoodie STOP – F*cking Fascists – Vorschau folgt"><img src="bilder/shop/pix_hoodie_hinten.png" alt="" width="22" height="22"><img src="bilder/shop/pix_hoodie_vorne.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>').replace("KAPPEBILDER", '<div class="produktbilder pix eins" role="img" aria-label="Kappe MENSCH. – Vorschau folgt"><img src="bilder/shop/pix_kappe.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>').replace("STICKERBILDER", '<div class="produktbilder pix eins" role="img" aria-label="Sticker You are the product – Vorschau folgt"><img src="bilder/shop/pix_sticker_product.png" alt="" width="22" height="22"><div class="coming"><span class="spray"><span class="z1">Com<span class="ipunkt">ı<b></b></span>ng</span><span class="z2">Soon<em>…</em></span><span class="stern">*</span><span class="strich"></span></span></div></div>')
@@ -159,7 +188,7 @@ def neko():
       <p data-einfach="Darum zeige ich in meinen Videos, was Politik mit deinem Alltag zu tun hat.">Darum zeig ich in meinen Videos, was Politik mit deinem <mark class="kreis">Alltag</mark> zu tun hat.</p>
     </article>
   <div class="folgen">
-    <div class="kanaele vita-kanaele">KANAELEPATREON<a class="anfrage" href="mailto:neko.anfragen@gmail.com?subject=Anfrage%20an%20Neko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5 H21 A1 1 0 0 1 22 6 V18 A1 1 0 0 1 21 19 H3 A1 1 0 0 1 2 18 V6 A1 1 0 0 1 3 5 Z M4 7.2 V17 H20 V7.2 L12 12.6 Z M5.6 7 L12 11.2 L18.4 7 Z"/></svg>Anfragen</a></div>
+    <div class="kanaele vita-kanaele">PATREONKANAELE<a class="anfrage" href="mailto:neko.anfragen@gmail.com?subject=Anfrage%20an%20Neko"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5 H21 A1 1 0 0 1 22 6 V18 A1 1 0 0 1 21 19 H3 A1 1 0 0 1 2 18 V6 A1 1 0 0 1 3 5 Z M4 7.2 V17 H20 V7.2 L12 12.6 Z M5.6 7 L12 11.2 L18.4 7 Z"/></svg>Anfragen</a></div>
   </div>
   </section>
   <section class="gruppe" id="content">
@@ -170,14 +199,14 @@ def neko():
   <section class="gruppe" id="faq">
     <h2 class="zettel zettel-gross">FAQ</h2>
     <article class="papier riss faq">
-WERTETEST_PLATZ      <details class="faq-frage"><summary>Wer steckt hinter Nekos_news?</summary><p>Ich, Neko. Ich bin studierter Kommunikationsdesigner und mache politische Kurzvideos auf Social Media.</p></details>
-      <details class="faq-frage"><summary>Wie entstehen deine Videos?</summary><p>Ich setze mich an ein Thema und überlege mir, wie man es kreativ umsetzen kann, damit die Hürde möglichst klein ist, sich für komplexe Themen zu interessieren. Dann recherchiere ich die Fakten und baue das Video in meinem Papier-Look.</p></details>
-      <details class="faq-frage"><summary>Sind die News auf dieser Seite von dir?</summary><p>Nein. Die News-Seite stellt eine KI automatisch zusammen: Sie fasst Berichte echter Journalist:innen zusammen und verlinkt die Originalartikel. Anders als meine Videos prüfe ich das nicht selbst.</p></details>
-      <details class="faq-frage"><summary>Warum findest du KI dafür okay?</summary><p>Nicht jeder von uns kann es sich leisten, sich jeden Tag umfangreich zu informieren. Und nicht jeder kann sich ein teures KI-Abo leisten, das einem die Arbeit abnimmt. Ich verstehe die ökologische Kritik an KI. Aber hier finde ich das Pragmatische wichtiger: Du bekommst echte Infos aus echten Nachrichtenquellen, einfach zusammengefasst, auf Wunsch in einfacher Sprache und ohne Werbung. Genau deswegen finde ich das in Ordnung.</p></details>
-      <details class="faq-frage"><summary>Wie oft gibt es neue News?</summary><p>Jeden Morgen gegen 7 Uhr eine neue Ausgabe. Gegen 17 Uhr wird nur ergänzt, wenn tagsüber etwas Großes passiert ist.</p></details>
-      <details class="faq-frage"><summary>Kann ich dir ein Thema vorschlagen?</summary><p>Klar, schreib mir an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>. Ich kann nicht jedes Thema machen, aber ich lese alles.</p></details>
-      <details class="faq-frage"><summary>Kooperationen und Anfragen?</summary><p>Bitte per Mail an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>, kurz mit Worum geht’s, Zeitraum und Ansprechperson.</p></details>
-      <details class="faq-frage"><summary>Wann kommt der Shop?</summary><p>Bald. Hoodie, Kappe und Sticker sind schon zu sehen, bestellen kann man noch nicht.</p></details>
+WERTETEST_PLATZ      <details class="faq-frage"><summary>👋 Wer steckt hinter Nekos_news?</summary><p>Ich bin studierter Kommunikationsdesigner und mache politische Kurzvideos auf Social Media.</p></details>
+      <details class="faq-frage"><summary>✂️ Wie entstehen deine Videos?</summary><p>Ich setze mich an ein Thema und überlege mir, wie man es kreativ umsetzen kann, damit die Hürde möglichst klein ist, sich für komplexe Themen zu interessieren. Dann recherchiere ich die Fakten und baue das Video in meinem Papier-Look.</p></details>
+      <details class="faq-frage"><summary>📰 Sind die News auf dieser Seite von dir?</summary><p>Nein. Die News-Seite stellt eine KI automatisch zusammen: Sie fasst Berichte echter Journalist:innen zusammen und verlinkt die Originalartikel. Anders als meine Videos prüfe ich das nicht selbst.</p></details>
+      <details class="faq-frage"><summary>🤖 Warum findest du KI dafür okay?</summary><p>Nicht jeder von uns kann es sich leisten, sich jeden Tag umfangreich zu informieren. Und nicht jeder kann sich ein teures KI-Abo leisten, das einem die Arbeit abnimmt. Ich verstehe die ökologische Kritik an KI. Aber hier finde ich das Pragmatische wichtiger: Du bekommst echte Infos aus echten Nachrichtenquellen, einfach zusammengefasst, auf Wunsch in einfacher Sprache und ohne Werbung. Genau deswegen finde ich das in Ordnung.</p></details>
+      <details class="faq-frage"><summary>⏰ Wie oft gibt es neue News?</summary><p>Jeden Morgen gegen 7 Uhr eine neue Ausgabe. Gegen 17 Uhr wird nur ergänzt, wenn tagsüber etwas Großes passiert ist.</p></details>
+      <details class="faq-frage"><summary>💡 Kann ich dir ein Thema vorschlagen?</summary><p>Klar, schreib mir an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>. Ich kann nicht jedes Thema machen, aber ich lese alles.</p></details>
+      <details class="faq-frage"><summary>🤝 Kooperationen und Anfragen?</summary><p>Bitte per Mail an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>, kurz mit Worum geht’s, Zeitraum und Ansprechperson.</p></details>
+      <details class="faq-frage"><summary>🛍️ Wann kommt der Shop?</summary><p>Bald. Hoodie, Kappe und Sticker sind schon zu sehen, bestellen kann man noch nicht.</p></details>
     </article>
   </section>
 ''' + FUSS
@@ -257,7 +286,20 @@ b .begriff, .begriff b { font-weight: inherit; }
 /* Bundestag */
 .halbkreis { display: block; width: 100%; max-width: 26rem; margin: 0.2rem auto 0.3rem; overflow: visible; }
 .halbkreis circle { transition: opacity 0.25s; }
-.halbkreis.fokus circle:not(.an) { opacity: 0.18; }
+.halbkreis circle { transform-box: fill-box; transform-origin: center; transition: opacity 0.25s, transform 0.25s; cursor: pointer; }
+.halbkreis.fokus circle:not(.an) { opacity: 0.3; filter: url(#hk-unscharf); }
+.halbkreis.fokus circle.an { transform: scale(1.2) translateY(-0.3px); }
+.halbkreis .hk-zahl { transition: fill 0.2s; }
+.de-svg .land path.flaeche, .de-svg .land path.lage { stroke: none !important; }
+.de-svg .land path.rand { pointer-events: none; }
+.wahl-lead { margin: -0.6rem 0 0; color: var(--creme); font: 600 1.02rem/1.5 var(--lesen); text-shadow: 0 1px 2px rgba(0,0,0,0.5); }
+.wahl-lead .lead-bsp { text-decoration: underline dotted; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.karte-schluessel { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; }
+.karte-schluessel span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.karte-schluessel i { display: inline-block; width: 1.2rem; height: 0.9rem; border: 1.5px solid var(--anthrazit); background: #8a8178; }
+.karte-schluessel .ks-punkte { background: #8a8178 radial-gradient(circle, #2e2b2a 0 2px, #f4ecdc 2px 3px, transparent 3.5px) 0 0 / 9px 9px; }
+.karte-schluessel .ks-streifen { background: repeating-linear-gradient(-35deg, #8a8178 0 4px, #f4ecdc 4px 5px, #2e2b2a 5px 8px, #f4ecdc 8px 9px); }
+html.ruhig .halbkreis circle { transition: none; }
 .hk-zahl { font: 800 7px var(--serif); fill: var(--anthrazit); }
 .hk-klein { font: 600 2.8px var(--sans); fill: var(--mittelgrau); }
 .mehrheit { max-width: 26rem; margin: 0.3rem auto 0.5rem; }
@@ -427,6 +469,7 @@ def wahlen():
 <div class="wrap">
   <section class="gruppe" id="wahlen">
     <h2 class="zettel zettel-gross">Wahlen</h2>
+    <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles <span class="lead-bsp">Unterstrichene</span> kannst du antippen.</p>
     <span id="wahl-stand"></span>
     <p class="wahl-laedt">Wahldaten werden geladen …</p>
     <article class="papier riss" id="bundestag">
@@ -440,7 +483,7 @@ def wahlen():
       <h3>Wer regiert in den Ländern?</h3>
       <p class="karte-tipp">Tipp auf ein Bundesland</p>
       <div class="de-karte" id="de-karte"></div>
-      <p class="karte-erkl"><span class="streifen-bsp" aria-hidden="true"></span> gestreift = mehrere Parteien regieren zusammen</p>
+      <p class="karte-erkl karte-schluessel"><span><i class="ks-voll" aria-hidden="true"></i>Fläche: Partei der Regierungsspitze</span><span><i class="ks-punkte" aria-hidden="true"></i>Punkte: Partner</span><span><i class="ks-streifen" aria-hidden="true"></i>Streifen: 3. Partner</span></p>
       <p class="karte-erkl vs-legende" id="vs-legende" hidden></p>
       <div class="chips" id="karte-legende"></div>
     </article>
@@ -457,6 +500,8 @@ def wahlen():
 <script src="/js/wahlen.js" defer></script>'''
     seite(inhalt, "Wahlen", "wahlen.html")
     ohne_ki("wahlen.html")
+    pfad = os.path.join(HIER, "wahlen.html"); t = open(pfad, encoding="utf-8").read()
+    open(pfad, "w", encoding="utf-8").write(re.sub(r'\s*<img class="logo-oben"[^>]*>', "", t, count=1))  # kein Logo oben (Wunsch Nicolas 2026-11-29)
 
 if __name__ == "__main__":
     bestenliste(); shop(); neko(); datenschutz(); impressum(); wahlen()
