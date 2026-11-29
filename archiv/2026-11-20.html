@@ -1540,6 +1540,10 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 .news-wahl a.drop-link small { font: 700 0.6rem var(--sans); letter-spacing: 0.16em; color: var(--rost); }
 .news-wahl a.drop-link[aria-current] small { color: var(--creme); opacity: 0.8; }
 .news-wahl a.drop-link[aria-current]::after { content: none; }
+
+/* Menü 2026-11-29 spät: Startseite ganz oben, „interaktiv!“ an den Wahlen-Punkten */
+.news-wahl a.start-eintrag { margin-bottom: 0.2rem; }
+.news-wahl a .hand-rot { margin-left: 0.4rem; }
 </style>
 </head>
 <body>
@@ -1649,7 +1653,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <span class="wahl-kopf">Nachrichten</span><a href="/" class="ein">Startseite</a><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
+      <a href="/" class="start-eintrag">Startseite</a><span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#laender" class="ein">Aktuelle Wahlergebnisse</a><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1679,15 +1683,16 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
     <a href="/neko.html#neko">Über mich</a>
     <a href="/neko.html#content">Videos</a>
     <a href="/neko.html#faq">FAQ</a>
+    <a href="/" class="menue-start">Startseite</a>
     <b class="menue-kopf">Nachrichten</b>
-    <a href="/">Startseite</a>
     <a href="/heute">Heute</a>
     <a href="/woche.html">Letzte 7 Tage</a>
     <a href="/jahr.html">Dieses Jahr</a>
     <a href="/archiv/">Archiv</a>
     <b class="menue-kopf">Wahlen</b>
-    <a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a>
-    <a href="/wahlen.html#wahltest">Was soll ich wählen?</a>
+    <a href="/wahlen.html#laender">Aktuelle Wahlergebnisse</a>
+    <a href="/wahlen.html#bundestag">Wer regiert Deutschland?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+    <a href="/wahlen.html#wahltest">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     <b class="menue-kopf">Shop</b>
     <a href="/shop.html">Drop 01 · STOP – F*cking Fascists</a>
     <span class="menue-klein"><a href="/datenschutz.html">Datenschutz</a> · <a href="/impressum.html">Impressum</a></span>

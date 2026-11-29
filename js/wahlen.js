@@ -132,6 +132,18 @@
     hk.addEventListener('click', function (e) { var c = e.target.closest('circle[data-p]'); if (!c) { markieren(null); return; } var p = c.getAttribute('data-p');
       if (hkAkt === p) parteiZeigen(p); else markieren(p); });
 
+    /* ---------- Aktuelle Wahlergebnisse (Wunsch Nicolas 2026-11-29): die 3 jüngsten Wahlen, Bund und Länder ---------- */
+    var ergZ = wurzel.querySelector('#erg-inhalt');
+    if (ergZ) {
+      var wahlenL = laender.map(function (l) { return { art: 'Landtagswahl ' + l.land, datum: l.letzte_wahl, erg: l.ergebnis || [], k: l.kuerzel }; });
+      wahlenL.push({ art: 'Bundestagswahl', datum: bt.wahl_datum, erg: bt.fraktionen.filter(function (x) { return x.zweitstimmen_prozent != null; }).map(function (x) { return { partei: x.partei, prozent: x.zweitstimmen_prozent }; }) });
+      wahlenL = wahlenL.filter(function (w) { return w.datum && w.erg.length; }).sort(function (a, b) { return a.datum < b.datum ? 1 : -1; }).slice(0, 3);
+      ergZ.innerHTML = wahlenL.map(function (w) {
+        var e = w.erg.filter(function (x) { return x.partei !== 'Sonstige' && x.prozent != null; }).sort(function (a, b) { return b.prozent - a.prozent; }).slice(0, 5), mx = Math.max.apply(null, e.map(function (x) { return x.prozent; }).concat([1]));
+        return '<div class="erg-wahl"><h4><small>' + esc(datum(w.datum, true)) + '</small>' + esc(w.art) + '</h4><div class="balken-liste">' + e.map(function (x) {
+          return '<button type="button" class="balken-zeile" data-partei="' + esc(x.partei) + '"><span class="bz-name">' + esc(x.partei) + '</span><span class="bz-balken"><i style="width:' + (100 * x.prozent / mx).toFixed(1) + '%;background:' + f(x.partei) + '"></i></span><span class="bz-zahl">' + zahl(x.prozent) + '&nbsp;%</span></button>'; }).join('') +
+          '</div>' + (w.k ? '<button type="button" class="erg-mehr" data-land-pop="' + w.k + '">Alle Ergebnisse und wer regiert →</button>' : '') + '</div>'; }).join('');
+    }
     /* ---------- Deutschlandkarte ---------- */
     var kz = wurzel.querySelector('#de-karte');
     if (KARTE && kz) {

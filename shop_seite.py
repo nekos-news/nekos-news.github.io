@@ -2,8 +2,8 @@
 Dunkle Seite, großes Kampagnenbild, Galerie in voller Bildgröße, kurzer Text mit Haltung, Kappe/Sticker als „Als Nächstes“.
 Die Hoodie-Bilder sind KI-Entwürfe von Nicolas (Downloads/HODDIE) und auf der Seite gekennzeichnet."""
 
-BILDER = [("bild_1", "Hoodie getragen, Rückseite, auf einer Treppe"), ("back", "Rückseite mit gesticktem Stoppschild"), ("bild_2", "Vorderseite getragen"),
-          ("backprint", "Stick in Nahaufnahme"), ("front", "Vorderseite mit Bauchtasche"), ("zipper", "Zipper"), ("aermel", "Tunnelzug am Ärmel")]
+BILDER = [("bild_1", "Sie im Hoodie, von hinten, auf einer Treppe"), ("bild_2", "Sie im Hoodie, von vorne"), ("bild_3", "Er im Hoodie, von hinten, in einer Halle"),
+          ("front", "Hoodie von vorne"), ("back", "Hoodie von hinten mit Stoppschild"), ("backprint", "Stick in Nahaufnahme"), ("zipper", "Zipper „161“"), ("aermel", "Tunnelzug am Ärmel")]
 
 GROESSEN = "".join(f'<button type="button" aria-pressed="false">{g}</button>' for g in ("S", "M", "L", "XL", "XXL"))
 
@@ -27,16 +27,18 @@ def inhalt():
         <h1 class="stick">STOP – F*cking Fascists</h1>
         <p class="slogan-stick">Eine klare Linie. Und die überfährt man nicht.</p>
       </div>
-      <div class="zipper" role="group" aria-label="Reißverschluss: aufziehen, um den Hoodie zu sehen">
-        <div class="zip-band"><span class="zip-spalt"></span><span class="zip-rest"></span><span class="zip-halb oben"></span><span class="zip-halb unten"></span>
-          <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Aufziehen"><img src="bilder/shop/zip/zug.png" alt="" draggable="false"></button></div>
-        <p class="zip-tipp">Aufziehen&nbsp;<span class="pfeil-zieh" aria-hidden="true">→</span></p>
+      <div class="zipper" id="zipper">
+        <div class="tasche">
+          <div class="tasche-inhalt">
+            <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen">{gal}</div>
+            <div class="galerie-punkte" aria-hidden="true">{punkte}</div>
+          </div>
+          <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
+          <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
+          <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img src="bilder/shop/zip/zug.png" alt="" draggable="false"></button>
+        </div>
       </div>
       <div class="hinter-zip" id="hinter-zip">
-        <span class="zip-saum saum-o" aria-hidden="true"></span>
-        <div class="hinter-innen">
-        <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen">{gal}</div>
-        <div class="galerie-punkte" aria-hidden="true">{punkte}</div>
         <div class="produkt-text">
           <p class="story" data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis.">Die Stadt hat Regeln, über die keiner diskutiert. Am Achteck hältst du an, über die Linie fährst du nicht. Bei Faschismus sollte das genauso klar sein.</p>
           <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
@@ -52,13 +54,11 @@ def inhalt():
           <article class="bald-teil" id="pins"><div class="bald-bild"><span>Pins</span></div><small>Anstecker · bald</small></article>
           <article class="bald-teil" id="kratzer"><div class="bald-bild"><span>Kratzer</span></div><small>Gegen Nazi-Sticker · bald</small></article>
         </div>
-        </div>
-        <span class="zip-saum saum-u" aria-hidden="true"></span>
       </div>
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=4" defer></script>
+  <script src="/js/warenkorb.js?v=6" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -154,39 +154,38 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .streifen { display: block; height: 0.55rem; margin: 0.4rem calc(50% - 50vw); background: repeating-linear-gradient(90deg, #ece8e1 0 2.2rem, transparent 2.2rem 3.4rem);
   box-shadow: 0 2px 4px rgba(0,0,0,0.6); opacity: 0.92; }
 @media (min-width: 700px) { .streifen { margin-inline: 0; } }
-/* Zipper 2 (Nicolas 2026-11-29): randlos unter dem Titel; erst aufziehen, dann fallen Fotos und Text herunter. Öffnet V-förmig wie ein echter Reißverschluss */
-.zipper { margin: 1.4rem calc(50% - 50vw) 0; position: relative; }
-@media (min-width: 700px) { .zipper { margin-inline: 0; } }
-.zip-band { position: relative; height: 2.6rem; touch-action: pan-y; }
-.zip-rest, .zip-halb { position: absolute; top: 0; height: 100%; background: url("/bilder/shop/zip/zaehne.png") 0 50% / auto 100% repeat-x; box-shadow: 0 3px 8px rgba(0,0,0,0.75); }
-.zip-rest { right: 0; left: var(--x, 0px); background-position: calc(var(--x, 0px) * -1) 50%; }
-.zip-halb { left: 0; width: var(--x, 0px); height: 50%; transform-origin: 100% 50%; box-shadow: none; }
-.zip-halb.oben { top: 0; background-position: 0 0; background-size: auto 200%; transform: rotate(calc(var(--w, 0deg) * -1)); }
-.zip-halb.unten { top: 50%; background-position: 0 100%; background-size: auto 200%; transform: rotate(var(--w, 0deg)); }
-.zip-zug { position: absolute; z-index: 3; top: -0.35rem; left: var(--x, 0px); width: 2.5rem; height: 5.6rem; margin-left: -1.25rem; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; filter: drop-shadow(0 5px 6px rgba(0,0,0,0.85)); }
-.zip-zug img { width: 100%; height: 100%; object-fit: contain; object-position: top; pointer-events: none; user-select: none; -webkit-user-drag: none; }
-.zipper:not(.offen) .zip-zug { animation: zug-schubs 2.6s ease-in-out 1.5s infinite; }
-@keyframes zug-schubs { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 14px 0; } 90% { translate: 0 0; } }
-.zip-tipp { margin: 3.2rem 0 0; text-align: center; font: 700 0.72rem var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: #bdb7ae; text-shadow: 0 1px 2px #000; transition: opacity 0.3s; }
-.zip-tipp .pfeil-zieh { display: inline-block; animation: pfeil-zieh 1.3s ease-in-out infinite; }
+/* Zipper 3 (Nicolas 2026-11-29): eine Tasche über die ganze Breite. Unter einer Teddy-Klappe liegen die Fotos.
+   Ziehen öffnet die Klappe V-förmig hinter dem Zug, durch den Spalt sieht man die Fotos; ganz auf = Klappe fällt weg, dann kommt der Rest. */
+.zipper { position: relative; margin: 1.6rem 0 0 calc(50% - var(--vb, 100vw) / 2); width: var(--vb, 100vw); }
+#hoodie.shop-produkt { transform: none !important; }  /* sonst kippt die Tasche schief */
+.tasche { position: relative; height: calc(min(var(--vb, 100vw), 32rem) + 3.4rem); overflow: hidden; touch-action: pan-y; }
+.tasche-inhalt { position: absolute; inset: 1.3rem 0 0; background: #050505; box-shadow: inset 0 18px 22px -12px #000; padding-top: 0.6rem; }
+.tasche-inhalt .galerie { padding-inline: calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2); scroll-padding-inline: calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2); margin: 0 !important; }
+.klappe, .tasche { -webkit-user-select: none; user-select: none; }
+.klappe { position: absolute; inset: 1.3rem 0 0; z-index: 2; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px; box-shadow: inset 0 10px 14px -8px rgba(0,0,0,0.9);
+  clip-path: polygon(0 var(--d, 0px), var(--x, 0px) 0, 100% 0, 100% 100%, 0 100%); transform-origin: 50% 0; }
+.klappe .reihe-unten { position: absolute; left: 0; top: var(--d, 0px); height: 1.25rem; width: var(--l, 0px); transform-origin: 0 0; transform: rotate(calc(var(--a, 0deg) * -1));
+  background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
+.reihe-oben { position: absolute; z-index: 3; left: 0; top: 0; height: 1.3rem; width: var(--x, 0px); background: url("/bilder/shop/zip/zaehne.png") 0 0 / auto 200% repeat-x; }
+.reihe-zu { position: absolute; z-index: 3; top: 0; height: 2.6rem; left: var(--x, 0px); right: 0; background: url("/bilder/shop/zip/zaehne.png") 0 50% / auto 100% repeat-x; background-position: calc(var(--x, 0px) * -1) 50%; box-shadow: 0 3px 8px rgba(0,0,0,0.75); }
+.klappe-tipp { position: absolute; left: 0; right: 0; top: 42%; text-align: center; font: 700 0.8rem var(--sans); letter-spacing: 0.24em; text-transform: uppercase; color: #cfc9c0; text-shadow: 0 1px 3px #000; }
+.klappe-tipp .pfeil-zieh { display: inline-block; animation: pfeil-zieh 1.3s ease-in-out infinite; }
 @keyframes pfeil-zieh { 50% { transform: translateX(6px); } }
-.zipper.offen .zip-tipp { opacity: 0; }
-.zip-spalt { position: absolute; left: 0; top: 0; bottom: 0; width: var(--x, 0px); background: #050505; box-shadow: inset 0 0 12px #000; clip-path: polygon(0 calc(50% - var(--g, 0px)), 100% 50%, 0 calc(50% + var(--g, 0px))); }
-/* Offen: oberes Band bleibt oben, unteres fällt mit dem Inhalt nach unten – der Inhalt liegt zwischen den Bändern wie in einer offenen Tasche */
-.zipper.offen { display: none; }
+.zip-zug { position: absolute; z-index: 4; top: -0.35rem; left: var(--x, 0px); width: 2.5rem; height: 5.6rem; margin-left: -1.25rem; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; filter: drop-shadow(0 5px 6px rgba(0,0,0,0.85)); }
+.zip-zug img { width: 100%; height: 100%; object-fit: contain; object-position: top; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+.zipper:not(.ziehen):not(.offen) .zip-zug { animation: zug-schubs 2.6s ease-in-out 1.5s infinite; }
+@keyframes zug-schubs { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 14px 0; } 90% { translate: 0 0; } }
+/* ganz offen: Klappe klappt nach unten weg, Zug und Reihen verschwinden, die Tasche wird zur normalen Galerie */
+.zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
+@keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
+.zipper.offen .zip-zug, .zipper.offen .reihe-zu { opacity: 0; transition: opacity 0.3s; pointer-events: none; }
+.zipper.fertig .klappe, .zipper.fertig .zip-zug, .zipper.fertig .reihe-zu { display: none; }
+.zipper.fertig .tasche { height: auto; overflow: visible; }
+.zipper.fertig .tasche-inhalt { position: relative; inset: auto; margin-top: 1.3rem; padding-bottom: 0.2rem; }
 .hinter-zip { display: none; }
-.hinter-zip.da { display: block; margin-inline: calc(50% - 50vw); }
-@media (min-width: 700px) { .hinter-zip.da { margin-inline: 0; } }
-.hinter-innen { overflow: hidden; max-height: 0; transition: max-height 0.9s cubic-bezier(0.3, 0.9, 0.3, 1); background: rgba(0,0,0,0.35); box-shadow: inset 0 14px 18px -10px #000, inset 0 -14px 18px -10px #000; }
-.hinter-zip.auf .hinter-innen { max-height: var(--h, 400rem); }
-.hinter-innen > * { margin-inline: calc((100vw - min(33rem, 84vw)) / 2); }
-.hinter-innen > .galerie, .hinter-innen > .streifen { margin-inline: 0; }
-@media (min-width: 700px) { .hinter-innen > * { margin-inline: 0; } }
-.hinter-innen > .galerie { margin-top: 1rem; }
-.hinter-innen > :last-child { margin-bottom: 1.4rem; }
-.zip-saum { display: block; height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 0 / auto 200% repeat-x; box-shadow: 0 3px 6px rgba(0,0,0,0.7); }
-.zip-saum.saum-u { background-position: 0 100%; }
-html.ruhig .zipper .zip-zug, html.ruhig .zip-tipp .pfeil-zieh, html.ruhig .hinter-zip.da { animation: none; }
+.hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.7s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
+@keyframes faellt { from { transform: translateY(-2rem); opacity: 0; } to { transform: none; opacity: 1; } }
+html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip.da, html.ruhig .zipper.offen .klappe { animation: none !important; }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }
 .zoom-grund[hidden] { display: none; }

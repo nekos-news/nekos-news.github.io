@@ -242,6 +242,11 @@ b .begriff, .begriff b { font-weight: inherit; }
 .wahl-lead { margin: -0.6rem 0 0; color: var(--creme); font: 600 1.02rem/1.5 var(--lesen); text-shadow: 0 1px 2px rgba(0,0,0,0.5); }
 .wahl-sprung { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: -0.6rem; }
 .wahl-sprung a { font: 800 0.74rem var(--sans); letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; padding: 0.55rem 0.8rem 0.5rem; color: var(--anthrazit); background-color: var(--papier-3); background-image: var(--faser); }
+.erg-wahl { padding: 0.8rem 0 0.9rem; border-bottom: 1px solid rgba(46,43,42,0.16); }
+.erg-wahl:last-child { border-bottom: 0; }
+.erg-wahl h4 { margin: 0 0 0.45rem; font: 800 0.95rem var(--sans); }
+.erg-wahl h4 small { display: block; font: 600 0.72rem var(--sans); letter-spacing: 0.04em; color: var(--rost); text-transform: uppercase; margin-bottom: 0.15rem; }
+.erg-wahl .erg-mehr { border: 0; background: none; padding: 0.4rem 0 0; font: 800 0.74rem var(--sans); letter-spacing: 0.05em; text-transform: uppercase; color: var(--rost); cursor: pointer; }
 .wahl-sprung a:last-child { background-color: var(--rost); color: var(--creme); }
 .wahl-lead .lead-bsp { background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; padding: 0.04em 0.32em 0.02em; }
 .karte-schluessel { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; }
@@ -435,7 +440,7 @@ def wahlen():
   <section class="gruppe" id="wahlen">
     <h2 class="zettel zettel-gross">Wahlen</h2>
     <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles <span class="lead-bsp">Unterstrichene</span> kannst du antippen.</p>
-    <nav class="wahl-sprung"><a href="#bundestag">Bundestag</a><a href="#laender">Länder-Karte</a><a href="#wahltest">Werte-Test starten</a></nav>
+    <nav class="wahl-sprung"><a href="#bundestag">Bundestag</a><a href="#laender">Wahlergebnisse (Karte)</a><a href="#wahltest">Werte-Test starten</a></nav>
     <span id="wahl-stand"></span>
     <p class="wahl-laedt">Wahldaten werden geladen …</p>
     <article class="papier riss" id="bundestag">
@@ -447,7 +452,7 @@ def wahlen():
     </article>
     <article class="papier riss" id="laender">
       <h3>Wer regiert in den Ländern?</h3>
-      <p class="karte-tipp">Tipp auf ein Bundesland</p>
+      <p class="karte-tipp">Tipp auf ein Bundesland: aktuelles Wahlergebnis und wer regiert</p>
       <div class="de-karte" id="de-karte"></div>
       <p class="karte-erkl karte-schluessel"><span><i class="ks-voll" aria-hidden="true"></i>Fläche: Partei der Regierungsspitze</span><span><i class="ks-punkte" aria-hidden="true"></i>Punkte: Partner</span><span><i class="ks-streifen" aria-hidden="true"></i>Streifen: 3. Partner</span></p>
       <p class="karte-erkl vs-legende" id="vs-legende" hidden></p>
