@@ -94,7 +94,7 @@
     t.style.setProperty('--x', x + 'px'); t.style.setProperty('--d', d + 'px'); t.style.setProperty('--l', Math.hypot(x, d) + 'px'); t.style.setProperty('--a', (Math.atan2(d, x) * 180 / Math.PI) + 'deg');
     weg += Math.abs(x - alt); while (weg > 7) { weg -= 7; ton(); } }
   /* Pendel: der Anhänger schwingt nach, wenn man schnell zieht (Nicolas 2026-11-29) */
-  var img = zug.querySelector('img'), w = 0, wv = 0, ziel = 0, lx = null, lt = 0, schwingt = false;
+  var img = zug.querySelector('img.lasche') || zug.querySelector('img'), w = 0, wv = 0, ziel = 0, lx = null, lt = 0, schwingt = false;
   function schwung(vx) { ziel = Math.max(-38, Math.min(38, -vx * 22)); if (!schwingt) { schwingt = true; requestAnimationFrame(pendel); } }
   function pendel() { ziel *= 0.86; var a = -0.09 * (w - ziel) - 0.12 * wv; wv += a; w += wv; img.style.transform = 'rotate(' + w.toFixed(2) + 'deg)';
     if (Math.abs(w) < 0.05 && Math.abs(wv) < 0.05 && Math.abs(ziel) < 0.05) { schwingt = false; w = wv = 0; img.style.transform = ''; return; } requestAnimationFrame(pendel); }

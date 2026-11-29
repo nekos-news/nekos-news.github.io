@@ -35,7 +35,7 @@ def inhalt():
           </div>
           <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
           <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
-          <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img src="bilder/shop/zip/zug.png" alt="" draggable="false"></button>
+          <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img class="lasche" src="bilder/shop/zip/zug_lasche.png" alt="" draggable="false"><img class="koerper" src="bilder/shop/zip/zug_koerper.png" alt="" draggable="false"></button>
         </div>
       </div>
       <div class="hinter-zip" id="hinter-zip">
@@ -58,7 +58,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=9" defer></script>
+  <script src="/js/warenkorb.js?v=10" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -181,7 +181,9 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper.offen .zip-zug { animation: none; }
 .zipper.offen .reihe-zu { display: none; }
 .zipper.offen .reihe-oben { width: 100%; }
-.zip-zug img { transform-origin: 50% 9%; will-change: transform; }  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
+.zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
+.zip-zug img.koerper { top: 0; height: 32%; z-index: 2; }
+.zip-zug img.lasche { top: 22%; height: 78%; z-index: 1; transform-origin: 50% 2%; will-change: transform; }  /* nur der Anhänger schwingt (Nicolas 2026-11-29) */  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
 .zipper.fertig .klappe { display: none; }  /* Maße bleiben gleich, damit nichts springt */
 .hinter-zip { display: none; }
 .hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.7s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
