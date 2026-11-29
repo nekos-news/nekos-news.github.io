@@ -1573,6 +1573,23 @@ article h3 mark.kreis::after { top: -6%; bottom: -10%; left: -6%; right: -6%; }
 .macht-fakten .laender-reihe span { display: none; }
 .macht-fakten .laender-reihe { gap: 0.2rem 0.8rem; }
 .macht-fakten .laender-reihe b { white-space: nowrap; font-weight: 700; }
+
+/* Butler-Feedback 2026-11-30 */
+.macht-mehr { justify-self: center; margin-top: 0.4rem; font: 800 0.8rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
+.start-wahl .mini-karte { width: 72% !important; }
+.start-top { display: grid !important; gap: 0.8rem !important; justify-items: stretch !important; }
+.start-top > .zettel { justify-self: center; }
+.start-top .streifen-liste { display: grid; gap: 0.7rem; }
+.start-knoepfe a.meldung-streifen { font: inherit; letter-spacing: 0; text-transform: none; background: none; box-shadow: none; }
+.meldung-streifen { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 0.7rem; row-gap: 0.3rem; padding: 0.85rem 1rem 0.8rem; text-decoration: none; color: var(--anthrazit); transform: rotate(var(--dreh, 0deg)); }
+.meldung-streifen small { grid-column: 1; justify-self: start; padding: 0.15rem 0.45rem 0.1rem; background: var(--rost); color: var(--creme); font: 800 0.58rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; transform: rotate(-1.5deg); }
+.meldung-streifen b { grid-column: 1; font: 600 1rem/1.35 var(--lesen); text-transform: none; letter-spacing: 0; }
+.meldung-streifen .ms-pfeil { grid-column: 2; grid-row: 1 / span 2; font: 800 1.4rem var(--sans); color: var(--rost); }
+.start-top .alle-lesen { justify-self: center; display: inline-block !important; margin: 0.2rem 0 0 !important; padding: 0.75rem 1.2rem !important; background-color: var(--rost) !important; background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; color: var(--creme) !important; text-align: center !important; font: 800 0.82rem var(--sans) !important; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; transform: rotate(-1deg); }
+html.ruhig .meldung-streifen { transform: none; }
+/* Shop-Menü: Stopp-Patch flach und breit */
+.news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { width: 15rem !important; height: 5.6rem !important; padding: 0.5rem !important; }
+.news-wahl a.drop-link img { width: auto !important; height: 4.6rem !important; max-width: none; }
 </style>
 </head>
 <body>
@@ -1682,7 +1699,7 @@ article h3 mark.kreis::after { top: -6%; bottom: -10%; left: -6%; right: -6%; }
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <a href="/" class="start-eintrag">Startseite</a><span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html" class="ein">Aktuelle Wahlergebnisse</a><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+      <a href="/" class="start-eintrag">Startseite</a><span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html" class="ein">Aktuelle Wahlergebnisse</a><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1721,7 +1738,7 @@ article h3 mark.kreis::after { top: -6%; bottom: -10%; left: -6%; right: -6%; }
     <b class="menue-kopf">Wahlen</b>
     <a href="/wahlen.html">Aktuelle Wahlergebnisse</a>
     <a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a>
-    <a href="/wahlen.html#wahltest">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+    <a href="/wahlen.html#wahltest">Was soll ich wählen?</a>
     <b class="menue-kopf">Shop</b>
     <a href="/shop.html">STOP – F*cking Fascists</a>
     <span class="menue-klein"><a href="/datenschutz.html">Datenschutz</a> · <a href="/impressum.html">Impressum</a></span>
@@ -2137,14 +2154,14 @@ function mzVideoZeit(code, i) {
   /* Versprechen-Kopf entfernt (Nicolas 2026-11-29: doppelt zum „Wichtigsten“) */
   /* 3. Heute wichtig: Top 3 + ehrlich, wie es entsteht */
   var arts = Array.prototype.slice.call(wrap.querySelectorAll('section.gruppe:not(.start-block) article[id]'));
-  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute dabei</span><ul>' +
-    arts.slice(0, 5).map(function (a) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
-      return '<li><a href="/heute#' + a.id + '"><small>' + e(r ? r.textContent.split('·')[0].trim() : '') + '</small><b>' + e(h ? h.textContent.trim() : '') + '</b></a></li>'; }).join('') +
-    '</ul><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen →</a></article>');
+  var top = neu('section', 'start-knoepfe start-top', '<h2 class="zettel">Heute dabei</h2><div class="streifen-liste">' +
+    arts.slice(0, 5).map(function (a, n) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
+      return '<a class="meldung-streifen papier riss" style="--dreh:' + [-0.8, 0.6, -0.4, 0.9, -0.6][n] + 'deg" href="/heute#' + a.id + '"><small>' + e(r ? r.textContent.split('·')[0].trim() : '') + '</small><b>' + e(h ? h.textContent.trim() : '') + '</b><span class="ms-pfeil" aria-hidden="true">›</span></a>'; }).join('') +
+    '</div><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen ansehen →</a>');
   kurz.insertAdjacentElement('afterend', top);
   /* 5. Wahlen als Zeitungsausschnitt mit kleiner Karte */
   var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html" aria-label="Wer hat gerade die Macht? Zur Wahlen-Seite"><b>Wer hat gerade die Macht?</b>' +
-    '<span class="mini-karte" aria-hidden="true"></span><ul class="macht-fakten"></ul><span class="macht-pfeil" aria-hidden="true">→</span></a>');
+    '<span class="mini-karte" aria-hidden="true"></span><span class="macht-mehr">Mehr anzeigen</span></a>');
   /* 6. Shop als ein Ausschnitt */
   var shop = neu('section', 'start-ausschnitt start-shop2', '<a class="ausschnitt dunkel" href="/shop.html#hoodie"><span class="polaroid"><img src="/bilder/shop/hoodie/bild_1.jpg" alt="Hoodie STOP – F*cking Fascists" loading="lazy"></span>' +
     '<span class="aus-rechts"><span class="aus-kopf">Bald im Shop</span><b>STOP – F*cking Fascists</b><span class="aus-text">Eine klare Linie. Und die überfährt man nicht.</span><span class="aus-los">Ansehen →</span></span></a>');
@@ -2155,10 +2172,12 @@ function mzVideoZeit(code, i) {
     var K = x[0], W = x[1], nach = {}; W.laender.forEach(function (l) { nach[l.kuerzel] = l; });
     wahl.querySelector('.mini-karte').innerHTML = '<svg viewBox="' + K.viewBox + '">' + Object.keys(K.laender).sort(function (a, b) { return K.laender[b].flaeche - K.laender[a].flaeche; }).map(function (k) {
       var l = nach[k], r = (l && l.regierung) || {}, p = r.partei_mp || (r.koalition || [])[0]; return '<path d="' + K.laender[k].d + '" fill="' + (F[p] || '#9a948b') + '" fill-rule="evenodd"/>'; }).join('') + '</svg>';
-    /* die wichtigsten Fakten in drei Zeilen */
-    var b = W.bundestag, z = {}; W.laender.forEach(function (l) { var p = (l.regierung || {}).partei_mp; if (p) z[p] = (z[p] || 0) + 1; });
-    var reihe = Object.keys(z).sort(function (a, c) { return z[c] - z[a]; }).map(function (p) { return '<b><i style="background:' + (F[p] || '#9a948b') + '"></i>' + p + ' ' + z[p] + '</b>'; }).join('');
-    wahl.querySelector('.macht-fakten').innerHTML = '<li><small>Kanzler</small>' + (b.regierung.kanzler || '') + '</li><li><small>Bund</small>' + (b.regierung.koalition || '') + '</li><li><small>Länder (Regierungschef)</small><span class="laender-reihe">' + reihe + '</span></li>';
+    /* Ausrufezeichen wie auf der Wahlen-Karte: Land, in dessen Landtag eine Partei in der höchsten Stufe beobachtet wird (Nicolas 2026-11-30) */
+    var V = W.verfassungsschutz || {}, hoch = function (e) { return /gesichert|erheblicher Bedeutung/.test(e.einstufung || ''); };
+    var svg = wahl.querySelector('.mini-karte svg'), ns = 'http://www.w3.org/2000/svg';
+    Object.keys(V.laender || {}).forEach(function (k) { var g = K.laender[k]; if (!g || !g.mitte || !(V.laender[k] || []).some(function (e) { return e.im_landtag && hoch(e); })) return;
+      var c = document.createElementNS(ns, 'g'); c.setAttribute('transform', 'translate(' + g.mitte[0] + ',' + g.mitte[1] + ')');
+      c.innerHTML = '<circle r="24" fill="#b3261e" stroke="#f4ecdc" stroke-width="4"/><text y="11" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-weight="900" font-size="32" fill="#fff">!</text>'; svg.appendChild(c); });
   }).catch(function () {});
 })();
 /* Nach-oben-Knopf erst nach einem Bildschirm Scrollweg (UI-Runde 2026-11-29) */

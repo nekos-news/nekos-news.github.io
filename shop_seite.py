@@ -34,7 +34,7 @@ def inhalt():
             <div class="galerie-punkte" aria-hidden="true">{punkte}</div>
           </div>
           <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
-          <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
+          <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-unten-offen" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
           <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img class="lasche" src="bilder/shop/zip/zug_lasche.png" alt="" draggable="false"><img class="koerper" src="bilder/shop/zip/zug_koerper.png" alt="" draggable="false"></button>
         </div>
       </div>
@@ -59,7 +59,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=12" defer></script>
+  <script src="/js/warenkorb.js?v=13" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -180,8 +180,11 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
 @keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
 .zipper.offen .zip-zug { animation: none; }
-.zipper.offen .reihe-zu { left: 0 !important; background-position: 0 50% !important; }  /* offen: ganze Zahnreihe sichtbar, nicht nur die obere Hälfte */
-.zipper.offen .reihe-oben { display: none; }
+.zipper.offen .reihe-zu { display: none; }
+.zipper.offen .reihe-oben { width: 100%; }
+/* offen: untere Zahnreihe liegt sichtbar getrennt unter der oberen, mit dunklem Spalt – sieht klar geöffnet aus (Nicolas 2026-11-30) */
+.reihe-unten-offen { display: none; position: absolute; z-index: 3; left: 0; right: 0; top: 2.1rem; height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
+.zipper.offen .reihe-unten-offen { display: block; }
 .zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
 .zip-zug img.koerper { top: 0; height: 32%; z-index: 2; }
 .zip-zug img.lasche { top: 22%; height: 78%; z-index: 1; transform-origin: 50% 2%; will-change: transform; }  /* nur der Anhänger schwingt (Nicolas 2026-11-29) */  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */

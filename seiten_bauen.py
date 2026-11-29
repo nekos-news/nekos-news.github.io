@@ -65,7 +65,7 @@ def bestenliste():
     </article>''')
         teile.append("  </section>")
         # Blau wie der KI-Hinweis oben, kleiner; klar: Auswahl trifft die KI, nicht Neko (Wunsch Nicolas 2026-11-08)
-        teile.append('  <p class="hinweis liste-hinweis"><svg class="schild" viewBox="0 0 64 56" aria-hidden="true"><path d="M32 3 L61 52 L3 52 Z" fill="#D99A4E" stroke="#2E2B2A" stroke-width="5" stroke-linejoin="round"/><text x="32" y="45" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-weight="800" font-size="19" fill="#2E2B2A">KI</text></svg><span><b>Achtung, KI-Auswahl:</b> Welche Meldungen hier stehen, entscheidet eine KI, nicht Neko. Sie schätzt Tragweite, Betroffene, Ungerechtigkeit und Überraschung ein. Das ist eine Einschätzung, keine Messung.</span></p>')
+        # KI-Auswahl-Kasten entfernt (Nicolas 2026-11-30); die Zeile unter dem Titel sagt „KI-Zusammenfassung …“
         teile.append("</div>")
         seite("\n".join(teile), titel, datei)
 
@@ -454,7 +454,6 @@ def wahlen():
 <div class="wrap">
   <section class="gruppe" id="wahlen">
     <h2 class="zettel zettel-gross">Wahlen</h2>
-    <p class="wahl-lead">Wer regiert Deutschland und wer dein Bundesland? Hier siehst du es auf einen Blick, einfach erklärt. Alles <span class="lead-bsp">Unterstrichene</span> kannst du antippen.</p>
     <span id="wahl-stand"></span>
     <p class="wahl-laedt">Wahldaten werden geladen …</p>
     <article class="papier riss" id="bundestag">
