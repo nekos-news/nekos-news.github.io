@@ -1537,7 +1537,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 .start-shop2 .ausschnitt { background-color: #0b0b0c !important; background-image: none !important; }
 
 /* Shop-Menü: nur der aktuelle Drop (Nicolas 2026-11-29) */
-.news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { display: grid; place-items: center; width: 9rem; height: 9rem; padding: 0.8rem !important; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 160px !important; box-shadow: inset 0 0 14px rgba(0,0,0,0.8); }
+.news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { display: grid; place-items: center; width: 9rem; height: 9rem; padding: 0.8rem !important; background: #0b0b0b url("/bilder/shop/teddy.jpg?v=2") 0 0 / 160px !important; box-shadow: inset 0 0 14px rgba(0,0,0,0.8); }
 .news-wahl a.drop-link img { width: 100%; height: auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.7)); }
 .news-wahl a.drop-link::after { content: none !important; }
 .news-wahl a.drop-link small { font: 700 0.6rem var(--sans); letter-spacing: 0.16em; color: var(--rost); }
@@ -1600,7 +1600,7 @@ html.ruhig .meldung-streifen { transform: none; }
 .meldung-streifen small, .start-top li small, .pz-rolle.reg, .vs-marke i, .vs-bsp, .vs-im, .info-zu, .bogen-play, .bogen-leiste .zu, .bogen-links .zurueck10, .vs-k .partei-chip, .partei-chip, .land-reg-chips .partei-chip {
   background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; }
 details.wie, .info-tesa, .partei-zeile, .start-shop2 .polaroid { background-image: var(--faser) !important; }
-.start-shop2 .ausschnitt { background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; }
+.start-shop2 .ausschnitt { background: #0b0b0b url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px !important; }
 html.kontrast .meldung-streifen small, html.kontrast .pz-rolle.reg, html.kontrast .vs-im, html.kontrast .partei-chip { background-image: none !important; }
 </style>
 </head>
@@ -1816,7 +1816,7 @@ body.shop-dunkel .wagen .anzahl { background: #c8603a; color: #fff; }
 @media (min-width: 700px) { .shop-held, .shop-produkt .galerie { margin-inline: 0; } .shop-produkt .galerie { padding-inline: 0; scroll-padding-inline: 0; } .shop-held .held-bild { height: 40rem; } .held-text { width: auto; left: 1.4rem; right: 1.4rem; } }
 html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dunkel 
 /* ===== Teddy-Fassung (Nicolas 2026-11-29): alles Schwarze ist Teddy-Fleece, Schrift wirkt hineingestickt ===== */
-html:has(body.shop-dunkel), body.shop-dunkel { background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; }
+html:has(body.shop-dunkel), body.shop-dunkel { background: #070707 url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px !important; }
 body.shop-dunkel .raster-ebene { display: none; }
 body.shop-dunkel .oben { display: none !important; }
 body.shop-dunkel .kopfband { background: linear-gradient(to bottom, rgba(8,8,8,0.7), rgba(8,8,8,0)) !important; }
@@ -1841,17 +1841,17 @@ body.shop-dunkel .wagen { transition: opacity 0.4s; }
 .shop-wrap .kicker { color: #bdb7ae !important; text-shadow: 0 1px 2px rgba(0,0,0,0.9); }
 .produkt-text .story, .bald-info, .hinweis-klein { text-shadow: 0 1px 2px rgba(0,0,0,0.9); }
 /* Flächen wie aufgenähte Patches: Teddy mit gestrichelter Naht */
-.produkt-text .lesarten { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; border: 2px dashed rgba(236,232,225,0.4) !important; border-radius: 10px; padding: 1rem 1.1rem !important; box-shadow: inset 0 0 18px rgba(0,0,0,0.7); }
+.produkt-text .lesarten { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px !important; border: 2px dashed rgba(236,232,225,0.4) !important; border-radius: 10px; padding: 1rem 1.1rem !important; box-shadow: inset 0 0 18px rgba(0,0,0,0.7); }
 .shop-produkt .groessen button { border: 2px dashed rgba(236,232,225,0.45) !important; border-radius: 8px; background: rgba(0,0,0,0.3) !important; }
 .shop-produkt .groessen button[aria-pressed="true"] { background: #ece8e1 !important; color: #111 !important; border-style: solid !important; }
 .shop-produkt button.in-korb { border-radius: 10px; box-shadow: inset 0 0 0 3px #c8603a, inset 0 0 0 5px rgba(255,255,255,0.55), 0 6px 14px rgba(0,0,0,0.6) !important; }
 .shop-produkt .galerie img { cursor: zoom-in; border-radius: 6px; }
-.bald-teil .bald-bild { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; border: 2px dashed rgba(236,232,225,0.3) !important; border-radius: 10px; }
+.bald-teil .bald-bild { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px !important; border: 2px dashed rgba(236,232,225,0.3) !important; border-radius: 10px; }
 .bald-teil .bald-bild span { -webkit-text-stroke: 0 !important; color: #c9c3ba !important; text-shadow: 0 1px 0 #8d877f, 0 2px 3px rgba(0,0,0,0.8); }
 .bald-kopf { border-top: 2px dashed rgba(236,232,225,0.2) !important; }
 /* Warenkorb als runder Teddy-Patch */
 body.shop-dunkel .wagen { width: 3.6rem; height: 3.6rem; padding: 0 !important; border-radius: 50% !important; justify-content: center; clip-path: none !important; transform: none !important;
-  background: #151515 url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; color: #ece8e1 !important; border: 2px dashed rgba(236,232,225,0.55) !important; box-shadow: 0 6px 16px rgba(0,0,0,0.7) !important; }
+  background: #151515 url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px !important; color: #ece8e1 !important; border: 2px dashed rgba(236,232,225,0.55) !important; box-shadow: 0 6px 16px rgba(0,0,0,0.7) !important; }
 body.shop-dunkel .wagen svg { width: 1.55rem; height: 1.55rem; }
 body.shop-dunkel .wagen .anzahl { position: absolute; top: -0.25rem; right: -0.25rem; width: 1.35rem; height: 1.35rem; background: #c8603a !important; color: #fff !important; font: 800 0.72rem var(--sans); border-radius: 50%; display: grid; place-items: center; }
 body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
@@ -1864,10 +1864,10 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper { position: relative; margin: 1.6rem 0 0 calc(50% - var(--vb, 100vw) / 2); width: var(--vb, 100vw); }
 #hoodie.shop-produkt { transform: none !important; }  /* sonst kippt die Tasche schief */
 .tasche { position: relative; height: calc(min(var(--vb, 100vw), 32rem) + 5rem); overflow: hidden; touch-action: pan-y; }
-.tasche-inhalt { position: absolute; inset: 1.3rem 0 0; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px;  /* Teddy statt Schwarz (Nicolas 2026-11-29) */ box-shadow: inset 0 18px 22px -12px #000; padding-top: 2.2rem; }  /* mehr Luft unter dem Zipper (Nicolas 2026-11-29) */
+.tasche-inhalt { position: absolute; inset: 1.3rem 0 0; background: #070707 url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px;  /* Teddy statt Schwarz (Nicolas 2026-11-29) */ box-shadow: inset 0 18px 22px -12px #000; padding-top: 2.2rem; }  /* mehr Luft unter dem Zipper (Nicolas 2026-11-29) */
 .tasche-inhalt .galerie { padding-inline: calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2); scroll-padding-inline: calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2); margin: 0 !important; }
 .klappe, .tasche { -webkit-user-select: none; user-select: none; }
-.klappe { position: absolute; inset: 1.3rem 0 0; z-index: 2; background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px; box-shadow: inset 0 10px 14px -8px rgba(0,0,0,0.9);
+.klappe { position: absolute; inset: 1.3rem 0 0; z-index: 2; background: #070707 url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px; box-shadow: inset 0 10px 14px -8px rgba(0,0,0,0.9);
   clip-path: polygon(0 var(--d, 0px), var(--x, 0px) 0, 100% 0, 100% 100%, 0 100%); transform-origin: 50% 0; }
 .klappe .reihe-unten { position: absolute; left: 0; top: var(--d, 0px); height: 1.25rem; width: var(--l, 0px); transform-origin: 0 0; transform: rotate(calc(var(--a, 0deg) * -1));
   background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
@@ -1903,7 +1903,7 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip.da, html.ruhig .zipper.offen .klappe { animation: none !important; }
 /* Pfeile für die Galerie, vor allem am Desktop (Nicolas 2026-11-29) */
 .gal-pfeil { position: absolute; z-index: 1; top: calc(0.6rem + min(var(--vb, 100vw), 32rem) / 2); margin-top: -1.6rem; width: 3.2rem; height: 3.2rem; border-radius: 50%; border: 2px dashed rgba(236,232,225,0.6);
-  background: #111 url("/bilder/shop/teddy.jpg") 0 0 / 200px; color: #ece8e1; font: 700 1.6rem/1 var(--sans); cursor: pointer; box-shadow: 0 6px 14px rgba(0,0,0,0.7); transition: opacity 0.2s, transform 0.15s; }
+  background: #111 url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px; color: #ece8e1; font: 700 1.6rem/1 var(--sans); cursor: pointer; box-shadow: 0 6px 14px rgba(0,0,0,0.7); transition: opacity 0.2s, transform 0.15s; }
 .gal-pfeil:hover { transform: scale(1.08); }
 .gal-pfeil.l { left: max(0.8rem, calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2 - 4rem)); }
 .gal-pfeil.r { right: 0.8rem; }
@@ -1918,7 +1918,7 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
 /* Warenkorb-Blatt im Teddy-Look (Bugfix 2026-11-30: CSS fehlte nach dem Umbau) */
 .korb-grund { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 1rem; background: rgba(5,5,5,0.7); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .korb-grund[hidden] { display: none; }
-.korb-blatt { position: relative; width: min(26rem, 100%); max-height: 85vh; overflow: auto; padding: 1.3rem 1.1rem 1.1rem; color: #ece8e1; background: #111 url("/bilder/shop/teddy.jpg") 0 0 / 200px; border: 2px dashed rgba(236,232,225,0.45); border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,0.8); }
+.korb-blatt { position: relative; width: min(26rem, 100%); max-height: 85vh; overflow: auto; padding: 1.3rem 1.1rem 1.1rem; color: #ece8e1; background: #111 url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px; border: 2px dashed rgba(236,232,225,0.45); border-radius: 14px; box-shadow: 0 16px 40px rgba(0,0,0,0.8); }
 .korb-blatt::before { display: none !important; }
 .korb-blatt h3 { margin: 0 0 0.6rem; font: 900 1.4rem var(--sans) !important; text-transform: uppercase; color: #ece8e1; background: none !important; padding: 0 !important; }
 .korb-zu { position: absolute; top: 0.6rem; right: 0.7rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 0; background: rgba(0,0,0,0.5); color: #ece8e1; font: 800 1.1rem var(--sans); cursor: pointer; }
