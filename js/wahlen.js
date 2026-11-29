@@ -91,13 +91,13 @@
       '<div class="mh-text"><span><b>Regierung: ' + regSitze + '</b></span><span class="mh-ziel" style="left:' + mh + '%">Mehrheit ab ' + mehrheit + '</span><span><b>Opposition: ' + (gesamt - regSitze) + '</b></span></div></div>';
     var zeilen = nachGroesse.map(function (x) {
       return '<button type="button" class="partei-zeile" data-partei="' + esc(x.partei) + '" style="--pf:' + f(x.partei) + '">' +
-        '<span class="pz-farbe"></span><span class="pz-name"><b>' + esc(x.partei) + '</b><small>' + esc(NAME[x.partei] || '') + '</small>' + vsMarke(x.partei) + '</span>' +
+        '<span class="pz-farbe"></span><span class="pz-name"><b>' + esc(x.partei) + '</b><small>' + esc(NAME[x.partei] || '') + '</small></span>' +
         '<span class="pz-sitze"><b>' + x.sitze + '</b><small>' + (x.sitze === 1 ? 'Sitz' : 'Sitze') + '</small></span><span class="pz-rolle ' + (x.rolle === 'Regierung' ? 'reg' : '') + '">' + (x.rolle === 'Regierung' ? 'regiert' : 'Opposition') + '</span>' +
-        '<span class="pz-pfeil" aria-hidden="true">›</span></button>'; }).join('');
+        '<span class="pz-pfeil" aria-hidden="true">›</span>' + vsMarke(x.partei) + '</button>'; }).join('');
     function vsMarke(p) { var b = vsBund(p), g = [];
       Object.keys(VS.laender || {}).forEach(function (k) { vsLand(k).forEach(function (e) { if (e.partei === p && gesichert(e)) g.push(e); }); });
       var teile = [b ? b.einstufung : null, g.length ? g.length + (g.length === 1 ? ' Landesverband ' : ' Landesverbände ') + g[0].einstufung : null].filter(Boolean);
-      return teile.length ? '<em class="vs-marke">Verfassungsschutz: ' + esc(teile.join(' · ')) + '</em>' : ''; }
+      return teile.length ? '<em class="vs-marke"><i>Verfassungsschutz</i>' + esc(teile.join(' · ')) + '</em>' : ''; }
     var draussen = bt.nicht_im_bundestag ? Object.keys(bt.nicht_im_bundestag) : [];
     /* Merksatz ganz oben */
     wurzel.querySelector('#merksatz').innerHTML = 'Die letzte ' + bg('bundestag', 'Bundestagswahl') + ' war am <b>' + datum(bt.wahl_datum, true) + '</b>. Seitdem regieren ' +
@@ -152,24 +152,23 @@
       var erg = (l.ergebnis || []).slice().sort(function (a, b) { var x = a.partei === 'Sonstige', y = b.partei === 'Sonstige'; return x !== y ? (x ? 1 : -1) : (b.prozent || 0) - (a.prozent || 0); });
       var max = Math.max.apply(null, erg.map(function (e) { return e.prozent || 0; }).concat([1])), r = l.regierung || {}, ko = r.koalition || [];
       zeigen('<h3>' + esc(l.land) + '</h3>' +
-        '<p class="antwort">' + (ko.length ? ko.map(chip).join('<span class="plus">+</span>') : '–') + '</p>' +
         '<p class="antwort-text">' + (ko.length === 1 ? pw(ko[0]) + ' regiert allein.' : und(ko.map(pw)) + ' regieren zusammen <span class="nw">(' + bg('koalition') + ')</span>.') +
           (r.ministerpraesident ? ' ' + bg('mp', r.titel || 'Ministerpräsident') + ': <b>' + esc(r.ministerpraesident) + '</b>' + (r.partei_mp ? ' (' + pw(r.partei_mp) + ')' : '') + '.' : '') + '</p>' +
         (r.hinweis ? '<p class="' + (r.laeuft ? 'wahl-hinweis' : 'wahl-zeile klein') + '">' + verlinken(r.hinweis) + '</p>' : '') +
+        vsLandHtml(k, l.land) +
         '<h4 class="unterzeile">So wurde gewählt <small>' + bg('landtag', 'Landtagswahl') + ' am ' + datum(l.letzte_wahl) + '</small></h4>' +
         '<div class="balken-liste">' + erg.map(function (e) { var so = e.partei === 'Sonstige';
           return '<' + (so ? 'div' : 'button type="button"') + ' class="balken-zeile"' + (so ? '' : ' data-partei="' + esc(e.partei) + '"') + '><span class="bz-name">' + esc(so ? 'Andere' : e.partei) + '</span>' +
             '<span class="bz-balken"><i style="width:' + (100 * (e.prozent || 0) / max).toFixed(1) + '%;background:' + f(e.partei) + '"></i></span><span class="bz-zahl">' + zahl(e.prozent) + '&nbsp;%' +
             (e.sitze != null ? '<small>' + e.sitze + (e.sitze === 1 ? ' Sitz' : ' Sitze') + '</small>' : '<small>nicht drin</small>') + '</span></' + (so ? 'div' : 'button') + '>'; }).join('') + '</div>' +
         (l.sitze_gesamt ? '<p class="wahl-zeile klein">Der Landtag hat ' + l.sitze_gesamt + ' Sitze, ' + bg('mehrheit') + ' ab ' + (Math.floor(l.sitze_gesamt / 2) + 1) + '.' + (l.naechste_wahl ? ' Nächste Wahl: ' + esc(datum(l.naechste_wahl, true)) + '.' : '') + '</p>' : '') +
-        vsLandHtml(k, l.land) +
         (l.hinweis ? '<details class="wahl-mehr"><summary>Mehr zur Wahl</summary><p>' + esc(l.hinweis) + '</p></details>' : '') +
         quellenHtml(l.quellen), ko[0] ? f(ko[0]) : '#888', function () { kz.querySelectorAll('.land').forEach(function (g) { g.classList.remove('gewaehlt'); }); });
     }
 
     /* ---------- Pop-up (wie „Mehr anzeigen“: Hintergrund unscharf) ---------- */
     var grund = document.createElement('div'); grund.className = 'info-grund'; grund.hidden = true;
-    grund.innerHTML = '<article class="papier info-blatt" role="dialog" aria-modal="true"><button type="button" class="info-zu" aria-label="Schließen">✕</button><div class="info-inhalt"></div></article>';
+    grund.innerHTML = '<article class="papier info-blatt" role="dialog" aria-modal="true"><span class="info-tesa" aria-hidden="true"></span><button type="button" class="info-zu" aria-label="Schließen">✕</button><div class="info-inhalt"></div></article>';
     document.body.appendChild(grund);
     var blatt = grund.querySelector('.info-blatt'), inhalt = grund.querySelector('.info-inhalt'), beimZu = null, verlauf = [], vorher = null;
     function zeigen(html, farbe, zu) {
