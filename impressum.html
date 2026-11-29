@@ -1362,6 +1362,15 @@ body:has(.bogen-grund:not([hidden])) .w-folie > article:not(.bogen) { visibility
 html.kontrast .das-bin-ich { color: #000; }
 html.ruhig .das-bin-ich { transform: none; }
 @media (max-width: 360px) { .das-bin-ich { font-size: 1.1rem; } }
+/* Hilfe-Modi Bugfix (Nicolas 2026-11-29: „viele Bugs bei Kontrast, Migräne, Einfacher Sprache“) */
+html:has(.hilfe-offen) .genz-tipp { display: none !important; }   /* schien durchs offene Hilfe-Menü */
+html.leicht article:not(:has(.einfach)) .fakt { display: block !important; }   /* Woche/Monat/Jahr haben keine einfache Fassung: sonst stand dort gar kein Text */
+html.leicht article .einfach > b.ki-zsf { display: inline-block !important; font: 800 0.58rem var(--sans) !important; color: var(--mittelgrau) !important; letter-spacing: 0.02em; text-transform: none; text-decoration: underline dotted; text-underline-offset: 2px; cursor: pointer;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2 L13.8 9.2 L21 11 L13.8 12.8 L12 20 L10.2 12.8 L3 11 L10.2 9.2 Z' fill='%23C8603A'/%3E%3Cpath d='M19 2.5 L19.7 4.8 L22 5.5 L19.7 6.2 L19 8.5 L18.3 6.2 L16 5.5 L18.3 4.8 Z' fill='%23C8603A'/%3E%3C/svg%3E") no-repeat 100% 50% / 0.67rem; padding-right: 0.85rem; margin-right: 0.4rem; vertical-align: 0.03em; }
+html.kontrast.leicht article .einfach > b.ki-zsf { color: #000 !important; }
+html.kontrast .archiv-info, html.kontrast .archiv-info a { color: #fff !important; }
+html.kontrast article .quelle a { border: 0 !important; background: none !important; padding: 0 !important; }
+html.gross .kurz .neko-wrap { width: 8.5rem !important; top: -3.2rem !important; }   /* Größer: Neko bleibt gleich groß, damit die Überschrift Platz hat */
 </style>
 </head>
 <body>
@@ -2464,7 +2473,7 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
     } }
   /* Schrift so groß wie möglich, aber immer mit Abstand zu Nekos Zeitung (gemessen auf 320–430 px Breite, 2026-11-28) */
   var n = document.querySelector('.kurz .neko');
-  function passen() { if (!h || !n) return; h.style.fontSize = ''; var groesse = parseFloat(getComputedStyle(h).fontSize), r = document.createRange();
+  function passen() { if (!h || !n) return; h.style.fontSize = ''; h.style.maxWidth = ''; var z0 = n.getBoundingClientRect(), hl = h.getBoundingClientRect().left; if (z0.width) h.style.maxWidth = Math.max(110, z0.left + z0.width * 0.03 - 8 - hl) + 'px'; var groesse = parseFloat(getComputedStyle(h).fontSize), r = document.createRange();
     for (var i = 0; i < 30; i++) { r.selectNodeContents(h); var mx = 0; Array.prototype.forEach.call(r.getClientRects(), function (c) { mx = Math.max(mx, c.right); });
       var z = n.getBoundingClientRect(); if (!z.width || mx < z.left + z.width * 0.03 - 8 || groesse <= 13) break; groesse -= 0.5; h.style.setProperty('font-size', groesse + 'px', 'important'); } }
   window.mzPassen = passen; if (n && !n.complete) n.addEventListener('load', passen); passen(); addEventListener('resize', passen); if (document.fonts) document.fonts.ready.then(passen);
@@ -2473,8 +2482,8 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
 (function () { document.querySelectorAll('mark.strich, mark.kreis').forEach(function (m) { if (m.textContent.trim().length > 18) m.classList.add('lang'); }); })();
 /* „KI-Zsf.“: kurzes Etikett, Antippen zeigt den Hinweis (Wunsch Nicolas 2026-11-28) */
 (function () {
-  function kiZsf(wurzel) { (wurzel.querySelectorAll ? wurzel : document).querySelectorAll('article .fakt > b, .bogen .fakt > b').forEach(function (b) {
-    if (b.__kiZsf || !/KI-Zusammenfassung|KI-Zsf/i.test(b.textContent)) return; b.__kiZsf = true;   /* Kopien (Lese-Ansicht) bekommen eigene Klick-Funktion */
+  function kiZsf(wurzel) { (wurzel.querySelectorAll ? wurzel : document).querySelectorAll('article .fakt > b, .bogen .fakt > b, article .einfach > b').forEach(function (b) {
+    if (b.__kiZsf || !/KI-Zusammenfassung|KI-Zsf|einfacher Sprache/i.test(b.textContent)) return;   /* Einfache Sprache: dort stand „In einfacher Sprache“ und der KI-Hinweis fehlte (2026-11-29) */ b.__kiZsf = true;   /* Kopien (Lese-Ansicht) bekommen eigene Klick-Funktion */
     var alt = b.parentNode.querySelector(':scope > .ki-info'); if (alt) alt.remove();
     b.textContent = 'KI-Zsf.'; b.classList.add('ki-zsf'); b.setAttribute('role', 'button'); b.setAttribute('tabindex', '0'); b.setAttribute('aria-expanded', 'false');
     b.setAttribute('title', 'KI-Zusammenfassung – antippen für mehr');
