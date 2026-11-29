@@ -49,7 +49,7 @@ def bestenliste():
         auswahl = sorted(auswahl, key=lambda a: (-a.get("krass", 0), -datetime.date.fromisoformat(a["datum"]).toordinal()))[:anzahl]
         # Ohne Kopfzettel und ohne Platzierungen; Überschrift = Zeitraum (Wunsch Nicolas 2026-11-08)
         von = heute - datetime.timedelta(days=tage - 1)
-        zeitraum = (f"{von:%d.%m.} – {heute:%d.%m.%Y}" if tage <= 31 else f"{von:%d.%m.%Y} – {heute:%d.%m.%Y}") + f" · die {len(auswahl)} wichtigsten Meldungen"
+        zeitraum = "KI-Zusammenfassung der letzten 7 Tage" if tage <= 7 else ("KI-Zusammenfassung der letzten 30 Tage" if tage <= 31 else "KI-Zusammenfassung der letzten 12 Monate")  # Nicolas 2026-11-29
         teile = ['<div class="wrap">', '  <section class="gruppe" id="liste">\n    <h2 class="zettel zettel-gross">%s</h2>\n    <p class="zeitraum">%s</p>' % (titel, zeitraum)]  # Zeitraum, damit Woche und Jahr unterscheidbar sind (UI-Runde 2026-11-29)
         if not auswahl:
             teile.append('    <article class="papier riss"><p>Noch keine Meldungen gesammelt.</p></article>')
@@ -430,6 +430,21 @@ html.ruhig .partei-zeile, html.ruhig .begriff.partei-wort, html.ruhig .vs-marke 
 html.kontrast .wie { background: #fff; outline: 2px solid #000; }
 html.kontrast .begriff.partei-wort { outline: 1.5px solid #000; }
 html.gross .vs-marke { grid-column: 2 / -1; }
+
+/* Länder-Pop-up aufgeräumt (2026-11-29) */
+.land-reg { display: grid; gap: 0.4rem; padding: 0.7rem 0 0.9rem; border-bottom: 1px solid rgba(46,43,42,0.15); }
+.land-reg > small { font: 800 0.62rem var(--sans); letter-spacing: 0.14em; text-transform: uppercase; color: var(--rost); }
+.land-reg-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
+.land-reg-chips .land-koal { font: 600 0.85rem var(--lesen); margin-left: 0.2rem; }
+.land-reg p { margin: 0; font: 400 0.98rem/1.45 var(--lesen); }
+.vs-kurz { margin-top: 1rem; padding: 0.7rem 0.8rem 0.6rem; border-left: 3px solid #b3261e; background: rgba(179,38,30,0.06); }
+.vs-kurz h4.unterzeile { margin-top: 0 !important; color: #b3261e; }
+.vs-k summary { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; cursor: pointer; padding: 0.35rem 0; list-style: none; font: 700 0.92rem var(--lesen); }
+.vs-k summary::-webkit-details-marker { display: none; }
+.vs-k summary::after { content: "+"; margin-left: auto; font: 800 1rem var(--sans); color: #b3261e; }
+.vs-k[open] summary::after { content: "–"; }
+.vs-k p { margin: 0.2rem 0 0.5rem; font: 400 0.88rem/1.45 var(--lesen); }
+.vs-kurz .vs-raus { margin: 0.4rem 0 0.2rem; font: 400 0.8rem/1.4 var(--lesen); opacity: 0.7; }
 </style>"""
 
 def wahlen():

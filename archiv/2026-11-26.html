@@ -145,7 +145,7 @@ article.liest { outline: 4px solid var(--ocker); outline-offset: 4px; }
 section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 
 /* Burger-Menü oben rechts */
-.menue-knopf { position: fixed; z-index: 6; top: calc(0.7rem + env(safe-area-inset-top, 0px)); right: max(0.8rem, env(safe-area-inset-right, 0px));
+.menue-knopf { position: fixed; z-index: 6; top: calc(1.15rem + env(safe-area-inset-top, 0px)); right: max(0.8rem, env(safe-area-inset-right, 0px));
   width: 2.6rem; height: 2.6rem; border: 0; cursor: pointer; background-color: var(--creme); background-image: var(--faser); transform: rotate(3deg);
   display: grid; place-content: center; gap: 4px; filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(3px 8px 8px rgba(2,6,20,0.55)); }
 .menue-knopf span { display: block; width: 1.25rem; height: 3px; background: var(--anthrazit); }
@@ -164,7 +164,7 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 
 /* Intro (~1,5 s): weich unscharfer, dunkler Grund -> Buchstaben ploppen einzeln auf -> das Logo fährt klein an seinen Platz oben
    -> Grund blendet weg, Papierstücke fliegen rein. Bei „Bewegung reduzieren“ entfällt alles. */
-#intro { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden;
+#intro { position: fixed; inset: -60px; z-index: 20; display: grid; place-items: center; overflow: hidden;
   background: rgba(3,8,22,0.8); -webkit-backdrop-filter: blur(18px) brightness(0.55); backdrop-filter: blur(18px) brightness(0.55);  /* dunkler, damit das K im Logo nicht untergeht (Nicolas 2026-11-29) */
   transition: opacity 0.3s steps(3, end), visibility 0.3s; }
 #intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%); }
@@ -256,7 +256,7 @@ details.mehr summary::-webkit-details-marker { display: none; }
 details.mehr summary::after { content: " ▾"; }
 details.mehr[open] summary::after { content: " ▴"; }
 /* Kopfleiste: News (aufklappbar) und Shop */
-.leiste-oben { position: fixed; z-index: 6; top: calc(0.7rem + env(safe-area-inset-top, 0px)); left: max(0.8rem, env(safe-area-inset-left, 0px)); display: flex; gap: 0.45rem; align-items: flex-start; }
+.leiste-oben { position: fixed; z-index: 6; top: calc(1.15rem + env(safe-area-inset-top, 0px)); left: max(0.8rem, env(safe-area-inset-left, 0px)); display: flex; gap: 0.45rem; align-items: flex-start; }
 .leiste-oben > a, .news-knopf { font-family: var(--sans); font-weight: 800; font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; cursor: pointer;
   border: 0; color: var(--anthrazit); background-color: var(--creme); background-image: var(--faser); padding: 0.62rem 0.8rem 0.55rem;
   filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(3px 8px 8px rgba(2,6,20,0.55)); }
@@ -342,7 +342,7 @@ html.ruhig #intro { display: none !important; }
 .hoeren button[aria-pressed="true"] { background-color: var(--rost); }
 .hoeren small { font: italic 0.7rem var(--sans); color: var(--mittelgrau); }
 /* Kopfband: dunkler Verlauf hinter Leiste und Burger, beim Runterscrollen ausgeblendet */
-.kopfband { position: fixed; z-index: 5; left: 0; right: 0; top: 0; height: calc(4.4rem + env(safe-area-inset-top, 0px)); pointer-events: none;
+.kopfband { position: fixed; z-index: 5; left: 0; right: 0; top: 0; height: calc(4.9rem + env(safe-area-inset-top, 0px)); pointer-events: none;
   background: #050f27; overflow: hidden; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }  /* 2026-11-29, 2. Fassung: deckend mit eigenem Raster, damit kein verschwommener Inhalt durchscheint (Nicolas) */
 .kopfband::before { content: ""; position: absolute; top: 0; left: 0; width: calc(100vw + 460px); height: 100vh;
   background-image: repeating-linear-gradient(0deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px), repeating-linear-gradient(90deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px),
@@ -353,7 +353,7 @@ html.ruhig .kopfband::before { animation: none; }  /* 2026-11-29: Struktur schei
 .kopfband, .leiste-oben, .menue-knopf { transition: transform 0.28s ease, opacity 0.28s ease; }
 body.versteckt .kopfband, body.versteckt .leiste-oben, body.versteckt .menue-knopf { transform: translateY(-120%); opacity: 0; }
 .hoeren button, .leiste button { white-space: nowrap; }
-.hilfe-rechts { position: fixed; z-index: 6; top: calc(0.7rem + env(safe-area-inset-top, 0px)); right: calc(max(0.8rem, env(safe-area-inset-right, 0px)) + 3.1rem); }
+.hilfe-rechts { position: fixed; z-index: 6; top: calc(1.15rem + env(safe-area-inset-top, 0px)); right: calc(max(0.8rem, env(safe-area-inset-right, 0px)) + 3.1rem); }
 .hilfe-knopf { width: 2.6rem; height: 2.6rem; padding: 0; display: grid; place-items: center; background-color: #1F5FAD !important; }
 .hilfe-knopf svg { width: 1.45rem; height: 1.45rem; fill: #fff; }
 .hilfe-feld { left: auto !important; right: max(0.8rem, env(safe-area-inset-right, 0px)) !important; }
@@ -1545,6 +1545,26 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 /* Menü 2026-11-29 spät: Startseite ganz oben, „interaktiv!“ an den Wahlen-Punkten */
 .news-wahl a.start-eintrag { margin-bottom: 0.2rem; }
 .news-wahl a .hand-rot { margin-left: 0.4rem; }
+
+/* Runde 2026-11-29 spät */
+.start-wahl .ausschnitt { position: relative; }
+.start-wahl b { text-align: center; }
+.macht-fakten { list-style: none; margin: 0.2rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
+.macht-fakten li { display: grid; gap: 0.05rem; font: 600 0.95rem/1.35 var(--lesen); }
+.macht-fakten small { font: 800 0.6rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--rost); }
+.macht-fakten .laender-reihe { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.35rem; font: 700 0.85rem var(--sans); }
+.macht-fakten .laender-reihe i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; margin-right: 0.2rem; }
+.macht-fakten .laender-reihe span { opacity: 0.4; }
+.macht-pfeil { justify-self: end; margin-top: 0.2rem; width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--rost); color: var(--creme); font: 800 1.3rem var(--sans); box-shadow: 0 3px 0 rgba(0,0,0,0.25); }
+/* Heute-Zettel schöner */
+.start-top article { padding: 1.1rem 1.15rem 1rem !important; }
+.start-top .top-kopf { font: 700 1.9rem/1 "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; border-bottom: 0 !important; padding-bottom: 0.2rem !important; color: var(--anthrazit); }
+.start-top li { border-bottom: 1px dashed rgba(46,43,42,0.28) !important; }
+.start-top li:first-child { border-top: 2px solid var(--anthrazit); }
+.start-top li a { padding: 0.75rem 0 !important; row-gap: 0.25rem; }
+.start-top li small { justify-self: start; padding: 0.15rem 0.45rem 0.1rem; background: var(--rost); color: var(--creme) !important; font-size: 0.58rem !important; transform: rotate(-1deg); }
+.start-top li b { font: 600 1rem/1.35 var(--lesen) !important; }
+.start-top .alle-lesen { background: none !important; color: var(--rost) !important; text-align: right !important; padding: 0.7rem 0 0 !important; margin: 0 !important; font-size: 0.8rem !important; }
 </style>
 </head>
 <body>
@@ -1654,7 +1674,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <a href="/" class="start-eintrag">Startseite</a><span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html#laender" class="ein">Aktuelle Wahlergebnisse</a><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+      <a href="/" class="start-eintrag">Startseite</a><span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html" class="ein">Aktuelle Wahlergebnisse</a><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     </div>
   </div>
 <div class="news shop-menue">
@@ -1691,8 +1711,8 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
     <a href="/jahr.html">Dieses Jahr</a>
     <a href="/archiv/">Archiv</a>
     <b class="menue-kopf">Wahlen</b>
-    <a href="/wahlen.html#laender">Aktuelle Wahlergebnisse</a>
-    <a href="/wahlen.html#bundestag">Wer regiert Deutschland?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+    <a href="/wahlen.html">Aktuelle Wahlergebnisse</a>
+    <a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a>
     <a href="/wahlen.html#wahltest">Was soll ich wählen?<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     <b class="menue-kopf">Shop</b>
     <a href="/shop.html">Drop 01 · STOP – F*cking Fascists</a>
@@ -1903,6 +1923,7 @@ function mzVideoZeit(code, i) {
   fetch('/daten/content.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (alle) {
     /* Nur nach Datum, Anheften auf Instagram spielt hier keine Rolle (Wunsch Nicolas 2026-11-08) */
     var neu = alle.map(function (x, i) { return { x: x, t: mzVideoZeit(x.code, i) }; }).sort(function (p, q) { return q.t - p.t; }).map(function (o) { return o.x; }).slice(0, 24); if (!neu.length) return; /* alle 24 aus content.json statt 8 (Wunsch Nicolas 2026-11-09) */
+    if (!document.documentElement.classList.contains('start-ansicht')) return;  /* auf /heute keine Videos (Nicolas 2026-11-29) */
     var sek = document.createElement('section'); sek.className = 'reels';
     sek.innerHTML = '<div class="reels-kopf"><h2 class="zettel neu-neko">Neu von <span class="klammer">[Neko]</span></h2></div><div class="reels-leiste"></div>';
     var leiste = sek.querySelector('.reels-leiste');
@@ -2076,14 +2097,14 @@ function mzVideoZeit(code, i) {
   /* Versprechen-Kopf entfernt (Nicolas 2026-11-29: doppelt zum „Wichtigsten“) */
   /* 3. Heute wichtig: Top 3 + ehrlich, wie es entsteht */
   var arts = Array.prototype.slice.call(wrap.querySelectorAll('section.gruppe:not(.start-block) article[id]'));
-  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute</span><ul>' +
+  var top = neu('section', 'start-knoepfe start-top', '<article class="papier riss"><span class="top-kopf">Heute dabei</span><ul>' +
     arts.slice(0, 5).map(function (a) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
       return '<li><a href="/heute#' + a.id + '"><small>' + e(r ? r.textContent.split('·')[0].trim() : '') + '</small><b>' + e(h ? h.textContent.trim() : '') + '</b></a></li>'; }).join('') +
     '</ul><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen →</a></article>');
   kurz.insertAdjacentElement('afterend', top);
   /* 5. Wahlen als Zeitungsausschnitt mit kleiner Karte */
-  var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html"><span class="aus-kopf">Wahlen</span><b>Wer hat gerade die Macht?</b>' +
-    '<span class="mini-karte" aria-hidden="true"></span><span class="aus-text">Im Bund und in deinem Bundesland. Und welche Partei zu dir passt.</span><span class="aus-los">Nachsehen →</span></a>');
+  var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html" aria-label="Wer hat gerade die Macht? Zur Wahlen-Seite"><b>Wer hat gerade die Macht?</b>' +
+    '<span class="mini-karte" aria-hidden="true"></span><ul class="macht-fakten"></ul><span class="macht-pfeil" aria-hidden="true">→</span></a>');
   /* 6. Shop als ein Ausschnitt */
   var shop = neu('section', 'start-ausschnitt start-shop2', '<a class="ausschnitt dunkel" href="/shop.html#hoodie"><span class="polaroid"><img src="/bilder/shop/hoodie/bild_1.jpg" alt="Hoodie STOP – F*cking Fascists" loading="lazy"></span>' +
     '<span class="aus-rechts"><span class="aus-kopf">Bald im Shop</span><b>STOP – F*cking Fascists</b><span class="aus-text">Eine klare Linie. Und die überfährt man nicht.</span><span class="aus-los">Ansehen →</span></span></a>');
@@ -2094,6 +2115,10 @@ function mzVideoZeit(code, i) {
     var K = x[0], W = x[1], nach = {}; W.laender.forEach(function (l) { nach[l.kuerzel] = l; });
     wahl.querySelector('.mini-karte').innerHTML = '<svg viewBox="' + K.viewBox + '">' + Object.keys(K.laender).sort(function (a, b) { return K.laender[b].flaeche - K.laender[a].flaeche; }).map(function (k) {
       var l = nach[k], r = (l && l.regierung) || {}, p = r.partei_mp || (r.koalition || [])[0]; return '<path d="' + K.laender[k].d + '" fill="' + (F[p] || '#9a948b') + '" fill-rule="evenodd"/>'; }).join('') + '</svg>';
+    /* die wichtigsten Fakten in drei Zeilen */
+    var b = W.bundestag, z = {}; W.laender.forEach(function (l) { var p = (l.regierung || {}).partei_mp; if (p) z[p] = (z[p] || 0) + 1; });
+    var reihe = Object.keys(z).sort(function (a, c) { return z[c] - z[a]; }).map(function (p) { return '<i style="background:' + (F[p] || '#9a948b') + '"></i>' + p + ' ' + z[p]; }).join('<span>·</span>');
+    wahl.querySelector('.macht-fakten').innerHTML = '<li><small>Kanzler</small>' + (b.regierung.kanzler || '') + '</li><li><small>Bund</small>' + (b.regierung.koalition || '') + '</li><li><small>Länder (Regierungschef)</small><span class="laender-reihe">' + reihe + '</span></li>';
   }).catch(function () {});
 })();
 /* Nach-oben-Knopf erst nach einem Bildschirm Scrollweg (UI-Runde 2026-11-29) */

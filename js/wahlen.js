@@ -65,6 +65,13 @@
           (e.im_landtag ? ' <span class="vs-im">sitzt im Landtag</span>' : ' <span class="vs-nicht">nicht im Landtag</span>') +
           (e.teil ? '<p class="klein">Betrifft nur einen Teil: ' + esc(e.teil) + '</p>' : '') + (/erheblicher Bedeutung/.test(e.einstufung || '') ? '<p class="klein">Höchste Stufe im niedersächsischen Verfassungsschutz, laut Fachleuten vergleichbar mit ' + bg('vs-gesichert_extremistisch', '„gesichert extremistisch“') + '.</p>' : '') + (e.text ? '<p>' + esc(e.text) + '</p>' : '') + (e.gerichtlich ? '<p class="klein">' + esc(e.gerichtlich) + '</p>' : '') + '</div></div>'; }).join('') +
         quellenHtml([].concat.apply([], L.map(function (e) { return e.quellen || []; })).filter(function (u, i, a) { return a.indexOf(u) === i; })) + '</div>'; }
+    function vsLandKurz(k, land) { var L = vsLand(k); if (!L.length) return '';
+      var drin = L.filter(function (e) { return e.im_landtag; }), raus = L.filter(function (e) { return !e.im_landtag; });
+      return '<div class="vs-kurz"><h4 class="unterzeile">Verfassungsschutz</h4>' +
+        drin.map(function (e) { return '<details class="vs-k"><summary>' + chip(e.partei) + '<b>' + vsBegriff(e) + '</b><span class="vs-im">im Landtag</span></summary>' +
+          (e.text ? '<p>' + esc(e.text) + '</p>' : '') + (e.seit ? '<p class="klein">Seit ' + esc(e.seit) + '</p>' : '') + (e.gerichtlich ? '<p class="klein">' + esc(e.gerichtlich) + '</p>' : '') + (e.teil ? '<p class="klein">Betrifft nur einen Teil: ' + esc(e.teil) + '</p>' : '') + '</details>'; }).join('') +
+        (raus.length ? '<p class="vs-raus">Außerdem beobachtet, nicht im Landtag: ' + raus.map(function (e) { return esc(e.partei); }).join(', ') + '</p>' : '') +
+        quellenHtml([].concat.apply([], L.map(function (e) { return e.quellen || []; })).filter(function (u, i, a) { return a.indexOf(u) === i; })) + '</div>'; }
     laender.forEach(function (l) { nachKuerzel[l.kuerzel] = l; });
     var ld = wurzel.querySelector('.wahl-laedt'); if (ld) ld.remove();
     /* Sprung aus dem Menü (#bundestag, #wahltest) erst nach dem Aufbau, sonst landet man zu weit oben (2026-11-29) */
@@ -178,18 +185,20 @@
       kz.querySelectorAll('.land').forEach(function (g) { g.classList.toggle('gewaehlt', g.getAttribute('data-land') === k); });
       var erg = (l.ergebnis || []).slice().sort(function (a, b) { var x = a.partei === 'Sonstige', y = b.partei === 'Sonstige'; return x !== y ? (x ? 1 : -1) : (b.prozent || 0) - (a.prozent || 0); });
       var max = Math.max.apply(null, erg.map(function (e) { return e.prozent || 0; }).concat([1])), r = l.regierung || {}, ko = r.koalition || [];
+      /* aufgeräumt (Nicolas 2026-11-29: „zu viel Trubel“): Regierung → Ergebnis → Verfassungsschutz kurz → Details aufklappbar */
+      var mehr = [r.hinweis && !r.laeuft ? verlinken(r.hinweis) : '', l.hinweis ? esc(l.hinweis) : ''].filter(Boolean);
       zeigen('<h3>' + esc(l.land) + '</h3>' +
-        '<p class="antwort-text">' + (ko.length === 1 ? pw(ko[0]) + ' regiert allein.' : und(ko.map(pw)) + ' regieren zusammen <span class="nw">(' + bg('koalition') + ')</span>.') +
-          (r.ministerpraesident ? ' ' + bg('mp', r.titel || 'Ministerpräsident') + ': <b>' + esc(r.ministerpraesident) + '</b>' + (r.partei_mp ? ' (' + pw(r.partei_mp) + ')' : '') + '.' : '') + '</p>' +
-        (r.hinweis ? '<p class="' + (r.laeuft ? 'wahl-hinweis' : 'wahl-zeile klein') + '">' + verlinken(r.hinweis) + '</p>' : '') +
-        vsLandHtml(k, l.land) +
+        '<div class="land-reg"><small>Regiert</small><div class="land-reg-chips">' + ko.map(chip).join('') + (ko.length > 1 ? '<span class="land-koal">' + bg('koalition') + '</span>' : '') + '</div>' +
+          (r.ministerpraesident ? '<p>' + bg('mp', r.titel || 'Ministerpräsident') + ': <b>' + esc(r.ministerpraesident) + '</b></p>' : '') +
+          (r.laeuft && r.hinweis ? '<p class="wahl-hinweis">' + verlinken(r.hinweis) + '</p>' : '') + '</div>' +
         '<h4 class="unterzeile">So wurde gewählt <small>' + bg('landtag', 'Landtagswahl') + ' am ' + datum(l.letzte_wahl) + '</small></h4>' +
         '<div class="balken-liste">' + erg.map(function (e) { var so = e.partei === 'Sonstige';
           return '<' + (so ? 'div' : 'button type="button"') + ' class="balken-zeile"' + (so ? '' : ' data-partei="' + esc(e.partei) + '"') + '><span class="bz-name">' + esc(so ? 'Andere' : e.partei) + '</span>' +
             '<span class="bz-balken"><i style="width:' + (100 * (e.prozent || 0) / max).toFixed(1) + '%;background:' + f(e.partei) + '"></i></span><span class="bz-zahl">' + zahl(e.prozent) + '&nbsp;%' +
             (e.sitze != null ? '<small>' + e.sitze + (e.sitze === 1 ? ' Sitz' : ' Sitze') + '</small>' : '<small>nicht drin</small>') + '</span></' + (so ? 'div' : 'button') + '>'; }).join('') + '</div>' +
-        (l.sitze_gesamt ? '<p class="wahl-zeile klein">Der Landtag hat ' + l.sitze_gesamt + ' Sitze, ' + bg('mehrheit') + ' ab ' + (Math.floor(l.sitze_gesamt / 2) + 1) + '.' + (l.naechste_wahl ? ' Nächste Wahl: ' + esc(datum(l.naechste_wahl, true)) + '.' : '') + '</p>' : '') +
-        (l.hinweis ? '<details class="wahl-mehr"><summary>Mehr zur Wahl</summary><p>' + esc(l.hinweis) + '</p></details>' : '') +
+        (l.sitze_gesamt ? '<p class="wahl-zeile klein">' + l.sitze_gesamt + ' Sitze, ' + bg('mehrheit') + ' ab ' + (Math.floor(l.sitze_gesamt / 2) + 1) + '.' + (l.naechste_wahl ? ' Nächste Wahl: ' + esc(datum(l.naechste_wahl, true)) + '.' : '') + '</p>' : '') +
+        vsLandKurz(k, l.land) +
+        (mehr.length ? '<details class="wahl-mehr"><summary>Mehr zur Wahl</summary><p>' + mehr.join('</p><p>') + '</p></details>' : '') +
         quellenHtml(l.quellen), ko[0] ? f(ko[0]) : '#888', function () { kz.querySelectorAll('.land').forEach(function (g) { g.classList.remove('gewaehlt'); }); });
     }
 
