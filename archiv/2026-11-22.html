@@ -1595,6 +1595,13 @@ html.ruhig .meldung-streifen { transform: none; }
 .wrap { gap: 3.1rem !important; }
 .gruppe > .zettel { margin-top: 1.2rem; }
 .gruppe > article + article { margin-top: 0.6rem; }
+
+/* Halbton + Papierfaser nach unserem System auch auf allen kleinen farbigen Flächen (Nicolas 2026-11-30) */
+.meldung-streifen small, .start-top li small, .pz-rolle.reg, .vs-marke i, .vs-bsp, .vs-im, .info-zu, .bogen-play, .bogen-leiste .zu, .bogen-links .zurueck10, .vs-k .partei-chip, .partei-chip, .land-reg-chips .partei-chip {
+  background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; }
+details.wie, .info-tesa, .partei-zeile, .start-shop2 .polaroid { background-image: var(--faser) !important; }
+.start-shop2 .ausschnitt { background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; }
+html.kontrast .meldung-streifen small, html.kontrast .pz-rolle.reg, html.kontrast .vs-im, html.kontrast .partei-chip { background-image: none !important; }
 </style>
 </head>
 <body>
