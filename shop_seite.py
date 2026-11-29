@@ -12,9 +12,16 @@ WAGEN = ('<button type="button" class="wagen" aria-label="Einkaufswagen"><svg vi
          'stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>')
 
 
+import json
+PRODUKTE = json.loads(r'''[{"id": "hoodie", "name": "STOP – F*cking Fascists", "art": "Hoodie", "kicker": "Drop 01 · Hoodie · Teddy-Fleece", "groessen": true, "story": null, "bilder": null, "kachel": "bilder/shop/hoodie/bild_1.jpg"}, {"id": "shirt", "name": "STOP – F*cking Fascists", "art": "T-Shirt", "kicker": "Drop 01 · T-Shirt · 5 Farben", "groessen": true, "story": "Das Stoppschild für jeden Tag. Groß auf dem Rücken, in Schwarz, Charcoal, Creme, Ziegelrot und Navy.", "bilder": [["bilder/shop/drop01/worn-shirt-schwarz.jpg", "Schwarzes Shirt getragen, von hinten"], ["bilder/shop/drop01/03-shirt-black.jpg", "Shirt schwarz"], ["bilder/shop/drop01/04-shirt-washed-charcoal.jpg", "Shirt charcoal"], ["bilder/shop/drop01/05-shirt-cream.jpg", "Shirt creme"], ["bilder/shop/drop01/06-shirt-brick-red.jpg", "Shirt ziegelrot"], ["bilder/shop/drop01/07-shirt-navy.jpg", "Shirt navy"], ["bilder/shop/drop01/worn-shirt-rot.jpg", "Rotes Shirt getragen"]], "kachel": "bilder/shop/drop01/worn-shirt-schwarz.jpg"}, {"id": "beutel", "name": "STOP – F*cking Fascists", "art": "Stoffbeutel", "kicker": "Drop 01 · Stoffbeutel", "groessen": false, "story": "Für Einkauf, Uni und Demo. Und alle hinter dir an der Kasse lesen mit.", "bilder": [["bilder/shop/drop01/worn-tote.jpg", "Stoffbeutel getragen"], ["bilder/shop/drop01/08-tote.jpg", "Stoffbeutel schwarz"]], "kachel": "bilder/shop/drop01/worn-tote.jpg"}, {"id": "sticker", "name": "STOP – F*cking Fascists", "art": "Sticker", "kicker": "Drop 01 · Sticker · mehrere Motive", "groessen": false, "story": "Für Laptop, Rad, Helm und Flasche. Überall, wo eine klare Linie fehlt. Bitte nur auf eigene Sachen kleben.", "bilder": [["bilder/shop/drop01/09-sticker-black.jpg", "Sticker auf Laptop"], ["bilder/shop/drop01/10-sticker-holo-white.jpg", "Holo-Sticker auf Skateboard"], ["bilder/shop/drop01/worn-fahrrad.jpg", "Holo-Sticker am Fahrrad"], ["bilder/shop/drop01/17-sticker-red.jpg", "Roter Sticker auf Helm"], ["bilder/shop/drop01/18-sticker-black-alt.jpg", "Sticker auf Trinkflasche"], ["bilder/shop/drop01/16-sticker-wordmark.jpg", "Schriftzug-Sticker auf Werkzeugkiste"], ["bilder/shop/drop01/19-sticker-brushed-metal.jpg", "Sticker in Metall-Optik"], ["bilder/shop/drop01/20-sticker-holo-black.jpg", "Holo-Sticker am Schutzblech"], ["bilder/shop/drop01/11-sticker-161.jpg", "Sticker 161 am Fahrrad"]], "kachel": "bilder/shop/drop01/09-sticker-black.jpg"}, {"id": "pins", "name": "STOP – F*cking Fascists", "art": "Pins", "kicker": "Drop 01 · Anstecker aus Metall", "groessen": false, "story": "Klein, aus Metall, nicht zu übersehen. Für Jacke, Tasche und Kappe.", "bilder": [["bilder/shop/drop01/worn-pin.jpg", "Pin am Hoodie"], ["bilder/shop/drop01/12-pin-stop.jpg", "Pin STOP"], ["bilder/shop/drop01/15-pin-stop-polished.jpg", "Pin STOP glänzend"], ["bilder/shop/drop01/13-pin-161.jpg", "Pin 161"]], "kachel": "bilder/shop/drop01/worn-pin.jpg"}, {"id": "aufnaeher", "name": "STOP – F*cking Fascists", "art": "Aufnäher", "kicker": "Drop 01 · Aufnäher · gestickt", "groessen": false, "story": "Gestickt wie auf dem Hoodie. Für deine Lieblingsjacke.", "bilder": [["bilder/shop/drop01/worn-aufnaeher.jpg", "Aufnäher auf Jeansjacke"], ["bilder/shop/drop01/14-patch-stop.jpg", "Aufnäher STOP"]], "kachel": "bilder/shop/drop01/worn-aufnaeher.jpg"}, {"id": "huelle", "name": "STOP – F*cking Fascists", "art": "Handyhülle", "kicker": "Drop 01 · Handyhülle · auch in Teddy", "groessen": false, "story": "Auch in Teddy. Damit dein Handy zur Haltung passt.", "bilder": [["bilder/shop/drop01/02-teddy-stop.jpg", "Handyhülle Teddy"], ["bilder/shop/drop01/01-teddy-161.jpg", "Handyhülle Teddy 161"], ["bilder/shop/drop01/23-case-black.jpg", "Handyhülle schwarz"], ["bilder/shop/drop01/21-case-cream.jpg", "Handyhülle creme"], ["bilder/shop/drop01/22-case-red.jpg", "Handyhülle rot"]], "kachel": "bilder/shop/drop01/02-teddy-stop.jpg"}]''')
+
+
 def inhalt():
     gal = "".join(f'<img class="zoombar" src="bilder/shop/hoodie/{n}.jpg" alt="{t}" loading="{"eager" if i < 2 else "lazy"}">' for i, (n, t) in enumerate(BILDER))
     punkte = "<i></i>" * len(BILDER)
+    import json as _j
+    KACHELN = "".join(f'<button type="button" role="listitem" class="kachel{" an" if i == 0 else ""}" data-produkt="{x["id"]}"><img src="{x["kachel"]}" alt="" loading="lazy"><b>{x["art"]}</b></button>' for i, x in enumerate(PRODUKTE))
+    daten = _j.dumps(PRODUKTE, ensure_ascii=False).replace('</', '<\\/')
     return CSS + f'''<div class="wrap shop-wrap">
   <section class="shop-held" aria-label="STOP – F*cking Fascists">
     <img src="bilder/shop/hoodie/backprint_gross.jpg" alt="Gesticktes Stoppschild „STOP – F*cking Fascists“ auf Teddy-Fleece, Nahaufnahme" class="held-bild zoombar">
@@ -49,17 +56,14 @@ def inhalt():
           <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
         </div>
         <span class="streifen" aria-hidden="true"></span>
-        <div class="bald-kopf" id="lifestyle"><span class="kicker">Kommt auch in Drop 01</span></div>
-        <div class="bald-reihe drei">
-          <article class="bald-teil" id="sticker"><div class="bald-bild"><span>Sticker</span></div><small>Mehrere Motive · bald</small></article>
-          <article class="bald-teil" id="pins"><div class="bald-bild"><span>Pins</span></div><small>Anstecker · bald</small></article>
-          <article class="bald-teil" id="kratzer"><div class="bald-bild"><span>Kratzer</span></div><small>Gegen Nazi-Sticker · bald</small></article>
-        </div>
+        <div class="bald-kopf" id="lifestyle"><span class="kicker">Mehr aus Drop 01</span></div>
+        <div class="produkt-kacheln" role="list">{KACHELN}</div>
       </div>
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js?v=14" defer></script>
+  <script id="produkte-daten" type="application/json">{daten}</script>
+  <script src="/js/warenkorb.js?v=15" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -97,6 +101,11 @@ body.shop-dunkel .kopfband { background: #0b0b0c; } body.shop-dunkel .kopfband::
 .bald-info { margin: 0.2rem 0 0; font: 400 0.9rem/1.5 var(--sans); color: #d8d2c9; }
 .bald-info b { color: #f3efe8; }
 .hinweis-klein { margin: 0; font: 400 0.78rem/1.5 var(--sans); color: #8a857e; }
+.produkt-kacheln { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }
+.produkt-kacheln .kachel { display: grid; gap: 0.3rem; padding: 0.35rem 0.35rem 0.5rem; border: 2px dashed rgba(236,232,225,0.3); border-radius: 10px; background: rgba(0,0,0,0.3); color: #ece8e1; cursor: pointer; text-align: center; }
+.produkt-kacheln .kachel img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 6px; }
+.produkt-kacheln .kachel b { font: 800 0.72rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; }
+.produkt-kacheln .kachel.an { border-color: #c8603a; border-style: solid; background: rgba(200,96,58,0.15); }
 .bald-kopf { margin-top: 0.6rem; border-top: 1px solid #2a2a2c; padding-top: 1.4rem; }
 .bald-reihe { display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem; }
 .bald-reihe.drei { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.6rem; }

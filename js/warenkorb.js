@@ -16,8 +16,9 @@
       groessen.querySelectorAll('button').forEach(function (y) { y.setAttribute('aria-pressed', y === b); }); });
     knopf.addEventListener('click', function () {
       var g = groessen ? groessen.querySelector('[aria-pressed="true"]') : null;
-      if (groessen && !g) { groessen.classList.remove('wackel'); void groessen.offsetWidth; groessen.classList.add('wackel'); return; }
-      var id = art.id + (g ? '-' + g.textContent : ''), da = korb.filter(function (x) { return x.id === id; })[0];
+      if (groessen && groessen.hidden) g = null;
+      if (groessen && !groessen.hidden && !g) { groessen.classList.remove('wackel'); void groessen.offsetWidth; groessen.classList.add('wackel'); return; }
+      var id = (art.dataset.produkt || art.id) + (g ? '-' + g.textContent : ''), da = korb.filter(function (x) { return x.id === id; })[0];
       if (da) da.menge++; else korb.push({ id: id, name: art.dataset.name, art: art.dataset.art, groesse: g ? g.textContent : '', bild: art.dataset.bild || '', menge: 1 });
       sichern(); zaehlen(); knopf.textContent = 'Im Korb ✓'; knopf.classList.add('drin');
       wagen.classList.remove('hopst'); void wagen.offsetWidth; wagen.classList.add('hopst');
@@ -65,7 +66,8 @@
   function zeig(n) { i = (n + bilder.length) % bilder.length; fl.classList.remove('gross'); im.src = bilder[i].currentSrc || bilder[i].src; im.alt = bilder[i].alt; }
   function auf(n) { zeig(n); g.hidden = false; document.documentElement.classList.add('info-offen'); }
   function zu() { g.hidden = true; document.documentElement.classList.remove('info-offen'); }
-  bilder.forEach(function (b, n) { b.addEventListener('click', function () { auf(n); }); });
+  /* delegiert, damit auch nachgeladene Produktbilder zoomen (2026-11-30) */
+  document.addEventListener('click', function (e) { var b = e.target.closest && e.target.closest('img.zoombar'); if (!b || g.contains(b)) return; bilder = Array.prototype.slice.call(document.querySelectorAll('img.zoombar')); auf(bilder.indexOf(b)); });
   im.addEventListener('click', function (e) { e.stopPropagation(); var r = im.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
     var gross = fl.classList.toggle('gross'); if (gross) requestAnimationFrame(function () { fl.scrollLeft = px * im.offsetWidth - innerWidth / 2; fl.scrollTop = py * im.offsetHeight - innerHeight / 2; }); });
   g.querySelector('.zoom-zu').addEventListener('click', zu);
@@ -135,4 +137,27 @@
     addEventListener('pointerup', function () { if (x0 === null) return; x0 = null; if (bewegt) { g.classList.remove('zieht'); var b = schritt(); g.scrollTo({ left: Math.round(g.scrollLeft / b) * b, behavior: 'smooth' }); } });
     g.addEventListener('click', function (e) { if (bewegt) { e.stopPropagation(); e.preventDefault(); bewegt = false; } }, true);
   });
+})();
+/* Weitere Produkte aus Drop 01: Kachel antippen = Produkt kommt nach vorne (Nicolas 2026-11-30) */
+(function () {
+  var dat = document.getElementById('produkte-daten'), art = document.getElementById('hoodie'); if (!dat || !art) return;
+  var P = JSON.parse(dat.textContent), gal = art.querySelector('.galerie'), punkte = art.querySelector('.galerie-punkte'), kicker = art.querySelector('.produkt-kopf .kicker');
+  var story = art.querySelector('.story'), gr = art.querySelector('.groessen'), grT = art.querySelector('.groessen-tabelle'), info = art.querySelector('.bald-info');
+  var urspr = { gal: gal.innerHTML, punkte: punkte.innerHTML, kicker: kicker.textContent, story: story.innerHTML, info: info.innerHTML };
+  function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function zeig(id, scroll) {
+    var x = P.filter(function (p) { return p.id === id; })[0]; if (!x) return;
+    document.querySelectorAll('.produkt-kacheln .kachel').forEach(function (k) { k.classList.toggle('an', k.dataset.produkt === id); });
+    if (id === 'hoodie') { gal.innerHTML = urspr.gal; punkte.innerHTML = urspr.punkte; kicker.textContent = urspr.kicker; story.innerHTML = urspr.story; info.innerHTML = urspr.info; }
+    else {
+      gal.innerHTML = x.bilder.map(function (b, i) { return '<img class="zoombar" src="' + e(b[0]) + '" alt="' + e(b[1]) + '" loading="' + (i < 2 ? 'eager' : 'lazy') + '">'; }).join('');
+      punkte.innerHTML = x.bilder.map(function () { return '<i></i>'; }).join(''); kicker.textContent = x.kicker; story.textContent = x.story;
+      info.innerHTML = '<b>Noch nicht bestellbar.</b> Leg es schon mal in den Warenkorb, Preis und Start kommen bald.';
+    }
+    gal.scrollLeft = 0; if (punkte.children[0]) punkte.children[0].classList.add('an');
+    gr.hidden = !x.groessen; if (grT) grT.hidden = !x.groessen; gr.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+    art.dataset.art = x.art; art.dataset.bild = id === 'hoodie' ? 'bilder/shop/hoodie/back.jpg' : x.bilder[x.bilder.length > 1 ? 1 : 0][0]; art.dataset.produkt = id;
+    if (scroll) { var y = art.querySelector('.produkt-kopf').getBoundingClientRect().top + scrollY - 100; scrollTo({ top: y, behavior: 'smooth' }); }
+  }
+  document.addEventListener('click', function (ev) { var k = ev.target.closest('.produkt-kacheln .kachel'); if (k) zeig(k.dataset.produkt, true); });
 })();
