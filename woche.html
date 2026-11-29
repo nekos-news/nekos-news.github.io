@@ -1371,7 +1371,7 @@ h2.zettel a.zettel-link { color: inherit !important; text-decoration: none !impo
 h2.zettel a.zettel-link .pfeil { font-size: 0.9em; opacity: 0.75; transform: translateY(-0.04em); }
 h2.zettel a.zettel-link:focus-visible { outline: 2px solid var(--creme); outline-offset: 4px; }
 /* Wahlen im News-Menü (2026-11-29) */
-.news-wahl a:nth-child(6) { background-color: var(--rost); color: var(--creme); transition-delay: 0.25s; }
+.news-wahl a.wahlen-link { background-color: var(--rost) !important; color: var(--creme) !important; transition-delay: 0.2s; }   /* Archiv ist aus dem Aufklapper raus (Nicolas 2026-11-29), erreichbar über „Heute ›“ und das Burger-Menü */
 .news-wahl a.wahlen-link .hand-rot { color: var(--creme) !important; margin-left: 0.7rem; transform: rotate(-3deg) translateY(-0.18rem); }
 /* Leisten-Symbole gezeichnet statt Schriftzeichen: fetter und genau mittig (Wunsch Nicolas 2026-11-29) */
 .leiste .ikon { display: block; width: 1.45rem; height: 1.45rem; margin: auto; flex: none; filter: drop-shadow(0 1px 0 rgba(0,0,0,0.25)); }
@@ -1505,7 +1505,7 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <a href="/">Heute</a><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a><a href="/archiv/">Archiv</a><a href="/wahlen.html" class="wahlen-link">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+      <a href="/">Heute</a><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a><a href="/wahlen.html" class="wahlen-link">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
     </div>
   </div>
 <div class="news shop-menue">
