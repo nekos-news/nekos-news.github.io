@@ -19,7 +19,6 @@ def inhalt():
   <section class="shop-held" aria-label="STOP – F*cking Fascists">
     <img src="bilder/shop/hoodie/backprint_gross.jpg" alt="Gesticktes Stoppschild „STOP – F*cking Fascists“ auf Teddy-Fleece, Nahaufnahme" class="held-bild zoombar">
   </section>
-  <span class="streifen" aria-hidden="true"></span>
   <section class="gruppe" id="shop">
     <span id="kleidung"></span>
     <article class="produkt shop-produkt" id="hoodie" data-name="STOP – F*cking Fascists" data-art="Hoodie" data-bild="bilder/shop/hoodie/back.jpg">
@@ -28,35 +27,34 @@ def inhalt():
         <h1 class="stick">STOP – F*cking Fascists</h1>
         <p class="slogan-stick">Eine klare Linie. Und die überfährt man nicht.</p>
       </div>
-      <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen">{gal}</div>
-      <div class="galerie-punkte" aria-hidden="true">{punkte}</div>
-      <div class="produkt-text">
-        <p class="story" data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis.">Die Stadt hat Regeln, über die keiner diskutiert. Am Achteck hältst du an, über die Linie fährst du nicht. Bei Faschismus sollte das genauso klar sein.</p>
-        <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
-        <div class="zip-tasche">
-          <div class="zip-leiste"><span class="zip-zaehne"></span><span class="zip-offen" aria-hidden="true"></span>
-            <button type="button" class="zip-zug" aria-expanded="false" aria-controls="zip-inhalt" aria-label="Aufziehen: Größe wählen und in den Warenkorb"><img src="bilder/shop/zip/zug.png" alt="" draggable="false"></button></div>
-          <p class="zip-tipp">Zipper aufziehen → Größe wählen</p>
-          <div class="zip-inhalt" id="zip-inhalt">
-            <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span>{GROESSEN}</div>
-            <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
-            <button type="button" class="in-korb">In den Warenkorb</button>
-          </div>
+      <div class="zipper" role="group" aria-label="Reißverschluss: aufziehen, um den Hoodie zu sehen">
+        <div class="zip-band"><span class="zip-rest"></span><span class="zip-halb oben"></span><span class="zip-halb unten"></span>
+          <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Aufziehen"><img src="bilder/shop/zip/zug.png" alt="" draggable="false"></button></div>
+        <p class="zip-tipp">Aufziehen&nbsp;<span class="pfeil-zieh" aria-hidden="true">→</span></p>
+      </div>
+      <div class="hinter-zip" id="hinter-zip">
+        <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen">{gal}</div>
+        <div class="galerie-punkte" aria-hidden="true">{punkte}</div>
+        <div class="produkt-text">
+          <p class="story" data-einfach="Ein schwarzer Pulli mit Kapuze. Hinten ist ein großes Stopp-Schild gegen Nazis.">Die Stadt hat Regeln, über die keiner diskutiert. Am Achteck hältst du an, über die Linie fährst du nicht. Bei Faschismus sollte das genauso klar sein.</p>
+          <p class="lesarten"><b>Zwei Lesarten, beide richtig</b>Stoppt die Faschisten. Und: Hört auf, mit ihnen ins Bett zu steigen.</p>
+          <div class="groessen" role="group" aria-label="Größe wählen"><span>Größe</span>{GROESSEN}</div>
+          <p class="bald-info"><b>Noch nicht bestellbar.</b> Leg ihn schon mal in den Warenkorb, Preis und Start kommen bald.</p>
+          <button type="button" class="in-korb">In den Warenkorb</button>
+          <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
         </div>
-        <p class="hinweis-klein">Die Bilder sind Entwürfe (KI-Visualisierung), das fertige Teil kann leicht abweichen.</p>
+        <span class="streifen" aria-hidden="true"></span>
+        <div class="bald-kopf" id="lifestyle"><span class="kicker">Als Nächstes</span></div>
+        <div class="bald-reihe">
+          <article class="bald-teil" id="kappe"><div class="bald-bild"><span>MENSCH.</span></div><small>Kappe · bald</small></article>
+          <article class="bald-teil" id="sticker"><div class="bald-bild"><span>You are<br>the product</span></div><small>Sticker · bald</small></article>
+        </div>
       </div>
     </article>
-    <span class="streifen" aria-hidden="true"></span>
-    <div class="bald-kopf" id="lifestyle"><span class="kicker">Als Nächstes</span></div>
-    <div class="bald-reihe">
-      <article class="bald-teil" id="kappe"><div class="bald-bild"><span>MENSCH.</span></div><small>Kappe · bald</small></article>
-      <article class="bald-teil" id="sticker"><div class="bald-bild"><span>You are<br>the product</span></div><small>Sticker · bald</small></article>
-    </div>
   </section>
   {WAGEN}
   <script src="/js/warenkorb.js" defer></script>
 </div>'''
-
 
 CSS = """<style>
 /* ===== Shop dunkel (2. Fassung 2026-11-29) ===== */
@@ -105,17 +103,17 @@ body.shop-dunkel .wagen .anzahl { background: #c8603a; color: #fff; }
 @media (min-width: 700px) { .shop-held, .shop-produkt .galerie { margin-inline: 0; } .shop-produkt .galerie { padding-inline: 0; scroll-padding-inline: 0; } .shop-held .held-bild { height: 40rem; } .held-text { width: auto; left: 1.4rem; right: 1.4rem; } }
 html.kontrast body.shop-dunkel .produkt-text .story, html.kontrast body.shop-dunkel 
 /* ===== Teddy-Fassung (Nicolas 2026-11-29): alles Schwarze ist Teddy-Fleece, Schrift wirkt hineingestickt ===== */
-html:has(body.shop-dunkel), body.shop-dunkel { background: #0e0e0e url("/bilder/shop/teddy.jpg") 0 0 / 360px !important; }
+html:has(body.shop-dunkel), body.shop-dunkel { background: #0b0b0b url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; }
 body.shop-dunkel .raster-ebene { display: none; }
 body.shop-dunkel .oben { display: none !important; }
 body.shop-dunkel .kopfband { background: linear-gradient(to bottom, rgba(8,8,8,0.92), rgba(8,8,8,0.5) 60%, rgba(8,8,8,0)) !important; }
 body.shop-dunkel .kopfband::before, body.shop-dunkel .kopfband::after { display: none; }
 body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(8,8,8,0.9), rgba(8,8,8,0)) !important; }
-.shop-held { margin-top: -2.2rem; }
+.shop-held { margin-top: 1.2rem; display: grid; place-items: center; }
 .shop-held::after { background: linear-gradient(180deg, rgba(14,14,14,0.9) 0, rgba(14,14,14,0) 22%, rgba(14,14,14,0) 70%, rgba(14,14,14,0.6) 100%) !important; height: auto !important; bottom: 0 !important; }
-.shop-held .held-bild { height: auto !important; aspect-ratio: 1; object-position: 50% 50% !important; cursor: zoom-in; -webkit-mask-image: linear-gradient(#000 72%, transparent 100%); mask-image: linear-gradient(#000 72%, transparent 100%); }
+.shop-held .held-bild { width: min(75%, 26rem) !important; height: auto !important; aspect-ratio: 1; cursor: zoom-in; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
 .shop-held::after { display: none !important; }
-.produkt-kopf { display: grid; gap: 0.5rem; text-align: center; justify-items: center; margin-top: -1.2rem; }
+.produkt-kopf { display: grid; gap: 0.5rem; text-align: center; justify-items: center; margin-top: -0.6rem; }
 /* gestickte Schrift: hell, leicht erhaben, mit feiner Stichkante */
 .stick, .shop-produkt h1.stick { margin: 0; font: 900 2.3rem/1.02 var(--sans) !important; text-transform: uppercase; color: #ece8e1 !important; letter-spacing: 0.01em;
   text-shadow: 0 1px 0 #bdb7ae, 0 2px 0 #8d877f, 0 3px 1px rgba(0,0,0,0.6), 0 6px 10px rgba(0,0,0,0.7); background: none !important; padding: 0 !important; transform: none !important; }
@@ -124,12 +122,12 @@ body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(8,8,8,0.9)
 .shop-wrap .kicker { color: #bdb7ae !important; text-shadow: 0 1px 2px rgba(0,0,0,0.9); }
 .produkt-text .story, .bald-info, .hinweis-klein { text-shadow: 0 1px 2px rgba(0,0,0,0.9); }
 /* Flächen wie aufgenähte Patches: Teddy mit gestrichelter Naht */
-.produkt-text .lesarten { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 360px !important; border: 2px dashed rgba(236,232,225,0.4) !important; border-radius: 10px; padding: 1rem 1.1rem !important; box-shadow: inset 0 0 18px rgba(0,0,0,0.7); }
+.produkt-text .lesarten { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; border: 2px dashed rgba(236,232,225,0.4) !important; border-radius: 10px; padding: 1rem 1.1rem !important; box-shadow: inset 0 0 18px rgba(0,0,0,0.7); }
 .shop-produkt .groessen button { border: 2px dashed rgba(236,232,225,0.45) !important; border-radius: 8px; background: rgba(0,0,0,0.3) !important; }
 .shop-produkt .groessen button[aria-pressed="true"] { background: #ece8e1 !important; color: #111 !important; border-style: solid !important; }
 .shop-produkt button.in-korb { border-radius: 10px; box-shadow: inset 0 0 0 3px #c8603a, inset 0 0 0 5px rgba(255,255,255,0.55), 0 6px 14px rgba(0,0,0,0.6) !important; }
 .shop-produkt .galerie img { cursor: zoom-in; border-radius: 6px; }
-.bald-teil .bald-bild { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 360px !important; border: 2px dashed rgba(236,232,225,0.3) !important; border-radius: 10px; }
+.bald-teil .bald-bild { background: rgba(0,0,0,0.25) url("/bilder/shop/teddy.jpg") 0 0 / 200px !important; border: 2px dashed rgba(236,232,225,0.3) !important; border-radius: 10px; }
 .bald-teil .bald-bild span { -webkit-text-stroke: 0 !important; color: #c9c3ba !important; text-shadow: 0 1px 0 #8d877f, 0 2px 3px rgba(0,0,0,0.8); }
 .bald-kopf { border-top: 2px dashed rgba(236,232,225,0.2) !important; }
 /* Warenkorb als runder Teddy-Patch */
@@ -142,22 +140,31 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .streifen { display: block; height: 0.55rem; margin: 0.4rem calc(50% - 50vw); background: repeating-linear-gradient(90deg, #ece8e1 0 2.2rem, transparent 2.2rem 3.4rem);
   box-shadow: 0 2px 4px rgba(0,0,0,0.6); opacity: 0.92; }
 @media (min-width: 700px) { .streifen { margin-inline: 0; } }
-/* Zipper: Größen und Warenkorb liegen in der Tasche, aufziehen mit dem echten „161“-Zipper */
-.zip-tasche { display: grid; gap: 0.5rem; margin-top: 0.4rem; }
-.zip-leiste { position: relative; height: 2.9rem; margin: 1.4rem 0.6rem 0 0; touch-action: pan-y; }
-.zip-zaehne { position: absolute; inset: 0; background: url("/bilder/shop/zip/zaehne.png") 0 50% / auto 100% repeat-x; border-radius: 3px; box-shadow: 0 3px 8px rgba(0,0,0,0.7); }
-.zip-offen { position: absolute; left: 0; top: 0; bottom: 0; width: 0; overflow: visible; background: rgba(0,0,0,0.85); box-shadow: inset 0 0 10px #000; }
-.zip-offen::before, .zip-offen::after { content: ""; position: absolute; left: 0; right: 0; height: 50%; background: url("/bilder/shop/zip/zaehne.png") 0 0 / auto 200% repeat-x; }
-.zip-offen::before { top: -0.8rem; background-position: 0 0; }
-.zip-offen::after { bottom: -0.8rem; background-position: 0 100%; }
-.zip-zug { position: absolute; top: -0.55rem; left: 0; width: 3.1rem; height: 6.5rem; margin-left: -0.6rem; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; z-index: 2; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.8)); }
+/* Zipper 2 (Nicolas 2026-11-29): randlos unter dem Titel; erst aufziehen, dann fallen Fotos und Text herunter. Öffnet V-förmig wie ein echter Reißverschluss */
+.zipper { margin: 1.4rem calc(50% - 50vw) 0; position: relative; }
+@media (min-width: 700px) { .zipper { margin-inline: 0; } }
+.zip-band { position: relative; height: 2.6rem; touch-action: pan-y; }
+.zip-rest, .zip-halb { position: absolute; top: 0; height: 100%; background: url("/bilder/shop/zip/zaehne.png") 0 50% / auto 100% repeat-x; box-shadow: 0 3px 8px rgba(0,0,0,0.75); }
+.zip-rest { right: 0; left: var(--x, 0px); background-position: calc(var(--x, 0px) * -1) 50%; }
+.zip-halb { left: 0; width: var(--x, 0px); height: 50%; transform-origin: 100% 50%; box-shadow: none; }
+.zip-halb.oben { top: 0; background-position: 0 0; background-size: auto 200%; transform: rotate(calc(var(--w, 0deg) * -1)); }
+.zip-halb.unten { top: 50%; background-position: 0 100%; background-size: auto 200%; transform: rotate(var(--w, 0deg)); }
+.zip-zug { position: absolute; z-index: 3; top: -0.35rem; left: var(--x, 0px); width: 2.5rem; height: 5.6rem; margin-left: -1.25rem; padding: 0; border: 0; background: none; cursor: grab; touch-action: none; filter: drop-shadow(0 5px 6px rgba(0,0,0,0.85)); }
 .zip-zug img { width: 100%; height: 100%; object-fit: contain; object-position: top; pointer-events: none; user-select: none; -webkit-user-drag: none; }
-.zip-zug:active { cursor: grabbing; }
-.zip-tipp { margin: 3.3rem 0 0; text-align: center; font: 700 0.7rem var(--sans); letter-spacing: 0.18em; text-transform: uppercase; color: #bdb7ae; text-shadow: 0 1px 2px #000; transition: opacity 0.3s; }
-.zip-inhalt { display: grid; gap: 0.9rem; max-height: 0; overflow: hidden; opacity: 0; transition: max-height 0.6s ease, opacity 0.4s ease; }
-.zip-tasche.offen .zip-inhalt { max-height: 40rem; opacity: 1; }
-.zip-tasche.offen .zip-tipp { opacity: 0; height: 0; margin: 0; }
-html.ruhig .zip-inhalt { transition: none; }
+.zipper:not(.offen) .zip-zug { animation: zug-schubs 2.6s ease-in-out 1.5s infinite; }
+@keyframes zug-schubs { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 14px 0; } 90% { translate: 0 0; } }
+.zip-tipp { margin: 3.2rem 0 0; text-align: center; font: 700 0.72rem var(--sans); letter-spacing: 0.22em; text-transform: uppercase; color: #bdb7ae; text-shadow: 0 1px 2px #000; transition: opacity 0.3s; }
+.zip-tipp .pfeil-zieh { display: inline-block; animation: pfeil-zieh 1.3s ease-in-out infinite; }
+@keyframes pfeil-zieh { 50% { transform: translateX(6px); } }
+.zipper.offen .zip-tipp { opacity: 0; }
+.zipper.offen { margin-top: 0.6rem; }
+.zipper.offen .zip-band { opacity: 0; height: 0; transition: opacity 0.35s ease, height 0.4s ease 0.3s; }
+.zipper.offen .zip-tipp { height: 0; margin: 0; overflow: hidden; }
+.zip-band::before { content: ""; position: absolute; left: 0; top: 50%; height: 0; width: var(--x, 0px); box-shadow: 0 0 0 calc(var(--g, 0px)) rgba(0,0,0,0.9); clip-path: polygon(0 -40px, 100% 0, 0 40px); }
+.hinter-zip { display: none; }
+.hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.75s cubic-bezier(0.2, 1.2, 0.35, 1) both; transform-origin: 50% 0; }
+@keyframes faellt { from { transform: translateY(-2.5rem) scaleY(0.92); opacity: 0; } to { transform: none; opacity: 1; } }
+html.ruhig .zipper .zip-zug, html.ruhig .zip-tipp .pfeil-zieh, html.ruhig .hinter-zip.da { animation: none; }
 /* Bild-Zoom */
 .zoom-grund { position: fixed; inset: 0; z-index: 60; background: rgba(5,5,5,0.94); display: grid; place-items: center; touch-action: pinch-zoom; }
 .zoom-grund[hidden] { display: none; }

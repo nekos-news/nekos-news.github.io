@@ -76,17 +76,26 @@
   fl.addEventListener('touchend', function (e) { if (x0 === null) return; var d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 50) zeig(i + (d < 0 ? 1 : -1)); x0 = null; });
   document.addEventListener('keydown', function (e) { if (g.hidden) return; if (e.key === 'Escape') zu(); if (e.key === 'ArrowLeft') zeig(i - 1); if (e.key === 'ArrowRight') zeig(i + 1); });
 })();
-/* Zipper aufziehen (Nicolas 2026-11-29): ziehen oder antippen; ab 65 % öffnet die Tasche ganz */
+/* Zipper 2 (Nicolas 2026-11-29): randlos; ziehen öffnet V-förmig; ab 60 % (oder Antippen) ganz auf, dann fallen Fotos und Text herunter.
+   Vorher endet die Seite am Zipper. Einmal geöffnet bleibt es in dieser Sitzung offen. */
 (function () {
-  var t = document.querySelector('.zip-tasche'); if (!t) return;
-  var leiste = t.querySelector('.zip-leiste'), zug = t.querySelector('.zip-zug'), offen = t.querySelector('.zip-offen'), ziehen = false, start = 0, x0 = 0, x = 0;
-  function breite() { return leiste.clientWidth - 30; }
-  function setze(v, weich) { x = Math.max(0, Math.min(breite(), v)); zug.style.transition = offen.style.transition = weich ? 'left 0.45s ease, width 0.45s ease' : 'none'; zug.style.left = x + 'px'; offen.style.width = x + 'px'; }
-  function auf() { t.classList.add('offen'); zug.setAttribute('aria-expanded', 'true'); setze(breite(), true); }
-  zug.addEventListener('pointerdown', function (e) { ziehen = true; start = e.clientX; x0 = x; zug.setPointerCapture(e.pointerId); e.preventDefault(); });
-  zug.addEventListener('pointermove', function (e) { if (!ziehen) return; setze(x0 + e.clientX - start, false); if (x / breite() > 0.65) t.classList.add('offen'); });
+  var z = document.querySelector('.zipper'), hinter = document.getElementById('hinter-zip'); if (!z || !hinter) return;
+  var band = z.querySelector('.zip-band'), zug = z.querySelector('.zip-zug'), ziehen = false, start = 0, x0 = 0, x = 0, fertig = false;
+  function breite() { return band.clientWidth; }
+  function setze(v) { x = Math.max(0, Math.min(breite(), v)); var w = x > 4 ? Math.min(14, Math.atan2(30, x) * 180 / Math.PI) : 0;
+    band.style.setProperty('--x', x + 'px'); band.style.setProperty('--w', w + 'deg'); }
+  function oeffnen(weich) { if (fertig) return; fertig = true; zug.setAttribute('aria-expanded', 'true');
+    var ziel = breite() + 30, t0 = null, von = x;
+    function lauf(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 380); setze(von + (ziel - von) * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(lauf); else fallen(); }
+    if (weich) requestAnimationFrame(lauf); else { setze(ziel); fallen(); }
+    try { sessionStorage.setItem('mz-zip', '1'); } catch (e) {} }
+  function fallen() { z.classList.add('offen'); hinter.classList.add('da'); }
+  zug.style.left = ''; setze(12);
+  zug.addEventListener('pointerdown', function (e) { if (fertig) return; ziehen = true; start = e.clientX; x0 = x; zug.setPointerCapture(e.pointerId); e.preventDefault(); });
+  zug.addEventListener('pointermove', function (e) { if (!ziehen) return; setze(x0 + e.clientX - start); });
   zug.addEventListener('pointerup', function (e) { if (!ziehen) return; ziehen = false; var bewegt = Math.abs(e.clientX - start) > 6;
-    if (!bewegt || x / breite() > 0.65) auf(); else if (!t.classList.contains('offen')) setze(0, true); });
-  zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); auf(); } });
-  addEventListener('resize', function () { if (t.classList.contains('offen')) setze(breite(), false); });
+    if (!bewegt || x / breite() > 0.6) oeffnen(true); else { var von = x, t0 = null; requestAnimationFrame(function zur(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 300); setze(von + (12 - von) * p); if (p < 1) requestAnimationFrame(zur); }); } });
+  zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); oeffnen(true); } });
+  var schon = false; try { schon = sessionStorage.getItem('mz-zip') === '1'; } catch (e) {}
+  if (schon || location.hash === '#kappe' || location.hash === '#sticker' || location.hash === '#lifestyle') oeffnen(false);
 })();
