@@ -88,14 +88,14 @@
     var ziel = breite() + 30, t0 = null, von = x;
     function lauf(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 380); setze(von + (ziel - von) * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(lauf); else fallen(); }
     if (weich) requestAnimationFrame(lauf); else { setze(ziel); fallen(); }
-    try { sessionStorage.setItem('mz-zip', '1'); } catch (e) {} }
-  function fallen() { z.classList.add('offen'); hinter.classList.add('da'); }
-  zug.style.left = ''; setze(12);
+  }
+  function fallen() { z.classList.add('offen'); hinter.classList.add('da'); document.body.classList.add('zip-auf'); }
+  zug.style.left = ''; setze(30);
   zug.addEventListener('pointerdown', function (e) { if (fertig) return; ziehen = true; start = e.clientX; x0 = x; zug.setPointerCapture(e.pointerId); e.preventDefault(); });
   zug.addEventListener('pointermove', function (e) { if (!ziehen) return; setze(x0 + e.clientX - start); });
   zug.addEventListener('pointerup', function (e) { if (!ziehen) return; ziehen = false; var bewegt = Math.abs(e.clientX - start) > 6;
-    if (!bewegt || x / breite() > 0.6) oeffnen(true); else { var von = x, t0 = null; requestAnimationFrame(function zur(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 300); setze(von + (12 - von) * p); if (p < 1) requestAnimationFrame(zur); }); } });
+    if (!bewegt || x / breite() > 0.6) oeffnen(true); else { var von = x, t0 = null; requestAnimationFrame(function zur(ts) { if (!t0) t0 = ts; var p = Math.min(1, (ts - t0) / 300); setze(von + (30 - von) * p); if (p < 1) requestAnimationFrame(zur); }); } });
   zug.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); oeffnen(true); } });
-  var schon = false; try { schon = sessionStorage.getItem('mz-zip') === '1'; } catch (e) {}
-  if (schon || location.hash === '#kappe' || location.hash === '#sticker' || location.hash === '#lifestyle') oeffnen(false);
+  /* Immer zu beim Laden (Nicolas 2026-11-29: Zipper fehlte, weil er in der Sitzung schon offen war) */
+  if (location.hash === '#kappe' || location.hash === '#sticker' || location.hash === '#lifestyle') oeffnen(false);
 })();

@@ -17,3 +17,5 @@
   Cache-Control: no-cache
 /heute
   Cache-Control: no-cache
+/js/*
+  Cache-Control: no-cache

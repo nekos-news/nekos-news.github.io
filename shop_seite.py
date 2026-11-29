@@ -53,7 +53,7 @@ def inhalt():
     </article>
   </section>
   {WAGEN}
-  <script src="/js/warenkorb.js" defer></script>
+  <script src="/js/warenkorb.js?v=3" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -113,7 +113,12 @@ body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(8,8,8,0.9)
 .shop-held::after { background: linear-gradient(180deg, rgba(14,14,14,0.9) 0, rgba(14,14,14,0) 22%, rgba(14,14,14,0) 70%, rgba(14,14,14,0.6) 100%) !important; height: auto !important; bottom: 0 !important; }
 .shop-held .held-bild { width: min(75%, 26rem) !important; height: auto !important; aspect-ratio: 1; cursor: zoom-in; -webkit-mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); mask-image: radial-gradient(closest-side, #000 72%, transparent 100%); }
 .shop-held::after { display: none !important; }
-.produkt-kopf { display: grid; gap: 0.5rem; text-align: center; justify-items: center; margin-top: -0.6rem; }
+.produkt-kopf { display: grid; gap: 0.5rem; text-align: center; justify-items: center; margin-top: -1rem; }
+.shop-wrap { gap: 0 !important; }
+#shop.gruppe { margin-top: -2.2rem; }
+/* Warenkorb erst nach dem Aufziehen, sonst liegt er auf dem Zipper */
+body.shop-dunkel:not(.zip-auf) .wagen { opacity: 0; pointer-events: none; }
+body.shop-dunkel .wagen { transition: opacity 0.4s; }
 /* gestickte Schrift: hell, leicht erhaben, mit feiner Stichkante */
 .stick, .shop-produkt h1.stick { margin: 0; font: 900 2.3rem/1.02 var(--sans) !important; text-transform: uppercase; color: #ece8e1 !important; letter-spacing: 0.01em;
   text-shadow: 0 1px 0 #bdb7ae, 0 2px 0 #8d877f, 0 3px 1px rgba(0,0,0,0.6), 0 6px 10px rgba(0,0,0,0.7); background: none !important; padding: 0 !important; transform: none !important; }
