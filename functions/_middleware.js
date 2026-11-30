@@ -1,5 +1,5 @@
 // Shop-Sperre (Wunsch Nicolas 2026-11-30): Shop-Seite und Produktbilder erst nach Admin-Passwort,
-// damit das Design nicht vorab gespoilert wird. Seit 2026-11-30 merkt sich der Browser das Passwort nur 2 Stunden (vorher 30 Tage; Nicolas: „ich kann einfach so auf den Shop klicken“).
+// damit das Design nicht vorab gespoilert wird. Der Browser merkt sich die Freigabe 30 Tage (Nicolas 2026-11-30: gut so). Gespeichert wird nur ein Freigabe-Zeichen im Browser, nichts auf dem Server; steht in der Datenschutzerklärung.
 // Kein echter Schutz, nur gegen neugierige Link-Besitzer.
 const HASH = "a5489b7ee4a586c197c8e6b1eba6e17e9d993a8307b8c2b0b75545d5633ac691"; // sha256("nekos-shop:" + Passwort)
 const GESCHUETZT = [/^\/shop(\.html)?\/?$/, /^\/bilder\/shop\/(hoodie|drop01)\//];
@@ -33,7 +33,7 @@ export async function onRequest(ctx) {
   if (ctx.request.method === "POST") {
     const f = await ctx.request.formData(), pw = String(f.get("pw") || "");
     if (await sha("nekos-shop:" + pw) === HASH) {
-      return new Response(null, { status: 303, headers: { location: pfad, "set-cookie": `shop_ok=${await sha(HASH + ":ok2")}; Path=/; Max-Age=7200; Secure; HttpOnly; SameSite=Lax` } });
+      return new Response(null, { status: 303, headers: { location: pfad, "set-cookie": `shop_ok=${await sha(HASH + ":ok2")}; Path=/; Max-Age=2592000; Secure; HttpOnly; SameSite=Lax` } });
     }
     return seite(true);
   }
