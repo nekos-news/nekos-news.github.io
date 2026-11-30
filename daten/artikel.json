@@ -1888,5 +1888,104 @@
   "fakt": "Laut dem Globalen Fonds gegen Aids, Tuberkulose und Malaria sind die weltweit ersten Lieferungen einer günstigeren Nachahmer-Version vom HIV-Schutzmittel Lenacapavir in Sambia angekommen, und Uganda soll bald folgen. Die Spritze bekommt man nur 2-mal im Jahr, und laut dem Fonds schützt sie fast zu 100 Prozent vor einer Ansteckung.",
   "quellen_html": "<a href=\"https://www.theglobalfund.org/en/news/2026/2026-11-25-first-deliveries-generic-lenacapavir-hiv-prevention-arrive/\">Global Fund</a> · <a href=\"https://www.yahoo.com/news/world/articles/first-generic-hiv-drug-shipments-140210945.html\">Reuters</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Die FDP kippt ihren Brandmauer-Beschluss und nimmt AfD-Stimmen jetzt in Kauf",
+  "fakt": "Der FDP-Vorstand hat am Sonntagabend einstimmig beschlossen, dass Anträge der Partei künftig auch mit Stimmen der AfD eine Mehrheit bekommen dürfen. Absprachen und Koalitionen mit „extremen Parteien“ schließt die FDP weiter aus, aber die AfD steht im neuen Beschluss gar nicht mehr mit Namen drin.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/fdp-brandmauer-afd-gekippt-beschluss-100.html\">ZDF</a> · <a href=\"https://taz.de/FDP-ruettelt-an-der-Brandmauer-zur-AfD/!6234485/\">taz</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m2",
+  "rubrik": "AfD",
+  "titel": "Gegen den AfD-Kandidaten: Die Linke schickt in Sachsen-Anhalt eine eigene Kandidatin ins Rennen",
+  "fakt": "Die Linken-Fraktionschefin im Landtag, Eva von Angern, will am 8. Dezember gegen AfD-Spitzenkandidat Ulrich Siegmund als Ministerpräsidentin antreten. Gäbe es doch noch einen überparteilichen Gegenkandidaten, würde sie nach eigenen Worten verzichten.",
+  "quellen_html": "<a href=\"https://www.fr.de/politik/wahl-in-sachsen-anhalt-eva-von-angern-tritt-gegen-afd-an-94614726.html\">Frankfurter Rundschau</a> · <a href=\"https://www.fr.de/politik/bundestagsfraktionen-schliessen-sich-protest-gegen-siegmund-und-die-afd-an-94615326.html\">Frankfurter Rundschau</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m3",
+  "rubrik": "Musik",
+  "titel": "YouTube sperrt Heinos „Erika“, und trotzdem landet das Lied bei iTunes auf Platz 1",
+  "fakt": "Heinos neue Dance-Version von „Erika“ nutzt die erste Strophe eines Marschlieds von 1938, und YouTube hat das Video kurz nach dem Start unter Verweis auf seine Regeln gegen Hassrede gesperrt. Trotzdem stand der Song am Sonntag auf Platz 1 der deutschen iTunes-Singlecharts.",
+  "quellen_html": "<a href=\"https://de.nachrichten.yahoo.com/sogar-helene-fischer-trotz-hassrede-102417205.html\">FOCUS online</a> · <a href=\"https://t-online.de/unterhaltung/musik/id_101550680/heino-youtube-sperrt-seine-version-von-ns-marschlied-saenger-reagiert.html\">t-online</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m4",
+  "rubrik": "Preise",
+  "titel": "Inflation runter auf 2,6 Prozent, und das liegt vor allem am Sprit",
+  "fakt": "Laut erster Schätzung vom Statistischen Bundesamt lagen die Preise im November 2,6 Prozent über dem Vorjahr. Im Oktober waren es noch 2,8 und im September 3,3. Dass die Teuerung nachlässt, liegt vor allem an günstigerem Sprit, auch wegen des Tankrabatts, aber Energie ist immer noch deutlich teurer als vor einem Jahr.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/wirtschaft/inflation-november-abgeschwaecht-100.html\">ZDF</a> · <a href=\"https://www.lebensmittelzeitung.net/handel/nachrichten/statistisches-bundesamt-inflationsrate-sinkt-im-november-auf-26-prozent-194626\">Lebensmittel Zeitung</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m5",
+  "rubrik": "Energie",
+  "titel": "Reiche wollte sie abschaffen, jetzt bleibt die Solar-Förderung vorerst",
+  "fakt": "Union und SPD haben sich nach monatelangem Streit auf ein großes Energiepaket geeinigt. Wer in den nächsten 5 Jahren eine kleine Solaranlage auf sein Einfamilienhaus baut, soll für eingespeisten Strom weiter 20 Jahre lang einen festen Satz bekommen. Abstimmen muss darüber noch der Bundestag.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/koalition-eeg-novelle-netzpaket-einigung-100.html\">ZDF</a> · <a href=\"https://taz.de/Einigung-bei-Energiegesetzen/!6234728/\">taz</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m6",
+  "rubrik": "Justiz",
+  "titel": "Fehler bei der Corona-Impfung? Der BGH sagt, verklagt werden muss der Bund",
+  "fakt": "Der Bundesgerichtshof hat entschieden, dass Klagen wegen Fehlern bei Corona-Impfungen gegen den Bund gehen müssen und nicht gegen die Länder. Das gilt für Impfungen nach der Corona-Impfverordnung vom 30. August 2021.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/corona-impffehler-impfung-schaeden-haftung-bgh-100.html\">ZDF</a> · <a href=\"https://taz.de/BGH-Urteil/!6234632/\">taz</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m7",
+  "rubrik": "Frankreich",
+  "titel": "Wieder 5 Jahre Haft für Sarkozy, aber ins Gefängnis muss er erst mal nicht",
+  "fakt": "Ein Berufungsgericht in Paris hat Frankreichs Ex-Präsidenten Nicolas Sarkozy erneut zu 5 Jahren Haft verurteilt, weil er versucht hat, Geld aus Libyen für seinen Wahlkampf 2007 zu beschaffen. Sarkozy will jetzt vor das höchste Strafgericht ziehen, und deshalb muss er vorerst nicht zurück ins Gefängnis.",
+  "quellen_html": "<a href=\"https://taz.de/Sarkozy-Berufung-gescheitert/!6234536/\">taz</a> · <a href=\"https://www.bbc.com/news/articles/cmp3vxqnk3p4o\">BBC</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m8",
+  "rubrik": "Nahost",
+  "titel": "Siedler greifen 2 Reporter deutscher Medien im Westjordanland an",
+  "fakt": "Am Sonntag haben israelische Siedler im besetzten Westjordanland 2 Reporter angegriffen, eine Korrespondentin vom Spiegel und einen Korrespondenten vom Handelsblatt. Das berichten beide Medien. Das Auswärtige Amt kritisiert den Angriff scharf, und Israels Regierung nennt ihn inakzeptabel.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/israel-siedler-journalisten-spiegel-angriff-100.html\">ZDF</a> · <a href=\"https://www.fr.de/politik/siedler-greifen-presseleute-von-spiegel-und-handelsblatt-an-94615590.html\">Frankfurter Rundschau</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m9",
+  "rubrik": "Estland",
+  "titel": "Estland macht die Grenze zu Russland dicht, für mindestens 6 Monate",
+  "fakt": "Estland hat seine letzten 3 offenen Grenzübergänge nach Russland für mindestens 6 Monate geschlossen. Die Regierung macht den russischen Militärgeheimdienst für einen vereitelten Brandanschlag auf eine estnische Drohnenfirma verantwortlich, und der Kreml weist das zurück.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/estland-russland-grenze-schliessung-100.html\">ZDF</a> · <a href=\"https://www.bbc.com/news/articles/ck0531v1551yo\">BBC</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m10",
+  "rubrik": "Schweden",
+  "titel": "Mitte-Links hatte die Mehrheit, und trotzdem regiert in Schweden wieder der Konservative Kristersson",
+  "fakt": "Das schwedische Parlament hat den Konservativen Ulf Kristersson wieder zum Ministerpräsidenten gewählt, obwohl das Mitte-Links-Lager nach der Wahl eine knappe Mehrheit hatte. Möglich wurde das, weil die Zentrumspartei die Seite gewechselt hat und sich die rechten Schwedendemokraten enthalten haben.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/schweden-wahl-ministerpraesident-kristersson-schwedendemokraten-zentrum-100.html\">ZDF</a> · <a href=\"https://taz.de/Politthriller-in-Schweden/!6234534/\">taz</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-01",
+  "id": "m11",
+  "rubrik": "Syrien",
+  "titel": "Gute Nachricht: Ein gesuchter Ex-General von Assad ist im Libanon festgenommen worden",
+  "fakt": "Im Libanon ist ein früherer Berater des gestürzten syrischen Machthabers Assad festgenommen worden. Frankreich sucht ihn per Haftbefehl wegen mutmaßlicher Beihilfe zu Kriegsverbrechen und Verbrechen gegen die Menschlichkeit, und es geht um die Giftgasangriffe bei Damaskus im August 2013.",
+  "quellen_html": "<a href=\"https://www.bbc.com/news/articles/cmly74nvjglzo\">BBC</a> · <a href=\"https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks\">Al Jazeera</a> · <a href=\"https://www.timesofisrael.com/lebanon-arrests-assad-era-syrian-general-wanted-by-france-over-2013-chemical-attack/\">Times of Israel</a>",
+  "krass": 5
  }
 ]
