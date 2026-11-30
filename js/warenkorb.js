@@ -51,7 +51,7 @@
 (function () {
   document.querySelectorAll('.galerie').forEach(function (g) {
     var punkte = g.nextElementSibling && g.nextElementSibling.classList.contains('galerie-punkte') ? g.nextElementSibling.children : [];
-    function zeig() { var i = Math.round(g.scrollLeft / Math.max(1, g.clientWidth)); for (var k = 0; k < punkte.length; k++) punkte[k].classList.toggle('an', k === i); }
+    function zeig() { return; var i = 0; for (var k = 0; k < punkte.length; k++) punkte[k].classList.toggle('an', k === i); }
     g.addEventListener('scroll', function () { requestAnimationFrame(zeig); }, { passive: true }); zeig();
   });
 })();
@@ -128,13 +128,15 @@
     box.appendChild(l); box.appendChild(r);
     function schritt() { var b = g.querySelector('img'); return b ? b.getBoundingClientRect().width + 10 : g.clientWidth * 0.8; }
     function stand() { l.disabled = g.scrollLeft < 5; r.disabled = g.scrollLeft > g.scrollWidth - g.clientWidth - 5; }
-    l.addEventListener('click', function () { g.scrollBy({ left: -schritt(), behavior: 'smooth' }); });
-    r.addEventListener('click', function () { g.scrollBy({ left: schritt(), behavior: 'smooth' }); });
+    function mitten() { var bs = g.querySelectorAll('img'), p0 = parseFloat(getComputedStyle(g).paddingLeft) || 0, o0 = bs.length ? bs[0].offsetLeft : 0; return Array.prototype.map.call(bs, function (im) { return im.offsetLeft - o0 + p0 + im.offsetWidth / 2 - g.clientWidth / 2; }); }
+    function geh(d) { var m = mitten(), jetzt = 0, bd = 1e9; m.forEach(function (x, i) { if (Math.abs(x - g.scrollLeft) < bd) { bd = Math.abs(x - g.scrollLeft); jetzt = i; } }); var z = Math.max(0, Math.min(m.length - 1, jetzt + d)); g.scrollTo({ left: m[z], behavior: 'smooth' }); }
+    l.addEventListener('click', function () { geh(-1); });
+    r.addEventListener('click', function () { geh(1); });
     g.addEventListener('scroll', function () { requestAnimationFrame(stand); }, { passive: true }); addEventListener('resize', stand); setTimeout(stand, 300);
     var x0 = null, s0 = 0, bewegt = false;
     g.addEventListener('pointerdown', function (e) { if (e.pointerType !== 'mouse') return; x0 = e.clientX; s0 = g.scrollLeft; bewegt = false; });
     addEventListener('pointermove', function (e) { if (x0 === null) return; var d = e.clientX - x0; if (Math.abs(d) > 5) { bewegt = true; g.classList.add('zieht'); } if (bewegt) g.scrollLeft = s0 - d; });
-    addEventListener('pointerup', function () { if (x0 === null) return; x0 = null; if (bewegt) { g.classList.remove('zieht'); var b = schritt(); g.scrollTo({ left: Math.round(g.scrollLeft / b) * b, behavior: 'smooth' }); } });
+    addEventListener('pointerup', function () { if (x0 === null) return; x0 = null; if (bewegt) { g.classList.remove('zieht'); geh(0); } });
     g.addEventListener('click', function (e) { if (bewegt) { e.stopPropagation(); e.preventDefault(); bewegt = false; } }, true);
   });
 })();
@@ -160,4 +162,22 @@
     if (scroll) { var y = art.querySelector('.produkt-kopf').getBoundingClientRect().top + scrollY - 100; scrollTo({ top: y, behavior: 'smooth' }); }
   }
   document.addEventListener('click', function (ev) { var k = ev.target.closest('.produkt-kacheln .kachel'); if (k) zeig(k.dataset.produkt, true); });
+})();
+
+/* Querformat-Fotos nicht breiter als der Bildschirm (Nicolas 2026-11-30: Fotos mittig) */
+(function () {
+  function pruef(im) { if (im.naturalWidth > im.naturalHeight * 1.05) im.classList.add('quer'); }
+  document.addEventListener('load', function (e) { var t = e.target; if (t.tagName === 'IMG' && t.closest('.galerie')) pruef(t); }, true);
+  document.querySelectorAll('.galerie img').forEach(function (im) { if (im.complete) pruef(im); });
+})();
+/* Punkte: das Bild, das am nächsten an der Mitte steht */
+(function () {
+  document.querySelectorAll('.galerie').forEach(function (g) {
+    g.addEventListener('scroll', function () { requestAnimationFrame(function () {
+      var p = g.nextElementSibling; if (!p || !p.classList.contains('galerie-punkte')) return;
+      var m = g.getBoundingClientRect().left + g.clientWidth / 2, best = 0, bd = 1e9;
+      g.querySelectorAll('img').forEach(function (im, i) { var r = im.getBoundingClientRect(), d = Math.abs(r.left + r.width / 2 - m); if (d < bd) { bd = d; best = i; } });
+      for (var k = 0; k < p.children.length; k++) p.children[k].classList.toggle('an', k === best);
+    }); }, { passive: true });
+  });
 })();
