@@ -422,7 +422,7 @@ html.ruhig .wie { transform: none; }
 html.ruhig .partei-zeile, html.ruhig .begriff.partei-wort, html.ruhig .vs-marke i { transform: none; }
 /* Karte: Legende kompakt */
 .karte-erkl { font-size: 0.8rem; line-height: 1.45; max-width: 22rem; margin-left: auto; margin-right: auto; }
-.karte-tipp { display: inline-block; position: relative; left: 50%; transform: translateX(-50%) rotate(-2deg); font: 400 1.35rem "Caveat", cursive; color: var(--rost); }
+.karte-tipp { display: inline-block; position: relative; left: 50%; transform: translateX(-50%) rotate(-2deg); font: 400 1.35rem "Reenie Beanie", "Caveat", cursive; color: var(--rost); }
 /* Pop-ups: Klebestreifen oben */
 .info-tesa { position: absolute; top: -0.7rem; left: 50%; width: 4.2rem; height: 1.2rem; margin-left: -2.1rem; background: rgba(217,154,78,0.6); transform: rotate(-3deg); z-index: 2; pointer-events: none; }
 /* Wahl-Test: Knopf größer */

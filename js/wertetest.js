@@ -130,10 +130,10 @@
     '.wt-zitat-wer{font:400 .74rem var(--maschine);color:var(--mittelgrau,#7a7268);margin:0 0 1rem}',
     '.wt-aufl{text-align:center;padding-top:.3rem}.wt-aufl img{display:block;height:9rem;width:auto;margin:0 auto .5rem;filter:drop-shadow(2px 3px 3px rgba(0,0,0,0.25))}',
     '.wt-aufl .wt-zitat{text-align:left}',
-    '.wt-wer-vor{font:700 1.4rem/1 "Caveat",cursive;color:#C8281E;margin:0 0 .2rem;transform:rotate(-2deg)}',
+    '.wt-wer-vor{font:700 1.4rem/1 "Reenie Beanie", "Caveat",cursive;color:#C8281E;margin:0 0 .2rem;transform:rotate(-2deg)}',
     '.wt-wer{font:800 1.25rem/1.2 var(--lesen);margin:0}.wt-wann{font:400 .8rem var(--maschine);color:var(--mittelgrau,#7a7268);margin:.25rem 0 0}',
     '.wt-deins{font:400 .9rem var(--sans);margin:.6rem 0 0}.wt-aufl .wt-klein a{color:inherit}',
-    '.wt-gespeichert{text-align:center;font:700 1.25rem/1 "Caveat",cursive;color:#C8281E;margin:.6rem 0 0;transform:rotate(-2deg)}'
+    '.wt-gespeichert{text-align:center;font:700 1.25rem/1 "Reenie Beanie", "Caveat",cursive;color:#C8281E;margin:.6rem 0 0;transform:rotate(-2deg)}'
   ].join('\n');
   document.head.appendChild(css);
 
@@ -247,8 +247,8 @@
 
   /* Teilen-Bild (Wunsch Nicolas 2026-11-10): eigenes Hochformat 1080×1920 (Story), auf Canvas gezeichnet, damit es auf jedem Handy gleich aussieht */
   function bild(w, nah, stark) {
-    var F = '"Libre Franklin", Arial, sans-serif', L = '"Literata", Georgia, serif', H = '"Caveat", cursive';
-    var laden = document.fonts && document.fonts.load ? Promise.all(['800 40px "Libre Franklin"', '800 40px "Literata"', '700 40px "Caveat"', '400 40px "Special Elite"'].map(function (f) { return document.fonts.load(f).catch(function () {}); })) : Promise.resolve();
+    var F = '"Libre Franklin", Arial, sans-serif', L = '"Literata", Georgia, serif', H = '"Reenie Beanie", "Caveat", cursive';
+    var laden = document.fonts && document.fonts.load ? Promise.all(['800 40px "Libre Franklin"', '800 40px "Literata"', '700 40px "Reenie Beanie", "Caveat"', '400 40px "Special Elite"'].map(function (f) { return document.fonts.load(f).catch(function () {}); })) : Promise.resolve();
     return laden.then(function () {
       var c = document.createElement('canvas'); c.width = 1080; c.height = 1920; var x = c.getContext('2d');
       x.fillStyle = '#07112B'; x.fillRect(0, 0, 1080, 1920);

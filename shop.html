@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3"><link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=3">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/schriften/schriften.css?v=4">
+<link rel="stylesheet" href="/schriften/schriften.css?v=5">
 <script>
 try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k) { if (k !== 'lesbar') document.documentElement.classList.add(k); }); } catch (e) {}
 </script>
@@ -711,7 +711,7 @@ html.kontrast .leiste { background: none !important; border: 0 !important; }
 .wagen .wagen-info { font-size: 0.75rem; }
 /* Gen Z? – handgeschrieben mit Pfeil zum Hilfe-Knopf, nur ganz oben */
 .genz-tipp { position: fixed; z-index: 6; top: calc(4.3rem + env(safe-area-inset-top, 0px)); right: calc(max(0.8rem, env(safe-area-inset-right, 0px)) + 0.2rem); pointer-events: none;
-  font: 700 1.3rem/1 "Caveat", cursive; color: var(--creme); transform: rotate(6deg); transition: opacity 0.25s; display: flex; align-items: flex-start; gap: 0.1rem; }
+  font: 700 1.3rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); transform: rotate(6deg); transition: opacity 0.25s; display: flex; align-items: flex-start; gap: 0.1rem; }
 .genz-tipp svg { width: 2rem; height: 2rem; margin-top: -1.35rem; order: -1; }
 .genz-tipp.weg { opacity: 0; }
 .hilfe-offen ~ .genz-tipp, html.kontrast .genz-tipp { display: none; }
@@ -1039,7 +1039,7 @@ html.startseite:not(.ruhig):not(.lesen-geklickt) #btn-lesen:not(.symbol):not([hi
 .lesefluss .punkte { display: flex; gap: 0.32rem; align-items: center; }
 .lesefluss .punkte button { width: 1.05rem; height: 0.32rem; padding: 0; border: 0; cursor: pointer; border-radius: 2px; background: rgba(244,236,220,0.28); transform: rotate(-4deg); transition: background 0.25s, width 0.25s; }
 .lesefluss .punkte button.jetzt { width: 1.7rem; background: var(--creme); } /* nur die aktuelle Meldung leuchtet (Nicolas 2026-11-08) */
-.lesefluss .durch { justify-self: center; font: 700 1.6rem/1.1 "Caveat", cursive; color: var(--anthrazit); background: var(--ocker); background-image: var(--faser); padding: 0.55rem 1rem 0.5rem; transform: rotate(-2deg); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(4px 10px 12px rgba(2,6,20,0.5)); text-align: center; animation: durch-rein 0.4s cubic-bezier(0.2, 0.9, 0.25, 1.3) both; }
+.lesefluss .durch { justify-self: center; font: 700 1.6rem/1.1 "Reenie Beanie", "Caveat", cursive; color: var(--anthrazit); background: var(--ocker); background-image: var(--faser); padding: 0.55rem 1rem 0.5rem; transform: rotate(-2deg); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(4px 10px 12px rgba(2,6,20,0.5)); text-align: center; animation: durch-rein 0.4s cubic-bezier(0.2, 0.9, 0.25, 1.3) both; }
 .lesefluss:has(.durch) { margin-bottom: 4.2rem; }  /* 2026-11-29: 7,5 → 4,2 rem, ließ sich zu weit hochschieben (Nicolas) */ /* „Du bist durch“ ganz lesbar über der Abspiel-Leiste hochschieben (Nicolas 2026-11-08) */
 .lesefluss .durch { margin-top: 2.6rem; } /* tiefer (Nicolas 2026-11-08) */
 .lesefluss .durch { background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; }  /* Papierstruktur auch hier (Nicolas 2026-11-29) */
@@ -1119,7 +1119,7 @@ article.ist-gelesen .neu-stempel { display: none; }
 article.vita { margin-top: 2.4rem; }
 /* Sortierung auf der Neko-Seite (2026-11-08) */
 .sortierung { justify-self: center; display: flex; align-items: center; gap: 0.35rem; margin-bottom: 0.1rem; }
-.sortierung span { font: 700 1.3rem/1 "Caveat", cursive; color: var(--creme); margin-right: 0.25rem; transform: rotate(-3deg); }
+.sortierung span { font: 700 1.3rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); margin-right: 0.25rem; transform: rotate(-3deg); }
 .sortierung button { font: 800 0.72rem var(--sans); letter-spacing: 0.05em; text-transform: uppercase; border: 0; cursor: pointer; padding: 0.45rem 0.7rem 0.4rem; color: var(--creme); background: rgba(244,236,220,0.1); transform: rotate(1deg); }
 .sortierung button + button { transform: rotate(-1.2deg); }
 .sortierung button[aria-pressed="true"] { color: var(--anthrazit); background-color: var(--creme); background-image: var(--faser); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)); }
@@ -1205,7 +1205,7 @@ article > .andere-sicht { display: none; }
 .folgen { padding-top: 2.3rem; }
 .folgen-anker { position: relative; display: inline-flex; }
 .folgen-tipp { position: absolute; z-index: 2; left: -0.7rem; bottom: calc(100% - 0.15rem); pointer-events: none; display: flex; align-items: flex-start; gap: 0.1rem; white-space: nowrap;
-  font: 700 1.45rem/1 "Caveat", cursive; color: var(--creme); transform: rotate(-5deg); transform-origin: left bottom; }
+  font: 700 1.45rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); transform: rotate(-5deg); transform-origin: left bottom; }
 .folgen-tipp svg { width: 1.9rem; height: 1.9rem; margin-top: 0.55rem; filter: drop-shadow(0 1px 0 rgba(0,0,0,0.35)); }
 html.gross .folgen-tipp { font-size: 1.45rem !important; font-weight: 700 !important; }
 html.kontrast .folgen-tipp { color: #fff; }
@@ -1262,7 +1262,7 @@ article .teilen svg { width: 1.35rem !important; height: 1.35rem !important; }
 html.ruhig .wischer { transition: none; }
 .faq-frage.werte-frage .werte-los { margin: 0.4rem auto 0.2rem; display: block; }
 /* Rote Handschrift „interaktiv!“ statt „(interaktiv)“: im Menü und bei der FAQ-Frage (Wunsch Nicolas 2026-11-10) */
-.hand-rot { display: inline-block; margin-left: 0.45rem; font: 700 1.25rem/0.8 "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; color: #C8281E !important; transform: rotate(-3deg) translateY(0.26rem); vertical-align: middle; white-space: nowrap; } /* mittiger im Schild: weniger schräg, tiefer, etwas mehr Abstand (Nicolas 2026-11-11, 2x) */
+.hand-rot { display: inline-block; margin-left: 0.45rem; font: 700 1.25rem/0.8 "Reenie Beanie", "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; color: #C8281E !important; transform: rotate(-3deg) translateY(0.26rem); vertical-align: middle; white-space: nowrap; } /* mittiger im Schild: weniger schräg, tiefer, etwas mehr Abstand (Nicolas 2026-11-11, 2x) */
 .neko-menue .hand-rot, .menue .hand-rot { margin-left: 0.9rem; }
 .menue .hand-rot { transform: rotate(-3deg) translateY(-0.16rem); } /* im Burger-Menü mittig zu „FAQ“, nicht auf die Linie rutschen (Nicolas 2026-11-28) */
 .neko-menue .hand-rot { transform: rotate(-3deg) translateY(-0.18rem); } /* im NEKO-Menü mittig im Schild statt unten (Nicolas 2026-11-28: „steht zu low“) */
@@ -1371,7 +1371,7 @@ body:has(.bogen-grund:not([hidden])) .w-folie > article:not(.bogen) { visibility
 .vita .vita-kopf .profil { width: min(11.5rem, 52vw) !important; margin: 0.2rem auto 0 !important; transform: rotate(-3deg); }
 .vita .vita-kopf h3 { position: relative; z-index: 3; justify-self: center; text-align: center; margin: -1.3rem 0 0 !important; font-size: 1.35rem; transform: rotate(-2deg); border-bottom: 0; }
 .vita .vita-kopf h3 .name { font-weight: 900; font-size: 1.22em; -webkit-text-stroke: 0.9px currentColor; paint-order: stroke fill; white-space: nowrap; }
-  font: 700 1.35rem/1 "Caveat", cursive; color: var(--rost); transform: rotate(6deg); white-space: nowrap; }
+  font: 700 1.35rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--rost); transform: rotate(6deg); white-space: nowrap; }
 .vita p { font-size: 1.05rem; }
 .vita p.vita-lead { font-weight: 700; font-size: 1.18rem; line-height: 1.4; margin-bottom: 0.7rem; }
 /* Hilfe-Modi Bugfix (Nicolas 2026-11-29: „viele Bugs bei Kontrast, Migräne, Einfacher Sprache“) */
@@ -1434,10 +1434,10 @@ html:not(.start-ansicht) .start-block { display: none !important; }
 .start-shop .ware .bild { position: relative; overflow: hidden; aspect-ratio: 4 / 3; background: #1b1b1b; }
 .start-shop .ware img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; filter: blur(2px) saturate(0.8); transform: scale(1.08); }
 .start-shop .ware.echt img { image-rendering: auto; filter: none; transform: none; object-position: 50% 30%; }
-.start-shop .ware .stempel-bald { position: absolute; right: 0.5rem; bottom: 0.6rem; font: 700 1.5rem/1 "Caveat", cursive; color: var(--creme); transform: rotate(-8deg); text-shadow: 0 2px 4px rgba(0,0,0,0.7); }
-.start-shop .ware .zeile { display: block; margin-top: 0.3rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font: 700 1.05rem/1.15 "Caveat", cursive; }
+.start-shop .ware .stempel-bald { position: absolute; right: 0.5rem; bottom: 0.6rem; font: 700 1.5rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); transform: rotate(-8deg); text-shadow: 0 2px 4px rgba(0,0,0,0.7); }
+.start-shop .ware .zeile { display: block; margin-top: 0.3rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font: 700 1.05rem/1.15 "Reenie Beanie", "Caveat", cursive; }
 .start-shop .ware .zeile i { font-style: normal; opacity: 0.6; }
-.start-shop .ware.alle b { font: 700 1.25rem/1.05 "Caveat", cursive; }
+.start-shop .ware.alle b { font: 700 1.25rem/1.05 "Reenie Beanie", "Caveat", cursive; }
 .start-shop .ware.alle { place-content: center; text-align: center; background-color: var(--rost); color: var(--creme); }
 .start-shop .ware.alle b { font-size: 2rem; }
 /* „Was du hier machen kannst“ – Entwurf a: Inhaltsverzeichnis wie in einer Zeitung */
@@ -1447,9 +1447,9 @@ html:not(.start-ansicht) .start-block { display: none !important; }
 .start-wege .inhalt li { counter-increment: tun; border-bottom: 1px solid rgba(46,43,42,0.18); }
 .start-wege .inhalt li:last-child { border-bottom: 0; }
 .start-wege .inhalt a { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "nr it" "nr ziel"; gap: 0 0.75rem; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
-.start-wege .inhalt a::before { grid-area: nr; content: counter(tun); font: 700 2rem/1 "Caveat", cursive; color: var(--rost); width: 1.3rem; padding-top: 0.15rem; }
+.start-wege .inhalt a::before { grid-area: nr; content: counter(tun); font: 700 2rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--rost); width: 1.3rem; padding-top: 0.15rem; }
 .start-wege .inhalt .it { grid-area: it; display: grid; gap: 0.1rem; }
-.start-wege .inhalt b { font: 700 1.35rem/1.1 "Caveat", cursive; }
+.start-wege .inhalt b { font: 700 1.35rem/1.1 "Reenie Beanie", "Caveat", cursive; }
 .start-wege .inhalt small { font: 400 0.82rem/1.35 var(--lesen); opacity: 0.75; }
 .start-wege .inhalt .leiter { display: none; }
 .start-wege .inhalt .ziel { grid-area: ziel; justify-self: start; margin-top: 0.3rem; font: 800 0.66rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
@@ -1460,19 +1460,19 @@ html:not(.start-ansicht) .start-block { display: none !important; }
 .start-wege .notiz::after { content: ""; position: absolute; top: -0.6rem; left: 50%; width: 4.5rem; height: 1.3rem; margin-left: -2.25rem; background: rgba(217,154,78,0.8); transform: rotate(-3deg); }
 .start-wege .tun { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem; align-items: start; padding: 0.55rem 0 0.6rem; text-decoration: none; color: var(--anthrazit); }
 .start-wege .tun .haken { width: 1.25rem; height: 1.25rem; margin-top: 0.25rem; border: 2px solid var(--anthrazit); border-radius: 0.2rem; transform: rotate(-4deg); position: relative; }
-.start-wege .tun .haken::after { content: "\2713"; position: absolute; left: 0.1rem; top: -0.65rem; font: 700 1.6rem/1 "Caveat", cursive; color: var(--rost); }
-.start-wege .tun b { display: block; font: 700 1.45rem/1.1 "Caveat", cursive; }
-.start-wege .tun small { display: block; font: 700 1.02rem/1.2 "Caveat", cursive; color: #5b544d; }
+.start-wege .tun .haken::after { content: "\2713"; position: absolute; left: 0.1rem; top: -0.65rem; font: 700 1.6rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--rost); }
+.start-wege .tun b { display: block; font: 700 1.45rem/1.1 "Reenie Beanie", "Caveat", cursive; }
+.start-wege .tun small { display: block; font: 700 1.02rem/1.2 "Reenie Beanie", "Caveat", cursive; color: #5b544d; }
 html.kontrast .start-shop .ware, html.kontrast .start-wege .notiz { background: #fff !important; color: #000 !important; }
 
 /* Überschriften in Handschrift (Wunsch Nicolas 2026-11-29, Vorbild: handgeschriebene Instagram-Kacheln); Kontrast-Modus bleibt bei Druckschrift */
 h2.zettel, .zettel-gross { padding-top: 0.6rem !important; padding-bottom: 0.55rem !important; overflow: visible; }
-article h3, h2.zettel, .zettel-gross { font-family: "Caveat", cursive !important; font-weight: 700 !important; letter-spacing: 0.01em !important; font-size-adjust: 0.56; line-height: 1.15 !important; }
+article h3, h2.zettel, .zettel-gross { font-family: "Reenie Beanie", "Caveat", cursive !important; font-weight: 700 !important; letter-spacing: 0.01em !important; font-size-adjust: 0.56; line-height: 1.15 !important; }
 html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross { font-family: var(--serif) !important; font-size-adjust: none; }
 
 /* ===== Startseite nach Konzept 2026-11-29 ===== */
 .start-held { display: grid; gap: 0.7rem; margin-bottom: -0.6rem; }
-.start-held h1 { margin: 0; font: 700 2.7rem/0.98 "Caveat", cursive; color: var(--creme); text-shadow: 0 2px 0 rgba(0,0,0,0.35); }
+.start-held h1 { margin: 0; font: 700 2.7rem/0.98 "Reenie Beanie", "Caveat", cursive; color: var(--creme); text-shadow: 0 2px 0 rgba(0,0,0,0.35); }
 .start-held h1 span { color: #f0a07e; }
 .start-held p { margin: 0; font: 400 1.02rem/1.45 var(--lesen); color: var(--creme); opacity: 0.92; max-width: 26rem; }
 .start-held .belege { list-style: none; margin: 0.1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
@@ -1496,7 +1496,7 @@ html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross {
   box-shadow: 0 3px 0 rgba(0,0,0,0.25), 6px 14px 20px rgba(2,6,20,0.55); transform: rotate(-0.8deg);
   clip-path: polygon(0 2%, 8% 0, 22% 1.5%, 38% 0.3%, 55% 1.8%, 70% 0.2%, 86% 1.4%, 100% 0, 99.4% 50%, 100% 98%, 84% 100%, 66% 98.6%, 47% 100%, 30% 98.5%, 14% 100%, 0 98.4%, 0.6% 50%); }
 .start-ausschnitt .aus-kopf { font: 800 0.66rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--rost); }
-.start-ausschnitt b { font: 700 1.75rem/1.05 "Caveat", cursive; }
+.start-ausschnitt b { font: 700 1.75rem/1.05 "Reenie Beanie", "Caveat", cursive; }
 .start-ausschnitt .aus-text { font: 400 0.92rem/1.45 var(--lesen); }
 .start-ausschnitt .aus-los { font: 800 0.78rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--rost); }
 .start-wahl .mini-karte { display: block; width: 62%; margin: 0.2rem auto 0.3rem; }
@@ -1560,7 +1560,7 @@ h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px curre
 .macht-pfeil { justify-self: end; margin-top: 0.2rem; width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--rost); color: var(--creme); font: 800 1.3rem var(--sans); box-shadow: 0 3px 0 rgba(0,0,0,0.25); }
 /* Heute-Zettel schöner */
 .start-top article { padding: 1.1rem 1.15rem 1rem !important; }
-.start-top .top-kopf { font: 700 1.9rem/1 "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; border-bottom: 0 !important; padding-bottom: 0.2rem !important; color: var(--anthrazit); }
+.start-top .top-kopf { font: 700 1.9rem/1 "Reenie Beanie", "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; border-bottom: 0 !important; padding-bottom: 0.2rem !important; color: var(--anthrazit); }
 .start-top li { border-bottom: 1px dashed rgba(46,43,42,0.28) !important; }
 .start-top li:first-child { border-top: 2px solid var(--anthrazit); }
 .start-top li a { padding: 0.75rem 0 !important; row-gap: 0.25rem; }
@@ -1602,6 +1602,9 @@ html.ruhig .meldung-streifen { transform: none; }
 details.wie, .info-tesa, .partei-zeile, .start-shop2 .polaroid { background-image: var(--faser) !important; }
 .start-shop2 .ausschnitt { background: #0b0b0b url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px !important; }
 html.kontrast .meldung-streifen small, html.kontrast .pz-rolle.reg, html.kontrast .vs-im, html.kontrast .partei-chip { background-image: none !important; }
+
+/* Reenie Beanie ist zarter als Caveat: Handschrift-Überschriften etwas größer und kräftiger (2026-11-30) */
+article h3, h2.zettel, .zettel-gross { font-size-adjust: 0.66 !important; -webkit-text-stroke: 0.35px currentColor; letter-spacing: 0.02em !important; }
 </style>
 </head>
 <body class="shop-dunkel">
