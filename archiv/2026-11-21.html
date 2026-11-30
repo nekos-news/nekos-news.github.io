@@ -1605,6 +1605,8 @@ html.kontrast .meldung-streifen small, html.kontrast .pz-rolle.reg, html.kontras
 
 /* Reenie Beanie ist zarter als Caveat: Handschrift-Überschriften etwas größer und kräftiger (2026-11-30) */
 article h3, h2.zettel, .zettel-gross { font-size-adjust: 0.61 !important; -webkit-text-stroke: 0.7px currentColor; paint-order: stroke fill; letter-spacing: 0.02em !important; line-height: 1.32 !important; }  /* etwas dicker, mehr Zeilenabstand, ca. 92 % Größe (Nicolas 2026-11-30) */
+.start-shop2 .polaroid-patch { background: transparent !important; box-shadow: none !important; padding: 0 !important; transform: rotate(-4deg); }
+.start-shop2 .polaroid-patch img { aspect-ratio: auto !important; object-fit: contain !important; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.7)); }
 </style>
 </head>
 <body>
@@ -2154,7 +2156,7 @@ function mzVideoZeit(code, i) {
   var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html" aria-label="Wer hat gerade die Macht? Zur Wahlen-Seite"><b>Wer hat gerade die Macht?</b>' +
     '<span class="mini-karte" aria-hidden="true"></span><span class="macht-mehr">Mehr anzeigen</span></a>');
   /* 6. Shop als ein Ausschnitt */
-  var shop = neu('section', 'start-ausschnitt start-shop2', '<a class="ausschnitt dunkel" href="/shop.html#hoodie"><span class="polaroid"><img src="/bilder/shop/hoodie/bild_1.jpg" alt="Hoodie STOP – F*cking Fascists" loading="lazy"></span>' +
+  var shop = neu('section', 'start-ausschnitt start-shop2', '<a class="ausschnitt dunkel" href="/shop.html#hoodie"><span class="polaroid polaroid-patch"><img src="/bilder/shop/stop_patch.png" alt="STOP – F*cking Fascists" loading="lazy"></span>' +
     '<span class="aus-rechts"><span class="aus-kopf">Bald im Shop</span><b>STOP – F*cking Fascists</b><span class="aus-text">Eine klare Linie. Und die überfährt man nicht.</span><span class="aus-los">Ansehen →</span></span></a>');
   /* Macht-Kasten von der Startseite genommen (Nicolas 2026-11-30: gehört nicht auf die Startseite) */
   if (fuss) wrap.insertBefore(shop, fuss); else wrap.appendChild(shop);
