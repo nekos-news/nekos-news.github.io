@@ -2300,7 +2300,7 @@ function mzVideoZeit(code, i) {
     } else stimme();
     knoepfe(i); zeigeLaeuft();
     /* Ist bei „Alles anhören“ ein Bogen offen, wechselt er mit zur neuen Meldung (Wunsch Nicolas 2026-11-20) */
-    if (alles) { var ob = document.querySelector('.bogen-grund:not([hidden]) .bogen'); if (ob && ob.dataset.fuer !== x.el.id && window.mzBogenWechsel) window.mzBogenWechsel(x.el); }
+    if (alles && x.el.id !== 'kurz' && x.el.tagName === 'ARTICLE' && window.mzBogenVorne) { var ob = document.querySelector('.bogen-grund:not([hidden]) .bogen'); if (!ob || ob.dataset.fuer !== x.el.id) window.mzBogenVorne(x.el); }
     if (alles) { if (window.mzZeigeMeldung) window.mzZeigeMeldung(x.el); (x.el.closest('.wischer') || x.el).scrollIntoView({ block: x.el.closest('.wischer') ? 'start' : 'center', behavior: 'smooth' }); var nM = liste.filter(function (y) { return y.el.id !== 'kurz'; }).length, iM = liste.slice(0, i + 1).filter(function (y) { return y.el.id !== 'kurz'; }).length; status.textContent = (x.el.id === 'kurz' ? 'Das Wichtigste' : 'Meldung ' + iM + ' von ' + nM) + (uebersprungen ? ' · ' + uebersprungen + ' schon gehört' : ''); }
   }
   /* „Alles anhören“ überspringt, was man schon gehört hat (Wunsch Nicolas 2026-11-08). Sind alle MELDUNGEN gehört, läuft alles von vorn.
@@ -2377,7 +2377,7 @@ function mzVideoZeit(code, i) {
     entsperren(); if (pos >= 0 && stopDing()) return;
     if (pos >= 0 && !player.paused) { player.pause(); klick(tonPause); knoepfe(-1); return; }
     if (pos >= 0 && player.paused) { klick(tonWeiter); player.play(); knoepfe(pos); return; }
-    alles = true; ueberspringen = liste.some(function (x) { return x.el.id !== 'kurz' && !istGehoert(x.url); });
+    alles = true; window.mzBogenWeg = false; ueberspringen = liste.some(function (x) { return x.el.id !== 'kurz' && !istGehoert(x.url); });
     var start = naechste(0); uebersprungen = liste.filter(function (x) { return ueberspringen && istGehoert(x.url); }).length;
     if (start > 0 && liste[0].el.id === 'kurz' && introEnde > 1) { spiele(0, introEnde); return; } /* erst die Begrüßung */
     spiele(start);
@@ -2432,13 +2432,16 @@ function mzVideoZeit(code, i) {
     art.querySelectorAll('.andere-sicht').forEach(function (m) { out += '<p class="randnotiz anders"><b>Anders dargestellt:</b> ' + m.innerHTML + '</p>'; });
     return out; }
   /* Bogen zu einer anderen Meldung wechseln, z. B. bei „Alles anhören“ (2026-11-20) */
-  window.mzBogenWechsel = function (el) { if (g.hidden) return; var d = el.querySelector('details.mehr'); if (d) oeffne(d); else zu(); };
+  window.mzBogenWechsel = function (el) { if (g.hidden) return; oeffne(el); };
+  /* „Alle Artikel abspielen“: die gerade gelesene Meldung kommt als Bogen nach vorne; wer ihn schließt, hört ohne Bogen weiter (Wunsch Nicolas 2026-11-30) */
+  window.mzBogenVorne = function (el) { if (window.mzBogenWeg) return; oeffne(el); };
   mehr.forEach(function (d) { d.querySelector('summary').addEventListener('click', function (e) { e.preventDefault(); oeffne(d); }); });
   function oeffne(d) {
-      var art = d.closest('article'), h = art.querySelector('h3'), fakt = art.querySelector('.fakt'), q = art.querySelector('.quelle');
-      var text = Array.prototype.map.call(d.querySelectorAll('p'), function (p) { return p.innerHTML; }).join('</p><p class="bogen-text">');
+      var art = d.tagName === 'ARTICLE' ? d : d.closest('article'); d = art.querySelector('details.mehr');
+      var h = art.querySelector('h3'), fakt = art.querySelector('.fakt'), q = art.querySelector('.quelle');
+      var text = d ? Array.prototype.map.call(d.querySelectorAll('p'), function (p) { return p.innerHTML; }).join('</p><p class="bogen-text">') : '';
       /* Anfangstext (KI-Zusammenfassung aus der Meldung) steht im Bogen mit drin, sonst fehlt der Anfang (Wunsch Nicolas 2026-11-20) */
-      if (fakt) { var anf = fakt.cloneNode(true), lb = anf.querySelector('b'); if (lb) lb.remove(); text = anf.innerHTML + '</p><p class="bogen-text">' + text; }
+      if (fakt) { var anf = fakt.cloneNode(true), lb = anf.querySelector('b'); if (lb) lb.remove(); text = anf.innerHTML + (text ? '</p><p class="bogen-text">' + text : ''); }
       g.innerHTML = '<article class="bogen papier riss"><button class="zu" type="button" aria-label="Schließen">✕</button>' +
         '<h3>' + (h ? h.innerHTML : '') + '</h3>' + '<p class="fakt bogen-text"><b>KI-Zusammenfassung</b>' + text + '</p>' + randnotizen(art) + (q ? '<p class="quelle">' + q.innerHTML + '</p>' : '') + '</article>';
       g.querySelectorAll('mark').forEach(function (m) { m.parentNode.classList.add('sichtbar'); });
@@ -2460,8 +2463,8 @@ function mzVideoZeit(code, i) {
       /* Kein „Weiter →“-Knopf unten mehr (Wunsch Nicolas 2026-11-08) */
       g.hidden = false; g.scrollTop = 0; document.body.style.overflow = 'hidden';
   }
-  g.addEventListener('click', function (e) { if (e.target === g || e.target.closest('.zu')) zu(); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !g.hidden) zu(); });
+  g.addEventListener('click', function (e) { if (e.target === g || e.target.closest('.zu')) { window.mzBogenWeg = true; zu(); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !g.hidden) { window.mzBogenWeg = true; zu(); } });
 })();
 /* Jedes Papierstück bekommt eine von 12 Risskanten, nie zweimal hintereinander gleich */
 (function () { var letzte = -1; document.querySelectorAll('.riss').forEach(function (el) { var n; do { n = Math.floor(Math.random() * 12); } while (n === letzte); letzte = n; el.classList.add('r-' + n); }); })();
