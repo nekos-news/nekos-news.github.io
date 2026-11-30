@@ -1884,21 +1884,20 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper:not(.ziehen):not(.offen) .zip-zug { animation: zug-schubs 2.6s ease-in-out 1.5s infinite; }
 @keyframes zug-schubs { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 14px 0; } 90% { translate: 0 0; } }
 /* ganz offen: Klappe klappt nach unten weg, Zug und Reihen verschwinden, die Tasche wird zur normalen Galerie */
-.zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
-@keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
 .zipper.offen .zip-zug { animation: none; }
 .zipper.offen .reihe-zu { display: none; }
 .zipper.offen .reihe-oben { width: 100%; }
 /* offen: untere Zahnreihe liegt sichtbar getrennt unter der oberen, mit dunklem Spalt – sieht klar geöffnet aus (Nicolas 2026-11-30) */
-.reihe-unten-offen { display: none; position: absolute; z-index: 3; left: 0; right: 0; top: calc(100% - 1.3rem); height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
-.zipper.offen .reihe-unten-offen { display: block; animation: reihe-faellt 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) both; }
-.zipper.fertig .reihe-unten-offen { display: none; }  /* nach dem Fallen weg, keine untere Linie (Nicolas 2026-11-30) */
-@keyframes reihe-faellt { from { top: 1.3rem; opacity: 1; } 70% { opacity: 1; } to { top: 100%; opacity: 0; } }  /* die untere Zahnreihe fällt mit der Klappe nach unten und bleibt dort (Nicolas 2026-11-30) */
-.zipper.offen .klappe { animation: klappe-blass 0.5s ease forwards !important; }
-@keyframes klappe-blass { to { opacity: 0; } }
 .zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
 .zip-zug img.koerper { top: 0; height: 35.3%; z-index: 2; }
 .zip-zug img.lasche { top: 22%; height: 78%; z-index: 1; transform-origin: 50% 2%; will-change: transform; }  /* nur der Anhänger schwingt (Nicolas 2026-11-29) */  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
+/* Öffnen 3. Fassung (Nicolas 2026-11-30: „verbuggt, halb unscharf, verliert Deckkraft“): Die Klappe ist ein fester Stoffteil.
+   Beim Aufgehen wird die V-Öffnung zur ganzen Kante, dann rutscht die Klappe mit ihrer Zahnreihe am oberen Rand komplett nach unten aus der Tasche – ohne Durchsichtigkeit, ohne Unschärfe. */
+.klappe-kante { display: none; position: absolute; left: 0; right: 0; top: 0; height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
+.zipper.offen .klappe { clip-path: none; animation: klappe-faellt 0.7s cubic-bezier(0.55, 0, 0.8, 0.35) forwards; will-change: transform; }
+.zipper.offen .klappe .reihe-unten, .zipper.offen .klappe-tipp { display: none; }
+.zipper.offen .klappe-kante { display: block; }
+@keyframes klappe-faellt { from { transform: translateY(0); } to { transform: translateY(102%); } }
 .zipper.fertig .klappe { display: none; }  /* Maße bleiben gleich, damit nichts springt */
 .hinter-zip { display: none; }
 .hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.7s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
@@ -1964,8 +1963,8 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
             <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen"><img class="zoombar" src="bilder/shop/hoodie/bild_1.jpg" alt="Sie im Hoodie, von hinten, auf einer Treppe" loading="eager"><img class="zoombar" src="bilder/shop/hoodie/bild_2.jpg" alt="Sie im Hoodie, von vorne" loading="eager"><img class="zoombar" src="bilder/shop/hoodie/bild_3.jpg" alt="Er im Hoodie, von hinten, in einer Halle" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/front.jpg" alt="Hoodie von vorne" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/back.jpg" alt="Hoodie von hinten mit Stoppschild" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/backprint.jpg" alt="Stick in Nahaufnahme" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/zipper.jpg" alt="Zipper „161“" loading="lazy"><img class="zoombar" src="bilder/shop/hoodie/aermel.jpg" alt="Tunnelzug am Ärmel" loading="lazy"></div>
             <div class="galerie-punkte" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           </div>
-          <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
-          <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-unten-offen" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
+          <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-kante"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
+          <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
           <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img class="lasche" src="bilder/shop/zip/zug_lasche.png?v=2" alt="" draggable="false"><img class="koerper" src="bilder/shop/zip/zug_koerper.png?v=2" alt="" draggable="false"></button>
         </div>
       </div>
@@ -1987,7 +1986,7 @@ html.ruhig .zip-zug, html.ruhig .klappe-tipp .pfeil-zieh, html.ruhig .hinter-zip
   </section>
   <button type="button" class="wagen" aria-label="Einkaufswagen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3 H5 L7.4 14.2 A1.5 1.5 0 0 0 8.9 15.4 H18.6 A1.5 1.5 0 0 0 20 14.3 L21.8 7 H6.3 M9 20.5 A1.6 1.6 0 1 0 9 17.3 A1.6 1.6 0 1 0 9 20.5 Z M18 20.5 A1.6 1.6 0 1 0 18 17.3 A1.6 1.6 0 1 0 18 20.5 Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg><span class="anzahl">0</span></button>
   <script id="produkte-daten" type="application/json">[{"id": "hoodie", "name": "STOP – F*cking Fascists", "art": "Hoodie", "kicker": "Drop 01 · Hoodie · Teddy-Fleece", "groessen": true, "story": null, "bilder": null, "kachel": "bilder/shop/hoodie/bild_1.jpg"}, {"id": "shirt", "name": "STOP – F*cking Fascists", "art": "T-Shirt", "kicker": "Drop 01 · T-Shirt · 5 Farben", "groessen": true, "story": "Das Stoppschild für jeden Tag. Groß auf dem Rücken, in Schwarz, Charcoal, Creme, Ziegelrot und Navy.", "bilder": [["bilder/shop/drop01/worn-shirt-schwarz.jpg", "Schwarzes Shirt getragen, von hinten"], ["bilder/shop/drop01/worn-shirt-rot.jpg", "Rotes Shirt getragen"], ["bilder/shop/drop01/03-shirt-black.jpg", "Shirt schwarz"], ["bilder/shop/drop01/04-shirt-washed-charcoal.jpg", "Shirt charcoal"], ["bilder/shop/drop01/05-shirt-cream.jpg", "Shirt creme"], ["bilder/shop/drop01/06-shirt-brick-red.jpg", "Shirt ziegelrot"], ["bilder/shop/drop01/07-shirt-navy.jpg", "Shirt navy"]], "kachel": "bilder/shop/drop01/worn-shirt-schwarz.jpg"}, {"id": "beutel", "name": "STOP – F*cking Fascists", "art": "Stoffbeutel", "kicker": "Drop 01 · Stoffbeutel", "groessen": false, "story": "Für Einkauf, Uni und Demo. Und alle hinter dir an der Kasse lesen mit.", "bilder": [["bilder/shop/drop01/worn-tote.jpg", "Stoffbeutel getragen"], ["bilder/shop/drop01/08-tote.jpg", "Stoffbeutel schwarz"]], "kachel": "bilder/shop/drop01/worn-tote.jpg"}, {"id": "sticker", "name": "STOP – F*cking Fascists", "art": "Sticker", "kicker": "Drop 01 · Sticker · mehrere Motive", "groessen": false, "story": "Für Laptop, Rad, Helm und Flasche. Überall, wo eine klare Linie fehlt. Bitte nur auf eigene Sachen kleben.", "bilder": [["bilder/shop/drop01/worn-fahrrad.jpg", "Holo-Sticker am Fahrrad"], ["bilder/shop/drop01/20-sticker-holo-black.jpg", "Holo-Sticker am Schutzblech"]], "kachel": "bilder/shop/drop01/worn-fahrrad.jpg"}, {"id": "pins", "name": "STOP – F*cking Fascists", "art": "Pins", "kicker": "Drop 01 · Anstecker aus Metall", "groessen": false, "story": "Klein, aus Metall, nicht zu übersehen. Für Jacke, Tasche und Kappe.", "bilder": [["bilder/shop/drop01/worn-pin.jpg", "Pin am Hoodie"], ["bilder/shop/drop01/12-pin-stop.jpg", "Pin STOP"]], "kachel": "bilder/shop/drop01/worn-pin.jpg"}, {"id": "aufnaeher", "name": "STOP – F*cking Fascists", "art": "Aufnäher", "kicker": "Drop 01 · Aufnäher · gestickt", "groessen": false, "story": "Gestickt wie auf dem Hoodie. Für deine Lieblingsjacke.", "bilder": [["bilder/shop/drop01/worn-aufnaeher.jpg", "Aufnäher auf Jeansjacke"], ["bilder/shop/drop01/14-patch-stop.jpg", "Aufnäher STOP"]], "kachel": "bilder/shop/drop01/worn-aufnaeher.jpg"}, {"id": "huelle", "name": "STOP – F*cking Fascists", "art": "Handyhülle", "kicker": "Drop 01 · Handyhülle · auch in Teddy", "groessen": false, "story": "Auch in Teddy. Damit dein Handy zur Haltung passt.", "bilder": [["bilder/shop/drop01/02-teddy-stop.jpg", "Handyhülle Teddy"]], "kachel": "bilder/shop/drop01/02-teddy-stop.jpg"}]</script>
-  <script src="/js/warenkorb.js?v=16" defer></script>
+  <script src="/js/warenkorb.js?v=17" defer></script>
 </div>
 <!-- AUSGABE-ENDE -->
 

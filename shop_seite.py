@@ -40,8 +40,8 @@ def inhalt():
             <div class="galerie" role="region" aria-label="Bilder vom Hoodie, zum Wischen und Antippen">{gal}</div>
             <div class="galerie-punkte" aria-hidden="true">{punkte}</div>
           </div>
-          <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
-          <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-unten-offen" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
+          <div class="klappe" aria-hidden="true"><span class="reihe-unten"></span><span class="klappe-kante"></span><span class="klappe-tipp">Aufziehen <span class="pfeil-zieh">→</span></span></div>
+          <span class="reihe-oben" aria-hidden="true"></span><span class="reihe-zu" aria-hidden="true"></span>
           <button type="button" class="zip-zug" aria-expanded="false" aria-controls="hinter-zip" aria-label="Reißverschluss aufziehen, um den Hoodie zu sehen"><img class="lasche" src="bilder/shop/zip/zug_lasche.png?v=2" alt="" draggable="false"><img class="koerper" src="bilder/shop/zip/zug_koerper.png?v=2" alt="" draggable="false"></button>
         </div>
       </div>
@@ -63,7 +63,7 @@ def inhalt():
   </section>
   {WAGEN}
   <script id="produkte-daten" type="application/json">{daten}</script>
-  <script src="/js/warenkorb.js?v=16" defer></script>
+  <script src="/js/warenkorb.js?v=17" defer></script>
 </div>'''
 
 CSS = """<style>
@@ -186,21 +186,20 @@ body.shop-dunkel .wagen:not(.voll) .anzahl { display: none; }
 .zipper:not(.ziehen):not(.offen) .zip-zug { animation: zug-schubs 2.6s ease-in-out 1.5s infinite; }
 @keyframes zug-schubs { 0%, 70%, 100% { translate: 0 0; } 80% { translate: 14px 0; } 90% { translate: 0 0; } }
 /* ganz offen: Klappe klappt nach unten weg, Zug und Reihen verschwinden, die Tasche wird zur normalen Galerie */
-.zipper.offen .klappe { animation: klappe-weg 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) forwards; }
-@keyframes klappe-weg { to { transform: translateY(105%) rotateX(35deg); opacity: 0.2; } }
 .zipper.offen .zip-zug { animation: none; }
 .zipper.offen .reihe-zu { display: none; }
 .zipper.offen .reihe-oben { width: 100%; }
 /* offen: untere Zahnreihe liegt sichtbar getrennt unter der oberen, mit dunklem Spalt – sieht klar geöffnet aus (Nicolas 2026-11-30) */
-.reihe-unten-offen { display: none; position: absolute; z-index: 3; left: 0; right: 0; top: calc(100% - 1.3rem); height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
-.zipper.offen .reihe-unten-offen { display: block; animation: reihe-faellt 0.8s cubic-bezier(0.5, 0, 0.75, 0.2) both; }
-.zipper.fertig .reihe-unten-offen { display: none; }  /* nach dem Fallen weg, keine untere Linie (Nicolas 2026-11-30) */
-@keyframes reihe-faellt { from { top: 1.3rem; opacity: 1; } 70% { opacity: 1; } to { top: 100%; opacity: 0; } }  /* die untere Zahnreihe fällt mit der Klappe nach unten und bleibt dort (Nicolas 2026-11-30) */
-.zipper.offen .klappe { animation: klappe-blass 0.5s ease forwards !important; }
-@keyframes klappe-blass { to { opacity: 0; } }
 .zip-zug img { position: absolute; left: 0; width: 100%; height: auto; object-fit: fill; }
 .zip-zug img.koerper { top: 0; height: 35.3%; z-index: 2; }
 .zip-zug img.lasche { top: 22%; height: 78%; z-index: 1; transform-origin: 50% 2%; will-change: transform; }  /* nur der Anhänger schwingt (Nicolas 2026-11-29) */  /* Zug bleibt sichtbar rechts stehen (Nicolas 2026-11-29) */
+/* Öffnen 3. Fassung (Nicolas 2026-11-30: „verbuggt, halb unscharf, verliert Deckkraft“): Die Klappe ist ein fester Stoffteil.
+   Beim Aufgehen wird die V-Öffnung zur ganzen Kante, dann rutscht die Klappe mit ihrer Zahnreihe am oberen Rand komplett nach unten aus der Tasche – ohne Durchsichtigkeit, ohne Unschärfe. */
+.klappe-kante { display: none; position: absolute; left: 0; right: 0; top: 0; height: 1.3rem; background: url("/bilder/shop/zip/zaehne.png") 0 100% / auto 200% repeat-x; filter: drop-shadow(0 3px 4px rgba(0,0,0,0.8)); }
+.zipper.offen .klappe { clip-path: none; animation: klappe-faellt 0.7s cubic-bezier(0.55, 0, 0.8, 0.35) forwards; will-change: transform; }
+.zipper.offen .klappe .reihe-unten, .zipper.offen .klappe-tipp { display: none; }
+.zipper.offen .klappe-kante { display: block; }
+@keyframes klappe-faellt { from { transform: translateY(0); } to { transform: translateY(102%); } }
 .zipper.fertig .klappe { display: none; }  /* Maße bleiben gleich, damit nichts springt */
 .hinter-zip { display: none; }
 .hinter-zip.da { display: grid; gap: 0.4rem; animation: faellt 0.7s cubic-bezier(0.2, 1.2, 0.35, 1) both; }
