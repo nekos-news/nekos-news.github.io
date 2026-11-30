@@ -19,9 +19,9 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Nekos News">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="theme-color" content="#081636">
+<meta name="theme-color" content="#050f27">
 <meta name="color-scheme" content="dark">
-<style>html, body { background: #081636; }</style><!-- sofort dunkel, kein Weißblitz (2026-11-08) -->
+<style>html, body { background: #050f27; }</style><script>/* echte Seitenbreite in CSS-Pixeln: am Desktop ist die Seite gezoomt, dann passt 100vw nicht (Bugfix 2026-11-29) */(function(){function v(){var d=document.documentElement,z=parseFloat(getComputedStyle(d).zoom)||1;d.style.setProperty('--vb',(d.clientWidth/z)+'px');d.style.setProperty('--vb2',(d.clientWidth/z/2)+'px');}v();addEventListener('resize',v);addEventListener('DOMContentLoaded',v);})();</script><script>/* Startseite „/“ = Wegweiser, „/heute“ = alle Artikel (gleiche Datei, Wunsch Nicolas 2026-11-29) */if (location.pathname === '/') document.documentElement.classList.add('start-ansicht');</script><!-- sofort dunkel, kein Weißblitz (2026-11-08) -->
 <style>html { touch-action: manipulation; }</style><!-- kein Zoomen aus Versehen durch Doppeltippen, Zwei-Finger-Zoom bleibt (Wunsch Nicolas 2026-11-10) -->
 <!-- Startbildschirm der Home-Bildschirm-App: dunkelblau mit Logo statt Weiß -->
 <link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="/bilder/start/start2_750x1334.png">
@@ -38,7 +38,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=3"><link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png?v=3"><link rel="icon" type="image/png" sizes="192x192" href="/favicon.png?v=3">
 <link rel="manifest" href="/manifest.webmanifest">
-<link rel="stylesheet" href="/schriften/schriften.css?v=4">
+<link rel="stylesheet" href="/schriften/schriften.css?v=5">
 <script>
 try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k) { if (k !== 'lesbar') document.documentElement.classList.add(k); }); } catch (e) {}
 </script>
@@ -47,11 +47,11 @@ try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k
    Dunkelblaues Papier als Grund, jede Meldung ein leicht schräger Zeitungsschnipsel. Bewusst ein einziges Farbschema. */
 :root {
   color-scheme: light;
-  --grund: #081636;
+  --grund: #050f27;
   --rost: #C8603A;
   --ocker: #D99A4E;
   --braun: #7A4B32;
-  --creme: #E8DCC6;
+  --creme: #EADFCB;
   --hellgrau: #B9B2A8;
   --mittelgrau: #7D7A78;
   --anthrazit: #2E2B2A;
@@ -63,15 +63,15 @@ try { (JSON.parse(localStorage.getItem('mz-hilfe') || '[]')).forEach(function (k
   --fett: "Abril Fatface", "Bodoni 72", Georgia, serif;
   --maschine: "Special Elite", "Courier New", monospace;
   --korn: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.55'/%3E%3C/svg%3E");
-  --faser: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.02 0.6' numOctaves='2' seed='4'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.22 0 0 0 0 0.15 0 0 0 0.22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)'/%3E%3C/svg%3E");
+  --faser: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='1800'%3E%3Cfilter id='k'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.27 0 0 0 0 0.18 0 0 0 -1.1 0.62'/%3E%3C/filter%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.011' numOctaves='3' seed='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.32 0 0 0 0 0.2 0 0 0 -0.9 0.5'/%3E%3C/filter%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.05 0.11' numOctaves='2' seed='11' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.4 0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 1.6 -0.95'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url%28%23k%29' opacity='0.32'/%3E%3Crect width='100%25' height='100%25' filter='url%28%23f%29' opacity='0.1'/%3E%3C/svg%3E");
 }
 html { background-color: var(--grund); padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 /* Karo-Raster als feste Ebene, schiebt sich dauerhaft langsam vorbei (Wunsch Nicolas 2026-11-08); im Migräne-Modus steht es */
-.raster-ebene { position: fixed; z-index: -1; top: 0; left: 0; width: calc(100vw + 280px); height: 100vh; pointer-events: none;
+.raster-ebene { position: fixed; z-index: -1; top: 0; left: 0; width: calc(100vw + 460px); height: 100vh; pointer-events: none;
   background-image: repeating-linear-gradient(0deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px), repeating-linear-gradient(90deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px),
-    repeating-linear-gradient(0deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), repeating-linear-gradient(90deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px); -webkit-animation: raster-zieht 28s linear infinite; animation: raster-zieht 28s linear infinite; will-change: transform; }
-@-webkit-keyframes raster-zieht { from { -webkit-transform: translate3d(0,0,0); } to { -webkit-transform: translate3d(-140px,0,0); } }
-@keyframes raster-zieht { from { transform: translate3d(0,0,0); } to { transform: translate3d(-140px,0,0); } }
+    repeating-linear-gradient(0deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), repeating-linear-gradient(90deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), url("/bilder/halbton_hell.png"); background-size: auto, auto, auto, auto, 420px; -webkit-animation: raster-zieht 84s linear infinite; animation: raster-zieht 84s linear infinite; will-change: transform; filter: blur(0.6px) brightness(0.82); }
+@-webkit-keyframes raster-zieht { from { -webkit-transform: translate3d(0,0,0); } to { -webkit-transform: translate3d(-420px,0,0); } }
+@keyframes raster-zieht { from { transform: translate3d(0,0,0); } to { transform: translate3d(-420px,0,0); } }
 body { margin: 0; }
 [hidden] { display: none !important; }
 img { max-width: 100%; }
@@ -84,7 +84,7 @@ body { background: transparent; color: var(--anthrazit); font-family: var(--lese
 
 /* Papierstück: Faser, Knitterlicht, gerissene Kante per clip-path, Schatten auf dem Blau */
 .papier { position: relative; isolation: isolate; --pc: var(--creme);
-  filter: drop-shadow(0 4px 0 rgba(0,0,0,0.28)) drop-shadow(6px 16px 18px rgba(2,6,20,0.62)); }
+  filter: drop-shadow(0 4px 0 rgba(0,0,0,0.28)) drop-shadow(6px 16px 18px rgba(2,6,20,0.62)) drop-shadow(0 0 26px rgba(1,4,14,0.55)); }
 .papier::before { content: ""; position: absolute; inset: 0; z-index: -1; background-color: var(--pc);
   background-image: var(--faser), linear-gradient(115deg, rgba(255,255,255,0.18), transparent 40%, rgba(0,0,0,0.05) 70%, transparent); }
 .riss::before { clip-path: polygon(0 1.2%, 6% 0, 14% 0.9%, 23% 0.2%, 31% 1%, 42% 0, 51% 0.8%, 63% 0.1%, 72% 1.1%, 84% 0.2%, 93% 0.9%, 100% 0,
@@ -145,7 +145,7 @@ article.liest { outline: 4px solid var(--ocker); outline-offset: 4px; }
 section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 
 /* Burger-Menü oben rechts */
-.menue-knopf { position: fixed; z-index: 6; top: calc(0.7rem + env(safe-area-inset-top, 0px)); right: max(0.8rem, env(safe-area-inset-right, 0px));
+.menue-knopf { position: fixed; z-index: 6; top: calc(1.15rem + env(safe-area-inset-top, 0px)); right: max(0.8rem, env(safe-area-inset-right, 0px));
   width: 2.6rem; height: 2.6rem; border: 0; cursor: pointer; background-color: var(--creme); background-image: var(--faser); transform: rotate(3deg);
   display: grid; place-content: center; gap: 4px; filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(3px 8px 8px rgba(2,6,20,0.55)); }
 .menue-knopf span { display: block; width: 1.25rem; height: 3px; background: var(--anthrazit); }
@@ -153,7 +153,7 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 .menue { position: fixed; z-index: 7; inset: 0; display: none; background: rgba(6,14,38,0.55); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
 .menue.offen { display: block; }
 .menue nav { position: absolute; top: calc(0.7rem + env(safe-area-inset-top, 0px)); right: max(0.8rem, env(safe-area-inset-right, 0px)); width: min(19rem, 82vw);
-  display: grid; gap: 0.55rem; padding: 1rem 1rem 1.1rem; background-color: var(--creme); background-image: var(--faser); transform: rotate(-1deg);
+  display: grid; gap: 0.55rem; padding: 1rem 1rem 1.1rem; background-color: var(--creme); background-image: var(--faser); transform: rotate(-1deg); max-height: calc(100dvh - 1.6rem - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px)); overflow-y: auto; overscroll-behavior: contain;
   filter: drop-shadow(0 4px 0 rgba(0,0,0,0.28)) drop-shadow(6px 16px 18px rgba(2,6,20,0.62)); }
 .menue nav > a, .menue summary { font-family: var(--sans); font-weight: 800; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--anthrazit);
   text-decoration: none; border-bottom: 2px solid var(--anthrazit); padding-bottom: 0.3rem; cursor: pointer; list-style: none; }
@@ -164,14 +164,17 @@ section.gruppe, aside.kurz { scroll-margin-top: 4.5rem; }
 
 /* Intro (~1,5 s): weich unscharfer, dunkler Grund -> Buchstaben ploppen einzeln auf -> das Logo fährt klein an seinen Platz oben
    -> Grund blendet weg, Papierstücke fliegen rein. Bei „Bewegung reduzieren“ entfällt alles. */
-#intro { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; overflow: hidden;
-  background: rgba(6,14,38,0.62); -webkit-backdrop-filter: blur(18px) brightness(0.7); backdrop-filter: blur(18px) brightness(0.7);
+#intro { position: fixed; inset: -60px; z-index: 20; display: grid; place-items: center; overflow: hidden;
+  background: rgba(3,8,22,0.8); -webkit-backdrop-filter: blur(18px) brightness(0.55); backdrop-filter: blur(18px) brightness(0.55);  /* dunkler, damit das K im Logo nicht untergeht (Nicolas 2026-11-29) */
   transition: opacity 0.3s steps(3, end), visibility 0.3s; }
 #intro::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 30%, rgba(2,6,20,0.6) 100%); }
+#intro::after { content: ""; position: absolute; inset: 0; background: url("/bilder/halbton_hell.png") 0 0 / 420px; pointer-events: none; transition: opacity 1s ease-in, filter 1s ease-in, transform 1s ease-in; }  /* Halbton in der Unschärfe (Nicolas 2026-11-29) */
+#intro.verschwimmt::after, #intro.weg::after { opacity: 0; filter: blur(4px); transform: scale(1.06); }  /* Punkte lösen sich langsam auf, wenn das Datum an seinen Platz fliegt */
 #intro.weg { opacity: 0; visibility: hidden; }
 #intro.fliegt { -webkit-backdrop-filter: none; backdrop-filter: none; background: transparent; transition: background 0.45s ease; }
 #intro.fliegt::before { opacity: 0; transition: opacity 0.45s ease; }
 body:not(.los) .logo-oben { opacity: 0; }
+body:not(.los) .kopfband { opacity: 0; }  /* dunkles Band oben schimmerte durch das Intro (Nicolas 2026-11-29) */
 #intro .buchstaben { position: relative; width: min(55vw, 240px); aspect-ratio: 330 / 280; will-change: transform; translate: 0 -50px; } /* fest: Logo bewegt sich nicht mehr (Nicolas 2026-11-08), gleiche Stelle wie Startbildschirm; 25 % kleiner, vorab schon etwas hoch, damit nichts springt */
 #intro .buchstaben img { position: absolute; opacity: 0;
   animation: buchstabe-plopp 0.45s steps(1, end) forwards; animation-delay: calc(var(--i) * 0.08s); }
@@ -253,7 +256,7 @@ details.mehr summary::-webkit-details-marker { display: none; }
 details.mehr summary::after { content: " ▾"; }
 details.mehr[open] summary::after { content: " ▴"; }
 /* Kopfleiste: News (aufklappbar) und Shop */
-.leiste-oben { position: fixed; z-index: 6; top: calc(0.7rem + env(safe-area-inset-top, 0px)); left: max(0.8rem, env(safe-area-inset-left, 0px)); display: flex; gap: 0.45rem; align-items: flex-start; }
+.leiste-oben { position: fixed; z-index: 6; top: calc(1.15rem + env(safe-area-inset-top, 0px)); left: max(0.8rem, env(safe-area-inset-left, 0px)); display: flex; gap: 0.45rem; align-items: flex-start; }
 .leiste-oben > a, .news-knopf { font-family: var(--sans); font-weight: 800; font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; cursor: pointer;
   border: 0; color: var(--anthrazit); background-color: var(--creme); background-image: var(--faser); padding: 0.62rem 0.8rem 0.55rem;
   filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(3px 8px 8px rgba(2,6,20,0.55)); }
@@ -270,6 +273,11 @@ details.mehr[open] summary::after { content: " ▴"; }
 .news-wahl a:nth-child(4) { background-color: var(--papier-2); transition-delay: 0.15s; }
 .news-wahl a:nth-child(5) { background-color: var(--ocker); transition-delay: 0.2s; } /* Archiv gelb statt „Dieses Jahr“ (Wunsch Nicolas 2026-11-10) */
 .news-offen .news-wahl { pointer-events: auto; }
+/* Nachrichten und Wahlen als eigene Themen, Unterpunkte eingerückt (Wunsch Nicolas 2026-11-29) */
+.news-wahl .wahl-kopf { font: 800 1.08rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--creme); padding: 0.35rem 0.2rem 0; opacity: 0; transition: opacity 0.2s; text-shadow: 0 1px 2px rgba(0,0,0,0.6); }
+.news-wahl .wahl-kopf + a { margin-top: -0.1rem; }
+.news-wahl a.ein { margin-left: 0.9rem; }
+.news-offen .news-wahl .wahl-kopf { opacity: 1; }
 .news-offen .news-wahl a { opacity: 1; }
 .news-offen .news-wahl a:nth-child(odd) { transform: rotate(-1.2deg); }
 .news-offen .news-wahl a:nth-child(even) { transform: rotate(1deg); }
@@ -334,12 +342,18 @@ html.ruhig #intro { display: none !important; }
 .hoeren button[aria-pressed="true"] { background-color: var(--rost); }
 .hoeren small { font: italic 0.7rem var(--sans); color: var(--mittelgrau); }
 /* Kopfband: dunkler Verlauf hinter Leiste und Burger, beim Runterscrollen ausgeblendet */
-.kopfband { position: fixed; z-index: 5; left: 0; right: 0; top: 0; height: calc(4.4rem + env(safe-area-inset-top, 0px)); pointer-events: none;
-  background: linear-gradient(to bottom, rgba(12,26,61,0.96) 0%, rgba(12,26,61,0.85) 60%, rgba(12,26,61,0) 100%); }
+.kopfband { position: fixed; z-index: 5; left: 0; right: 0; top: 0; height: calc(4.9rem + env(safe-area-inset-top, 0px)); pointer-events: none;
+  background: #050f27; overflow: hidden; -webkit-mask-image: linear-gradient(#000 62%, transparent); mask-image: linear-gradient(#000 62%, transparent); }  /* 2026-11-29, 2. Fassung: deckend mit eigenem Raster, damit kein verschwommener Inhalt durchscheint (Nicolas) */
+.kopfband::before { content: ""; position: absolute; top: 0; left: 0; width: calc(100vw + 460px); height: 100vh;
+  background-image: repeating-linear-gradient(0deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px), repeating-linear-gradient(90deg, rgba(232,220,198,0.07) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(0deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), repeating-linear-gradient(90deg, rgba(232,220,198,0.06) 0 2px, transparent 2px 140px), url("/bilder/halbton_hell.png");
+  background-size: auto, auto, auto, auto, 420px; animation: raster-zieht 84s linear infinite; filter: blur(0.6px) brightness(0.82); }
+.kopfband::after { content: ""; position: absolute; inset: 0; background: rgba(2,6,18,0.35); }
+html.ruhig .kopfband::before { animation: none; }  /* 2026-11-29: Struktur scheint durch, dunkler (Nicolas) */
 .kopfband, .leiste-oben, .menue-knopf { transition: transform 0.28s ease, opacity 0.28s ease; }
 body.versteckt .kopfband, body.versteckt .leiste-oben, body.versteckt .menue-knopf { transform: translateY(-120%); opacity: 0; }
 .hoeren button, .leiste button { white-space: nowrap; }
-.hilfe-rechts { position: fixed; z-index: 6; top: calc(0.7rem + env(safe-area-inset-top, 0px)); right: calc(max(0.8rem, env(safe-area-inset-right, 0px)) + 3.1rem); }
+.hilfe-rechts { position: fixed; z-index: 6; top: calc(1.15rem + env(safe-area-inset-top, 0px)); right: calc(max(0.8rem, env(safe-area-inset-right, 0px)) + 3.1rem); }
 .hilfe-knopf { width: 2.6rem; height: 2.6rem; padding: 0; display: grid; place-items: center; background-color: #1F5FAD !important; }
 .hilfe-knopf svg { width: 1.45rem; height: 1.45rem; fill: #fff; }
 .hilfe-feld { left: auto !important; right: max(0.8rem, env(safe-area-inset-right, 0px)) !important; }
@@ -375,6 +389,8 @@ article.angepinnt .rubrik::before { content: "Angepinnt · "; color: var(--anthr
 .raster { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.55rem; }
 .raster .reel { flex: none; opacity: 1; transform: none; }
 .raster .reel[hidden] { display: none; }
+.raster .reel.weg { display: none; }
+.videos-mehr { display: block; margin: 1rem auto 0; font: 800 0.85rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; border: 0; cursor: pointer; padding: 0.7rem 1.1rem 0.62rem; color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
 .reel .pin { position: absolute; top: -0.45rem; left: 50%; width: 0.9rem; height: 0.9rem; margin-left: -0.45rem; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f08a6a, var(--rost) 55%, #7a2f18); box-shadow: 0 2px 3px rgba(0,0,0,0.45); }
 .filter { display: flex; flex-wrap: wrap; gap: 0.4rem; }
 .filter button { font: 800 0.72rem var(--sans); border: 0; cursor: pointer; padding: 0.42rem 0.6rem 0.36rem; color: var(--anthrazit); background-color: var(--papier-2); background-image: var(--faser); transform: rotate(-1deg); }
@@ -695,7 +711,7 @@ html.kontrast .leiste { background: none !important; border: 0 !important; }
 .wagen .wagen-info { font-size: 0.75rem; }
 /* Gen Z? – handgeschrieben mit Pfeil zum Hilfe-Knopf, nur ganz oben */
 .genz-tipp { position: fixed; z-index: 6; top: calc(4.3rem + env(safe-area-inset-top, 0px)); right: calc(max(0.8rem, env(safe-area-inset-right, 0px)) + 0.2rem); pointer-events: none;
-  font: 700 1.3rem/1 "Caveat", cursive; color: var(--creme); transform: rotate(6deg); transition: opacity 0.25s; display: flex; align-items: flex-start; gap: 0.1rem; }
+  font: 700 1.3rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); transform: rotate(6deg); transition: opacity 0.25s; display: flex; align-items: flex-start; gap: 0.1rem; }
 .genz-tipp svg { width: 2rem; height: 2rem; margin-top: -1.35rem; order: -1; }
 .genz-tipp.weg { opacity: 0; }
 .hilfe-offen ~ .genz-tipp, html.kontrast .genz-tipp { display: none; }
@@ -826,7 +842,7 @@ html.ruhig .menue-dunkel { transition: none; }
 .hoeren small .stimme-name { font-size: 0.58rem; font-weight: 400; color: var(--mittelgrau); letter-spacing: 0.02em; }
 article .marke { font-size: 0.64rem !important; padding: 0.28rem 0.55rem 0.24rem !important; line-height: 1.3; }
 /* „Neu von Neko“ läuft bis an den Bildschirmrand (2026-11-08) */
-.reels-leiste { margin-inline: calc(50% - 50vw) !important; padding-inline: calc((100vw - min(33rem, 84vw)) / 2) !important; scroll-padding-inline: calc((100vw - min(33rem, 84vw)) / 2); }
+.reels-leiste { margin-inline: calc(50% - var(--vb2, 50vw)) !important; padding-inline: calc((var(--vb, var(--vb, 100vw)) - min(33rem, 84vw)) / 2) !important; scroll-padding-inline: calc((var(--vb, var(--vb, 100vw)) - min(33rem, 84vw)) / 2); }
 html { overflow-x: clip; }
 /* Kein Zähler unten, nur Anhören/Weiter und Pfeil (Wunsch Nicolas 2026-11-08) */
 .leiste .status { display: none !important; }
@@ -836,7 +852,7 @@ article.papier > .hoeren { order: -1; }
 article .hoeren .rubrik { position: static !important; margin: 0 0 0 auto !important; transform: rotate(1.5deg); max-width: 55%; text-align: right; }
 article:has(.hoeren) { padding-top: 1.2rem; }
 /* Burger-Menü = dieselben Ziele wie oben, ohne Kanäle und Hinweis (2026-11-08) */
-.menue nav .menue-kopf { font: 800 0.66rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); margin: 0.7rem 0 -0.2rem; }
+.menue nav .menue-kopf { font: 800 0.95rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); margin: 0.7rem 0 -0.2rem; }
 .menue nav .menue-kopf:first-of-type { margin-top: 0; }
 .menue nav .menue-klein { margin-top: 0.9rem; font: 0.75rem var(--sans); color: var(--mittelgrau); }
 .menue nav .menue-klein a { display: inline; padding: 0; background: none; font: inherit; color: inherit; text-decoration: underline; transform: none; }
@@ -978,7 +994,7 @@ html.ruhig .story-inline .folie { animation: none; }
 .kurz .erpress span { font-size: 1.12rem !important; }
 .kurz .neko-wrap { right: -0.5rem !important; }
 /* Wischer */
-.wischer { position: relative; overflow: hidden; margin-inline: calc(50% - 50vw); width: 100vw; padding-top: 3.2rem; box-sizing: content-box; transition: height 0.3s ease; touch-action: pan-y; }
+.wischer { position: relative; overflow: hidden; margin-inline: calc(50% - var(--vb2, 50vw)); width: var(--vb, 100vw); padding-top: 3.2rem; box-sizing: content-box; transition: height 0.3s ease; touch-action: pan-y; }
 .wischer .spur { display: flex; align-items: flex-start; will-change: transform; }
 .wischer .w-folie { flex: 0 0 100vw; box-sizing: border-box; padding-inline: calc((100vw - min(33rem, 84vw)) / 2); }
 .wischer .w-folie > article { width: 100%; box-sizing: border-box; }
@@ -1023,9 +1039,10 @@ html.startseite:not(.ruhig):not(.lesen-geklickt) #btn-lesen:not(.symbol):not([hi
 .lesefluss .punkte { display: flex; gap: 0.32rem; align-items: center; }
 .lesefluss .punkte button { width: 1.05rem; height: 0.32rem; padding: 0; border: 0; cursor: pointer; border-radius: 2px; background: rgba(244,236,220,0.28); transform: rotate(-4deg); transition: background 0.25s, width 0.25s; }
 .lesefluss .punkte button.jetzt { width: 1.7rem; background: var(--creme); } /* nur die aktuelle Meldung leuchtet (Nicolas 2026-11-08) */
-.lesefluss .durch { justify-self: center; font: 700 1.6rem/1.1 "Caveat", cursive; color: var(--anthrazit); background: var(--ocker); background-image: var(--faser); padding: 0.55rem 1rem 0.5rem; transform: rotate(-2deg); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(4px 10px 12px rgba(2,6,20,0.5)); text-align: center; animation: durch-rein 0.4s cubic-bezier(0.2, 0.9, 0.25, 1.3) both; }
-.lesefluss:has(.durch) { margin-bottom: 7.5rem; } /* „Du bist durch“ ganz lesbar über der Abspiel-Leiste hochschieben (Nicolas 2026-11-08) */
+.lesefluss .durch { justify-self: center; font: 700 1.6rem/1.1 "Reenie Beanie", "Caveat", cursive; color: var(--anthrazit); background: var(--ocker); background-image: var(--faser); padding: 0.55rem 1rem 0.5rem; transform: rotate(-2deg); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)) drop-shadow(4px 10px 12px rgba(2,6,20,0.5)); text-align: center; animation: durch-rein 0.4s cubic-bezier(0.2, 0.9, 0.25, 1.3) both; }
+.lesefluss:has(.durch) { margin-bottom: 4.2rem; }  /* 2026-11-29: 7,5 → 4,2 rem, ließ sich zu weit hochschieben (Nicolas) */ /* „Du bist durch“ ganz lesbar über der Abspiel-Leiste hochschieben (Nicolas 2026-11-08) */
 .lesefluss .durch { margin-top: 2.6rem; } /* tiefer (Nicolas 2026-11-08) */
+.lesefluss .durch { background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; }  /* Papierstruktur auch hier (Nicolas 2026-11-29) */
 .lesefluss .durch small { display: block; font: 400 0.68rem var(--maschine); letter-spacing: 0.04em; margin-top: 0.2rem; }
 @keyframes durch-rein { from { opacity: 0; transform: rotate(-8deg) scale(0.8); } }
 html.ruhig .lesefluss .durch { animation: none; }
@@ -1102,7 +1119,7 @@ article.ist-gelesen .neu-stempel { display: none; }
 article.vita { margin-top: 2.4rem; }
 /* Sortierung auf der Neko-Seite (2026-11-08) */
 .sortierung { justify-self: center; display: flex; align-items: center; gap: 0.35rem; margin-bottom: 0.1rem; }
-.sortierung span { font: 700 1.3rem/1 "Caveat", cursive; color: var(--creme); margin-right: 0.25rem; transform: rotate(-3deg); }
+.sortierung span { font: 700 1.3rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); margin-right: 0.25rem; transform: rotate(-3deg); }
 .sortierung button { font: 800 0.72rem var(--sans); letter-spacing: 0.05em; text-transform: uppercase; border: 0; cursor: pointer; padding: 0.45rem 0.7rem 0.4rem; color: var(--creme); background: rgba(244,236,220,0.1); transform: rotate(1deg); }
 .sortierung button + button { transform: rotate(-1.2deg); }
 .sortierung button[aria-pressed="true"] { color: var(--anthrazit); background-color: var(--creme); background-image: var(--faser); filter: drop-shadow(0 3px 0 rgba(0,0,0,0.25)); }
@@ -1188,7 +1205,7 @@ article > .andere-sicht { display: none; }
 .folgen { padding-top: 2.3rem; }
 .folgen-anker { position: relative; display: inline-flex; }
 .folgen-tipp { position: absolute; z-index: 2; left: -0.7rem; bottom: calc(100% - 0.15rem); pointer-events: none; display: flex; align-items: flex-start; gap: 0.1rem; white-space: nowrap;
-  font: 700 1.45rem/1 "Caveat", cursive; color: var(--creme); transform: rotate(-5deg); transform-origin: left bottom; }
+  font: 700 1.45rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); transform: rotate(-5deg); transform-origin: left bottom; }
 .folgen-tipp svg { width: 1.9rem; height: 1.9rem; margin-top: 0.55rem; filter: drop-shadow(0 1px 0 rgba(0,0,0,0.35)); }
 html.gross .folgen-tipp { font-size: 1.45rem !important; font-weight: 700 !important; }
 html.kontrast .folgen-tipp { color: #fff; }
@@ -1245,7 +1262,7 @@ article .teilen svg { width: 1.35rem !important; height: 1.35rem !important; }
 html.ruhig .wischer { transition: none; }
 .faq-frage.werte-frage .werte-los { margin: 0.4rem auto 0.2rem; display: block; }
 /* Rote Handschrift „interaktiv!“ statt „(interaktiv)“: im Menü und bei der FAQ-Frage (Wunsch Nicolas 2026-11-10) */
-.hand-rot { display: inline-block; margin-left: 0.45rem; font: 700 1.25rem/0.8 "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; color: #C8281E !important; transform: rotate(-3deg) translateY(0.26rem); vertical-align: middle; white-space: nowrap; } /* mittiger im Schild: weniger schräg, tiefer, etwas mehr Abstand (Nicolas 2026-11-11, 2x) */
+.hand-rot { display: inline-block; margin-left: 0.45rem; font: 700 1.25rem/0.8 "Reenie Beanie", "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; color: #C8281E !important; transform: rotate(-3deg) translateY(0.26rem); vertical-align: middle; white-space: nowrap; } /* mittiger im Schild: weniger schräg, tiefer, etwas mehr Abstand (Nicolas 2026-11-11, 2x) */
 .neko-menue .hand-rot, .menue .hand-rot { margin-left: 0.9rem; }
 .menue .hand-rot { transform: rotate(-3deg) translateY(-0.16rem); } /* im Burger-Menü mittig zu „FAQ“, nicht auf die Linie rutschen (Nicolas 2026-11-28) */
 .neko-menue .hand-rot { transform: rotate(-3deg) translateY(-0.18rem); } /* im NEKO-Menü mittig im Schild statt unten (Nicolas 2026-11-28: „steht zu low“) */
@@ -1314,7 +1331,7 @@ html.kontrast .zettel::before, html.kontrast article h3, html.kontrast .leiste-o
 /* Kurz-Zettel: keine zweite „57 Sek.“ neben der Überschrift; die Zahl in der Überschrift zählt beim Hören runter (Nicolas 2026-11-28: „eleganter lösen“) */
 #kurz .hoeren small { display: none !important; }
 #kurz h2.schoen .sek { display: inline-block; min-width: 1.2em; text-align: right; font-variant-numeric: tabular-nums; }
-#kurz h2.schoen.laeuft .sek-zeile { color: var(--rost); }
+#kurz h2.schoen .sek-mark { color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; padding: 0 0.18em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }  /* heutige Länge markiert (Nicolas 2026-11-29) */
 /* Archiv-Übersicht im Look der Seite (2026-11-28) */
 #archiv { display: grid !important; gap: 0.75rem !important; }
 #archiv > a.archiv-tag { margin: 0 !important; min-height: 0 !important; }
@@ -1354,7 +1371,7 @@ body:has(.bogen-grund:not([hidden])) .w-folie > article:not(.bogen) { visibility
 .vita .vita-kopf .profil { width: min(11.5rem, 52vw) !important; margin: 0.2rem auto 0 !important; transform: rotate(-3deg); }
 .vita .vita-kopf h3 { position: relative; z-index: 3; justify-self: center; text-align: center; margin: -1.3rem 0 0 !important; font-size: 1.35rem; transform: rotate(-2deg); border-bottom: 0; }
 .vita .vita-kopf h3 .name { font-weight: 900; font-size: 1.22em; -webkit-text-stroke: 0.9px currentColor; paint-order: stroke fill; white-space: nowrap; }
-  font: 700 1.35rem/1 "Caveat", cursive; color: var(--rost); transform: rotate(6deg); white-space: nowrap; }
+  font: 700 1.35rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--rost); transform: rotate(6deg); white-space: nowrap; }
 .vita p { font-size: 1.05rem; }
 .vita p.vita-lead { font-weight: 700; font-size: 1.18rem; line-height: 1.4; margin-bottom: 0.7rem; }
 /* Hilfe-Modi Bugfix (Nicolas 2026-11-29: „viele Bugs bei Kontrast, Migräne, Einfacher Sprache“) */
@@ -1396,6 +1413,200 @@ html.gross a.archiv-tag { flex-wrap: wrap; gap: 0.2rem 1rem; }
 .lesefluss .punkte button.jetzt { flex-basis: 1.7rem; min-width: 0.9rem; }
 html.gross .quelle a, html.gross .partei-chip { hyphens: manual; -webkit-hyphens: manual; }
 html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0; }
+
+/* ===== Startseite als Wegweiser (Wunsch Nicolas 2026-11-29) ===== */
+html.start-ansicht .wrap[data-datum] > section.gruppe:not(.start-block), html.start-ansicht .mehr-news { display: none !important; }
+html:not(.start-ansicht) .start-block { display: none !important; }
+.start-knoepfe { display: grid; gap: 0.6rem; justify-items: center; margin-top: -1.2rem; }
+.start-knoepfe a, .start-knoepfe button { font: 800 0.9rem var(--sans); letter-spacing: 0.04em; text-transform: uppercase; text-decoration: none; border: 0; cursor: pointer; padding: 0.8rem 1.2rem 0.72rem;
+  color: var(--creme); background-color: var(--rost); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; transform: rotate(-1.5deg); box-shadow: 0 3px 0 rgba(0,0,0,0.3); }
+.start-knoepfe a { background-color: var(--creme); color: var(--anthrazit); transform: rotate(1deg); }
+.start-block.gruppe { gap: 0.9rem !important; }
+.wrap > .start-shop + .start-wege { margin-top: -1rem !important; }
+.wrap > .reels + .start-shop { margin-top: -1.6rem !important; }  /* weniger Luft unter dem Shop (Nicolas 2026-11-29) */
+.start-block.gruppe > .zettel { justify-self: center; }
+/* Neu im Shop: wischbare Leiste wie „Neu von Neko“, große Polaroids (2. Fassung 2026-11-29) */
+.start-shop .shop-leiste { display: flex; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin-inline: calc(50% - var(--vb2, 50vw)); padding: 0.4rem calc((var(--vb, var(--vb, 100vw)) - min(33rem, 84vw)) / 2) 0.5rem; scroll-padding-inline: calc((var(--vb, 100vw) - min(33rem, 84vw)) / 2); }
+.start-shop .shop-leiste::-webkit-scrollbar { display: none; }
+.start-shop .ware { flex: 0 0 min(13.5rem, 56vw); scroll-snap-align: start; position: relative; display: grid; gap: 0; text-decoration: none; color: var(--anthrazit); padding: 0.45rem 0.45rem 0.4rem;
+  background-color: var(--creme); background-image: var(--faser); box-shadow: 0 3px 0 rgba(0,0,0,0.25), 4px 12px 16px rgba(2,6,20,0.55); transform: rotate(var(--dreh, -1.2deg)); }
+.start-shop .ware:nth-child(2) { --dreh: 1deg; } .start-shop .ware:nth-child(3) { --dreh: -0.5deg; }
+.start-shop .ware .bild { position: relative; overflow: hidden; aspect-ratio: 4 / 3; background: #1b1b1b; }
+.start-shop .ware img { width: 100%; height: 100%; object-fit: cover; image-rendering: pixelated; filter: blur(2px) saturate(0.8); transform: scale(1.08); }
+.start-shop .ware.echt img { image-rendering: auto; filter: none; transform: none; object-position: 50% 30%; }
+.start-shop .ware .stempel-bald { position: absolute; right: 0.5rem; bottom: 0.6rem; font: 700 1.5rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--creme); transform: rotate(-8deg); text-shadow: 0 2px 4px rgba(0,0,0,0.7); }
+.start-shop .ware .zeile { display: block; margin-top: 0.3rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font: 700 1.05rem/1.15 "Reenie Beanie", "Caveat", cursive; }
+.start-shop .ware .zeile i { font-style: normal; opacity: 0.6; }
+.start-shop .ware.alle b { font: 700 1.25rem/1.05 "Reenie Beanie", "Caveat", cursive; }
+.start-shop .ware.alle { place-content: center; text-align: center; background-color: var(--rost); color: var(--creme); }
+.start-shop .ware.alle b { font-size: 2rem; }
+/* „Was du hier machen kannst“ – Entwurf a: Inhaltsverzeichnis wie in einer Zeitung */
+.start-wege .inhalt { padding: 1.1rem 1.1rem 1rem; }
+.start-wege .inhalt-kopf { display: block; font: 400 0.75rem var(--maschine); letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 3px double var(--anthrazit); padding-bottom: 0.45rem; margin-bottom: 0.2rem; }
+.start-wege .inhalt ol { list-style: none; margin: 0; padding: 0; counter-reset: tun; }
+.start-wege .inhalt li { counter-increment: tun; border-bottom: 1px solid rgba(46,43,42,0.18); }
+.start-wege .inhalt li:last-child { border-bottom: 0; }
+.start-wege .inhalt a { display: grid; grid-template-columns: auto 1fr; grid-template-areas: "nr it" "nr ziel"; gap: 0 0.75rem; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
+.start-wege .inhalt a::before { grid-area: nr; content: counter(tun); font: 700 2rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--rost); width: 1.3rem; padding-top: 0.15rem; }
+.start-wege .inhalt .it { grid-area: it; display: grid; gap: 0.1rem; }
+.start-wege .inhalt b { font: 700 1.35rem/1.1 "Reenie Beanie", "Caveat", cursive; }
+.start-wege .inhalt small { font: 400 0.82rem/1.35 var(--lesen); opacity: 0.75; }
+.start-wege .inhalt .leiter { display: none; }
+.start-wege .inhalt .ziel { grid-area: ziel; justify-self: start; margin-top: 0.3rem; font: 800 0.66rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
+/* Entwurf b: handgeschriebener Notizzettel mit Haken */
+.start-wege .notiz { position: relative; display: grid; padding: 1.4rem 1.1rem 1.1rem 2.6rem; background-color: #f6e6b8; background-image: repeating-linear-gradient(transparent 0 2.9rem, rgba(31,95,173,0.18) 2.9rem calc(2.9rem + 1px)), var(--faser);
+  box-shadow: 0 3px 0 rgba(0,0,0,0.2), 6px 14px 18px rgba(2,6,20,0.55); transform: rotate(-0.8deg); }
+.start-wege .notiz::before { content: ""; position: absolute; top: 0; bottom: 0; left: 1.9rem; width: 2px; background: rgba(200,60,50,0.45); }
+.start-wege .notiz::after { content: ""; position: absolute; top: -0.6rem; left: 50%; width: 4.5rem; height: 1.3rem; margin-left: -2.25rem; background: rgba(217,154,78,0.8); transform: rotate(-3deg); }
+.start-wege .tun { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem; align-items: start; padding: 0.55rem 0 0.6rem; text-decoration: none; color: var(--anthrazit); }
+.start-wege .tun .haken { width: 1.25rem; height: 1.25rem; margin-top: 0.25rem; border: 2px solid var(--anthrazit); border-radius: 0.2rem; transform: rotate(-4deg); position: relative; }
+.start-wege .tun .haken::after { content: "\2713"; position: absolute; left: 0.1rem; top: -0.65rem; font: 700 1.6rem/1 "Reenie Beanie", "Caveat", cursive; color: var(--rost); }
+.start-wege .tun b { display: block; font: 700 1.45rem/1.1 "Reenie Beanie", "Caveat", cursive; }
+.start-wege .tun small { display: block; font: 700 1.02rem/1.2 "Reenie Beanie", "Caveat", cursive; color: #5b544d; }
+html.kontrast .start-shop .ware, html.kontrast .start-wege .notiz { background: #fff !important; color: #000 !important; }
+
+/* Überschriften in Handschrift (Wunsch Nicolas 2026-11-29, Vorbild: handgeschriebene Instagram-Kacheln); Kontrast-Modus bleibt bei Druckschrift */
+h2.zettel, .zettel-gross { padding-top: 0.6rem !important; padding-bottom: 0.55rem !important; overflow: visible; }
+article h3, h2.zettel, .zettel-gross { font-family: "Reenie Beanie", "Caveat", cursive !important; font-weight: 700 !important; letter-spacing: 0.01em !important; font-size-adjust: 0.56; line-height: 1.15 !important; }
+html.kontrast article h3, html.kontrast h2.zettel, html.kontrast .zettel-gross { font-family: var(--serif) !important; font-size-adjust: none; }
+
+/* ===== Startseite nach Konzept 2026-11-29 ===== */
+.start-held { display: grid; gap: 0.7rem; margin-bottom: -0.6rem; }
+.start-held h1 { margin: 0; font: 700 2.7rem/0.98 "Reenie Beanie", "Caveat", cursive; color: var(--creme); text-shadow: 0 2px 0 rgba(0,0,0,0.35); }
+.start-held h1 span { color: #f0a07e; }
+.start-held p { margin: 0; font: 400 1.02rem/1.45 var(--lesen); color: var(--creme); opacity: 0.92; max-width: 26rem; }
+.start-held .belege { list-style: none; margin: 0.1rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; }
+.start-held .belege li { font: 400 0.72rem var(--maschine); letter-spacing: 0.05em; color: var(--creme); opacity: 0.8; }
+.start-held .belege li::before { content: "✓ "; color: #f0a07e; }
+.start-top article { padding: 1.05rem 1.1rem 1rem; }
+.start-top .top-kopf { display: block; font: 400 0.75rem var(--maschine); letter-spacing: 0.12em; text-transform: uppercase; border-bottom: 3px double var(--anthrazit); padding-bottom: 0.4rem; }
+.start-top ul { list-style: none; margin: 0; padding: 0; }
+.start-top li { border-bottom: 1px solid rgba(46,43,42,0.16); }
+.start-top article li a { all: unset; box-sizing: border-box; cursor: pointer; }
+.start-top article li a { display: grid; grid-template-columns: 1fr auto; column-gap: 0.6rem; align-items: center; padding: 0.7rem 0; text-decoration: none; color: var(--anthrazit); }
+.start-top li a::after { content: "›"; grid-column: 2; grid-row: 1 / span 2; font: 800 1.3rem var(--sans); color: var(--rost); }
+.start-top li small, .start-top li b { grid-column: 1; }
+.start-top li small { font: 800 0.62rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
+.start-top li b { font: 700 1.02rem/1.3 var(--lesen); text-transform: none; letter-spacing: 0; }
+.start-top li small { line-height: 1.4; }
+.start-top .alle-lesen { display: block; margin: 0.9rem 0 0.2rem; text-align: center; padding: 0.75rem; font: 800 0.85rem var(--sans); letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none;
+  color: var(--creme); background-color: var(--anthrazit); background-image: var(--raster), var(--faser); background-size: var(--raster-gr), auto; }
+.start-top .so-entsteht { margin: 0.8rem 0 0; font: 400 0.8rem/1.45 var(--lesen); opacity: 0.75; }
+.start-ausschnitt .ausschnitt { display: grid; gap: 0.4rem; text-decoration: none; color: var(--anthrazit); padding: 1rem 1.1rem 1rem; background-color: var(--creme); background-image: var(--faser);
+  box-shadow: 0 3px 0 rgba(0,0,0,0.25), 6px 14px 20px rgba(2,6,20,0.55); transform: rotate(-0.8deg);
+  clip-path: polygon(0 2%, 8% 0, 22% 1.5%, 38% 0.3%, 55% 1.8%, 70% 0.2%, 86% 1.4%, 100% 0, 99.4% 50%, 100% 98%, 84% 100%, 66% 98.6%, 47% 100%, 30% 98.5%, 14% 100%, 0 98.4%, 0.6% 50%); }
+.start-ausschnitt .aus-kopf { font: 800 0.66rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--rost); }
+.start-ausschnitt b { font: 700 1.75rem/1.05 "Reenie Beanie", "Caveat", cursive; }
+.start-ausschnitt .aus-text { font: 400 0.92rem/1.45 var(--lesen); }
+.start-ausschnitt .aus-los { font: 800 0.78rem var(--sans); letter-spacing: 0.06em; text-transform: uppercase; color: var(--rost); }
+.start-wahl .mini-karte { display: block; width: 62%; margin: 0.2rem auto 0.3rem; }
+.start-wahl .mini-karte svg { display: block; width: 100%; height: auto; filter: drop-shadow(1px 2px 0 rgba(46,43,42,0.3)); }
+.start-wahl .mini-karte path { stroke: #f4ecdc; stroke-width: 2; }
+.start-shop2 .ausschnitt { grid-template-columns: 42% 1fr; align-items: center; gap: 0.9rem; background-color: var(--anthrazit); color: var(--creme); transform: rotate(0.7deg); }
+.start-shop2 .polaroid { background: var(--creme); padding: 0.3rem 0.3rem 1.1rem; transform: rotate(-4deg); box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+.start-shop2 .polaroid img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; }
+.start-shop2 .aus-rechts { display: grid; gap: 0.35rem; }
+.start-shop2 .aus-kopf, .start-shop2 .aus-los { color: #f0a07e; }
+.wrap > .start-held + .kurz { margin-top: 0; }
+html.kontrast .start-ausschnitt .ausschnitt { background: #fff !important; color: #000 !important; clip-path: none; }
+
+/* ===== UI-Runde 2026-11-29 (Review): nichts verdecken, einheitliche Zustände, klarer Abschluss ===== */
+/* 1. Unten ein dunkler Verlauf hinter den festen Knöpfen, damit kein Text hart darunter verschwindet; mehr Platz am Seitenende */
+.fussband { transition: opacity 0.3s; position: fixed; z-index: 4; left: 0; right: 0; bottom: 0; height: calc(6.2rem + env(safe-area-inset-bottom, 0px)); pointer-events: none;
+  background: linear-gradient(to top, rgba(5,15,39,0.97) 0%, rgba(5,15,39,0.85) 45%, rgba(5,15,39,0) 100%); }
+body.shop-dunkel .fussband { background: linear-gradient(to top, rgba(11,11,12,0.97) 0%, rgba(11,11,12,0.85) 45%, rgba(11,11,12,0) 100%); }
+.wrap { padding-bottom: 9rem !important; }
+.leiste .hoch[hidden] { display: none !important; }
+/* 5. News-Menü: alle Einträge im gleichen Papierton, aktiv = Rost mit Häkchen */
+.news-wahl a, .news-wahl a:nth-child(n) { background-color: var(--papier-3) !important; color: var(--anthrazit) !important; }
+.news-wahl a[aria-current] { background-color: var(--rost) !important; color: var(--creme) !important; box-shadow: none; }
+.news-wahl a[aria-current]::after { content: " ✓"; }
+/* 6. Menü-Hintergrund dunkler, damit es nicht mit dem Inhalt konkurriert */
+.news-offen::before { content: ""; position: fixed; inset: 0; z-index: -1; background: rgba(3,8,22,0.82); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); pointer-events: none; }
+/* 25. Seitenfuß mit Impressum, Datenschutz, Kontakt */
+.seitenfuss { position: relative; z-index: 2; width: min(33rem, 84vw); margin: -6.5rem auto 0; padding: 0 0 8.5rem; display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem 1.1rem;
+  font: 600 0.78rem var(--sans); letter-spacing: 0.03em; }
+.zeitraum { margin: 0.2rem 0 0.4rem; text-align: center; font: 400 0.78rem var(--maschine); letter-spacing: 0.06em; color: rgba(234,223,203,0.8); }
+.seitenfuss a { color: rgba(234,223,203,0.75); text-decoration: none; }
+.seitenfuss a:hover { color: var(--creme); }
+html.start-ansicht .seitenfuss, html:not(.start-ansicht) .seitenfuss { }
+
+/* Runde 2026-11-29 nachts */
+h2.zettel.neu-neko { text-transform: none !important; letter-spacing: 0 !important; font-size: 1.9rem !important; }
+h2.zettel.neu-neko .klammer { font-weight: 900; -webkit-text-stroke: 0.8px currentColor; paint-order: stroke fill; }
+.start-shop2 .ausschnitt { background-color: #0b0b0c !important; background-image: none !important; }
+
+/* Shop-Menü: nur der aktuelle Drop (Nicolas 2026-11-29) */
+.news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { display: grid; place-items: center; width: 9rem; height: 9rem; padding: 0.8rem !important; background: #0b0b0b url("/bilder/shop/teddy.jpg?v=2") 0 0 / 160px !important; box-shadow: inset 0 0 14px rgba(0,0,0,0.8); }
+.news-wahl a.drop-link img { width: 100%; height: auto; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.7)); }
+.news-wahl a.drop-link::after { content: none !important; }
+.news-wahl a.drop-link small { font: 700 0.6rem var(--sans); letter-spacing: 0.16em; color: var(--rost); }
+.news-wahl a.drop-link[aria-current] small { color: var(--creme); opacity: 0.8; }
+.news-wahl a.drop-link[aria-current]::after { content: none; }
+
+/* Menü 2026-11-29 spät: Startseite ganz oben, „interaktiv!“ an den Wahlen-Punkten */
+.news-wahl a.start-eintrag { margin-bottom: 0.2rem; }
+.news-wahl a .hand-rot { margin-left: 0.4rem; }
+
+/* Runde 2026-11-29 spät */
+.start-wahl .ausschnitt { position: relative; }
+.start-wahl b { text-align: center; }
+.macht-fakten { list-style: none; margin: 0.2rem 0 0; padding: 0; display: grid; gap: 0.45rem; }
+.macht-fakten li { display: grid; gap: 0.05rem; font: 600 0.95rem/1.35 var(--lesen); }
+.macht-fakten small { font: 800 0.6rem var(--sans); letter-spacing: 0.12em; text-transform: uppercase; color: var(--rost); }
+.macht-fakten .laender-reihe { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.35rem; font: 700 0.85rem var(--sans); }
+.macht-fakten .laender-reihe i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; margin-right: 0.2rem; }
+.macht-fakten .laender-reihe span { opacity: 0.4; }
+.macht-pfeil { justify-self: end; margin-top: 0.2rem; width: 2.6rem; height: 2.6rem; border-radius: 50%; display: grid; place-items: center; background: var(--rost); color: var(--creme); font: 800 1.3rem var(--sans); box-shadow: 0 3px 0 rgba(0,0,0,0.25); }
+/* Heute-Zettel schöner */
+.start-top article { padding: 1.1rem 1.15rem 1rem !important; }
+.start-top .top-kopf { font: 700 1.9rem/1 "Reenie Beanie", "Caveat", cursive !important; letter-spacing: 0 !important; text-transform: none !important; border-bottom: 0 !important; padding-bottom: 0.2rem !important; color: var(--anthrazit); }
+.start-top li { border-bottom: 1px dashed rgba(46,43,42,0.28) !important; }
+.start-top li:first-child { border-top: 2px solid var(--anthrazit); }
+.start-top li a { padding: 0.75rem 0 !important; row-gap: 0.25rem; }
+.start-top li small { justify-self: start; padding: 0.15rem 0.45rem 0.1rem; background: var(--rost); color: var(--creme) !important; font-size: 0.58rem !important; transform: rotate(-1deg); }
+.start-top li b { font: 600 1rem/1.35 var(--lesen) !important; }
+.start-top .alle-lesen { background: none !important; color: var(--rost) !important; text-align: right !important; padding: 0.7rem 0 0 !important; margin: 0 !important; font-size: 0.8rem !important; }
+
+/* Bugfix 2026-11-30 */
+article h3 mark.kreis::after { top: -6%; bottom: -10%; left: -6%; right: -6%; }
+.macht-fakten .laender-reihe span { display: none; }
+.macht-fakten .laender-reihe { gap: 0.2rem 0.8rem; }
+.macht-fakten .laender-reihe b { white-space: nowrap; font-weight: 700; }
+
+/* Butler-Feedback 2026-11-30 */
+.macht-mehr { justify-self: center; margin-top: 0.4rem; font: 800 0.8rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--rost); }
+.start-wahl .mini-karte { width: 72% !important; }
+.start-top { display: grid !important; gap: 0.8rem !important; justify-items: stretch !important; }
+.start-top > .zettel { justify-self: center; }
+.start-top .streifen-liste { display: grid; gap: 0.7rem; }
+.start-knoepfe a.meldung-streifen { font: inherit; letter-spacing: 0; text-transform: none; background: none; box-shadow: none; }
+.meldung-streifen { display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 0.7rem; row-gap: 0.3rem; padding: 0.85rem 1rem 0.8rem; text-decoration: none; color: var(--anthrazit); transform: rotate(var(--dreh, 0deg)); }
+.meldung-streifen small { grid-column: 1; justify-self: start; padding: 0.15rem 0.45rem 0.1rem; background: var(--rost); color: var(--creme); font: 800 0.58rem var(--sans); letter-spacing: 0.08em; text-transform: uppercase; transform: rotate(-1.5deg); }
+.meldung-streifen b { grid-column: 1; font: 600 1rem/1.35 var(--lesen); text-transform: none; letter-spacing: 0; }
+.meldung-streifen .ms-pfeil { grid-column: 2; grid-row: 1 / span 2; font: 800 1.4rem var(--sans); color: var(--rost); }
+.start-top .alle-lesen { justify-self: center; display: inline-block !important; margin: 0.2rem 0 0 !important; padding: 0.75rem 1.2rem !important; background-color: var(--rost) !important; background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; color: var(--creme) !important; text-align: center !important; font: 800 0.82rem var(--sans) !important; letter-spacing: 0.05em; text-transform: uppercase; text-decoration: none; transform: rotate(-1deg); }
+html.ruhig .meldung-streifen { transform: none; }
+/* Shop-Menü: Stopp-Patch flach und breit */
+.news-wahl a.drop-link, .news-wahl a.drop-link:nth-child(n), .news-wahl a.drop-link[aria-current] { width: 15rem !important; height: 5.6rem !important; padding: 0.5rem !important; }
+.news-wahl a.drop-link img { width: auto !important; height: 4.6rem !important; max-width: none; }
+
+/* Mehr Luft zwischen Artikeln und über den orangen Überschriften (Nicolas 2026-11-30) */
+.wrap { gap: 3.1rem !important; }
+.gruppe > .zettel { margin-top: 1.2rem; }
+.gruppe > article + article { margin-top: 0.6rem; }
+
+/* Halbton + Papierfaser nach unserem System auch auf allen kleinen farbigen Flächen (Nicolas 2026-11-30) */
+.meldung-streifen small, .start-top li small, .pz-rolle.reg, .vs-marke i, .vs-bsp, .vs-im, .info-zu, .bogen-play, .bogen-leiste .zu, .bogen-links .zurueck10, .vs-k .partei-chip, .partei-chip, .land-reg-chips .partei-chip {
+  background-image: var(--raster), var(--faser) !important; background-size: var(--raster-gr), auto !important; }
+details.wie, .info-tesa, .partei-zeile, .start-shop2 .polaroid { background-image: var(--faser) !important; }
+.start-shop2 .ausschnitt { background: #0b0b0b url("/bilder/shop/teddy.jpg?v=2") 0 0 / 200px !important; }
+html.kontrast .meldung-streifen small, html.kontrast .pz-rolle.reg, html.kontrast .vs-im, html.kontrast .partei-chip { background-image: none !important; }
+
+/* Reenie Beanie ist zarter als Caveat: Handschrift-Überschriften etwas größer und kräftiger (2026-11-30) */
+article h3, h2.zettel, .zettel-gross { font-size-adjust: 0.61 !important; -webkit-text-stroke: 0.7px currentColor; paint-order: stroke fill; letter-spacing: 0.02em !important; line-height: 1.32 !important; }  /* etwas dicker, mehr Zeilenabstand, ca. 92 % Größe (Nicolas 2026-11-30) */
+.start-shop2 .polaroid-patch { background: transparent !important; box-shadow: none !important; padding: 0 !important; transform: rotate(-4deg); }
+.start-shop2 .polaroid-patch img { aspect-ratio: auto !important; object-fit: contain !important; filter: drop-shadow(0 6px 10px rgba(0,0,0,0.7)); }
 </style>
 </head>
 <body>
@@ -1411,7 +1622,7 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   var bewegungAus = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || document.documentElement.classList.contains('ruhig');
   var still = bewegungAus || schonGesehen;
   var intro = document.getElementById('intro'), fertig = false;
-  function los() { if (fertig) return; fertig = true; document.body.classList.add('los', 'karten'); if (intro) { intro.classList.add('weg'); setTimeout(function () { intro.remove(); }, 400); } }
+  function los() { if (fertig) return; fertig = true; document.body.classList.add('los', 'karten'); if (intro) { intro.classList.add('weg'); setTimeout(function () { intro.remove(); }, 700); } }
   if (still) { if (intro) intro.remove(); document.addEventListener('DOMContentLoaded', function () { document.body.classList.add('los', 'karten'); }); }
   else if (intro) {
     /* Intro (Wunsch Nicolas 2026-11-08): Logo-Schrift steht sofort da -> nur die Datums-Zettel kommen dazu
@@ -1426,6 +1637,8 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
       /* Logo + Datum als EINE Gruppe waagerecht und senkrecht mittig (Wunsch Nicolas 2026-11-08) */
       var g = gruppe.getBoundingClientRect(); /* Logo bleibt stehen, nur das Datum wird darunter gesetzt */
       datum.style.top = g.bottom + 'px'; intro.appendChild(datum);
+      /* Start genau so breit wie das Handy (minus Rand), Ende genau so groß wie das echte Datum (Nicolas 2026-11-30) */
+      var roh = datum.getBoundingClientRect().width / 1.85; if (roh > 0) { gross = Math.min(3.2, (innerWidth * 0.86) / roh); datum.style.transform = 'translateX(-50%) scale(' + gross + ') rotate(-2deg)'; }
       var d0 = datum.getBoundingClientRect(), oben = g.bottom + 46 - d0.top; /* Abstand Logo–Datum (Nicolas 2026-11-08: etwas tiefer) */
       var hoehe = d0.bottom + oben - g.top, shift = Math.round((innerHeight - hoehe) / 2 - g.top);
       datum.style.top = (g.bottom + oben) + 'px';
@@ -1440,10 +1653,10 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
       document.body.classList.add('karten'); /* Zettel fliegen hinter dem Dunklen schon an ihren Platz */
       setTimeout(function () {
         var c = datum.getBoundingClientRect(), z = echt.getBoundingClientRect();
-        var dx = (z.left + z.width / 2) - (c.left + c.width / 2), dy = (z.top + z.height / 2) - (c.top + c.height / 2);
+        var dx = (z.left + z.width / 2) - (c.left + c.width / 2), dy = (z.top + z.height / 2) - (c.top + c.height / 2), ende = roh > 0 ? z.width / roh : 1;
         intro.classList.add('verschwimmt');
         datum.animate([{ transform: 'translateX(-50%) scale(' + gross + ') rotate(-2deg)' },
-                       { transform: 'translate(calc(-50% + ' + dx + 'px), ' + dy + 'px) scale(1) rotate(0deg)' }],
+                       { transform: 'translate(calc(-50% + ' + dx + 'px), ' + dy + 'px) scale(' + ende.toFixed(3) + ') rotate(0deg)' }],
           { duration: 650, easing: 'cubic-bezier(0.5, 0, 0.2, 1)', fill: 'forwards' }).onfinish = los;
       }, 2250);
     });
@@ -1505,13 +1718,13 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   <div class="news">
     <button class="news-knopf" type="button" aria-expanded="false">News ▾</button>
     <div class="news-wahl" id="news-wahl">
-      <a href="/">Heute</a><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a><a href="/wahlen.html" class="wahlen-link">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+      <a href="/" class="start-eintrag">Startseite</a><span class="wahl-kopf">Nachrichten</span><a href="/heute" class="ein">Heute</a><a href="/woche.html" class="ein">Letzte 7 Tage</a><a href="/jahr.html" class="ein">Dieses Jahr</a><span class="wahl-kopf">Wahlen</span><a href="/wahlen.html" class="ein">Aktuelle Wahlergebnisse</a><a href="/wahlen.html#bundestag" class="ein wahlen-link">Wer regiert Deutschland?</a><a href="/wahlen.html#wahltest" class="ein">Was soll ich wählen?</a>
     </div>
   </div>
 <div class="news shop-menue">
     <button class="news-knopf" type="button" aria-expanded="false">Shop ▾</button>
     <div class="news-wahl">
-      <a href="/shop.html">Alle Produkte</a><a href="/shop.html#kleidung">Kleidung</a><a href="/shop.html#lifestyle">Lifestyle</a>
+      <a href="/shop.html" class="drop-link" aria-label="STOP – F*cking Fascists ansehen"><img src="/bilder/shop/stop_patch.png" alt="" width="120" height="120"></a>
     </div>
   </div>
 </div>
@@ -1535,17 +1748,18 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
     <a href="/neko.html#neko">Über mich</a>
     <a href="/neko.html#content">Videos</a>
     <a href="/neko.html#faq">FAQ</a>
-    <b class="menue-kopf">News</b>
-    <a href="/">Heute</a>
-    <a href="/woche.html">Diese Woche</a>
-    <a href="/monat.html">Dieser Monat</a>
+    <a href="/" class="menue-start">Startseite</a>
+    <b class="menue-kopf">Nachrichten</b>
+    <a href="/heute">Heute</a>
+    <a href="/woche.html">Letzte 7 Tage</a>
     <a href="/jahr.html">Dieses Jahr</a>
     <a href="/archiv/">Archiv</a>
-    <a href="/wahlen.html">Wahlen<span class="hand-rot" aria-hidden="true">interaktiv!</span></a>
+    <b class="menue-kopf">Wahlen</b>
+    <a href="/wahlen.html">Aktuelle Wahlergebnisse</a>
+    <a href="/wahlen.html#bundestag">Wer regiert Deutschland?</a>
+    <a href="/wahlen.html#wahltest">Was soll ich wählen?</a>
     <b class="menue-kopf">Shop</b>
-    <a href="/shop.html">Alle Produkte</a>
-    <a href="/shop.html#kleidung">Kleidung</a>
-    <a href="/shop.html#lifestyle">Lifestyle</a>
+    <a href="/shop.html">STOP – F*cking Fascists</a>
     <span class="menue-klein"><a href="/datenschutz.html">Datenschutz</a> · <a href="/impressum.html">Impressum</a></span>
   </nav>
 </div>
@@ -1557,23 +1771,25 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
   <section class="gruppe" id="archiv">
     <h2 class="zettel zettel-gross">Archiv</h2>
     <p class="archiv-info">Die letzten 7 Tage. Ältere Highlights findest du unter <a href="/monat.html">Dieser Monat</a> und <a href="/jahr.html">Dieses Jahr</a>.</p>
+    <a class="papier riss archiv-tag" href="/archiv/2026-11-30"><span class="tag">Montag</span><span class="datum">30.11.2026</span></a>
     <a class="papier riss archiv-tag" href="/archiv/2026-11-29"><span class="tag">Sonntag</span><span class="datum">29.11.2026</span></a>
     <a class="papier riss archiv-tag" href="/archiv/2026-11-28"><span class="tag">Samstag</span><span class="datum">28.11.2026</span></a>
     <a class="papier riss archiv-tag" href="/archiv/2026-11-27"><span class="tag">Freitag</span><span class="datum">27.11.2026</span></a>
     <a class="papier riss archiv-tag" href="/archiv/2026-11-26"><span class="tag">Donnerstag</span><span class="datum">26.11.2026</span></a>
     <a class="papier riss archiv-tag" href="/archiv/2026-11-25"><span class="tag">Mittwoch</span><span class="datum">25.11.2026</span></a>
     <a class="papier riss archiv-tag" href="/archiv/2026-11-24"><span class="tag">Dienstag</span><span class="datum">24.11.2026</span></a>
-    <a class="papier riss archiv-tag" href="/archiv/2026-11-23"><span class="tag">Montag</span><span class="datum">23.11.2026</span></a>
   </section>
 </div>
 <!-- AUSGABE-ENDE -->
 
+<nav class="seitenfuss" aria-label="Rechtliches"><a href="/neko.html">Über Neko</a><a href="/datenschutz.html">Datenschutz</a><a href="/impressum.html">Impressum</a><a href="mailto:neko.anfragen@gmail.com">Kontakt</a></nav>
+<div class="fussband" aria-hidden="true"></div>
 <div class="leiste" aria-label="Vorlesen und Navigation">
   <button id="btn-zurueck" type="button" hidden aria-label="Vorheriger Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/><path d="M20 6.2v11.6a1.1 1.1 0 0 1-1.72.9l-8.5-5.8a1.1 1.1 0 0 1 0-1.8l8.5-5.8A1.1 1.1 0 0 1 20 6.2z" fill="currentColor"/></svg></button>
   <button id="btn-lesen" type="button" hidden>&#x25B6;&#xFE0E; Alles anhören</button>
   <button id="btn-naechster" type="button" hidden aria-label="Nächster Artikel"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.2v11.6a1.1 1.1 0 0 0 1.72.9l8.5-5.8a1.1 1.1 0 0 0 0-1.8l-8.5-5.8A1.1 1.1 0 0 0 4 6.2z" fill="currentColor"/><rect x="16.4" y="5" width="3.6" height="14" rx="1.3" fill="currentColor"/></svg></button>
   <span class="status" id="lese-status" aria-live="polite"></span>
-  <button type="button" class="hoch" aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6V5.4M5.6 11.6 12 5.2l6.4 6.4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  <button type="button" class="hoch" hidden aria-label="Nach oben" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"><svg class="ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.6V5.4M5.6 11.6 12 5.2l6.4 6.4" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 </div>
 
 <script>
@@ -1592,9 +1808,9 @@ html.gross .karussell-nav, html.gross .lesefluss { max-width: 100%; min-width: 0
 (function () {
   var ctx = null;
   function c() { if (document.documentElement.classList.contains('ruhig')) return null;
-    try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === 'suspended') ctx.resume(); return ctx.state === 'running' ? ctx : null; } catch (e) { return null; } }
+    try { ctx = ctx || new (window.AudioContext || window.webkitAudioContext)(); if (ctx.state === 'suspended') ctx.resume(); return ctx.state === 'running' && ctx.sampleRate > 0 && isFinite(ctx.currentTime) ? ctx : null; } catch (e) { return null; } }
   function rauschen(ac, dauer, form) {
-    var b = ac.createBuffer(1, Math.floor(ac.sampleRate * dauer), ac.sampleRate), d = b.getChannelData(0);
+    var b = ac.createBuffer(1, Math.max(1, Math.floor(ac.sampleRate * dauer)), ac.sampleRate || 44100), d = b.getChannelData(0);  /* ohne Audiogerät ist sampleRate 0 */
     for (var i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * form(i / d.length);
     var s = ac.createBufferSource(); s.buffer = b; return s;
   }
@@ -1656,15 +1872,16 @@ function mzVideoZeit(code, i) {
   fetch('/daten/content.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).then(function (alle) {
     /* Nur nach Datum, Anheften auf Instagram spielt hier keine Rolle (Wunsch Nicolas 2026-11-08) */
     var neu = alle.map(function (x, i) { return { x: x, t: mzVideoZeit(x.code, i) }; }).sort(function (p, q) { return q.t - p.t; }).map(function (o) { return o.x; }).slice(0, 24); if (!neu.length) return; /* alle 24 aus content.json statt 8 (Wunsch Nicolas 2026-11-09) */
+    if (!document.documentElement.classList.contains('start-ansicht')) return;  /* auf /heute keine Videos (Nicolas 2026-11-29) */
     var sek = document.createElement('section'); sek.className = 'reels';
-    sek.innerHTML = '<div class="reels-kopf"><h2 class="zettel">Neu von Neko</h2></div><div class="reels-leiste"></div>';
+    sek.innerHTML = '<div class="reels-kopf"><h2 class="zettel neu-neko">Neu von <span class="klammer">[Neko]</span></h2></div><div class="reels-leiste"></div>';
     var leiste = sek.querySelector('.reels-leiste');
     neu.forEach(function (x, i) {
       var a = document.createElement('a'); a.className = 'reel'; a.href = 'https://www.instagram.com/p/' + x.code + '/'; a.rel = 'noopener'; a.style.setProperty('--n', i);
       a.innerHTML = '<img loading="lazy" alt="' + x.titel.replace(/"/g, '&quot;') + '" src="/' + x.bild + '">' + (x.aufrufe ? '<span class="aufrufe">' + x.aufrufe + '</span>' : '');
       leiste.appendChild(a);
     });
-    kurz.insertAdjacentElement('afterend', sek);
+    (kurz.nextElementSibling && kurz.nextElementSibling.classList.contains('start-knoepfe') ? kurz.nextElementSibling : kurz).insertAdjacentElement('afterend', sek);
     document.dispatchEvent(new Event('mz-neu'));
     /* seitliches Nachziehen: beim Wischen bleiben die Videos kurz zurück */
     (function () {
@@ -1696,6 +1913,7 @@ function mzVideoZeit(code, i) {
       b.addEventListener('click', function () {
         filter.querySelectorAll('button').forEach(function (y) { y.setAttribute('aria-pressed', y === b); });
         raster.querySelectorAll('.reel').forEach(function (a) { a.hidden = !(t === 'Alle' || a.dataset.themen.split('|').indexOf(t) >= 0); });
+        kuerzen();
       });
       filter.appendChild(b);
     });
@@ -1712,8 +1930,17 @@ function mzVideoZeit(code, i) {
     function sortiere(nach) {
       sort.querySelectorAll('button').forEach(function (y) { y.setAttribute('aria-pressed', y.dataset.nach === nach); });
       Array.prototype.slice.call(raster.querySelectorAll('.reel')).sort(function (p, q) { return q.dataset[nach] - p.dataset[nach]; }).forEach(function (r) { raster.appendChild(r); });
+      kuerzen();
     }
     sort.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) sortiere(b.dataset.nach); });
+    /* Nur 2 Reihen, darunter „Mehr anzeigen“ (Wunsch Nicolas 2026-11-29) */
+    var mehrV = document.createElement('button'); mehrV.type = 'button'; mehrV.className = 'videos-mehr'; mehrV.textContent = 'Mehr Videos anzeigen';
+    raster.insertAdjacentElement('afterend', mehrV); var offenV = false;
+    mehrV.addEventListener('click', function () { offenV = !offenV; kuerzen(); if (!offenV) raster.scrollIntoView({ block: 'start' }); });
+    function kuerzen() {
+      var n = 0, mehr = 0; raster.querySelectorAll('.reel').forEach(function (r) { if (r.hidden) { r.classList.remove('weg'); return; } n++; var w = !offenV && n > 6; r.classList.toggle('weg', w); if (w) mehr++; });
+      mehrV.hidden = n <= 6; mehrV.textContent = offenV ? 'Weniger anzeigen' : 'Mehr Videos anzeigen (' + mehr + ')';
+    }
     sortiere('klicks');
     /* Sprungziel (z. B. neko.html#faq aus dem Menü) erst nach dem Aufbau des Rasters anspringen, sonst schieben die Videos die FAQ weg (Fehler gemeldet 2026-11-08) */
     var ziel = location.hash && document.getElementById(location.hash.slice(1));
@@ -1806,9 +2033,54 @@ function mzVideoZeit(code, i) {
 (function () {
   var wrap = document.querySelector('.wrap[data-datum]'), fuss = wrap && wrap.querySelector('footer'); if (!fuss) return;
   var s = document.createElement('section'); s.className = 'mehr-news';
-  s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Diese Woche</a><a href="/monat.html">Dieser Monat</a><a href="/jahr.html">Dieses Jahr</a></div>';
+  s.innerHTML = '<h2 class="zettel">Mehr News</h2><div class="knoepfe"><a href="/woche.html">Letzte 7 Tage</a><a href="/jahr.html">Dieses Jahr</a></div>';
   wrap.insertBefore(s, fuss);
 })();
+/* Startseite (nur „/“), Konzept 2026-11-29 (Vault: Nekos News Shop.md, „Konzept Startseite“):
+   Versprechen → Das Wichtigste (Hauptaktion) → Heute wichtig (Top 3 + So entsteht das) → Neu von Neko → Wahlen-Ausschnitt → Shop-Ausschnitt */
+(function () {
+  var wrap = document.querySelector('.wrap[data-datum]'), kurz = document.getElementById('kurz'); if (!wrap || !kurz) return;
+  var fuss = wrap.querySelector('footer');
+  function e(t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function neu(tag, kl, html) { var x = document.createElement(tag); x.className = 'start-block ' + kl; x.innerHTML = html; return x; }
+  /* „Zum Artikel“ im Wichtigsten führt auf der Startseite nach /heute (Bugfix 2026-11-30) */
+  kurz.addEventListener('click', function (e) { if (!document.documentElement.classList.contains('start-ansicht')) return; var a = e.target.closest('a[href^="#m"]'); if (!a) return; e.preventDefault(); e.stopPropagation(); location.href = '/heute' + a.getAttribute('href'); }, true);
+  /* Versprechen-Kopf entfernt (Nicolas 2026-11-29: doppelt zum „Wichtigsten“) */
+  /* 3. Heute wichtig: Top 3 + ehrlich, wie es entsteht */
+  var arts = Array.prototype.slice.call(wrap.querySelectorAll('section.gruppe:not(.start-block) article[id]'));
+  var top = neu('section', 'start-knoepfe start-top', '<h2 class="zettel">Heute dabei</h2><div class="streifen-liste">' +
+    arts.slice(0, 5).map(function (a, n) { var h = a.querySelector('h3'), r = a.querySelector('.rubrik');
+      return '<a class="meldung-streifen papier riss" style="--dreh:' + [-0.8, 0.6, -0.4, 0.9, -0.6][n] + 'deg" href="/heute#' + a.id + '"><small>' + e(r ? r.textContent.split('·')[0].trim() : '') + '</small><b>' + e(h ? h.textContent.trim() : '') + '</b><span class="ms-pfeil" aria-hidden="true">›</span></a>'; }).join('') +
+    '</div><a class="alle-lesen" href="/heute">Alle ' + arts.length + ' Meldungen ansehen →</a>');
+  kurz.insertAdjacentElement('afterend', top);
+  /* 5. Wahlen als Zeitungsausschnitt mit kleiner Karte */
+  var wahl = neu('section', 'start-ausschnitt start-wahl', '<a class="ausschnitt" href="/wahlen.html" aria-label="Wer hat gerade die Macht? Zur Wahlen-Seite"><b>Wer hat gerade die Macht?</b>' +
+    '<span class="mini-karte" aria-hidden="true"></span><span class="macht-mehr">Mehr anzeigen</span></a>');
+  /* 6. Shop als ein Ausschnitt */
+  var shop = neu('section', 'start-ausschnitt start-shop2', '<a class="ausschnitt dunkel" href="/shop.html#hoodie"><span class="polaroid polaroid-patch"><img src="/bilder/shop/stop_patch.png" alt="STOP – F*cking Fascists" loading="lazy"></span>' +
+    '<span class="aus-rechts"><span class="aus-kopf">Bald im Shop</span><b>STOP – F*cking Fascists</b><span class="aus-text">Eine klare Linie. Und die überfährt man nicht.</span><span class="aus-los">Ansehen →</span></span></a>');
+  /* Macht-Kasten von der Startseite genommen (Nicolas 2026-11-30: gehört nicht auf die Startseite) */
+  if (fuss) wrap.insertBefore(shop, fuss); else wrap.appendChild(shop);
+  /* kleine Deutschlandkarte, Fläche = Partei der Regierungsspitze */
+  var F = { 'CDU': '#2b2b2b', 'CSU': '#0f6fb4', 'SPD': '#d2232a', 'Grüne': '#3f8f2f', 'Linke': '#b8336a', 'BSW': '#7a2a5c', 'FDP': '#e9c400', 'Freie Wähler': '#e8891c', 'SSW': '#1f3f8a' };
+  Promise.all([fetch('/daten/de_karte.json').then(function (r) { return r.json(); }), fetch('/daten/wahlen.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })]).then(function (x) {
+    var K = x[0], W = x[1], nach = {}; W.laender.forEach(function (l) { nach[l.kuerzel] = l; });
+    wahl.querySelector('.mini-karte').innerHTML = '<svg viewBox="' + K.viewBox + '">' + Object.keys(K.laender).sort(function (a, b) { return K.laender[b].flaeche - K.laender[a].flaeche; }).map(function (k) {
+      var l = nach[k], r = (l && l.regierung) || {}, p = r.partei_mp || (r.koalition || [])[0]; return '<path d="' + K.laender[k].d + '" fill="' + (F[p] || '#9a948b') + '" fill-rule="evenodd"/>'; }).join('') + '</svg>';
+    /* Ausrufezeichen wie auf der Wahlen-Karte: Land, in dessen Landtag eine Partei in der höchsten Stufe beobachtet wird (Nicolas 2026-11-30) */
+    var V = W.verfassungsschutz || {}, hoch = function (e) { return /gesichert|erheblicher Bedeutung/.test(e.einstufung || ''); };
+    var svg = wahl.querySelector('.mini-karte svg'), ns = 'http://www.w3.org/2000/svg';
+    Object.keys(V.laender || {}).forEach(function (k) { var g = K.laender[k]; if (!g || !g.mitte || !(V.laender[k] || []).some(function (e) { return e.im_landtag && hoch(e); })) return;
+      var c = document.createElementNS(ns, 'g'); c.setAttribute('transform', 'translate(' + g.mitte[0] + ',' + g.mitte[1] + ')');
+      c.innerHTML = '<circle r="24" fill="#b3261e" stroke="#f4ecdc" stroke-width="4"/><text y="11" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-weight="900" font-size="32" fill="#fff">!</text>'; svg.appendChild(c); });
+  }).catch(function () {});
+})();
+/* Nach-oben-Knopf erst nach einem Bildschirm Scrollweg (UI-Runde 2026-11-29) */
+(function () { var h = document.querySelector('.leiste .hoch'), fb = document.querySelector('.fussband'), l = document.getElementById('btn-lesen'); if (!h) return;
+  var f = function () { h.hidden = scrollY < innerHeight * 0.9; if (fb) fb.style.opacity = (!h.hidden || (l && !l.hidden) || document.querySelector('.wagen')) ? '' : '0'; }; addEventListener('scroll', f, { passive: true }); f(); })();
+/* /heute: „Neu von Neko“ unter die Meldungen, damit die Artikel zuerst kommen */
+(function () { if (document.documentElement.classList.contains('start-ansicht')) return; var w = document.querySelector('.wrap[data-datum]'); if (!w) return;
+  var t = setInterval(function () { var r = w.querySelector('.reels'), f = w.querySelector('footer'), m = w.querySelector('.mehr-news'); if (!r) return; clearInterval(t); w.insertBefore(r, m || f || null); }, 200); setTimeout(function () { clearInterval(t); }, 8000); })();
 /* Jede Überschrift bekommt eine andere Befestigung (Tape oder Nadel), nie zweimal hintereinander gleich */
 (function () {
   var letzte = -1;
@@ -1825,8 +2097,9 @@ function mzVideoZeit(code, i) {
     b.addEventListener('click', function (e) { e.stopPropagation(); zu(n); var o = n.classList.toggle('news-offen'); b.setAttribute('aria-expanded', o); });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.leiste-oben .news')) zu(null); });
-  var pfad = location.pathname.replace(/index\.html$/, '');
-  document.querySelectorAll('.news-wahl a').forEach(function (a) { if (a.getAttribute('href') === pfad) a.setAttribute('aria-current', 'page'); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zu(null); });
+  var norm = function (x) { return x.replace(/#.*$/, '').replace(/index\.html$/, '').replace(/\.html$/, ''); }, pfad = norm(location.pathname), schon = false;
+  document.querySelectorAll('.news-wahl a').forEach(function (a) { var h = norm(a.getAttribute('href') || ''); if (h === pfad && !(schon && h === '/wahlen')) { a.setAttribute('aria-current', 'page'); if (h === '/wahlen') schon = true; } });
 })();
 /* Burger-Menü */
 (function () {
@@ -1844,6 +2117,7 @@ function mzVideoZeit(code, i) {
   function speichern() { try { localStorage.setItem('mz-hilfe', JSON.stringify(['gross','kontrast','ruhig','leicht'].filter(function (c) { return root.classList.contains(c); }))); } catch (e) {} }
   k.addEventListener('click', function (e) { e.stopPropagation(); var o = h.classList.toggle('hilfe-offen'); k.setAttribute('aria-expanded', o); });
   document.addEventListener('click', function (e) { if (!h.contains(e.target)) { h.classList.remove('hilfe-offen'); k.setAttribute('aria-expanded', false); } });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { h.classList.remove('hilfe-offen'); k.setAttribute('aria-expanded', false); } });
   h.querySelectorAll('[data-hilfe]').forEach(function (b) {
     var c = b.getAttribute('data-hilfe'); b.setAttribute('aria-pressed', root.classList.contains(c));
     b.addEventListener('click', function () { var an = root.classList.toggle(c); b.setAttribute('aria-pressed', an); speichern(); });
@@ -2029,7 +2303,7 @@ function mzVideoZeit(code, i) {
   g.addEventListener('click', function (e) { if (e.target === g || e.target.closest('.zu') || e.target === gross) zu(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') zu(); });
   var w = document.querySelector('.wagen');
-  if (w) w.addEventListener('click', function () { var i = w.querySelector('.wagen-info'); i.hidden = !i.hidden; });
+  if (w) w.addEventListener('click', function () { var i = w.querySelector('.wagen-info'); if (i) i.hidden = !i.hidden; });
 })();
 /* „Gen Z?“ mit Pfeil zum Hilfe-Knopf, nur solange man ganz oben ist */
 (function () {
@@ -2158,6 +2432,7 @@ function mzVideoZeit(code, i) {
   if (tief && arts.indexOf(tief) >= 0) { i = arts.indexOf(tief); setzen(false); var hin = function () { w.scrollIntoView({ block: 'center' }); }, gescrollt = false;
     addEventListener('touchstart', function () { gescrollt = true; }, { once: true, passive: true }); addEventListener('wheel', function () { gescrollt = true; }, { once: true, passive: true });
     requestAnimationFrame(hin); setTimeout(function () { if (!gescrollt) hin(); }, 900); }
+  addEventListener('hashchange', function () { var t = location.hash && document.getElementById(location.hash.slice(1)); if (t && arts.indexOf(t) >= 0) { i = arts.indexOf(t); setzen(false); w.scrollIntoView({ block: 'center' }); } });  /* Bugfix 2026-11-30 */
 })();
 /* „Das Wichtigste“ als Story direkt im Zettel: ein Punkt nach dem anderen, läuft von selbst, tippen/wischen (Wunsch Nicolas 2026-11-08) */
 (function () {
@@ -2490,15 +2765,11 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
     /* fester Umbruch: „in“ rutschte auf dem iPhone unter Nekos Zeitung (2026-11-28) */
     /* „Das Wichtigste des Tages / in 57 Sekunden“: echte Länge der Aufnahme statt fester 30 (Nicolas 2026-11-28) */
     if (/^Das Wichtigste/i.test(h.textContent.trim())) {
-      h.innerHTML = 'Das Wichtigste des Tages<br><span class="sek-zeile">in <span class="sek"></span> Sekunden</span>';
+      h.innerHTML = 'Das Wichtigste des Tages<br><span class="sek-zeile">in <mark class="sek-mark"><span class="sek"></span> Sekunden</mark></span>';
       var setzeSek = function (s) { var z = h.querySelector('.sek-zeile'); if (!z || !s) return; z.querySelector('.sek').textContent = s; z.style.visibility = ''; if (window.mzPassen) window.mzPassen(); };
       h.querySelector('.sek-zeile').style.visibility = 'hidden';
       if (window.mzKurzDauer) setzeSek(window.mzKurzDauer); addEventListener('mz-kurz-dauer', function (e) { setzeSek(e.detail); });
-      /* beim Hören zählt die Zahl runter („in 42 Sekunden“ = noch so viel), danach wieder die ganze Länge */
-      addEventListener('mz-audio', function (e) { var d = e.detail, z = h.querySelector('.sek'); if (!z || !window.mzKurzDauer) return;
-        var fertig = d.id !== 'kurz' || !d.d || d.t >= d.d - 0.3;
-        if (fertig) { z.textContent = window.mzKurzDauer; h.classList.remove('laeuft'); return; }
-        z.textContent = Math.max(0, Math.ceil(d.d - d.t)); h.classList.toggle('laeuft', !!d.spielt); });   /* Pause: Restzeit bleibt stehen */
+      /* Zahl zählt beim Hören nicht mehr runter, bleibt die Länge von heute (Nicolas 2026-11-29) */
       setTimeout(function () { var z = h.querySelector('.sek-zeile'); if (z && z.style.visibility === 'hidden') z.remove(); }, 6000);   /* keine Aufnahme: nur „Das Wichtigste des Tages“ */
     } }
   /* Schrift so groß wie möglich, aber immer mit Abstand zu Nekos Zeitung (gemessen auf 320–430 px Breite, 2026-11-28) */
