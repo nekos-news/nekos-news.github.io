@@ -1,5 +1,6 @@
 // Shop-Sperre (Wunsch Nicolas 2026-11-30): Shop-Seite und Produktbilder erst nach Admin-Passwort,
-// damit das Design nicht vorab gespoilert wird. Kein echter Schutz, nur gegen neugierige Link-Besitzer.
+// damit das Design nicht vorab gespoilert wird. Seit 2026-11-30 merkt sich der Browser das Passwort nur 2 Stunden (vorher 30 Tage; Nicolas: „ich kann einfach so auf den Shop klicken“).
+// Kein echter Schutz, nur gegen neugierige Link-Besitzer.
 const HASH = "a5489b7ee4a586c197c8e6b1eba6e17e9d993a8307b8c2b0b75545d5633ac691"; // sha256("nekos-shop:" + Passwort)
 const GESCHUETZT = [/^\/shop(\.html)?\/?$/, /^\/bilder\/shop\/(hoodie|drop01)\//];
 async function sha(t) { const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(t)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, "0")).join(""); }
@@ -27,12 +28,12 @@ export async function onRequest(ctx) {
   const url = new URL(ctx.request.url), pfad = url.pathname;
   if (!GESCHUETZT.some(r => r.test(pfad))) return ctx.next();
   const keks = (ctx.request.headers.get("cookie") || "").match(/(?:^|;\s*)shop_ok=([a-f0-9]{64})/);
-  if (keks && keks[1] === await sha(HASH + ":ok")) { const a = await ctx.next(); const n = new Response(a.body, a); n.headers.set("cache-control", "private, no-store"); return n; }
+  if (keks && keks[1] === await sha(HASH + ":ok2")) { const a = await ctx.next(); const n = new Response(a.body, a); n.headers.set("cache-control", "private, no-store"); return n; }
   if (pfad.startsWith("/bilder/")) return new Response("gesperrt", { status: 403, headers: { "cache-control": "no-store" } });
   if (ctx.request.method === "POST") {
     const f = await ctx.request.formData(), pw = String(f.get("pw") || "");
     if (await sha("nekos-shop:" + pw) === HASH) {
-      return new Response(null, { status: 303, headers: { location: pfad, "set-cookie": `shop_ok=${await sha(HASH + ":ok")}; Path=/; Max-Age=2592000; Secure; HttpOnly; SameSite=Lax` } });
+      return new Response(null, { status: 303, headers: { location: pfad, "set-cookie": `shop_ok=${await sha(HASH + ":ok2")}; Path=/; Max-Age=7200; Secure; HttpOnly; SameSite=Lax` } });
     }
     return seite(true);
   }
