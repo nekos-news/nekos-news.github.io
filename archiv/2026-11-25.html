@@ -1923,6 +1923,17 @@ article h3, h2.zettel, .zettel-gross { font-size-adjust: 0.61 !important; -webki
     </article>
   </section>
 </div>
+<script data-alt>
+/* Ältere Ausgabe: nur noch die Highlights, dazu die Meldung aus dem Link (archiv_aufraeumen.py, 2026-11-25) */
+(function () { var bleibt = ["m12", "m2", "m4", "m13", "m7", "m8", "m9"], ziel = location.hash.slice(1), w = document.querySelector('.wrap[data-datum]'); if (!w) return;
+  w.querySelectorAll('article[id]').forEach(function (a) { if (bleibt.indexOf(a.id) < 0 && a.id !== ziel) a.remove(); });
+  var k = document.getElementById('kurz'); if (k) k.remove();
+  w.querySelectorAll('section.gruppe').forEach(function (s) { if (!s.querySelector('article')) s.remove(); });
+  var s = w.querySelector('section.gruppe'); if (!s) return;
+  w.querySelectorAll('section.gruppe h2.zettel').forEach(function (h) { h.remove(); });
+  var h = document.createElement('h2'); h.className = 'zettel'; h.textContent = 'Highlights vom 25.11.2026'; s.insertBefore(h, s.firstChild);
+})();
+</script>
 <!-- AUSGABE-ENDE -->
 
 <nav class="seitenfuss" aria-label="Rechtliches"><a href="/neko.html">Über Neko</a><a href="/datenschutz.html">Datenschutz</a><a href="/impressum.html">Impressum</a><a href="mailto:neko.anfragen@gmail.com">Kontakt</a></nav>

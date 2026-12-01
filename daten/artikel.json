@@ -2005,5 +2005,104 @@
   "fakt": "Laut Handelsblatt haben die Chefunterhändler von Union und SPD in der Nacht zum 1. Dezember einen Durchbruch bei der Rente erzielt, aber ZDF und dpa berichten, dass die endgültige Einigung noch fehlt. Wer 45 Jahre eingezahlt hat, soll ab 2030 Schritt für Schritt weniger früh ohne Abschläge in Rente gehen können, und ab 2047 nur noch 1 Jahr vor dem regulären Rentenalter. Offiziell bestätigt ist das noch nicht.",
   "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/rente-einigung-schwarz-rot-100.html\">ZDFheute</a> · <a href=\"https://www.handelsblatt.com/politik/deutschland/rente-union-und-spd-einigen-sich-auf-kompromiss-bei-rente-mit-63/100274052.html\">Handelsblatt</a> · <a href=\"https://de.investing.com/news/economy-news/roundupkreise-rentenkompromiss-in-sicht--aber-es-wird-noch-gerechnet-3791948\">dpa-AFX</a>",
   "krass": 7
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Erst gewählt werden, dann noch am selben Tag Minister vereidigen: Siegmund plant schon sein Kabinett",
+  "fakt": "Laut Funke Medien sieht ein Entwurf der Tagesordnung vor, dass AfD-Kandidat Ulrich Siegmund nach seiner Wahl am 8. Dezember noch am selben Tag seine Ministerinnen und Minister vorstellt und vereidigen lässt. Einen gemeinsamen Gegenkandidaten der anderen Parteien gibt es bisher nicht.",
+  "quellen_html": "<a href=\"https://de.nachrichten.yahoo.com/sachsen-anhalt-afd-will-kabinett-171545224.html\">AFP</a> · <a href=\"https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html\">tagesschau</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m2",
+  "rubrik": "SPD",
+  "titel": "Milliardäre höher besteuern und Wohnungen zurück in Stadthand: Rückt die SPD nach links?",
+  "fakt": "Die SPD hat 111 Thesen für ihr neues Grundsatzprogramm vorgestellt. Darin schlagen die Autoren unter anderem vor, Milliardenvermögen höher zu besteuern, das Vererben großer Betriebsvermögen einzuschränken und mehr Wohnungen und Boden in öffentliche Hand zu holen. Fertig sein soll das Programm erst Ende 2027.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/spd-111-thesen-100.html\">tagesschau</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/vorstellung-thesenpapier-spd-grundsatzprogramm-100.html\">ZDF</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m3",
+  "rubrik": "Gesundheit",
+  "titel": "Rund 10 Milliarden im Jahr: Die Krankenkassen verklagen schon wieder den Bund",
+  "fakt": "Die gesetzlichen Krankenkassen klagen erneut gegen den Bund. Laut ihrem Spitzenverband bezahlt er nur rund ein Drittel der Gesundheitskosten für Menschen in der Grundsicherung, und es geht um etwa 10 Milliarden Euro pro Jahr, die die Versicherten über ihre Beiträge zahlen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/innenpolitik/krankenkasse-klagen-bund-100.html\">tagesschau</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m4",
+  "rubrik": "Jobs",
+  "titel": "Schlechte Zeiten für den ersten Job: 29 Prozent der Personaler stellen keine Einsteiger ein",
+  "fakt": "Laut einer Umfrage vom ifo-Institut und der Jobplattform Stepstone stellen 29 Prozent der Personalverantwortlichen in Deutschland gerade keine Berufseinsteiger ein. KI nennen nur 4 Prozent von ihnen als Grund, viel häufiger fehlt der Bedarf, oder die Firmen sparen Kosten.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html\">tagesschau</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m5",
+  "rubrik": "Netz",
+  "titel": "Die Ärztin aus der Werbung? Gibt es gar nicht, ihr Foto kommt von einer KI",
+  "fakt": "Laut einer Recherche vom NDR und Partnern aus mehreren Ländern werben Firmen aus Litauen mit erfundenen Ärztinnen und Forschern für Gesundheitsprodukte. Mindestens 90 Facebook-Seiten von Fantasie-Personen und 5 angebliche Gesundheitsmagazine haben zusammen Hunderttausende Anzeigen geschaltet, und die Fotos sind KI-generiert.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/investigativ/ndr/fake-aerzte-100.html\">NDR / tagesschau</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m6",
+  "rubrik": "Spionage",
+  "titel": "Ausgespäht für eine geplante Tötung? Anklage gegen 2 mutmaßliche Spione für Russland",
+  "fakt": "Die Bundesanwaltschaft hat einen Mann und eine Frau angeklagt, weil sie im Auftrag eines russischen Geheimdienstes den Chef einer Firma in Niederbayern ausgespäht haben sollen. Die Firma liefert Drohnen in die Ukraine, und laut Anklage diente das Ausspähen der Vorbereitung einer geheimdienstlichen Tötungsoperation.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/regional/bayern/geplante-toetungsoperation-russland-spione-100.html\">BR / tagesschau</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m7",
+  "rubrik": "USA",
+  "titel": "Er wollte 99 Prozent verschenken: Warren Buffett ist mit 96 gestorben",
+  "fakt": "Der US-Investor Warren Buffett ist am Dienstag mit 96 Jahren gestorben, das hat seine Firma Berkshire Hathaway mitgeteilt. Sein Vermögen lag laut CNBC zuletzt bei rund 160 Milliarden Dollar, und er hat versprochen, 99 Prozent davon zu spenden.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html\">ZDF</a> · <a href=\"https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html\">CNBC</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m8",
+  "rubrik": "USA",
+  "titel": "Riesige Mehrheit, alter Chef: Die Demokraten setzen im Senat wieder auf Schumer",
+  "fakt": "Die US-Demokraten haben Chuck Schumer zum künftigen Mehrheitsführer im Senat gewählt. Der 76-Jährige hat sich in geheimer Wahl gegen einen Herausforderer durchgesetzt, und der hat einen Generationswechsel gefordert.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/amerika/usa-schumer-senat-mehrheitsfuehrer-100.html\">tagesschau</a> · <a href=\"https://www.zdfheute.de/politik/ausland/demokraten-usa-senat-schumer-van-hollen-100.html\">ZDF</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m9",
+  "rubrik": "Libanon",
+  "titel": "UN-Bericht: Israel soll im Libanon Kriegsverbrechen begangen haben",
+  "fakt": "Das UN-Menschenrechtsbüro wirft Israel in einem Bericht Kriegsverbrechen im Libanon vor, etwa Massenvertreibungen und tödliche Angriffe auf Zivilisten. Einige Taten könnten sogar Verbrechen gegen die Menschlichkeit sein. Israel weist die Vorwürfe zurück. Auch Angriffe der Hisbollah auf Nordisrael könnten laut Bericht Kriegsverbrechen sein.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/asien/un-israel-libanon-kriegsverbrechen-100.html\">tagesschau</a> · <a href=\"https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon\">NPR</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m10",
+  "rubrik": "Ukraine",
+  "titel": "Verschleppt und zur Adoption freigegeben: Gericht verurteilt Russland wegen ukrainischer Kinder",
+  "fakt": "Der Europäische Gerichtshof für Menschenrechte hat Russland verurteilt. Es geht um 10 kleine Kinder von der Krim, und Russland hat sie zu russischen Staatsbürgern erklärt, zur Adoption freigegeben und teils nach Russland gebracht. Damit hat Russland ihr Recht auf Freiheit und Sicherheit verletzt und auch ihr Recht auf Privatleben, und dazu gehört ihre ukrainische Identität. Jedes Kind soll 20.000 Euro Entschädigung bekommen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/europa/egmr-russland-verschleppung-kinder-ukraine-100.html\">tagesschau</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m11",
+  "rubrik": "Gaza",
+  "titel": "Gute Nachricht: 7 Länder aus Europa wollen 15 Millionen Euro geben, damit kranke Kinder aus Gaza in Jordanien behandelt werden",
+  "fakt": "7 europäische Länder wollen eine Initiative aus Jordanien unterstützen, die bis zu 2000 kranke und verletzte Kinder aus dem Gazastreifen ausfliegen und behandeln lassen will. Zusammen wollen sie 15 Millionen Euro geben, und 4 Millionen davon sollen aus Deutschland kommen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html\">tagesschau</a>",
+  "krass": 5
  }
 ]
