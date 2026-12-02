@@ -400,6 +400,17 @@ html.kontrast .begriff:not(.partei-wort) { background: #000 !important; color: #
 #bundestag p, #laender p, .info-blatt p { line-height: 1.55 !important; }
 #wahlen .begriff:not(.partei-wort), .info-blatt .begriff:not(.partei-wort) { border-bottom-style: dotted !important; }
 #wahlen .begriff.partei-wort::before, .info-blatt .begriff.partei-wort::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; background: var(--pf); margin-right: 0.25em; vertical-align: 0.08em; }
+/* 2026-12-02 (Nicolas): Strichellinien „sehr hässlich“, Parteien nicht nur mit rotem Punkt, „eher so einen Hintergrund“ →
+   Begriffe wie mit Textmarker unterlegt, Parteien als zart getönter Kasten in Parteifarbe mit Farbkante links (ruhig, nicht knallig wie 29.11.) */
+#wahlen .begriff:not(.partei-wort), .info-blatt .begriff:not(.partei-wort) { border-bottom: 0 !important; text-decoration: none !important;
+  background: linear-gradient(transparent 52%, rgba(240,160,126,0.5) 52%, rgba(240,160,126,0.5) 92%, transparent 92%) !important; padding: 0 0.08em !important; margin: 0 !important;
+  -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background 0.15s; }
+#wahlen .begriff:not(.partei-wort):hover, .info-blatt .begriff:not(.partei-wort):hover { background: linear-gradient(transparent 20%, rgba(240,160,126,0.55) 20%, rgba(240,160,126,0.55) 92%, transparent 92%) !important; }
+#wahlen .begriff.partei-wort, .info-blatt .begriff.partei-wort { background: rgba(46,43,42,0.08) !important; background: color-mix(in srgb, var(--pf) 24%, transparent) !important;
+  box-shadow: none !important; padding: 0 0.18em !important; margin: 0 !important; border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+#wahlen .begriff.partei-wort:hover, .info-blatt .begriff.partei-wort:hover { background: color-mix(in srgb, var(--pf) 32%, transparent) !important; }
+#wahlen .begriff.partei-wort::before, .info-blatt .begriff.partei-wort::before { display: none !important; }
+html.kontrast #wahlen .begriff, html.kontrast .info-blatt .begriff { background: none !important; box-shadow: none !important; text-decoration: underline !important; }
 .wahl-lead .lead-bsp { background: none !important; border-bottom: 2px solid #f0a07e; padding: 0 !important; }
 .begriff.partei-wort { text-decoration: none; background: var(--pf); color: #fff; font: 800 0.8em var(--sans); letter-spacing: 0.02em; padding: 0.12em 0.4em 0.08em; margin: 0 0.05em;
   background-image: var(--raster); background-size: var(--raster-gr); background-blend-mode: multiply; box-shadow: 1px 1.5px 0 rgba(46,43,42,0.35); display: inline-block; line-height: 1.35; vertical-align: 0.06em; transform: rotate(-1deg); }
