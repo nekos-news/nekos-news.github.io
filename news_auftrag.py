@@ -80,7 +80,7 @@ def quellen(seite, mid):
 def mit_emojis(text, emojis):
     """Caption-Fassung: Emojis hinter Satz 1 und hinter den vorletzten Satz (nicht in den gesprochenen Text)."""
     if not emojis: return text
-    saetze = re.split(r'(?<=[.!?])\s+', text.strip())
+    saetze = re.split(r'(?<=[^\d\s][.!?])\s+(?=[A-ZÄÖÜ„"0-9])', text.strip())   # nicht nach „8.“ usw. (ANALYSE 2026-12-02: Emoji stand in „am 8. Dezember“)
     stellen = [0] + ([max(1, len(saetze) - 2)] if len(emojis) > 1 and len(saetze) > 2 else [])
     for e, i in zip(emojis, stellen): saetze[i] = saetze[i] + " " + e
     return " ".join(saetze)
