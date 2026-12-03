@@ -36,6 +36,22 @@ SEITE = "https://nekos-news.pages.dev/archiv/%s#%s"   # Archivseite bleibt fest,
 
 
 
+
+def kuerzbar_zeiten(woerter_datei, stellen, haupt):
+    """Seit 2026-12-02 (Wunsch FILMCRAFT, News 4× hochladen inkl. Kurzfassung): im Entwurf als „kuerzbar“ markierte,
+    schlüssig weglassbare Sätze/Absätze im Haupt-Ton wiederfinden → [{text, von, bis}] (Sekunden in <id>_haupt.mp3)."""
+    n = lambda w: re.sub(r"[^a-zäöüß0-9]", "", w.lower())
+    ws = [(t, n(w)) for t, w in json.load(open(woerter_datei, encoding="utf-8")) if n(w)]
+    raus = []
+    for st in stellen:
+        such = [n(w) for w in st.split() if n(w)]
+        if n(st) not in n(haupt): print("WARNUNG kuerzbar steht nicht wörtlich im Haupttext:", st[:60], flush=True)
+        treffer = [i for i in range(len(ws) - len(such) + 1) if [w for _, w in ws[i:i + len(such)]] == such] if such else []
+        if not treffer: print("WARNUNG kuerzbar nicht im Ton gefunden:", st[:60], flush=True); continue
+        i = treffer[0]; e = i + len(such)
+        raus.append(dict(text=st, von=round(ws[i][0], 2), bis=round(ws[e][0], 2) if e < len(ws) else None))
+    return raus
+
 def mit_herkunft(haupt, herkunft):
     """Herkunftssatz nur einmal (Hinweise FILMCRAFT/ANALYSE 2026-11-28, m1/m3/m10):
     reine Quellensätze im Kern („Das zeigt eine Studie des IW, über die die RP berichtet.“) fliegen raus;
@@ -134,7 +150,9 @@ def main():
                         woerter=p("haupt")[:-4] + ".woerter.json", haupt_text=haupt, haupt_sekunden=round(float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',p('haupt')],capture_output=True,text=True).stdout or 0),1), starts=starts, frage=m.get("frage", ""), seite_url=SEITE % (datum, mid), belegstellen=m.get("belegstellen", []),
                         artikel_url=q[0] if q else "", quellen=q,
                         text_hook=m.get("text_hook", ""), emoji=m.get("emoji", ""), hashtags=m.get("hashtags", []),
-                        caption_text=mit_emojis(haupt, m.get("caption_emojis", []))))
+                        caption_text=mit_emojis(haupt, m.get("caption_emojis", [])),
+                        kuerzbar=kuerzbar_zeiten(p("haupt")[:-4] + ".woerter.json", m.get("kuerzbar", []), haupt),   # bis=None: läuft bis zum Ende
+                        personen_fotos=m.get("personen_fotos", [])))
         if not m.get("text_hook") or not m.get("emoji") or len(m.get("hashtags", [])) < 2: print("WARNUNG", mid, "text_hook/emoji/hashtags fehlen im Entwurf", flush=True)
     ziel = os.path.join(HIER, "daten", "news_auftrag_%s.json" % datum)
     if nur:   # nur eine Meldung ersetzt, Reihenfolge bleibt

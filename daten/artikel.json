@@ -2104,5 +2104,113 @@
   "fakt": "7 europäische Länder wollen eine Initiative aus Jordanien unterstützen, die bis zu 2000 kranke und verletzte Kinder aus dem Gazastreifen ausfliegen und behandeln lassen will. Zusammen wollen sie 15 Millionen Euro geben, und 4 Millionen davon sollen aus Deutschland kommen.",
   "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/asien/europaeische-initiative-kinder-gazastreifen-100.html\">tagesschau</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-02",
+  "id": "m12",
+  "rubrik": "Sprit",
+  "titel": "Das Kabinett beschließt den Spritpreisdeckel, aber laut einer Rechnung bringt er nur 10 bis 15 Euro im Jahr",
+  "fakt": "Das Bundeskabinett hat am 2. Dezember den Spritpreisdeckel beschlossen. Ab Januar soll dann die Markttransparenzstelle beim Bundeskartellamt Höchstpreise für Benzin und Diesel festlegen, und zwar nach einer festen Formel. Laut einer Modellrechnung vom RWI bringt das aber nur etwa 10 bis 15 Euro im Jahr.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundesregierung-einigung-100.html\">ZDFheute</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/spritpreisdeckel-bundeskabinett-entlastungen-100.html\">ZDFheute</a> · <a href=\"https://www.verkehrsrundschau.de/nachrichten/transport-logistik/bundesregierung-beschliesst-verschaerften-spritpreisdeckel-3944444\">VerkehrsRundschau</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Offiziell kein Thema: SPD-Innenminister wollen das AfD-Verbot trotzdem auf den Tisch bringen",
+  "fakt": "Die Innenminister der Länder treffen sich von Mittwoch bis Freitag in Hamburg, und laut taz steht die AfD auf keinem der mehr als 80 Punkte der Tagesordnung. Trotzdem wollen 3 SPD-Innenminister dort über ein mögliches Verbotsverfahren gegen die AfD sprechen.",
+  "quellen_html": "<a href=\"https://taz.de/Vor-der-Innenministerkonferenz/!6234601/\">taz</a> · <a href=\"https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101554512/afd-verbot-spd-innenminister-fordern-pruefung-eines-verbotsverfahrens.html\">t-online</a> · <a href=\"https://www.stuttgarter-zeitung.de/politik/vor-innenministerkonferenz-spd-ressortchefs-fordern-pruefung-von-afd-verbot-79802853.html\">Stuttgarter Zeitung</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m2",
+  "rubrik": "AfD",
+  "titel": "Ein Posten mit 4570 Euro extra? Die AfD soll in Sachsen-Anhalt um CDU-Stimmen werben",
+  "fakt": "Laut dem Medium The Pioneer soll die AfD in Sachsen-Anhalt CDU-Abgeordneten vor der Wahl des Ministerpräsidenten lukrative Posten im Landtagspräsidium in Aussicht gestellt haben. Die Spitze der CDU-Fraktion weist das zurück, und die AfD äußert sich nicht zu Absprachen.",
+  "quellen_html": "<a href=\"https://de.nachrichten.yahoo.com/afd-cdu-%C3%BCberl%C3%A4ufern-ministerpr%C3%A4sidenten-wahl-192000958.html\">Frankfurter Rundschau via Yahoo</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-cdu-dilemma-100.html\">ZDF</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m3",
+  "rubrik": "Gesundheit",
+  "titel": "Zahlen, wenn du ohne Absprache zum nächsten Facharzt gehst? Das bringt der Ärztepräsident ins Spiel",
+  "fakt": "Ärztepräsident Klaus Reinhardt hält eine Zuzahlung für denkbar, wenn Kassenpatienten ohne Absprache zu einem weiteren Facharzt oder Hausarzt gehen. Einführen will er sie aber nicht sofort, und eine Summe nennt er laut den Berichten nicht.",
+  "quellen_html": "<a href=\"https://www.handelsblatt.com/politik/deutschland/gesundheitskosten-aerztepraesident-will-unnoetige-arztbesuche-sanktionieren/100274365.html\">Handelsblatt</a> · <a href=\"https://de.nachrichten.yahoo.com/%C3%A4rztepr%C3%A4sident-fordert-geb%C3%BChr-f%C3%BCr-unn%C3%B6tige-052517361.html\">Frankfurter Rundschau via Yahoo</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m4",
+  "rubrik": "Pflege",
+  "titel": "Bis zu 131 Euro weniger im Monat: Bei Pflegegrad 1 will die Regierung streichen",
+  "fakt": "Nach dem Plan der Bundesregierung sollen Menschen mit Pflegegrad 1 ab 2027 den Entlastungsbetrag von bis zu 131 Euro im Monat verlieren. Pflegende Angehörige haben am 2. Dezember in Düsseldorf dagegen demonstriert, und auch Verbände kritisieren die Pläne.",
+  "quellen_html": "<a href=\"https://sat1nrw.de/beitrag/pflegereform-angehoerige-gehen-in-duesseldorf-auf-die-strasse-261202\">SAT.1 NRW</a> · <a href=\"https://www.cash-online.de/a/streit-um-pflegereform-verbaende-warnen-vor-kuerzung-fuer-pflegegrad-1-732045/\">cash.</a> · <a href=\"https://www.aerzteblatt.de/news/rubriken/politik/fachverbande-warnen-vor-grossen-versorgungslucken-fur-pflegebedurftige-9c880870-f23b-40ca-b839-00d78ffe6a39\">Ärzteblatt</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m5",
+  "rubrik": "Silvester",
+  "titel": "„Kriegsähnliche Zustände“: Die Polizeigewerkschaft will endlich ein Böllerverbot",
+  "fakt": "Die Gewerkschaft der Polizei drängt Bund und Länder zu einem Böllerverbot, zumindest in Großstädten. Laut einer Umfrage in ihrem Auftrag sind 69 Prozent der Erwachsenen in Deutschland für ein bundesweites Verbot von Feuerwerk für Privatleute.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/polizeigewerkschaft-boellerverbot-silvester-umfrage-petition-100.html\">ZDF</a> · <a href=\"https://www.finanznachrichten.de/nachrichten-2026-12/70267751-gdp-fordert-boellerverbot-in-grossstaedten-003.htm\">dts via finanznachrichten</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/innenminister-dobrindt-boellerverbot-feuerwerk-silvester-innenministerkonferenz-100.html\">ZDF zu Dobrindt</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m6",
+  "rubrik": "Sicherheit",
+  "titel": "Polen warnt vor deutschen Weihnachtsmärkten, und Berlin weiß nicht, warum",
+  "fakt": "Das polnische Außenministerium ruft seine Bürger zu besonderer Vorsicht auf deutschen Weihnachtsmärkten auf. Laut Berliner Zeitung können die deutschen Bundesbehörden den Grund dafür nicht erklären, und sie sehen keine konkrete Gefahr.",
+  "quellen_html": "<a href=\"https://www.berliner-zeitung.de/article/polen-warnt-vor-deutschen-weihnachtsmaerkten-und-die-bundesregierung-weiss-nicht-warum-10656089\">Berliner Zeitung</a> · <a href=\"https://taz.de/Ermittlungen-wegen-Anschlag/!6234909/\">taz</a> · <a href=\"https://www.tagesspiegel.de/gesellschaft/dpa-video-im-internet-loste-gefahrdungslage-aus-polizei-nimmt-22-jahrigen-verdachtigen-nach-flucht-in-trier-fest-16346501.html\">Tagesspiegel</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m7",
+  "rubrik": "Jobs",
+  "titel": "4 Milliarden Dollar für ein Werk in den USA, während VW Werke in Deutschland auf den Prüfstand stellt",
+  "fakt": "Audi will in den USA sein erstes eigenes Werk bauen, für rund 4 Milliarden Dollar. Laut Correctiv soll der Aufsichtsrat von Audi am 7. Dezember darüber beraten und der von VW am 10. Dezember entscheiden. Gleichzeitig prüft der VW-Konzern laut Correctiv die Schließung von 4 deutschen Werken.",
+  "quellen_html": "<a href=\"https://correctiv.org/aktuelles/wirtschaft/2026/12/02/trotz-kritik-an-doellner-vw-aufsichtsrat-soll-audi-fabrik-in-den-usa-freigeben/\">Correctiv</a> · <a href=\"https://www.auto-motor-und-sport.de/verkehr/entscheidung-ueber-us-zukunft-audi-soll-kompletten-rueckzug-aus-den-usa-erwaegen/\">auto motor und sport</a> · <a href=\"https://www.zdfheute.de/wirtschaft/unternehmen/audi-usa-trump-doellner-auto-100.html\">ZDF</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m8",
+  "rubrik": "Ukraine",
+  "titel": "30 Meter neben der deutschen Botschaft: Russland greift Kiew an",
+  "fakt": "Bei russischen Angriffen auf Kiew ist am 2. Dezember eine Drohne laut Auswärtigem Amt etwa 30 Meter neben der deutschen Botschaft abgestürzt. Fenster und Fassade sind beschädigt, verletzt wurde dort niemand. In der ganzen Ukraine sind an dem Tag laut Behörden mindestens 19 Menschen gestorben.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html\">ZDF</a> · <a href=\"https://www.handelsblatt.com/politik/international/ukraine-russische-drohne-schlaegt-vor-deutscher-botschaft-in-kiew-ein/100274543.html\">Handelsblatt</a> · <a href=\"https://abc.net.au/news/2026-12-03/multiple-killed-in-russian-strike-on-bus-station-in-ukraine/107454308\">ABC News</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m9",
+  "rubrik": "Israel",
+  "titel": "Ist Netanjahu bald weg? Sein Herausforderer schmiedet eine Koalition",
+  "fakt": "In Israel hat der frühere Armeechef Gadi Eisenkot Koalitionsverträge mit allen Parteien seines Lagers gegen Netanjahu geschlossen. Zusammen haben sie aber nur 48 der 120 Sitze im Parlament, deshalb wäre es wohl eine Minderheitsregierung.",
+  "quellen_html": "<a href=\"https://www.latintimes.com/eisenkot-anti-netanyahu-bloc-coalition-deal-602121\">Latin Times</a> · <a href=\"https://www.aljazeera.com/news/2026/12/1/eisenkot-inks-deal-with-bennett-can-he-form-a-government-now\">Al Jazeera</a> · <a href=\"https://www.rte.ie/news/middle-east/2026/1202/1601429-israel-election/\">RTÉ</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m10",
+  "rubrik": "USA",
+  "titel": "419 zu 4: Selbst Trumps Partei stimmt für mehr Druck bei den Epstein-Akten",
+  "fakt": "Das US-Repräsentantenhaus hat mit 419 zu 4 Stimmen ein zweites Gesetz zu den Epstein-Akten beschlossen. Damit sollen Opfer, Staatsanwälte der Bundesstaaten und Abgeordnete das Justizministerium verklagen können, wenn es Akten zurückhält. Am Tag danach hat auch der Senat ohne Gegenstimme zugestimmt, und jetzt muss nur noch Trump unterschreiben.",
+  "quellen_html": "<a href=\"https://www.nbcnews.com/politics/congress/house-vote-second-epstein-files-bill-thomas-massie-justice-department-rcna612197\">NBC News</a> · <a href=\"https://www.pbs.org/newshour/politics/house-overwhelmingly-passes-bill-to-compel-the-release-of-more-epstein-records\">PBS</a> · <a href=\"https://www.semafor.com/article/12/02/2026/republicans-refuse-to-block-epstein-files-bill-after-white-house-asks\">Semafor</a> · <a href=\"https://www.yahoo.com/news/politics/articles/senate-passes-second-epstein-file-182819482.html\">Courier Journal via Yahoo</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-03",
+  "id": "m11",
+  "rubrik": "Weltraum",
+  "titel": "Gute Nachricht: Die bisher größte Karte unserer Milchstraße ist da",
+  "fakt": "Die europäische Raumfahrtagentur ESA hat am 2. Dezember den 4. Datenkatalog ihrer Mission Gaia veröffentlicht. Mit mehr als 400 Terabyte ist es die bisher größte Datensammlung der Mission, und darin stecken unter anderem Nachweise für 23 bisher unbekannte Schwarze Löcher.",
+  "quellen_html": "<a href=\"https://www.weltderphysik.de/gebiet/universum/nachrichten/2026/gaia-neuer-riesenkatalog-der-milchstrasse\">Welt der Physik</a> · <a href=\"https://de.nachrichten.yahoo.com/esa-mission-gaia-legt-gr%C3%B6%C3%9Ften-112040827.html\">AFP via Yahoo</a>",
+  "krass": 4
  }
 ]
