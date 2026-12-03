@@ -24,11 +24,17 @@ import json, os, re, subprocess, sys, time, hashlib, tempfile
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.expanduser("~/NekoTools/qwen_tts"))
-import zeitung_audio_qwen as Z          # bloecke, aussprache, Cache, Stimme, ffmpeg-Einstellungen
-import soundfile as sf
 sys.path.insert(0, HIER)
-from wortzeiten import woerter
-from zeitung_audio import klartext
+Z = sf = woerter = klartext = None
+
+
+def lade():
+    """Schwere Module (Qwen/torch, Whisper) erst NACH dem Warten laden (Mac-Helfer 2026-12-03: beim Warten 10 GB festgehalten)."""
+    global Z, sf, woerter, klartext
+    import zeitung_audio_qwen as Z          # bloecke, aussprache, Cache, Stimme, ffmpeg-Einstellungen
+    import soundfile as sf
+    from wortzeiten import woerter
+    from zeitung_audio import klartext
 
 
 # SCHLUSS gestrichen 2026-12-01 (Nicolas): kein Verweis auf die Seite am Ende.
@@ -73,12 +79,18 @@ def mit_herkunft(haupt, herkunft):
     return herkunft.strip() + " " + " ".join(rest)
 
 def warte_bis_frei():
-    muster = "zeitung_audio_qwen|vertonen.py|dazn_probe|filmcraft-cli|qemu-system"
+    # Klammer-Trick + Shell-Hüllen ignorieren (ANALYSE 2026-12-03: 7 h gewartet, weil pgrep eine zsh -c-Zeile traf, in der die Wörter nur als Text standen)
+    muster = "[z]eitung_audio_qwen|[v]ertonen.py|[d]azn_probe|[f]ilmcraft-cli|[q]emu-system"
+    start = time.time(); gemeldet = False
     while True:
-        r = subprocess.run(["pgrep", "-f", muster], capture_output=True, text=True).stdout.split()
-        r = [p for p in r if int(p) != os.getpid()]
+        r = subprocess.run(["pgrep", "-fl", muster], capture_output=True, text=True).stdout.splitlines()
+        r = [z for z in r if z.split(" ", 1)[0].isdigit() and int(z.split(" ", 1)[0]) != os.getpid()]
+        r = [z for z in r if not re.match(r"\d+ (/bin/)?(zsh|bash|sh) -c", z)]
         if not r: return
-        print("warte, es läuft noch:", r, flush=True); time.sleep(30)
+        print("warte, es läuft noch:", [z[:160] for z in r], flush=True)
+        if not gemeldet and time.time() - start > 3600:
+            print("WARNUNG: warte schon über 60 Minuten – bitte prüfen, ob der Prozess wirklich läuft", flush=True); gemeldet = True
+        time.sleep(30)
 
 
 def seite_fuer(datum):
@@ -118,8 +130,8 @@ def main():
     datum = sys.argv[1]
     ordner = os.path.join(HIER, "daten", "news", datum)
     entwurf = json.load(open(os.path.join(ordner, "entwurf.json"), encoding="utf-8"))
+    warte_bis_frei(); lade()
     seite = seite_fuer(datum); bl = dict(Z.bloecke(seite))
-    warte_bis_frei()
     stil = os.environ.get("STIL", "probe4"); s = Z.Stimme(stil=stil)
     nur = sys.argv[sys.argv.index("--nur") + 1] if "--nur" in sys.argv else None
     aus = []
