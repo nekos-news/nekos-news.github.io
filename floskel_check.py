@@ -24,6 +24,14 @@ for mid, a in arts:
     for satz in re.split(r"(?<=[.!?])\s+", t):
         for e in ("Euro", "Prozent", "Millionen", "Milliarden", "Menschen", "Jahre", "Jahren"):
             if len(re.findall(r"\b" + e + r"\b", satz)) > 2: fehler.append("%s: „%s“ %d-mal in einem Satz – Einheit nur einmal am Ende („Frankfurt 620, Stuttgart 600 und Köln 595 Euro“): %s …" % (mid, e, len(re.findall(r"\b" + e + r"\b", satz)), satz[:60]))
+    # Dasselbe Wort immer wieder (Nicolas 2026-12-05 zur Pflege-Meldung vom 03.12.: „Pflegegrad, grad, Pflege mega oft in Folge“, gemessen 12-mal „pflege…“).
+    # Wortstamm = erste 6 Buchstaben eines Hauptworts, gezählt in allen Wörtern (auch Zusammensetzungen). Messung 20.11.–03.12.: ab 10 nur ~8 % der Meldungen.
+    tm = klar(re.sub(r'<div class="sicht">.*?</div>|<p class="(einfach|quelle)">.*?</p>|<span class="rubrik">.*?</span>|<b[^>]*>KI-Zusammenfassung</b>', "", a, flags=re.S))
+    klein = [x.lower() for x in re.findall(r"\w+", tm)]
+    for st in sorted(set(x.lower()[:6] for x in re.findall(r"[A-ZÄÖÜ][a-zäöüß]{5,}", tm)) - {"prozen", "millia", "millio"}):
+        n = sum(1 for x in klein if st in x)
+        if n >= 10: fehler.append("%s: „%s…“ %d-mal in einer Meldung – abwechseln (Fürwort, Umschreibung, „die Stufe“, „Betroffene“) oder Sätze zusammenlegen" % (mid, st, n))
+        elif n >= 8: hinweise.append("%s: „%s…“ %d-mal – wenn möglich abwechseln" % (mid, st, n))
     # Gesprochen statt geschrieben (Nicolas 2026-11-28): eingeschobene Nebensätze mitten im Satz, Quellen mitten im Satz, Konjunktiv der indirekten Rede
     REL = r"(?:der|die|das|den|dem|deren|dessen|denen|welche[rsnm]?|wo|weil|obwohl|nachdem|wenn|dass|ob)"
     for satz in re.split(r"(?<=[.!?])\s+", t):

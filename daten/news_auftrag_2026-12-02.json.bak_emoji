@@ -1,0 +1,148 @@
+[
+ {
+  "id": "m1",
+  "datum": "2026-12-02",
+  "favorit": true,
+  "ueberschrift": "Erst gewählt werden, dann noch am selben Tag Minister vereidigen: Siegmund plant schon sein Kabinett",
+  "haupt": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m1_haupt.mp3",
+  "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m1_haupt.woerter.json",
+  "haupt_text": "Laut Funke Medien sieht ein Entwurf der Tagesordnung vor, dass AfD-Kandidat Ulrich Siegmund nach seiner Wahl am 8. Dezember noch am selben Tag seine Ministerinnen und Minister vorstellt und vereidigen lässt. Einen gemeinsamen Gegenkandidaten der anderen Parteien gibt es bisher nicht. Den Entwurf hat der Landtagspräsident am Dienstag verschickt, und der gehört selbst zur AfD. Nach der Wahl und dem Amtseid soll die Sitzung für 120 Minuten unterbrochen werden. Danach stehen die Vorstellung der neuen Landesregierung und gleich ihre Vereidigung auf dem Plan. Für seine Wahl braucht Siegmund in den ersten beiden Wahlgängen 42 Stimmen. Die AfD hat 39 Sitze, und CDU, SPD, Linke und Grüne kommen zusammen ebenfalls auf 39. Das BSW hat 5 Sitze und will sich im dritten Wahlgang enthalten, und dann reicht die einfache Mehrheit. Trotzdem sagt Parteigründerin Sahra Wagenknecht dem stern, sie traut Siegmund nicht zu, eine Landesverwaltung zu führen. Laut tagesschau suchen Linke, SPD, Grüne und CDU gemeinsam eine überparteiliche Person , die gegen Siegmund antritt. Mehrere Namen waren schon im Gespräch, aber bisher gibt es niemanden, auf den sich alle einigen und der auch antreten will. Die Linken-Fraktionschefin will selbst gegen Siegmund antreten, aber sie will verzichten, sobald sich jemand Überparteiliches findet. Die CDU-Fraktion hat noch nicht endgültig entschieden, wie sie sich bei der Wahl verhält.",
+  "haupt_sekunden": 69.4,
+  "starts": [
+   {
+    "text": "Noch nicht gewählt, aber Siegmund will am Wahltag schon Minister vereidigen.",
+    "audio": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m1_start1.mp3",
+    "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m1_start1.woerter.json",
+    "foto": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m1_foto1.jpg",
+    "nachweis": "Foto: MatthiasK2007 / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  ],
+  "frage": "",
+  "seite_url": "https://nekos-news.pages.dev/archiv/2026-12-02#m1",
+  "belegstellen": [
+   "Danach ist als dritter Punkt der Tagesordnung die Vorstellung der Mitglieder der Landesregierung vorgesehen.",
+   "Als Punkt vier folgt dann die Vereidigung."
+  ],
+  "artikel_url": "https://de.nachrichten.yahoo.com/sachsen-anhalt-afd-will-kabinett-171545224.html",
+  "quellen": [
+   "https://de.nachrichten.yahoo.com/sachsen-anhalt-afd-will-kabinett-171545224.html",
+   "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-regierungschef-100.html"
+  ],
+  "text_hook": "Gewählt ist er noch nicht, aber…",
+  "emoji": "🗳️",
+  "hashtags": [
+   "#afd",
+   "#sachsenanhalt"
+  ],
+  "caption_text": "Laut Funke Medien sieht ein Entwurf der Tagesordnung vor, dass AfD-Kandidat Ulrich Siegmund nach seiner Wahl am 8. 😳 Dezember noch am selben Tag seine Ministerinnen und Minister vorstellt und vereidigen lässt. Einen gemeinsamen Gegenkandidaten der anderen Parteien gibt es bisher nicht. Den Entwurf hat der Landtagspräsident am Dienstag verschickt, und der gehört selbst zur AfD. Nach der Wahl und dem Amtseid soll die Sitzung für 120 Minuten unterbrochen werden. Danach stehen die Vorstellung der neuen Landesregierung und gleich ihre Vereidigung auf dem Plan. Für seine Wahl braucht Siegmund in den ersten beiden Wahlgängen 42 Stimmen. Die AfD hat 39 Sitze, und CDU, SPD, Linke und Grüne kommen zusammen ebenfalls auf 39. Das BSW hat 5 Sitze und will sich im dritten Wahlgang enthalten, und dann reicht die einfache Mehrheit. Trotzdem sagt Parteigründerin Sahra Wagenknecht dem stern, sie traut Siegmund nicht zu, eine Landesverwaltung zu führen. Laut tagesschau suchen Linke, SPD, Grüne und CDU gemeinsam eine überparteiliche Person , die gegen Siegmund antritt. Mehrere Namen waren schon im Gespräch, aber bisher gibt es niemanden, auf den sich alle einigen und der auch antreten will. Die Linken-Fraktionschefin will selbst gegen Siegmund antreten, aber sie will verzichten, sobald sich jemand Überparteiliches findet. Die CDU-Fraktion hat noch nicht endgültig entschieden, wie sie sich bei der Wahl verhält."
+ },
+ {
+  "id": "m2",
+  "datum": "2026-12-02",
+  "favorit": true,
+  "ueberschrift": "Milliardäre höher besteuern und Wohnungen zurück in Stadthand: Rückt die SPD nach links?",
+  "haupt": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m2_haupt.mp3",
+  "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m2_haupt.woerter.json",
+  "haupt_text": "Das berichtet die tagesschau. Die SPD hat 111 Thesen für ihr neues Grundsatzprogramm vorgestellt. Darin schlagen die Autoren unter anderem vor, Milliardenvermögen höher zu besteuern, das Vererben großer Betriebsvermögen einzuschränken und mehr Wohnungen und Boden in öffentliche Hand zu holen. Fertig sein soll das Programm erst Ende 2027. Das Papier heißt „Wem gehört die Zukunft?“ und hat 156 Seiten, und mehr als 100 Parteimitglieder haben daran mitgeschrieben. Laut tagesschau lesen sich viele Punkte wie eine Abkehr vom marktliberaleren Kurs des alten Programms von 2007. Auf dem Wohnungsmarkt reicht der freie Markt aus Sicht der Autoren nicht aus. Deshalb sollen Städte wieder mehr Wohnungen besitzen, und auch Grund und Boden soll zum großen Teil öffentliches Eigentum werden. Ein großes Thema ist künstliche Intelligenz. Laut ZDF warnt das Papier vor „Techno-Faschismus“ und vor Tech-Konzernen, die immer mehr Märkte kontrollieren. Ein Satz daraus lautet: „Die extreme Macht von Milliardären zerstört die Demokratie.“ Die SPD will, dass auch Gewinne aus KI-Systemen den Sozialstaat mitbezahlen, denn bisher hängt er vor allem an Steuern und Abgaben auf Arbeit. Und sie will eine einheitliche Krankenversicherung ohne Trennung in gesetzlich und privat. Der Generalsekretär betont, dass die Thesen noch nicht das neue Programm sind. Sie sollen erst mal eine Debatte in der Partei anstoßen. Auf die Politik der Koalition mit der Union geht das Papier laut ZDF so gut wie gar nicht ein. Im Mai 2027 sollen weitere Leitlinien kommen, und schon Anfang 2027 wählt die SPD ihre Parteispitze neu. Nachlesen kannst du das bei tagesschau und ZDF.",
+  "haupt_sekunden": 82.3,
+  "starts": [
+   {
+    "text": "Milliardäre höher besteuern? Genau das steht jetzt in einem SPD-Papier.",
+    "audio": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m2_start1.mp3",
+    "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m2_start1.woerter.json",
+    "foto": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m2_foto1.jpg",
+    "nachweis": "Foto: unbekannt / Wikimedia Commons, CC0"
+   }
+  ],
+  "frage": "",
+  "seite_url": "https://nekos-news.pages.dev/archiv/2026-12-02#m2",
+  "belegstellen": [
+   "Zu dieser neuen Ausrichtung könnte gehören, dass die Vererbung großer Betriebsvermögen eingeschränkt, Milliardenvermögen höher besteuert sowie strengere Lobby- und Parteienfinanzierungsgesetze erlassen werden sollen.",
+   "Auch Grund und Boden sollen zum großen Teil in öffentliches Eigentum überführt werden."
+  ],
+  "artikel_url": "https://www.tagesschau.de/inland/spd-111-thesen-100.html",
+  "quellen": [
+   "https://www.tagesschau.de/inland/spd-111-thesen-100.html",
+   "https://www.zdfheute.de/politik/deutschland/vorstellung-thesenpapier-spd-grundsatzprogramm-100.html"
+  ],
+  "text_hook": "Ist das wirklich die SPD?",
+  "emoji": "💸",
+  "hashtags": [
+   "#spd",
+   "#vermögenssteuer"
+  ],
+  "caption_text": "Das berichtet die tagesschau. 🤔 Die SPD hat 111 Thesen für ihr neues Grundsatzprogramm vorgestellt. Darin schlagen die Autoren unter anderem vor, Milliardenvermögen höher zu besteuern, das Vererben großer Betriebsvermögen einzuschränken und mehr Wohnungen und Boden in öffentliche Hand zu holen. Fertig sein soll das Programm erst Ende 2027. Das Papier heißt „Wem gehört die Zukunft?“ und hat 156 Seiten, und mehr als 100 Parteimitglieder haben daran mitgeschrieben. Laut tagesschau lesen sich viele Punkte wie eine Abkehr vom marktliberaleren Kurs des alten Programms von 2007. Auf dem Wohnungsmarkt reicht der freie Markt aus Sicht der Autoren nicht aus. Deshalb sollen Städte wieder mehr Wohnungen besitzen, und auch Grund und Boden soll zum großen Teil öffentliches Eigentum werden. Ein großes Thema ist künstliche Intelligenz. Laut ZDF warnt das Papier vor „Techno-Faschismus“ und vor Tech-Konzernen, die immer mehr Märkte kontrollieren. Ein Satz daraus lautet: „Die extreme Macht von Milliardären zerstört die Demokratie.“ Die SPD will, dass auch Gewinne aus KI-Systemen den Sozialstaat mitbezahlen, denn bisher hängt er vor allem an Steuern und Abgaben auf Arbeit. Und sie will eine einheitliche Krankenversicherung ohne Trennung in gesetzlich und privat. Der Generalsekretär betont, dass die Thesen noch nicht das neue Programm sind. Sie sollen erst mal eine Debatte in der Partei anstoßen. Auf die Politik der Koalition mit der Union geht das Papier laut ZDF so gut wie gar nicht ein. Im Mai 2027 sollen weitere Leitlinien kommen, und schon Anfang 2027 wählt die SPD ihre Parteispitze neu. Nachlesen kannst du das bei tagesschau und ZDF."
+ },
+ {
+  "id": "m4",
+  "datum": "2026-12-02",
+  "favorit": true,
+  "ueberschrift": "Schlechte Zeiten für den ersten Job: 29 Prozent der Personaler stellen keine Einsteiger ein",
+  "haupt": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m4_haupt.mp3",
+  "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m4_haupt.woerter.json",
+  "haupt_text": "Laut einer Umfrage vom ifo-Institut und der Jobplattform Stepstone stellen 29 Prozent der Personalverantwortlichen in Deutschland gerade keine Berufseinsteiger ein. KI nennen nur 4 Prozent von ihnen als Grund, viel häufiger fehlt der Bedarf, oder die Firmen sparen Kosten. Das ifo und Stepstone haben dafür vom 24. September bis 13. Oktober rund 1200 Personalverantwortliche und rund 7700 Jobsuchende und Beschäftigte befragt. Als Berufseinsteiger zählen dabei Leute mit höchstens 4 Jahren Berufserfahrung. Wenn Personaler gerade keine Einsteiger suchen, nennen sie am häufigsten fehlenden Personalbedarf, und zwar zu 38 Prozent. Danach kommen Kostendruck und der Wunsch nach erfahrenen Leuten mit jeweils 26 Prozent. Jeder Fünfte weiß nicht, wie viel Personal er künftig braucht, und 13 Prozent ist die Einarbeitung zu aufwendig. Interessant dabei: Die Personaler glauben, dass KI schon heute im Schnitt ein Drittel der Aufgaben von Einsteigern übernehmen könnte. Als Grund für weniger Einstiegsjobs nennen sie die Technik trotzdem kaum. Eine Ökonomin vom ifo sagt deshalb, die Probleme beim Berufseinstieg lassen sich nicht allein durch KI erklären. Bei den Berufseinsteigern selbst ist die Angst trotzdem groß, denn 46 Prozent fürchten, dass KI oder Automatisierung sie überflüssig macht. Am meisten sorgen sich Menschen aus Marketing, Kommunikation und Werbung. Danach kommen Verwaltung und Sekretariat und dann Finanzen und Versicherungen. Deutlich kleiner ist die Sorge im Handwerk und in der Pflege, und auch in Bildung und sozialen Berufen. Alles Weitere liest du bei tagesschau.",
+  "haupt_sekunden": 80.7,
+  "starts": [
+   {
+    "text": "Fast jeder dritte Personaler stellt gerade keine Berufseinsteiger ein.",
+    "audio": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m4_start1.mp3",
+    "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m4_start1.woerter.json",
+    "foto": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m4_foto1.jpg",
+    "nachweis": "Foto: Amtec Photos / Wikimedia Commons, CC BY-SA 2.0"
+   }
+  ],
+  "frage": "",
+  "seite_url": "https://nekos-news.pages.dev/archiv/2026-12-02#m4",
+  "belegstellen": [
+   "Konkret gaben 29 Prozent an, derzeit keine Berufseinsteiger einzustellen.",
+   "46 Prozent äußern die Angst, durch KI oder Automatisierung überflüssig zu werden."
+  ],
+  "artikel_url": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
+  "quellen": [
+   "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html"
+  ],
+  "text_hook": "Dein erster Job wird gerade schwerer",
+  "emoji": "💼",
+  "hashtags": [
+   "#berufseinstieg",
+   "#jobsuche"
+  ],
+  "caption_text": "Laut einer Umfrage vom ifo-Institut und der Jobplattform Stepstone stellen 29 Prozent der Personalverantwortlichen in Deutschland gerade keine Berufseinsteiger ein. 😬 KI nennen nur 4 Prozent von ihnen als Grund, viel häufiger fehlt der Bedarf, oder die Firmen sparen Kosten. Das ifo und Stepstone haben dafür vom 24. September bis 13. Oktober rund 1200 Personalverantwortliche und rund 7700 Jobsuchende und Beschäftigte befragt. Als Berufseinsteiger zählen dabei Leute mit höchstens 4 Jahren Berufserfahrung. Wenn Personaler gerade keine Einsteiger suchen, nennen sie am häufigsten fehlenden Personalbedarf, und zwar zu 38 Prozent. Danach kommen Kostendruck und der Wunsch nach erfahrenen Leuten mit jeweils 26 Prozent. Jeder Fünfte weiß nicht, wie viel Personal er künftig braucht, und 13 Prozent ist die Einarbeitung zu aufwendig. Interessant dabei: Die Personaler glauben, dass KI schon heute im Schnitt ein Drittel der Aufgaben von Einsteigern übernehmen könnte. Als Grund für weniger Einstiegsjobs nennen sie die Technik trotzdem kaum. Eine Ökonomin vom ifo sagt deshalb, die Probleme beim Berufseinstieg lassen sich nicht allein durch KI erklären. Bei den Berufseinsteigern selbst ist die Angst trotzdem groß, denn 46 Prozent fürchten, dass KI oder Automatisierung sie überflüssig macht. Am meisten sorgen sich Menschen aus Marketing, Kommunikation und Werbung. Danach kommen Verwaltung und Sekretariat und dann Finanzen und Versicherungen. Deutlich kleiner ist die Sorge im Handwerk und in der Pflege, und auch in Bildung und sozialen Berufen. Alles Weitere liest du bei tagesschau."
+ },
+ {
+  "id": "m5",
+  "datum": "2026-12-02",
+  "favorit": true,
+  "ueberschrift": "Die Ärztin aus der Werbung? Gibt es gar nicht, ihr Foto kommt von einer KI",
+  "haupt": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m5_haupt.mp3",
+  "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m5_haupt.woerter.json",
+  "haupt_text": "Laut einer Recherche vom NDR und Partnern aus mehreren Ländern werben Firmen aus Litauen mit erfundenen Ärztinnen und Forschern für Gesundheitsprodukte. Mindestens 90 Facebook-Seiten von Fantasie-Personen und 5 angebliche Gesundheitsmagazine haben zusammen Hunderttausende Anzeigen geschaltet, und die Fotos sind KI-generiert. Die Anzeigen liefen monatelang auf Instagram und Facebook und auch bei Google. Eine angebliche Neurowissenschaftlerin hat seit April 2026 mehr als 20.000 Anzeigen geschaltet, unter anderem für eine Klangtherapie-App. Laut Werbung soll die App bei Alkoholsucht, Schlafproblemen und Angst helfen. Als Beleg dienen Texte auf Seiten, die wie Gesundheitsmagazine aussehen, und die Autorin dort ist dieselbe erfundene Person mit einem KI-Foto. Nicht alle Namen auf diesen Seiten sind erfunden. Laut NDR sagen 2 Ärzte aus den USA, dass ihre Namen ohne Erlaubnis benutzt wurden. Ein weiterer Arzt hat einen Vertrag, und er sagt, er liest die Texte nur Korrektur. Ein Werbetext beruft sich außerdem auf Studien, aber die belegen die versprochene Wirkung laut der Recherche nicht. Mehrere der Firmen distanzieren sich laut NDR von der Werbung, und nach eigenen Angaben haben sie die Verträge mit externen Marketing-Partnern gekündigt. Die Facebook-Seiten der Fake-Ärzte sind inzwischen gelöscht. Der Weltärztebund nennt das unethisch und gefährlich, weil Menschen Ärztinnen und Ärzten vertrauen. Ein Rechtsprofessor aus Hamburg verweist auf das Heilmittelwerbegesetz, denn Werbung gegen Suchtkrankheiten ist für die breite Öffentlichkeit grundsätzlich verboten , außer beim Rauchen. Wenn dir also ein Arzt im Feed ein Wundermittel verspricht, lohnt sich ein zweiter Blick. Den Originalartikel findest du bei NDR / tagesschau.",
+  "haupt_sekunden": 88.9,
+  "starts": [
+   {
+    "text": "Diese Ärztin hat im Netz für Gesundheitsprodukte geworben, aber sie existiert gar nicht.",
+    "audio": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m5_start1.mp3",
+    "woerter": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m5_start1.woerter.json",
+    "foto": "/Users/nicolasumbach/Morgenzeitung/daten/news/2026-12-02/m5_foto1.jpg",
+    "nachweis": "Foto: Santeri Viinamäki / Wikimedia Commons, CC BY-SA 4.0"
+   }
+  ],
+  "frage": "",
+  "seite_url": "https://nekos-news.pages.dev/archiv/2026-12-02#m5",
+  "belegstellen": [
+   "Mindestens 90 Facebook-Seiten fiktiver Personen und fünf Websites angeblicher Gesundheitsmagazine sind an der Werbekampagne beteiligt.",
+   "Ihr Foto: KI-generiert."
+  ],
+  "artikel_url": "https://www.tagesschau.de/investigativ/ndr/fake-aerzte-100.html",
+  "quellen": [
+   "https://www.tagesschau.de/investigativ/ndr/fake-aerzte-100.html"
+  ],
+  "text_hook": "Diese Ärztin gibt es gar nicht",
+  "emoji": "🩺",
+  "hashtags": [
+   "#fakeärzte",
+   "#kifake"
+  ],
+  "caption_text": "Laut einer Recherche vom NDR und Partnern aus mehreren Ländern werben Firmen aus Litauen mit erfundenen Ärztinnen und Forschern für Gesundheitsprodukte. 🤖 Mindestens 90 Facebook-Seiten von Fantasie-Personen und 5 angebliche Gesundheitsmagazine haben zusammen Hunderttausende Anzeigen geschaltet, und die Fotos sind KI-generiert. Die Anzeigen liefen monatelang auf Instagram und Facebook und auch bei Google. Eine angebliche Neurowissenschaftlerin hat seit April 2026 mehr als 20.000 Anzeigen geschaltet, unter anderem für eine Klangtherapie-App. Laut Werbung soll die App bei Alkoholsucht, Schlafproblemen und Angst helfen. Als Beleg dienen Texte auf Seiten, die wie Gesundheitsmagazine aussehen, und die Autorin dort ist dieselbe erfundene Person mit einem KI-Foto. Nicht alle Namen auf diesen Seiten sind erfunden. Laut NDR sagen 2 Ärzte aus den USA, dass ihre Namen ohne Erlaubnis benutzt wurden. Ein weiterer Arzt hat einen Vertrag, und er sagt, er liest die Texte nur Korrektur. Ein Werbetext beruft sich außerdem auf Studien, aber die belegen die versprochene Wirkung laut der Recherche nicht. Mehrere der Firmen distanzieren sich laut NDR von der Werbung, und nach eigenen Angaben haben sie die Verträge mit externen Marketing-Partnern gekündigt. Die Facebook-Seiten der Fake-Ärzte sind inzwischen gelöscht. Der Weltärztebund nennt das unethisch und gefährlich, weil Menschen Ärztinnen und Ärzten vertrauen. Ein Rechtsprofessor aus Hamburg verweist auf das Heilmittelwerbegesetz, denn Werbung gegen Suchtkrankheiten ist für die breite Öffentlichkeit grundsätzlich verboten , außer beim Rauchen. Wenn dir also ein Arzt im Feed ein Wundermittel verspricht, lohnt sich ein zweiter Blick. Den Originalartikel findest du bei NDR / tagesschau."
+ }
+]
