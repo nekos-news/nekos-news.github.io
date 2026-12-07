@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-07",
  "bundestag": {
   "wahl_datum": "2025-02-23",
   "sitze_gesamt": 630,
@@ -879,10 +879,10 @@
     ],
     "ministerpraesident": "Sven Schulze",
     "partei_mp": "CDU",
-    "status": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. BSW (5) will sich enthalten, CDU erwägt, den Saal zu verlassen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD).",
+    "status": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. Kandidaten: Siegmund (AfD), Petra Grimm-Benne (SPD, unterstützt von SPD und Grünen), Eva von Angern (Linke); die CDU will laut dpa (06.12.) Innenministerin Tamara Zieschang aufstellen, offiziell noch nicht bestätigt. Neuer CDU-Landesvorsitzender seit 05.12.2026: Sepp Müller. BSW (5) will sich enthalten. Eilantrag der Grünen zur Nein-Option auf dem Stimmzettel beim Landesverfassungsgericht, Entscheidung offen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD).",
     "titel": "Ministerpräsident",
     "laeuft": true,
-    "hinweis": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. BSW (5) will sich enthalten, CDU erwägt, den Saal zu verlassen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD)."
+    "hinweis": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. Kandidaten: Siegmund (AfD), Petra Grimm-Benne (SPD, unterstützt von SPD und Grünen), Eva von Angern (Linke); die CDU will laut dpa (06.12.) Innenministerin Tamara Zieschang aufstellen, offiziell noch nicht bestätigt. Neuer CDU-Landesvorsitzender seit 05.12.2026: Sepp Müller. BSW (5) will sich enthalten. Eilantrag der Grünen zur Nein-Option auf dem Stimmzettel beim Landesverfassungsgericht, Entscheidung offen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD)."
    },
    "naechste_wahl": "Herbst 2031",
    "quellen": [
@@ -891,7 +891,8 @@
     "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-siegmund-100.html",
     "https://www.lto.de/recht/nachrichten/n/landtagswahl-sachsen-anhalt-ueberblick",
     "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
-    "https://www.wahlrecht.de/termine.htm"
+    "https://www.wahlrecht.de/termine.htm",
+    "https://www.tagesspiegel.de/politik/ministerprasidentenwahl-in-sachsen-anhalt-cdu-will-tamara-zieschang-als-kandidatin-aufstellen-16375030.html"
    ],
    "hinweis": "AfD mit 43,8 % stärkste Kraft, absolute Mehrheit (42 Sitze) um drei Sitze verpasst. Wahlbeteiligung 77,8 % (endgültig). Nicht im Landtag: FDP 2,6 %."
   },
