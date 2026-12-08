@@ -1,18 +1,28 @@
 [
  {
-  "fehlt": true,
+  "funde": [],
+  "woerter": 111,
   "bid": "kurz",
   "teil": 0
  },
  {
   "funde": [],
-  "woerter": 43,
+  "woerter": 59,
   "bid": "m1",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 231,
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „ein.“"
+   ],
+   [
+    "pause",
+    "0.45 s nach „Laut“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 250,
   "bid": "m1",
   "teil": 1
  },

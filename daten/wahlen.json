@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-07",
+ "stand": "2026-12-08",
  "bundestag": {
   "wahl_datum": "2025-02-23",
   "sitze_gesamt": 630,
@@ -873,19 +873,19 @@
    "staerkste_partei": "AfD",
    "regierung": {
     "koalition": [
-     "CDU",
-     "SPD",
-     "FDP"
+     "AfD"
     ],
-    "ministerpraesident": "Sven Schulze",
-    "partei_mp": "CDU",
-    "status": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. Kandidaten: Siegmund (AfD), Petra Grimm-Benne (SPD, unterstützt von SPD und Grünen), Eva von Angern (Linke); die CDU will laut dpa (06.12.) Innenministerin Tamara Zieschang aufstellen, offiziell noch nicht bestätigt. Neuer CDU-Landesvorsitzender seit 05.12.2026: Sepp Müller. BSW (5) will sich enthalten. Eilantrag der Grünen zur Nein-Option auf dem Stimmzettel beim Landesverfassungsgericht, Entscheidung offen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD).",
+    "ministerpraesident": "Ulrich Siegmund",
+    "partei_mp": "AfD",
+    "status": "Ulrich Siegmund (AfD) am 08.12.2026 im 2. Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt (nötig: 42; AfD hat 39 Sitze), Amtseid noch in der Sitzung abgelegt. 1. Wahlgang: Siegmund 41, Zieschang (CDU) 26, von Angern (Linke) 10, 6 Enthaltungen. 2. Wahlgang laut ZDF: Zieschang 25, von Angern 9, 5 Enthaltungen. Geheime Wahl, Herkunft der Zusatzstimmen unklar. Erster AfD-Regierungschef in Deutschland. Kabinett noch nicht benannt, keine Koalition vereinbart. Landtagspräsident ist Tobias Rausch (AfD).",
     "titel": "Ministerpräsident",
-    "laeuft": true,
-    "hinweis": "Regierungsbildung läuft: Schulze (CDU, seit 28.01.2026 MP) mit bisheriger CDU-SPD-FDP-Regierung weiter im Amt, bis ein Nachfolger gewählt ist. MP-Wahl im Landtag am 08.12.2026 (Sondersitzung, ursprünglich 15.12.) angesetzt; AfD-Kandidat Ulrich Siegmund. Im 1./2. Wahlgang sind 42 Stimmen nötig (AfD hat 39); im letzten Wahlgang reicht die Mehrheit der abgegebenen Stimmen. Kandidaten: Siegmund (AfD), Petra Grimm-Benne (SPD, unterstützt von SPD und Grünen), Eva von Angern (Linke); die CDU will laut dpa (06.12.) Innenministerin Tamara Zieschang aufstellen, offiziell noch nicht bestätigt. Neuer CDU-Landesvorsitzender seit 05.12.2026: Sepp Müller. BSW (5) will sich enthalten. Eilantrag der Grünen zur Nein-Option auf dem Stimmzettel beim Landesverfassungsgericht, Entscheidung offen. Keine Koalition oder Tolerierung vereinbart. Landtagspräsident ist Tobias Rausch (AfD)."
+    "laeuft": false,
+    "hinweis": "Ulrich Siegmund (AfD) am 08.12.2026 im 2. Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt (nötig: 42; AfD hat 39 Sitze), Amtseid noch in der Sitzung abgelegt. 1. Wahlgang: Siegmund 41, Zieschang (CDU) 26, von Angern (Linke) 10, 6 Enthaltungen. 2. Wahlgang laut ZDF: Zieschang 25, von Angern 9, 5 Enthaltungen. Geheime Wahl, Herkunft der Zusatzstimmen unklar. Erster AfD-Regierungschef in Deutschland. Kabinett noch nicht benannt, keine Koalition vereinbart. Landtagspräsident ist Tobias Rausch (AfD)."
    },
    "naechste_wahl": "Herbst 2031",
    "quellen": [
+    "https://www.landtag.sachsen-anhalt.de/artikel/ulrich-siegmund-afd-ist-ministerpraesident",
+    "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html",
     "https://bundeswahlleiterin.de/service/landtagswahlen/land-15.html",
     "https://www.t-online.de/nachrichten/deutschland/id_101538350/sachsen-anhalt-so-will-ulrich-siegmund-ministerpraesident-werden.html",
     "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-siegmund-100.html",
@@ -1199,7 +1199,7 @@
  ],
  "offen": [
   "Bundestag Sonstige-Anteil nicht aus Quelle übernommen (Pressemitteilung lieferte einen unplausiblen Wert); rechnerisch ca. 4,3 %.",
-  "Sachsen-Anhalt: Ergebnis der MP-Wahl am 08.12.2026 steht noch aus; Stand der Sondierungen Siegmunds unklar. Bundeswahlleiterin-Seite kennzeichnet das Ergebnis nicht ausdrücklich als 'endgültig' (Wahlbeteiligung laut Bericht endgültig 77,8 %).",
+  "Sachsen-Anhalt: Siegmund (AfD) am 08.12.2026 gewählt; Kabinett und Regierungsform (Minderheitsregierung?) noch offen. Bundeswahlleiterin-Seite kennzeichnet das Landtagswahlergebnis nicht ausdrücklich als endgültig.",
   "Mecklenburg-Vorpommern: Prozentwerte von der Bundeswahlleiterin; Feststellung des endgültigen Ergebnisses nicht separat geprüft.",
   "Berlin: Koalitionsvertrag Linke-Grüne-SPD und Wahl von Elif Eralp noch offen (angepeilt Anfang 2027); Endgültigkeit des Ergebnisses nicht separat geprüft.",
   "Thüringen und Brandenburg: aktuelle Fraktionsstärken nach BSW-Austritten nicht einzeln geprüft; Sitze im JSON = Wahlergebnis.",
