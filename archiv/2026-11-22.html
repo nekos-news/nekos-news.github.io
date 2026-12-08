@@ -2240,7 +2240,7 @@ function mzVideoZeit(code, i) {
 (function () { var p = location.pathname, w = document.querySelector('.wrap[data-datum]'), heute = new Date(), d = w && w.getAttribute('data-datum');
   var iso = heute.getFullYear() + '-' + ('0' + (heute.getMonth() + 1)).slice(-2) + '-' + ('0' + heute.getDate()).slice(-2);
   /* kürzer, damit der Knopf am Handy einzeilig bleibt (Wunsch Nicolas 2026-12-08: „komisch zweizeilig“) */
-  window.mzAllesText = /woche/.test(p) ? 'Ganze Woche anhören' : /monat/.test(p) ? 'Ganzen Monat anhören' : /jahr/.test(p) ? 'Ganzes Jahr anhören'
+  window.mzAllesText = /woche/.test(p) ? 'Ganze Woche anhören' : /monat/.test(p) ? 'Highlights anhören' : /jahr/.test(p) ? 'Highlights anhören'   /* Monat/Jahr sind nur Highlights (Nicolas 2026-12-08) */
     : d && d !== iso ? 'Ausgabe ' + +d.slice(8) + '.' + +d.slice(5, 7) + '. anhören' : 'Alle Artikel anhören';
   var b = document.getElementById('btn-lesen'); if (b) b.textContent = '\u25B6\uFE0E ' + window.mzAllesText; })();
 /* Vorlesen mit Nekos KI-Stimme: audio/<datum>/<id>.mp3, erzeugt jeden Morgen. Fehlt eine Datei, gibt es keinen Knopf. */
