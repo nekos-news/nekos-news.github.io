@@ -1,11 +1,6 @@
 [
  {
-  "funde": [
-   [
-    "geräusch",
-    "in der Pause nach „Dezember.“"
-   ]
-  ],
+  "funde": [],
   "woerter": 110,
   "bid": "kurz",
   "teil": 0
@@ -55,14 +50,6 @@
  {
   "funde": [
    [
-    "geräusch",
-    "in der Pause nach „weitergeben.“"
-   ],
-   [
-    "geräusch",
-    "in der Pause nach „Cyber-Einheiten.“"
-   ],
-   [
     "pause",
     "0.45 s nach „Alles“ (mitten im Satz)"
    ]
@@ -90,7 +77,13 @@
   "teil": 0
  },
  {
-  "fehlt": true,
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Als“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 160,
   "bid": "m6",
   "teil": 1
  },
@@ -118,12 +111,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "geräusch",
-    "in der Pause nach „warten.“"
-   ]
-  ],
+  "funde": [],
   "woerter": 174,
   "bid": "m8",
   "teil": 1
