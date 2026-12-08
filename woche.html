@@ -2233,10 +2233,12 @@ function mzVideoZeit(code, i) {
   function abbruch() { var x = liste[pos], t = player.currentTime, d = player.duration; if (!x) return;
     if (!versuch) { versuch = 1; startZeit = Date.now(); player.src = x.url + '?r=' + Date.now(); player.play().catch(function () {}); return; }
     ende(); status.textContent = 'Die Aufnahme bricht ab (' + x.el.id + ', ' + (t || 0).toFixed(1) + ' von ' + (d || 0).toFixed(1) + ' Sek.). Bitte noch mal antippen.'; }
-  function spiele(i, bis) {
+  function spiele(i, bis, abEnde) {
     pos = i; introBis = bis || 0; var x = liste[i]; if (!x) { ende(); return; }
     clearTimeout(dingUhr); schluss.pause(); versuch = 0; player.muted = false;
-    if (x.el.id !== 'kurz' && !root.classList.contains('ruhig')) {
+    /* „10 s zurück“ am Anfang einer Meldung: in die letzten Sekunden der vorigen (Wunsch Nicolas 2026-12-08: letzten Satz nochmal hören) */
+    if (abEnde) { stimme(); player.addEventListener('loadedmetadata', function () { if (pos === i && isFinite(player.duration)) player.currentTime = Math.max(0, player.duration - abEnde); }, { once: true }); }
+    else if (x.el.id !== 'kurz' && !root.classList.contains('ruhig')) {
       /* Klang und Stimme nacheinander im selben Player (2026-11-24): vorher lief die Stimme stumm an, wurde angehalten und zurückgespult;
          auf dem iPhone von Nicolas sprangen die Meldungen damit alle durch. Die Uhr ist nur die Reserve, falls der Klang hängt. */
       dingt = true; player.src = '/audio/jingle-artikel.mp3'; player.play().catch(function () {});
@@ -2295,13 +2297,19 @@ function mzVideoZeit(code, i) {
       /* 10 Sekunden zurück (Wunsch Nicolas 2026-11-08); läuft die Meldung noch nicht, startet sie */
       var z10 = document.createElement('button'); z10.type = 'button'; z10.className = 'zurueck10'; z10.setAttribute('aria-label', '10 Sekunden zurück');
       z10.innerHTML = '<svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3.6A8.4 8.4 0 1 1 4.7 7.8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14.6 0.9 9.6 3.6 14.6 6.3z" fill="currentColor"/><text x="12" y="14.6" text-anchor="middle" font-family="Libre Franklin, Arial, sans-serif" font-weight="800" font-size="7.2" fill="currentColor">10</text></svg>';
-      z10.addEventListener('click', function (e) { e.stopPropagation(); if (pos === i) { player.currentTime = Math.max(0, player.currentTime - 10); if (player.paused) { player.play(); knoepfe(i); } } else x.knopf.click(); });
+      z10.addEventListener('click', function (e) { e.stopPropagation(); if (pos === i) { if (player.currentTime < 10 && !dingt && i > 0) { entsperren(); spiele(i - 1, 0, 10 - player.currentTime); return; } player.currentTime = Math.max(0, player.currentTime - 10); if (player.paused) { player.play(); knoepfe(i); } } else x.knopf.click(); });
       /* Handgeschnittener Rand wie beim Play-Knopf (Wunsch Nicolas 2026-11-08) */
       var zh = document.createElement('span'); zh.className = 'huelle'; zh.appendChild(z10);
       var zp = [], zn = 15 + (i % 2) * 2; for (var zk = 0; zk < zn; zk++) { var zw = zk / zn * Math.PI * 2, zr = 50 - ((Math.sin((i + 7) * 12.9898 + zk * 78.233) * 43758.5453) % 1 + 1) % 1 * 6;
         zp.push((50 + zr * Math.cos(zw)).toFixed(1) + '% ' + (50 + zr * Math.sin(zw)).toFixed(1) + '%'); }
       z10.style.setProperty('clip-path', 'polygon(' + zp.join(',') + ')', 'important');
       d.querySelector('.huelle').insertAdjacentElement('afterend', zh);
+      /* 10 Sekunden vor (Wunsch Nicolas 2026-12-08) */
+      var v10 = document.createElement('button'); v10.type = 'button'; v10.className = 'zurueck10 vor10'; v10.setAttribute('aria-label', '10 Sekunden vor');
+      v10.innerHTML = z10.innerHTML.replace(/<path /g, '<path transform="translate(24 0) scale(-1 1)" ');
+      v10.addEventListener('click', function (e) { e.stopPropagation(); if (pos === i && !dingt) { var d2 = player.duration; if (isFinite(d2) && player.currentTime + 10 >= d2 - 0.3) { springe(i + 1); return; } player.currentTime = player.currentTime + 10; if (player.paused) { player.play(); knoepfe(i); } } else if (pos !== i) x.knopf.click(); });
+      var vh = document.createElement('span'); vh.className = 'huelle'; vh.appendChild(v10); v10.style.setProperty('clip-path', z10.style.getPropertyValue('clip-path'), 'important');
+      zh.insertAdjacentElement('afterend', vh);
     });
   });
   // Unten zeigt immer, was gerade läuft: Pause, solange irgendetwas abgespielt wird
@@ -2317,6 +2325,7 @@ function mzVideoZeit(code, i) {
   zurueckBtn.addEventListener('click', function () { springe(pos - 1); });
   /* Sperrbildschirm / Kopfhörer: dieselben Sprünge */
   try { navigator.mediaSession.setActionHandler('nexttrack', function () { springe(pos + 1); }); navigator.mediaSession.setActionHandler('previoustrack', function () { springe(pos - 1); }); } catch (e) {}
+  try { navigator.mediaSession.setActionHandler('seekforward', function () { if (pos >= 0 && !dingt) player.currentTime = Math.min((player.duration || 1e9) - 0.3, player.currentTime + 10); }); navigator.mediaSession.setActionHandler('seekbackward', function () { if (pos >= 0 && !dingt) player.currentTime = Math.max(0, player.currentTime - 10); }); } catch (e) {}
   btn.addEventListener('click', function () {
     entsperren(); if (pos >= 0 && stopDing()) return;
     if (pos >= 0 && !player.paused) { player.pause(); klick(tonPause); knoepfe(-1); return; }
