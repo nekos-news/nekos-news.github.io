@@ -1364,6 +1364,7 @@ html.kontrast details.mehr summary { background: #000 !important; color: #fff !i
 /* längerer Knopftext („Alle heutigen Artikel abspielen“) bricht auf schmalen Handys zweizeilig um statt überzustehen */
 .leiste { width: max-content; max-width: calc(100vw - 2rem); }   /* fest bei left:50% schrumpfte die Leiste auf die halbe Breite */
 #btn-lesen:not(.symbol) { white-space: normal !important; width: auto !important; flex: 0 1 auto !important; min-width: 0 !important; max-width: min(19rem, calc(100vw - 6.5rem)) !important; font-size: 0.8rem !important; line-height: 1.15 !important; text-align: left; padding-block: 0.5rem 0.45rem !important; }
+@media (max-width: 360px) { #btn-lesen:not(.symbol) { font-size: 0.72rem !important; letter-spacing: 0.02em !important; } }   /* auch auf kleinen Handys einzeilig (Nicolas 2026-12-08) */
 /* Lese-Ansicht offen: die Meldungen der Seite dahinter ausblenden, damit oben nichts durchscheint (2026-11-28) */
 body:has(.bogen-grund:not([hidden])) .w-folie > article:not(.bogen) { visibility: hidden; }
 /* Neko-Karte neu (Wunsch Nicolas 2026-11-29): ohne Berufs-Zettel, Foto groß in der Mitte, Gruß-Streifen überlappt das Foto */
@@ -2247,8 +2248,9 @@ function mzVideoZeit(code, i) {
 /* Knopftext je Seite statt „Alles anhören“ (Wunsch Nicolas 2026-11-28) */
 (function () { var p = location.pathname, w = document.querySelector('.wrap[data-datum]'), heute = new Date(), d = w && w.getAttribute('data-datum');
   var iso = heute.getFullYear() + '-' + ('0' + (heute.getMonth() + 1)).slice(-2) + '-' + ('0' + heute.getDate()).slice(-2);
-  window.mzAllesText = /woche/.test(p) ? 'Ganze Woche abspielen' : /monat/.test(p) ? 'Ganzen Monat abspielen' : /jahr/.test(p) ? 'Ganzes Jahr abspielen'
-    : d && d !== iso ? 'Alle Artikel vom ' + +d.slice(8) + '.' + +d.slice(5, 7) + '. abspielen' : 'Alle heutigen Artikel abspielen';
+  /* kürzer, damit der Knopf am Handy einzeilig bleibt (Wunsch Nicolas 2026-12-08: „komisch zweizeilig“) */
+  window.mzAllesText = /woche/.test(p) ? 'Ganze Woche anhören' : /monat/.test(p) ? 'Ganzen Monat anhören' : /jahr/.test(p) ? 'Ganzes Jahr anhören'
+    : d && d !== iso ? 'Ausgabe ' + +d.slice(8) + '.' + +d.slice(5, 7) + '. anhören' : 'Alle Artikel anhören';
   var b = document.getElementById('btn-lesen'); if (b) b.textContent = '\u25B6\uFE0E ' + window.mzAllesText; })();
 /* Vorlesen mit Nekos KI-Stimme: audio/<datum>/<id>.mp3, erzeugt jeden Morgen. Fehlt eine Datei, gibt es keinen Knopf. */
 (function () {
