@@ -1915,17 +1915,8 @@ article h3, h2.zettel, .zettel-gross { font-size-adjust: 0.61 !important; -webki
 </div>
 
 <script>
-/* Kopfleiste beim Runterscrollen ausblenden, beim Hochscrollen zeigen */
-(function () {
-  var y = window.scrollY, b = document.body;
-  window.addEventListener('scroll', function () {
-    var n = window.scrollY, offen = document.querySelector('.news-offen, .hilfe-offen, .menue.offen');
-    if (offen || n < 80) b.classList.remove('versteckt');
-    else if (n > y + 6) b.classList.add('versteckt');
-    else if (n < y - 6) b.classList.remove('versteckt');
-    y = n;
-  }, { passive: true });
-})();
+/* Kopfleiste bleibt immer stehen (Wunsch Nicolas 2026-12-08: „verschwindet beim Scrollen und springt zurück, soll einfach da bleiben“).
+   Früher: beim Runterscrollen ausgeblendet (body.versteckt). */
 /* Töne, im Browser erzeugt (keine Dateien): weiche Schreibmaschine, Harfenklang im Intro, Papier-Umblättern bei Klicks */
 (function () {
   var ctx = null;
