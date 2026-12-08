@@ -2523,7 +2523,7 @@ function mzVideoZeit(code, i) {
   nav.innerHTML = '<button type="button" class="pfeil zurueck" aria-label="Vorherige Meldung">←</button><span class="karussell-zaehler"></span><button type="button" class="pfeil weiter" aria-label="Nächste Meldung">→</button>';
   erste.appendChild(w); erste.appendChild(nav);
   var i = 0, dx = 0;
-  function breite() { return folien[0].getBoundingClientRect().width; }
+  function breite() { return folien[0].offsetWidth; }  /* ohne Zoom messen: am Desktop ist html gezoomt (1,22/1,4), sonst lief das Karussell beim Durchklicken weg (Nicolas 2026-12-08) */
   /* Feste Höhe: so hoch wie die höchste zugeklappte Karte; nur wenn die aktuelle Karte aufgeklappt größer ist, wächst es mit */
   function feste() { var m = 0; arts.forEach(function (a, k) { if (k === i || !a.querySelector('details[open]')) m = Math.max(m, a.offsetHeight); }); return m + 18; }
   function hoehe() { return Math.max.apply(null, arts.map(function (a) { return a.offsetHeight; })) + 18; }

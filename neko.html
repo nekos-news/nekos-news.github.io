@@ -1818,6 +1818,7 @@ article h3, h2.zettel, .zettel-gross { font-size-adjust: 0.61 !important; -webki
       <details class="faq-frage"><summary>🤖 Warum findest du KI dafür okay?</summary><p>Nicht jeder von uns kann es sich leisten, sich jeden Tag umfangreich zu informieren. Und nicht jeder kann sich ein teures KI-Abo leisten, das einem die Arbeit abnimmt. Ich verstehe die ökologische Kritik an KI. Aber hier finde ich das Pragmatische wichtiger: Du bekommst echte Infos aus echten Nachrichtenquellen, einfach zusammengefasst, auf Wunsch in einfacher Sprache und ohne Werbung. Genau deswegen finde ich das in Ordnung.</p></details>
       <details class="faq-frage"><summary>⏰ Wie oft gibt es neue News?</summary><p>Jeden Morgen gegen 7 Uhr eine neue Ausgabe. Gegen 17 Uhr wird nur ergänzt, wenn tagsüber etwas Großes passiert ist.</p></details>
       <details class="faq-frage"><summary>💡 Kann ich dir ein Thema vorschlagen?</summary><p>Klar, schreib mir an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>. Ich kann nicht jedes Thema machen, aber ich lese alles.</p></details>
+      <details class="faq-frage"><summary>🐞 Auf der Seite klemmt etwas?</summary><p>Schick mir am besten einen Screenshot von dem Fehler an <a href="mailto:neko.anfragen@gmail.com?subject=Fehler%20auf%20der%20Seite">neko.anfragen@gmail.com</a>, dazu kurz, was du gemacht hast und mit welchem Handy oder Browser. Dann kann ich ihn schnell finden.</p></details>
       <details class="faq-frage"><summary>🤝 Kooperationen und Anfragen?</summary><p>Bitte per Mail an <a href="mailto:neko.anfragen@gmail.com">neko.anfragen@gmail.com</a>, kurz mit Worum geht’s, Zeitraum und Ansprechperson.</p></details>
       <details class="faq-frage"><summary>🛍️ Wann kommt der Shop?</summary><p>Bald. Hoodie, Kappe und Sticker sind schon zu sehen, bestellen kann man noch nicht.</p></details>
     </article>
@@ -2430,7 +2431,7 @@ function mzVideoZeit(code, i) {
   nav.innerHTML = '<button type="button" class="pfeil zurueck" aria-label="Vorherige Meldung">←</button><span class="karussell-zaehler"></span><button type="button" class="pfeil weiter" aria-label="Nächste Meldung">→</button>';
   erste.appendChild(w); erste.appendChild(nav);
   var i = 0, dx = 0;
-  function breite() { return folien[0].getBoundingClientRect().width; }
+  function breite() { return folien[0].offsetWidth; }  /* ohne Zoom messen: am Desktop ist html gezoomt (1,22/1,4), sonst lief das Karussell beim Durchklicken weg (Nicolas 2026-12-08) */
   /* Feste Höhe: so hoch wie die höchste zugeklappte Karte; nur wenn die aktuelle Karte aufgeklappt größer ist, wächst es mit */
   function feste() { var m = 0; arts.forEach(function (a, k) { if (k === i || !a.querySelector('details[open]')) m = Math.max(m, a.offsetHeight); }); return m + 18; }
   function hoehe() { return Math.max.apply(null, arts.map(function (a) { return a.offsetHeight; })) + 18; }

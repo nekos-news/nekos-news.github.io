@@ -1795,13 +1795,13 @@ article h3, h2.zettel, .zettel-gross { font-size-adjust: 0.61 !important; -webki
   <section class="gruppe" id="liste">
     <h2 class="zettel zettel-gross">Letzte 7 Tage</h2>
     <p class="zeitraum">KI-Zusammenfassung der letzten 7 Tage</p>
-    <article class="papier riss" id="w1">
+    <article class="papier riss" id="w1" data-audio="/audio/2026-12-08/m1.mp3">
       <h3>Alle gegen Siegmund? SPD und Grüne stützen jetzt die CDU-Kandidatin</h3>
       <span class="rubrik">AfD · 08.12.</span>
       <p class="fakt"><b title="KI-Zusammenfassung">KI-Zusammenfassung</b>Am Abend vor der Wahl hat die SPD in Sachsen-Anhalt ihre Kandidatin Petra Grimm-Benne zurückgezogen. Seitdem unterstützen SPD und Grüne die CDU-Innenministerin Tamara Zieschang gegen den AfD-Kandidaten Ulrich Siegmund, das berichtet das ZDF.</p>
       <p class="quelle"><a href="https://zdfheute.de/politik/deutschland/sachsen-anhalt-petra-grimm-benne-ministerpraesidentin-kandidatur-rueckzug-100.html">ZDFheute</a> · <a href="https://www.volksstimme.de/panorama/siegmund-oder-eine-andere-entscheidung-kurz-vor-knapp-4369730">Volksstimme (dpa)</a> · <a href="https://www.wiwo.de/politik/deutschland/ulrich-siegmund-wahl-zum-ministerpraesidenten-so-laeuft-es-in-sachsen-anhalt/100273671.html">Wirtschaftswoche</a> · <a href="archiv/2026-12-08.html#m1">Zur Ausgabe</a></p>
     </article>
-    <article class="papier riss" id="w2">
+    <article class="papier riss" id="w2" data-audio="/audio/2026-12-08/m6.mp3">
       <h3>Trump droht: Gibt’s einen Shutdown, holt er Truppen aus Europa</h3>
       <span class="rubrik">USA · 08.12.</span>
       <p class="fakt"><b title="KI-Zusammenfassung">KI-Zusammenfassung</b>Trump hat am 7. Dezember auf Truth Social gedroht, Truppen aus Asien, Europa und Afrika abzuziehen, falls die Demokraten einen Shutdown erzwingen. Auch die Hilfe für die Ukraine soll dann enden, und am 11. Dezember läuft das Geld für die Regierung aus.</p>
@@ -2446,7 +2446,7 @@ function mzVideoZeit(code, i) {
   nav.innerHTML = '<button type="button" class="pfeil zurueck" aria-label="Vorherige Meldung">←</button><span class="karussell-zaehler"></span><button type="button" class="pfeil weiter" aria-label="Nächste Meldung">→</button>';
   erste.appendChild(w); erste.appendChild(nav);
   var i = 0, dx = 0;
-  function breite() { return folien[0].getBoundingClientRect().width; }
+  function breite() { return folien[0].offsetWidth; }  /* ohne Zoom messen: am Desktop ist html gezoomt (1,22/1,4), sonst lief das Karussell beim Durchklicken weg (Nicolas 2026-12-08) */
   /* Feste Höhe: so hoch wie die höchste zugeklappte Karte; nur wenn die aktuelle Karte aufgeklappt größer ist, wächst es mit */
   function feste() { var m = 0; arts.forEach(function (a, k) { if (k === i || !a.querySelector('details[open]')) m = Math.max(m, a.offsetHeight); }); return m + 18; }
   function hoehe() { return Math.max.apply(null, arts.map(function (a) { return a.offsetHeight; })) + 18; }
