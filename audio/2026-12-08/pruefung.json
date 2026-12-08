@@ -1,0 +1,131 @@
+[
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „Dezember.“"
+   ]
+  ],
+  "woerter": 110,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 43,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 231,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 53,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 210,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 59,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 187,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 51,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „weitergeben.“"
+   ],
+   [
+    "geräusch",
+    "in der Pause nach „Cyber-Einheiten.“"
+   ],
+   [
+    "pause",
+    "0.45 s nach „Alles“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 181,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 48,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 153,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 52,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "fehlt": true,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „nutzen.“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 42,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 207,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 54,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „warten.“"
+   ]
+  ],
+  "woerter": 174,
+  "bid": "m8",
+  "teil": 1
+ }
+]
