@@ -1,6 +1,7 @@
 [
  {
-  "fehlt": true,
+  "funde": [],
+  "woerter": 126,
   "bid": "kurz",
   "teil": 0
  },
@@ -29,7 +30,8 @@
   "teil": 1
  },
  {
-  "fehlt": true,
+  "funde": [],
+  "woerter": 50,
   "bid": "m3",
   "teil": 0
  },
@@ -46,12 +48,14 @@
   "teil": 0
  },
  {
-  "fehlt": true,
+  "funde": [],
+  "woerter": 205,
   "bid": "m4",
   "teil": 1
  },
  {
-  "fehlt": true,
+  "funde": [],
+  "woerter": 59,
   "bid": "m5",
   "teil": 0
  },
@@ -62,7 +66,8 @@
   "teil": 1
  },
  {
-  "fehlt": true,
+  "funde": [],
+  "woerter": 56,
   "bid": "m6",
   "teil": 0
  },
