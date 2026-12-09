@@ -1,12 +1,6 @@
 [
  {
-  "funde": [
-   [
-    "geräusch",
-    "in der Pause nach „Sekunden.“"
-   ]
-  ],
-  "woerter": 126,
+  "fehlt": true,
   "bid": "kurz",
   "teil": 0
  },
@@ -17,12 +11,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "pause",
-    "0.45 s nach „Laut“ (mitten im Satz)"
-   ]
-  ],
+  "funde": [],
   "woerter": 248,
   "bid": "m1",
   "teil": 1
@@ -40,22 +29,12 @@
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 49,
+  "fehlt": true,
   "bid": "m3",
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "pause",
-    "0.45 s nach „Umstritten“ (mitten im Satz)"
-   ],
-   [
-    "geräusch",
-    "in der Pause nach „zurück.“"
-   ]
-  ],
+  "funde": [],
   "woerter": 213,
   "bid": "m3",
   "teil": 1
@@ -67,70 +46,53 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "pause",
-    "0.45 s nach „Laut“ (mitten im Satz)"
-   ],
-   [
-    "geräusch",
-    "in der Pause nach „Partei.“"
-   ]
-  ],
-  "woerter": 204,
+  "fehlt": true,
   "bid": "m4",
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 59,
+  "fehlt": true,
   "bid": "m5",
   "teil": 0
  },
  {
   "funde": [],
-  "woerter": 215,
+  "woerter": 213,
   "bid": "m5",
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 62,
+  "fehlt": true,
   "bid": "m6",
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "geräusch",
-    "in der Pause nach „hat.“"
-   ]
-  ],
-  "woerter": 187,
+  "funde": [],
+  "woerter": 184,
   "bid": "m6",
   "teil": 1
  },
  {
   "funde": [],
-  "woerter": 48,
+  "woerter": 44,
   "bid": "m7",
   "teil": 0
  },
  {
   "funde": [],
-  "woerter": 178,
+  "woerter": 174,
   "bid": "m7",
   "teil": 1
  },
  {
   "funde": [],
-  "woerter": 53,
+  "woerter": 47,
   "bid": "m8",
   "teil": 0
  },
  {
   "funde": [],
-  "woerter": 186,
+  "woerter": 187,
   "bid": "m8",
   "teil": 1
  }
