@@ -1,7 +1,7 @@
 [
  {
   "funde": [],
-  "woerter": 126,
+  "woerter": 130,
   "bid": "kurz",
   "teil": 0
  },
@@ -19,13 +19,29 @@
  },
  {
   "funde": [],
+  "woerter": 49,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „gerufen.“"
+   ]
+  ],
+  "woerter": 220,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
   "woerter": 54,
   "bid": "m2",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 164,
+  "fehlt": true,
   "bid": "m2",
   "teil": 1
  },
@@ -36,20 +52,19 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 213,
+  "fehlt": true,
   "bid": "m3",
   "teil": 1
  },
  {
   "funde": [],
-  "woerter": 53,
+  "woerter": 49,
   "bid": "m4",
   "teil": 0
  },
  {
   "funde": [],
-  "woerter": 205,
+  "woerter": 221,
   "bid": "m4",
   "teil": 1
  },
@@ -60,8 +75,7 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 213,
+  "fehlt": true,
   "bid": "m5",
   "teil": 1
  },
@@ -72,9 +86,20 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 184,
+  "fehlt": true,
   "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 55,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 193,
+  "bid": "m10",
   "teil": 1
  },
  {
@@ -84,8 +109,7 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 174,
+  "fehlt": true,
   "bid": "m7",
   "teil": 1
  },
@@ -96,8 +120,7 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 187,
+  "fehlt": true,
   "bid": "m8",
   "teil": 1
  }

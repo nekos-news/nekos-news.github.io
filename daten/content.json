@@ -40,7 +40,7 @@
    "Gesellschaft"
   ],
   "bild": "bilder/reels/DgqUukKBVf1.jpg",
-  "aufrufe": "527",
+  "aufrufe": "602",
   "stand": "2026-12-09"
  },
  {
@@ -112,7 +112,7 @@
    "Persönlich"
   ],
   "bild": "bilder/reels/DXp1BASCPCQ.jpg",
-  "aufrufe": "1.945",
+  "aufrufe": "1.946",
   "stand": "2026-12-09"
  },
  {
@@ -224,7 +224,27 @@
    "Persönlich"
   ],
   "bild": "bilder/reels/DUBdTGziHyE.jpg",
-  "aufrufe": "2.809",
+  "aufrufe": "2.811",
+  "stand": "2026-12-09"
+ },
+ {
+  "code": "DTiNeaRCKXK",
+  "titel": "Weinender KI-Opa-Scam",
+  "themen": [
+   "Gesellschaft"
+  ],
+  "bild": "bilder/reels/DTiNeaRCKXK.jpg",
+  "aufrufe": "9.515",
+  "stand": "2026-12-09"
+ },
+ {
+  "code": "DTf18hOiHlf",
+  "titel": "„Männer werden diskriminiert“",
+  "themen": [
+   "Gesellschaft"
+  ],
+  "bild": "bilder/reels/DTf18hOiHlf.jpg",
+  "aufrufe": "4.031",
   "stand": "2026-12-09"
  }
 ]

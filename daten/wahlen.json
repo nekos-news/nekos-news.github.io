@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08",
+ "stand": "2026-12-09",
  "bundestag": {
   "wahl_datum": "2025-02-23",
   "sitze_gesamt": 630,
@@ -877,10 +877,10 @@
     ],
     "ministerpraesident": "Ulrich Siegmund",
     "partei_mp": "AfD",
-    "status": "Ulrich Siegmund (AfD) am 08.12.2026 im 2. Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt (nötig: 42; AfD hat 39 Sitze), Amtseid noch in der Sitzung abgelegt. 1. Wahlgang: Siegmund 41, Zieschang (CDU) 26, von Angern (Linke) 10, 6 Enthaltungen. 2. Wahlgang laut ZDF: Zieschang 25, von Angern 9, 5 Enthaltungen. Geheime Wahl, Herkunft der Zusatzstimmen unklar. Erster AfD-Regierungschef in Deutschland. Kabinett noch nicht benannt, keine Koalition vereinbart. Landtagspräsident ist Tobias Rausch (AfD).",
+    "status": "Ulrich Siegmund (AfD) am 08.12.2026 im 2. Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt (nötig: 42; AfD hat 39 Sitze), Amtseid noch in der Sitzung abgelegt. 1. Wahlgang: Siegmund 41, Zieschang (CDU) 26, von Angern (Linke) 10, 6 Enthaltungen. 2. Wahlgang laut ZDF: Zieschang 25, von Angern 9, 5 Enthaltungen. Geheime Wahl, Herkunft der Zusatzstimmen unklar. Erster AfD-Regierungschef in Deutschland. Am 08.12.2026 hat Siegmund sein Kabinett mit 8 Ministern vorgestellt, darunter keine Frau. Keine Koalition vereinbart. Landtagspräsident ist Tobias Rausch (AfD).",
     "titel": "Ministerpräsident",
     "laeuft": false,
-    "hinweis": "Ulrich Siegmund (AfD) am 08.12.2026 im 2. Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt (nötig: 42; AfD hat 39 Sitze), Amtseid noch in der Sitzung abgelegt. 1. Wahlgang: Siegmund 41, Zieschang (CDU) 26, von Angern (Linke) 10, 6 Enthaltungen. 2. Wahlgang laut ZDF: Zieschang 25, von Angern 9, 5 Enthaltungen. Geheime Wahl, Herkunft der Zusatzstimmen unklar. Erster AfD-Regierungschef in Deutschland. Kabinett noch nicht benannt, keine Koalition vereinbart. Landtagspräsident ist Tobias Rausch (AfD)."
+    "hinweis": "Ulrich Siegmund (AfD) am 08.12.2026 im 2. Wahlgang mit 44 von 83 Stimmen zum Ministerpräsidenten gewählt (nötig: 42; AfD hat 39 Sitze), Amtseid noch in der Sitzung abgelegt. 1. Wahlgang: Siegmund 41, Zieschang (CDU) 26, von Angern (Linke) 10, 6 Enthaltungen. 2. Wahlgang laut ZDF: Zieschang 25, von Angern 9, 5 Enthaltungen. Geheime Wahl, Herkunft der Zusatzstimmen unklar. Erster AfD-Regierungschef in Deutschland. Am 08.12.2026 hat Siegmund sein Kabinett mit 8 Ministern vorgestellt, darunter keine Frau. Keine Koalition vereinbart. Landtagspräsident ist Tobias Rausch (AfD)."
    },
    "naechste_wahl": "Herbst 2031",
    "quellen": [
@@ -892,7 +892,8 @@
     "https://www.lto.de/recht/nachrichten/n/landtagswahl-sachsen-anhalt-ueberblick",
     "https://de.wikipedia.org/wiki/Landesregierung_(Deutschland)",
     "https://www.wahlrecht.de/termine.htm",
-    "https://www.tagesspiegel.de/politik/ministerprasidentenwahl-in-sachsen-anhalt-cdu-will-tamara-zieschang-als-kandidatin-aufstellen-16375030.html"
+    "https://www.tagesspiegel.de/politik/ministerprasidentenwahl-in-sachsen-anhalt-cdu-will-tamara-zieschang-als-kandidatin-aufstellen-16375030.html",
+    "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101567272/siegmund-kabinett-diese-politiker-sollen-sachsen-anhalt-regieren.html"
    ],
    "hinweis": "AfD mit 43,8 % stärkste Kraft, absolute Mehrheit (42 Sitze) um drei Sitze verpasst. Wahlbeteiligung 77,8 % (endgültig). Nicht im Landtag: FDP 2,6 %."
   },
@@ -1199,7 +1200,7 @@
  ],
  "offen": [
   "Bundestag Sonstige-Anteil nicht aus Quelle übernommen (Pressemitteilung lieferte einen unplausiblen Wert); rechnerisch ca. 4,3 %.",
-  "Sachsen-Anhalt: Siegmund (AfD) am 08.12.2026 gewählt; Kabinett und Regierungsform (Minderheitsregierung?) noch offen. Bundeswahlleiterin-Seite kennzeichnet das Landtagswahlergebnis nicht ausdrücklich als endgültig.",
+  "Sachsen-Anhalt: Siegmund (AfD) am 08.12.2026 gewählt; Kabinett am 08.12.2026 vorgestellt, Regierungsform (Minderheitsregierung?) noch offen. Bundeswahlleiterin-Seite kennzeichnet das Landtagswahlergebnis nicht ausdrücklich als endgültig.",
   "Mecklenburg-Vorpommern: Prozentwerte von der Bundeswahlleiterin; Feststellung des endgültigen Ergebnisses nicht separat geprüft.",
   "Berlin: Koalitionsvertrag Linke-Grüne-SPD und Wahl von Elif Eralp noch offen (angepeilt Anfang 2027); Endgültigkeit des Ergebnisses nicht separat geprüft.",
   "Thüringen und Brandenburg: aktuelle Fraktionsstärken nach BSW-Austritten nicht einzeln geprüft; Sitze im JSON = Wahlergebnis.",

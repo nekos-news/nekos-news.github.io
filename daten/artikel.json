@@ -2494,15 +2494,6 @@
  },
  {
   "datum": "2026-12-09",
-  "id": "m4",
-  "rubrik": "Israel",
-  "titel": "Netanjahu fast weg: Eisenkot hat eine Regierung, aber keine stabile Mehrheit",
-  "fakt": "Gadi Eisenkot hat Israels Präsidenten am 6. Dezember und dem Parlamentspräsidenten am 7. Dezember mitgeteilt, dass er eine Regierung gebildet hat, und damit steht Benjamin Netanjahu kurz vor dem Aus. Laut der Nachrichtenagentur Anadolu soll das Parlament spätestens am 14. Dezember abstimmen.",
-  "quellen_html": "<a href=\"https://www.jta.org/2026/12/06/israel/eisenkot-announces-he-has-a-coalition-can-oust-netanyahu\">JTA</a> · <a href=\"https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315\">Anadolu</a> · <a href=\"https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/\">Times of Israel</a>",
-  "krass": 7
- },
- {
-  "datum": "2026-12-09",
   "id": "m5",
   "rubrik": "USA",
   "titel": "Erst 25 Millionen für Trumps Ballsaal, dann dürfen Nvidias Chips nach China?",
@@ -2536,5 +2527,32 @@
   "fakt": "Die Weltnaturschutzunion IUCN hat am 3. Dezember ihre Rote Liste aktualisiert. Der Seiwal gilt nicht mehr als stark gefährdet, sondern als gefährdet, und die Arabische Oryx gilt nicht mehr als bedroht, sondern nur noch als potenziell gefährdet. Das berichten die IUCN und Euronews.",
   "quellen_html": "<a href=\"https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red\">IUCN</a> · <a href=\"https://www.euronews.com/2026/12/04/conservation-works-how-the-sei-whale-and-arabian-oryx-have-bounced-back\">Euronews</a>",
   "krass": 4
+ },
+ {
+  "datum": "2026-12-09",
+  "id": "m4",
+  "rubrik": "Israel",
+  "titel": "Netanjahu vor dem Aus: Eisenkot schnappt ihm einen alten Partner weg",
+  "fakt": "Gadi Eisenkot hat sich am 9. Dezember mit einer streng religiösen Partei geeinigt, und die hat bisher zu Benjamin Netanjahu gehalten. Am 10. Dezember stimmt Israels Parlament ab, und wenn Eisenkot gewinnt, ist er sofort der neue Regierungschef.",
+  "quellen_html": "<a href=\"https://www.jta.org/2026/12/09/israel/eisenkot-likely-to-be-sworn-in-as-prime-minister-thursday-following-deal-with-utj\">JTA</a> · <a href=\"https://www.gmanetwork.com/news/topstories/world/1012163/israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-religious-party/story/\">Reuters (GMA News)</a> · <a href=\"https://www.timesofisrael.com/pivotal-knesset-vote-on-eisenkot-government-set-for-2-p-m-thursday-with-much-up-in-the-air/\">Times of Israel</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-09",
+  "id": "m9",
+  "rubrik": "Bundestag",
+  "titel": "„Schämt Euch, CDU!“: Im Bundestag knallt es wegen der Siegmund-Wahl",
+  "fakt": "Am 9. Dezember gab es im Bundestag Tumulte, denn die Linke sagt, die CDU hat den AfD-Mann Ulrich Siegmund mitgewählt. Kanzler Friedrich Merz nennt das eine „infame Behauptung“. Linken-Co-Chef Luigi Pantisano soll nach 3 Ordnungsrufen 2.000 Euro zahlen.",
+  "quellen_html": "<a href=\"https://www.tagesspiegel.de/politik/dpa-nach-siegmund-wahl-tumulte-im-bundestag-bei-merz-befragung-16388303.html\">Tagesspiegel</a> · <a href=\"https://www.rnz.de/politik/nachrichten_artikel,-_arid,2507147.html\">Rhein-Neckar-Zeitung</a> · <a href=\"https://www.hersfelder-zeitung.de/politik/regierungsbefragung-merz-nach-afd-wahl-von-siegmund-unter-druck-zr-94630657.html\">Hersfelder Zeitung</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-09",
+  "id": "m10",
+  "rubrik": "Saudi-Arabien",
+  "titel": "Erst die Warnung, dann der Einschlag: In Riad wird ein Wolkenkratzer getroffen",
+  "fakt": "In der Nacht zum 9. Dezember ist in Saudi-Arabiens Hauptstadt Riad der Kingdom Tower getroffen worden, und laut Zivilschutz wurden 13 Menschen verletzt. Die Huthi-Miliz aus dem Jemen hat vorher dazu aufgerufen, das Hochhaus zu verlassen, und sich danach zu dem Angriff bekannt.",
+  "quellen_html": "<a href=\"https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site\">Al Jazeera</a> · <a href=\"https://www.cbsnews.com/news/kingdom-tower-riyadh-houthi-strike/\">CBS News</a> · <a href=\"https://de.euronews.com/2026/12/09/riad-huthi-angriff-auf-kingdom-tower-verletzt-13-menschen\">Euronews</a>",
+  "krass": 6
  }
 ]
