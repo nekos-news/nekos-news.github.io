@@ -20,7 +20,7 @@ Nutzung: ~/NekoTools/qwen_tts/venv/bin/python news_auftrag.py <datum> [--nur m9]
   --nur <id>: nur diese Meldung neu sprechen (nach Änderung in entwurf.json), die übrigen Einträge der Auftragsdatei bleiben.
 Wartet von selbst, solange ein anderer Qwen-Lauf, FilmCraft-Render oder der Handy-Emulator läuft (Mac-Abstürze 2026-11-17/21).
 """
-import json, os, re, subprocess, sys, time, hashlib, tempfile
+import json, os, re, subprocess, sys, time, hashlib, tempfile, glob
 
 HIER = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.expanduser("~/NekoTools/qwen_tts"))
@@ -118,10 +118,20 @@ def sprich(s, stil, text, ziel):
     """Text wie die Zeitung vertonen (Cache wie zeitung_audio_qwen), als MP3 mit Lautheit -16 LUFS."""
     t = Z.aussprache(text.strip())
     c = os.path.join(Z.CACHE, hashlib.sha1((stil + "|" + os.path.basename(s.stil["ref"]) + "|%d|%s|" % (s.stil["lang"], s.stil.get("v", "")) + t).encode()).hexdigest() + ".wav")
-    if not os.path.exists(c):
-        w, sr, werte = s.sprich(t); os.makedirs(Z.CACHE, exist_ok=True); sf.write(c, w, sr)
-        print("  Treffer min %.2f  %s" % (min(werte), t[:60]), flush=True)
-    c = Z.straffen_datei(c, t)   # Pausen im Satz kürzer wie in der Zeitung (Nicolas 2026-11-24)
+    roh = c
+    for runde in range(3):   # Hör-Prüfer wie bei der Zeitung (Wunsch Nicolas 2026-12-08): falsche Wörter/abgeschnittenes Ende → neu sprechen, max. 2×
+        if not os.path.exists(roh):
+            w, sr, werte = s.sprich(t); os.makedirs(Z.CACHE, exist_ok=True); sf.write(roh, w, sr)
+            print("  Treffer min %.2f  %s" % (min(werte), t[:60]), flush=True)
+        c = Z.straffen_datei(roh, t)   # Pausen im Satz kürzer wie in der Zeitung (Nicolas 2026-11-24), seit 2026-12-08 Pausen nach Satzzeichen
+        try:
+            sys.path.insert(0, os.path.expanduser("~/NekoTools/qwen_tts/pruefer")); import hoerpruefung as H
+            funde = H.pruefe_datei(c, t).get("funde", [])
+        except Exception as x: print("  Hör-Prüfer ging nicht:", x, flush=True); break
+        schlecht = [f for f in funde if f[0] in ("wort", "ende")]
+        if funde: print("  Prüfer:", "; ".join("%s: %s" % f for f in funde), flush=True)
+        if not schlecht or runde == 2: break
+        for p in glob.glob(roh[:-4] + "*"): subprocess.run(["osascript", "-e", 'tell application "Finder" to delete POSIX file "%s"' % p], capture_output=True)
     Z.ff("-i", c, "-af", Z.LN, *Z.ENDE, ziel)
     json.dump(woerter(ziel), open(ziel[:-4] + ".woerter.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
@@ -142,7 +152,8 @@ def main():
         kern = teile[0]
         # Seit 2026-12-01 immer die LANGE Fassung mit der ganzen Geschichte (Nicolas: „immer die längere Version, sodass die gesamte Story erzählt ist“):
         # Kern + „Mehr anzeigen“, ohne den Satz „Die Originalartikel findest du bei …“ (Quelle steht schon im Herkunftssatz).
-        mehr = re.sub(r"\s*Die Originalartikel findest du bei[^.]*\.\s*$", "", " ".join(teile[1:])).strip()
+        # Seit 2026-11-28 wechselt der Quellensatz (zeitung_audio.py, Liste AUS); alle Varianten entfernen (Fehler 2026-12-08: „Alles Weitere liest du bei …“ blieb im Video)
+        mehr = re.sub(r"\s*(?:Die|Den) Originalartikel findest du bei[^.]*\.\s*$|\s*Nachlesen kannst du das bei[^.]*\.\s*$|\s*Mehr dazu steht bei[^.]*\.\s*$|\s*Alles Weitere liest du bei[^.]*\.\s*$", "", " ".join(teile[1:])).strip()
         ueberschrift = re.search(r'<article[^>]*id="%s"[^>]*>.*?<h3>(.*?)</h3>' % mid, seite, re.S)
         erster = klartext(ueberschrift.group(1)) + "."
         haupt = kern[len(erster):].strip() if kern.startswith(erster) else kern
