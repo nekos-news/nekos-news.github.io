@@ -40,7 +40,10 @@ for mid, a in arts:
         if ein and ein.group(0).rsplit(" ", 1)[-1] in WEITER: ein = None   # Nebensatz am Ende, danach geht es mit „und“ usw. weiter: gesprochen in Ordnung
         if ein and not re.match(r"[^,]*\b(?:sagt|sagte|sagen|erklärt|meint|betont|kritisiert|warnt|fordert|schreibt|berichtet)\b", satz):
             fehler.append("%s: eingeschobener Nebensatz – umstellen, wie man es erzählen würde: „…%s…“" % (mid, ein.group(0)[:70]))
-        if re.search(r"\b(?:will|soll|hat|ist|sind|haben|wird|werden|kann|muss)\s+laut\s", satz): hinweise.append("%s: Quelle mitten im Satz („… laut …“) – nach vorn oder eigener Satz: %s …" % (mid, satz[:60]))
+        if re.search(r"\b(?:will|soll|hat|ist|sind|haben|wird|werden|kann|muss)\s+laut\s", satz): hinweise.append("%s: Quelle mitten im Satz („… laut …“) – nach vorn („Laut … “): %s …" % (mid, satz[:60]))
+        # Quelle als eigener Satz/Anhängsel (Nicolas 2026-12-09: „Will nur unten“, „‚das berichtet die dpa‘ weg lassen“)
+        if re.match(r"(?:Das|Dies) (?:berichte[tn]|melde[tn]|schreib(?:t|en))\b", satz) or re.search(r",\s+(?:das|so) (?:berichte[tn]|melde[tn]|schreib(?:t|en))\b[^.]*\.$", satz):
+            fehler.append("%s: Quelle als eigener Satz – streichen, die Quellen stehen unten: %s" % (mid, satz[:80]))
         if re.search(r"\b(?:sagte|sagt|erklärte|meinte|betonte)\b[^.]{0,80}\b(?:sei|seien|habe|hätten|wäre|werde)\b", satz): hinweise.append("%s: indirekte Rede im Konjunktiv – gesprochen Indikativ (außer Vorwürfe): %s …" % (mid, satz[:60]))
 for f, n in zahl.items():
     if n > 1: fehler.append("„%s“ %d-mal (höchstens 1, besser als normaler Satz erzählen)" % (f, n))
