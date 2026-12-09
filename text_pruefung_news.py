@@ -66,7 +66,7 @@ def zahlen(t):
     return set(re.sub(r"[.,](?=\d{3}\b)", "", z) for z in re.findall(r"\d[\d.,]*\d|\d", t))
 
 
-def pruefe_meldung(mid, starts, haupt, faktencheck=None):
+def pruefe_meldung(mid, starts, haupt, faktencheck=None, datum=None):
     """→ (harte Funde, Warnungen) für eine Meldung."""
     hart, warn = [], []
     for i, s in enumerate(starts, 1):
@@ -77,7 +77,13 @@ def pruefe_meldung(mid, starts, haupt, faktencheck=None):
         if fehl: hart.append("Hook %d: Zahl %s steht nicht im Hauptteil" % (i, ", ".join(sorted(fehl))))
     ss = saetze(haupt)
     for f in englisch(haupt): hart.append("Hauptteil: " + f)
-    if ss and QUELLE_VORN.match(ss[0]): hart.append("Hauptteil beginnt mit eigenem Quellen-Satz: „%s“" % ss[0])
+    for i, x in enumerate(ss):   # überall im Text, nicht nur vorn (2026-12-09)
+        if QUELLE_VORN.match(x) and len(x.split()) <= 12: hart.append("eigener Quellen-Satz (Satz %d): „%s“" % (i + 1, x))
+        if re.search(r",\s+(?:das|so) (?:berichte[tn]|melde[tn]|schreib(?:t|en))\b[^.]*\.$", x): hart.append("Quelle als Anhängsel: „…%s“" % x[-70:])
+    if datum:   # Video geht oft erst am Folgetag online: Termine vom Ausgabetag als Zukunft sind dann überholt
+        j, mo, t = datum.split("-"); MON = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
+        for x in ss:
+            if re.search(r"\b%d\. %s\b" % (int(t), MON[int(mo) - 1]), x) and re.search(r"\b(muss|müssen|soll|sollen|will|wollen|wird|werden)\b", x): hart.append("Termin vom Ausgabetag als Zukunft, beim Upload überholt: „%s“" % x)
     if ss and (QUELLE_ENDE.search(ss[-1]) or QUELLE_VORN.match(ss[-1])): hart.append("Hauptteil endet mit Quellen-/Website-Satz: „%s“" % ss[-1])
     if ss:
         for m in STOLPER.finditer(ss[0]): warn.append("erster Satz: „%s“ kann zu „%s der“ verschmelzen" % (m.group(0), m.group(1)))
@@ -94,15 +100,20 @@ def main():
     ordner = os.path.join(HIER, "daten", "news", datum)
     entwurf = json.load(open(os.path.join(ordner, "entwurf.json"), encoding="utf-8"))
     fc_p = os.path.join(ordner, "faktencheck.json"); fc = json.load(open(fc_p, encoding="utf-8")) if os.path.exists(fc_p) else {}
-    seite = N.seite_fuer(datum); bl = dict(N.Z.bloecke(seite)); alles_ok = True
+    seite = N.seite_fuer(datum); bl = dict(N.Z.bloecke(seite)); alles_ok = True; spuren = []
     for m in entwurf["meldungen"]:
         if nur and m["id"] != nur: continue
         haupt = N.haupttext(seite, bl, m)
-        hart, warn = pruefe_meldung(m["id"], m.get("starts", []), haupt, fc)
-        print("== %s %s" % (m["id"], "OK" if not hart else "STOPP"))
+        hart, warn = pruefe_meldung(m["id"], m.get("starts", []), haupt, fc, datum)
+        spuren.append((m["id"], haupt)); print("== %s %s" % (m["id"], "OK" if not hart else "STOPP"))
         for f in hart: print("   HART:", f)
         for f in warn: print("   Warnung:", f)
         alles_ok &= not hart
+    # floskel_check auch über die gesprochenen News-Texte (Tagesrückblick 2026-12-09); nur Hinweise, stoppt nicht
+    import html, subprocess, tempfile
+    with tempfile.NamedTemporaryFile("w", suffix=".html", encoding="utf-8") as f:
+        f.write("".join('<article id="%s"><p>%s</p></article>\n' % (i, html.escape(t, quote=False)) for i, t in spuren)); f.flush()
+        print(subprocess.run([sys.executable, os.path.join(HIER, "floskel_check.py"), f.name], capture_output=True, text=True).stdout)
     sys.exit(0 if alles_ok else 1)
 
 
