@@ -153,7 +153,7 @@ def main():
         # Seit 2026-12-01 immer die LANGE Fassung mit der ganzen Geschichte (Nicolas: „immer die längere Version, sodass die gesamte Story erzählt ist“):
         # Kern + „Mehr anzeigen“, ohne den Satz „Die Originalartikel findest du bei …“ (Quelle steht schon im Herkunftssatz).
         # Seit 2026-11-28 wechselt der Quellensatz (zeitung_audio.py, Liste AUS); alle Varianten entfernen (Fehler 2026-12-08: „Alles Weitere liest du bei …“ blieb im Video)
-        mehr = re.sub(r"\s*(?:Die|Den) Originalartikel findest du bei[^.]*\.\s*$|\s*Nachlesen kannst du das bei[^.]*\.\s*$|\s*Mehr dazu steht bei[^.]*\.\s*$|\s*Alles Weitere liest du bei[^.]*\.\s*$", "", " ".join(teile[1:])).strip()
+        mehr = re.sub(r"\s*(?:Die|Den) Originalartikel findest du bei.*?\.\s*$|\s*Nachlesen kannst du das bei.*?\.\s*$|\s*Mehr dazu steht bei.*?\.\s*$|\s*Alles Weitere liest du bei.*?\.\s*$", "", " ".join(teile[1:])).strip()
         ueberschrift = re.search(r'<article[^>]*id="%s"[^>]*>.*?<h3>(.*?)</h3>' % mid, seite, re.S)
         erster = klartext(ueberschrift.group(1)) + "."
         haupt = kern[len(erster):].strip() if kern.startswith(erster) else kern
