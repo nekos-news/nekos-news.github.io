@@ -84,7 +84,7 @@
     "erstes Wort „hass“ gehört als „hassparolen“"
    ]
   ],
-  "woerter": 35,
+  "woerter": 36,
   "bid": "m5",
   "teil": 0
  },
@@ -156,33 +156,49 @@
  },
  {
   "funde": [],
-  "woerter": 40,
+  "woerter": 67,
   "bid": "m8",
   "teil": 0
- },
- {
-  "funde": [],
-  "woerter": 173,
-  "bid": "m8",
-  "teil": 1
  },
  {
   "funde": [
    [
     "wort",
     [
-     "saporischschja"
+     "finanzminister"
     ]
    ]
   ],
-  "woerter": 45,
+  "woerter": 269,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 40,
   "bid": "m9",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 211,
+  "fehlt": true,
   "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 45,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „hat.“"
+   ]
+  ],
+  "woerter": 211,
+  "bid": "m10",
   "teil": 1
  },
  {
@@ -193,53 +209,34 @@
    ]
   ],
   "woerter": 48,
-  "bid": "m10",
+  "bid": "m11",
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "geräusch",
-    "in der Pause nach „erklären.“"
-   ]
-  ],
-  "woerter": 178,
-  "bid": "m10",
+  "fehlt": true,
+  "bid": "m11",
   "teil": 1
  },
  {
   "funde": [],
   "woerter": 52,
-  "bid": "m11",
+  "bid": "m12",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 155,
-  "bid": "m11",
+  "fehlt": true,
+  "bid": "m12",
   "teil": 1
  },
  {
   "funde": [],
   "woerter": 47,
-  "bid": "m12",
+  "bid": "m13",
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "wort",
-    [
-     "phys"
-    ]
-   ],
-   [
-    "pause",
-    "0.45 s nach „Mitgemacht“ (mitten im Satz)"
-   ]
-  ],
-  "woerter": 160,
-  "bid": "m12",
+  "fehlt": true,
+  "bid": "m13",
   "teil": 1
  }
 ]

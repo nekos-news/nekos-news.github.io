@@ -2620,7 +2620,7 @@
  },
  {
   "datum": "2026-12-11",
-  "id": "m8",
+  "id": "m9",
   "rubrik": "Israel",
   "titel": "Netanjahu ist raus, und er will die neue Regierung gleich wieder stürzen",
   "fakt": "Gadi Eisenkot ist seit dem 10. Dezember neuer Regierungschef von Israel, und Benjamin Netanjahu sitzt jetzt in der Opposition. Die Abstimmung im Parlament ist 58 zu 50 ausgegangen.",
@@ -2629,7 +2629,7 @@
  },
  {
   "datum": "2026-12-11",
-  "id": "m9",
+  "id": "m10",
   "rubrik": "Ukraine",
   "titel": "25 Tote in 2 Bussen, und Trump meldet eine Waffenruhe für Silvester",
   "fakt": "Bei russischen Angriffen auf 2 Busse in der ukrainischen Stadt Saporischschja sind mindestens 25 Menschen gestorben. Am selben Tag hat Donald Trump verkündet, dass Wladimir Putin einer Waffenruhe über den Jahreswechsel zugestimmt hat.",
@@ -2638,7 +2638,7 @@
  },
  {
   "datum": "2026-12-11",
-  "id": "m10",
+  "id": "m11",
   "rubrik": "USA",
   "titel": "213 zu 208: Auch 4 Republikaner wollen Trumps Iran-Krieg beenden",
   "fakt": "Das Repräsentantenhaus in den USA hat am 10. Dezember dafür gestimmt, dass Donald Trump den Krieg gegen den Iran beenden muss. Neben den Demokraten haben auch 4 Republikaner mit Ja gestimmt, aber stoppen wird ihn das vermutlich nicht.",
@@ -2647,7 +2647,7 @@
  },
  {
   "datum": "2026-12-11",
-  "id": "m11",
+  "id": "m12",
   "rubrik": "Reichtum",
   "titel": "35 Milliardäre mehr in Deutschland, während Energie und Essen weltweit teurer werden",
   "fakt": "Laut der Organisation Oxfam gibt es in Deutschland jetzt 206 Milliardäre, das sind 35 mehr als vor einem Jahr. In den G20-Ländern ist das Vermögen der Superreichen zusammen um 585 Milliarden Euro gewachsen, und da ist die Inflation schon rausgerechnet.",
@@ -2656,11 +2656,20 @@
  },
  {
   "datum": "2026-12-11",
-  "id": "m12",
+  "id": "m13",
   "rubrik": "Natur",
   "titel": "Gute Nachricht: Jaguare können jetzt durch Schutzgebiete ziehen, die zusammen größer sind als Belgien",
   "fakt": "In Brasilien gibt es seit dem 10. Dezember ein neues Schutzgebiet für Jaguare. Es schließt eine Lücke, und damit hängen jetzt Schutzgebiete in Brasilien und Bolivien zusammen, auf einer Fläche größer als Belgien.",
   "quellen_html": "<a href=\"https://phys.org/news/2026-12-brazil-jaguar-reserve-key-wildlife.html\">Phys.org / AFP</a> · <a href=\"https://www.zdfheute.de/video/panorama-jaguar-naturschutzgebiet-pantanal-100.html\">ZDFheute</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-11",
+  "id": "m8",
+  "rubrik": "Sprit",
+  "titel": "Der Spritpreisdeckel ist beschlossen, aber du sparst wohl kaum was",
+  "fakt": "Der Bundestag hat am 11. Dezember einen Spritpreisdeckel beschlossen, und gleichzeitig soll zum 1. Januar die Regel wegfallen, dass Tankstellen ihre Preise nur einmal am Tag um 12 Uhr anheben dürfen. Für den Entwurf der Regierung hat das RWI ausgerechnet, dass du abseits der Autobahn bei 800 Litern im Jahr nur etwa 10 bis 15 Euro sparst.",
+  "quellen_html": "<a href=\"https://www.handelsblatt.com/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel/100277074.html\">Handelsblatt / dpa</a> · <a href=\"https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/spritpreisdeckel-12-uhr-regel-tanken-preisdeckel-bundestag-gesetz-2026-12-11\">beck-aktuell</a> · <a href=\"https://de.nachrichten.yahoo.com/spritpreisdeckel-bringt-kaum-entlastung-rwi-201659479.html\">Frankfurter Rundschau / Yahoo</a>",
   "krass": 4
  }
 ]
