@@ -2671,5 +2671,95 @@
   "fakt": "Der Bundestag hat am 11. Dezember einen Spritpreisdeckel beschlossen, und gleichzeitig soll zum 1. Januar die Regel wegfallen, dass Tankstellen ihre Preise nur einmal am Tag um 12 Uhr anheben dürfen. Für den Entwurf der Regierung hat das RWI ausgerechnet, dass du abseits der Autobahn bei 800 Litern im Jahr nur etwa 10 bis 15 Euro sparst.",
   "quellen_html": "<a href=\"https://www.handelsblatt.com/politik/deutschland/spritpreise-bundestag-beschliesst-spritpreisdeckel/100277074.html\">Handelsblatt / dpa</a> · <a href=\"https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/spritpreisdeckel-12-uhr-regel-tanken-preisdeckel-bundestag-gesetz-2026-12-11\">beck-aktuell</a> · <a href=\"https://de.nachrichten.yahoo.com/spritpreisdeckel-bringt-kaum-entlastung-rwi-201659479.html\">Frankfurter Rundschau / Yahoo</a>",
   "krass": 4
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Mehr als 100.000 erwartet: Am 12. Dezember geht es gegen die AfD-Regierung auf die Straße",
+  "fakt": "Am 12. Dezember gibt es in rund 40 Städten Demos gegen die erste AfD-Landesregierung, auch in Düsseldorf. Die Veranstalter rechnen mit mehr als 100.000 Menschen und fordern ein Verbotsverfahren gegen die AfD.",
+  "quellen_html": "<a href=\"https://www.volksstimme.de/panorama/bundesweite-demonstrationen-gegen-afd-4372638\">Volksstimme</a> · <a href=\"https://www.tagesspiegel.de/berlin/veranstalter-melden-5000-teilnehmer-an-grossere-demonstration-gegen-siegmund-wahl-am-brandenburger-tor-geplant-16385022.html\">Tagesspiegel</a> · <a href=\"https://berlin.t-online.de/region/berlin/id_101571450/zehntausende-in-berlin-erwartet-demo-gegen-afd-regierung.html\">t-online</a> · <a href=\"https://www.campact.de/presse/mitteilung/20261210-pm-nach-ministerpraesidentenwahl-zivilgesellschaft-warnt-vor-normalisierung-rechtsextremer-afd-und-kuendigt-bundesweite-grossdemos-an/\">Campact</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m2",
+  "rubrik": "AfD",
+  "titel": "Nicht zu den Vorgesprächen eingeladen: Siegmund spricht von „Kindergarten“",
+  "fakt": "Am 10. Dezember saß mit Ulrich Siegmund zum ersten Mal ein AfD-Ministerpräsident in der Runde der Länderchefs. Zu den Vorgesprächen war er nicht eingeladen, nach eigener Aussage auch nicht zum Frühstück, und in einem Video nennt er das einen „Kindergarten“.",
+  "quellen_html": "<a href=\"https://orf.at/stories/3450637/\">ORF</a> · <a href=\"https://www.tagesspiegel.de/politik/liveblog/erster-auftritt-in-berlin-siegmund-schweigt-bei-der-ministerprasidentenkonferenz-16376138.html\">Tagesspiegel</a> · <a href=\"https://web.de/magazine/politik/inland/afd-ministerpraesident-siegmund-erlebt-eisigen-empfang-berlin-43038952\">web.de / dpa</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m3",
+  "rubrik": "Gesundheit",
+  "titel": "Wer nicht widerspricht, wird Organspender: Der Bundestag hat entschieden",
+  "fakt": "Der Bundestag hat am 9. Dezember die Widerspruchslösung bei der Organspende beschlossen, mit 354 zu 212 Stimmen. Ab 2030 gilt jeder Erwachsene nach dem Tod als möglicher Spender, wenn er vorher nicht widersprochen hat.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html\">ZDFheute</a> · <a href=\"https://www.bundestag.de/dokumente/textarchiv/2026/kw50-de-transplantationsgesetz-1238512\">Bundestag</a> · <a href=\"https://www.lto.de/recht/nachrichten/n/bundestag-stimmt-fuer-widerspruchsloesung-bei-der-organspende\">LTO</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m4",
+  "rubrik": "Gesundheit",
+  "titel": "Erstmals Antikörper gegen das Shamonda-Virus bei Menschen in Deutschland",
+  "fakt": "Laut Robert Koch-Institut hatten 5 von 1.440 getesteten Blutspendern in Bayern Antikörper gegen das Shamonda-Virus. Das spricht für frühere Infektionen, aber ob die Betroffenen krank waren, ist unklar.",
+  "quellen_html": "<a href=\"https://www.tagesspiegel.de/gesundheit/dpa-erster-nachweis-in-deutschland-shamonda-virus-bei-funf-menschen-in-bayern-nachgewiesen-16398543.html\">Tagesspiegel / dpa</a> · <a href=\"https://www.t-online.de/gesundheit/aktuelles/id_101573150/erster-nachweis-des-shamonda-virus-in-deutschland.html\">t-online</a> · <a href=\"https://www.efsa.europa.eu/lt/news/shamonda-efsa-and-ecdc-assess-animal-and-public-health-risks\">EFSA / ECDC</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m5",
+  "rubrik": "Geschichte",
+  "titel": "Von den Nazis geraubt, jetzt zurück: Der Bund gibt eine Zeichnung an jüdische Erben",
+  "fakt": "Der Bund hat eine Zeichnung des Malers Adolph von Menzel an die Erben eines jüdischen Kunsthändlerpaars aus Berlin zurückgegeben. In der NS-Zeit wurde sie der Familie entzogen, und 1943 wurde sie für Hitlers geplantes Museum in Linz gekauft.",
+  "quellen_html": "<a href=\"https://www.juedische-allgemeine.de/politik/bund-gibt-nazi-raubkunst-an-erben-zurueck/\">Jüdische Allgemeine</a> · <a href=\"https://berliner-abendblatt.de/berlin-news/bund-gibt-nazi-raubkunst-an-erben-zurueck-id357800\">Berliner Abendblatt / dpa</a>",
+  "krass": 3
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m6",
+  "rubrik": "EU",
+  "titel": "Nach 10 Jahren ist Schluss: Von der Leyen will 2029 aufhören",
+  "fakt": "Ursula von der Leyen will 2029 nicht noch einmal als Chefin der EU-Kommission antreten. Das hat sie am 10. Dezember in Brüssel gesagt, und als Grund nennt sie auch ihre Familie.",
+  "quellen_html": "<a href=\"https://www.berliner-zeitung.de/article/2029-ist-schluss-von-der-leyen-schliesst-dritte-amtszeit-als-eu-kommissionspraesidentin-aus-10689335\">Berliner Zeitung</a> · <a href=\"https://www.vol.at/von-der-leyen-kuendigt-ihr-ende-als-eu-kommissionschefin-an/11658518\">VOL.AT</a> · <a href=\"http://www.kreisbote.de/politik/ursula-von-der-leyen-will-2029-nicht-erneut-fuer-eu-kommission-antreten-zr-94634199.html\">Kreisbote</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m7",
+  "rubrik": "USA",
+  "titel": "Unangekündigt in Moskau: Was macht der FBI-Chef in Russland?",
+  "fakt": "FBI-Chef Kash Patel war ohne Ankündigung in Russland, und Justizminister Todd Blanche hat die Reise am 9. Dezember bestätigt. Er spricht von Absprachen mit russischen Stellen, aber worüber genau, ist offen.",
+  "quellen_html": "<a href=\"https://www.pbs.org/newshour/politics/fbi-director-kash-patel-made-unannounced-visit-to-russia-u-s-attorney-general-confirms\">PBS / AP</a> · <a href=\"https://abcnews.com/Politics/fbi-director-kash-patel-made-rare-visit-russia/story?id=138800441\">ABC News</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m8",
+  "rubrik": "Iran",
+  "titel": "Schulen zu, Feiertag zum Sparen: Im Iran wird die Energie knapp",
+  "fakt": "Im Iran sind Energie und Treibstoff so knapp, dass mindestens 5 Provinzen Schulen und Unis bis zum 21. Dezember schließen. Für Samstag hat die Regierung einen Feiertag angesetzt, auch wegen einer Grippewelle.",
+  "quellen_html": "<a href=\"https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit\">Al Jazeera</a> · <a href=\"https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html\">CNBC</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m9",
+  "rubrik": "Kongo",
+  "titel": "Über 6.300 Ebola-Tote, und die Kämpfe gehen weiter: Die WHO will eine Waffenruhe",
+  "fakt": "Im Kongo hat Ebola seit Mai mehr als 6.300 Menschen getötet. WHO-Chef Tedros hat den UN-Sicherheitsrat am 9. Dezember um eine Waffenruhe von mindestens 6 Monaten gebeten, weil die Kämpfe im Osten des Landes die Helfer ausbremsen.",
+  "quellen_html": "<a href=\"https://news.un.org/en/story/2026/12/1168970\">UN News</a> · <a href=\"https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak\">Al Jazeera</a> · <a href=\"https://www.euronews.com/2026/12/06/who-escalating-violence-in-the-dr-congo-threatens-efforts-to-contain-ebola-outbreak\">Euronews</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m10",
+  "rubrik": "Energie",
+  "titel": "Gute Nachricht: Fast 59 Prozent unseres Stroms kommen 2026 aus Wind, Sonne und Co.",
+  "fakt": "Erneuerbare Energien decken 2026 laut vorläufigen Zahlen der Branche 58,6 Prozent des Stromverbrauchs in Deutschland, so viel wie nie. Am 9. Dezember haben sie schon so viel Strom eingespeist wie im ganzen Vorjahr.",
+  "quellen_html": "<a href=\"https://www.tagesspiegel.de/wirtschaft/neuer-rekord-erneuerbare-decken-rund-59-prozent-des-stromverbrauchs-in-deutschland-16385833.html\">Tagesspiegel</a> · <a href=\"https://www.solarserver.de/2026/12/09/erneuerbare-energien-anteil-2026-586-prozent-rekord/\">Solarserver</a> · <a href=\"https://www.iwr.de/news/neuer-oekostromrekord-in-deutschland-erneuerbare-energien-uebertreffen-bereits-anfang-dezember-das-gesamte-vorjahr-news40250\">IWR</a>",
+  "krass": 5
  }
 ]
