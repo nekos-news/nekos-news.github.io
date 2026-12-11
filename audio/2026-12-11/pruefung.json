@@ -1,0 +1,245 @@
+[
+ {
+  "funde": [],
+  "woerter": 105,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 46,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 198,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Jetzt“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 165,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 38,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Jetzt“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 160,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Am“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 51,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Ab“ (mitten im Satz)"
+   ],
+   [
+    "pause",
+    "0.45 s nach „Gut“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 189,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "anfang",
+    "erstes Wort „hass“ gehört als „hassparolen“"
+   ]
+  ],
+  "woerter": 35,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Laut“ (mitten im Satz)"
+   ],
+   [
+    "geräusch",
+    "in der Pause nach „eingestellt.“"
+   ]
+  ],
+  "woerter": 187,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „sein.“"
+   ],
+   [
+    "pause",
+    "0.45 s nach „Die“ (mitten im Satz)"
+   ],
+   [
+    "geräusch",
+    "in der Pause nach „soll.“"
+   ]
+  ],
+  "woerter": 58,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „Sicherheitskreisen,“"
+   ],
+   [
+    "pause",
+    "0.45 s nach „Die“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 158,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 48,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Versprochen“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 167,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 40,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 173,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "saporischschja"
+    ]
+   ]
+  ],
+  "woerter": 45,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 211,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „208.“"
+   ]
+  ],
+  "woerter": 48,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „erklären.“"
+   ]
+  ],
+  "woerter": 178,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 52,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 155,
+  "bid": "m11",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 47,
+  "bid": "m12",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "phys"
+    ]
+   ],
+   [
+    "pause",
+    "0.45 s nach „Mitgemacht“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 160,
+  "bid": "m12",
+  "teil": 1
+ }
+]
