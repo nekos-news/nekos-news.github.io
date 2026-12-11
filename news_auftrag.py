@@ -172,6 +172,8 @@ def haupttext(seite, bl, m):
     for alt, neu in m.get("ersetzen", []):
         if alt not in haupt: print("  WARNUNG ersetzen nicht gefunden (%s): %s" % (mid, alt[:60]), flush=True)
         haupt = haupt.replace(alt, neu)
+    # „sprechtext“ im Entwurf = fertiger Videotext von SKRIPT (Nicolas 2026-12-11: SKRIPT schreibt die News-Videotexte)
+    if m.get("sprechtext"): return re.sub(r"\s{2,}", " ", m["sprechtext"]).strip()
     haupt = re.sub(r"\s{2,}", " ", haupt).strip()
     if m.get("herkunft"): haupt = mit_herkunft(haupt, m["herkunft"])
     return haupt
@@ -184,6 +186,12 @@ def status(datum, mid, schritt, wer, wartet=""):
 
 
 def main():
+    # Zeitungs-Reels pausiert (Nicolas 2026-12-11, Entscheidungs-Buch). Aufheben nur nach seinem Ja: Datei in den Papierkorb legen.
+    # Einzelne Meldungen freigeben: Zeile „erlaubt: <datum> <id>“ in der Sperrdatei (nur mit Ja von Nicolas im Entscheidungs-Buch).
+    sperre = os.path.expanduser("~/NekoTools/status/zeitungs_reels_pausiert.txt")
+    nur_arg = sys.argv[sys.argv.index("--nur") + 1] if "--nur" in sys.argv else ""
+    if os.path.exists(sperre) and "erlaubt: %s %s" % (sys.argv[1], nur_arg) not in [z.strip() for z in open(sperre, encoding="utf-8")]:
+        print("PAUSIERT: Zeitungs-Reels sind seit 11.12.2026 pausiert (Nicolas). Kein Entwurf, kein News-Auftrag, keine Vertonung, keine Übergabe an FILMCRAFT/ANALYSE. Die Zeitung auf der Website läuft normal weiter. (Nach der Pause: höchstens 2 News-Videos pro Tag, 3 nur bei wichtigem Thema oder auf Nicolas' Ansage; ANALYSE wählt aus.)", flush=True); sys.exit(0)
     datum = sys.argv[1]
     ordner = os.path.join(HIER, "daten", "news", datum)
     entwurf = json.load(open(os.path.join(ordner, "entwurf.json"), encoding="utf-8"))
