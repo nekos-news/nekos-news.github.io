@@ -2755,11 +2755,20 @@
  },
  {
   "datum": "2026-12-12",
-  "id": "m10",
+  "id": "m11",
   "rubrik": "Energie",
   "titel": "Gute Nachricht: Fast 59 Prozent unseres Stroms kommen 2026 aus Wind, Sonne und Co.",
   "fakt": "Erneuerbare Energien decken 2026 laut vorläufigen Zahlen der Branche 58,6 Prozent des Stromverbrauchs in Deutschland, so viel wie nie. Am 9. Dezember haben sie schon so viel Strom eingespeist wie im ganzen Vorjahr.",
   "quellen_html": "<a href=\"https://www.tagesspiegel.de/wirtschaft/neuer-rekord-erneuerbare-decken-rund-59-prozent-des-stromverbrauchs-in-deutschland-16385833.html\">Tagesspiegel</a> · <a href=\"https://www.solarserver.de/2026/12/09/erneuerbare-energien-anteil-2026-586-prozent-rekord/\">Solarserver</a> · <a href=\"https://www.iwr.de/news/neuer-oekostromrekord-in-deutschland-erneuerbare-energien-uebertreffen-bereits-anfang-dezember-das-gesamte-vorjahr-news40250\">IWR</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-12",
+  "id": "m10",
+  "rubrik": "Serbien",
+  "titel": "Explosion in einer Sprengstofffabrik bei Belgrad: mehr als 1.600 Verletzte",
+  "fakt": "In der Nacht auf den 12. Dezember ist eine Sprengstofffabrik südwestlich von Belgrad explodiert. Laut ZDF und SRF sind mindestens 11 Menschen gestorben und mehr als 1.600 verletzt, der Ort ist geräumt.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html\">ZDFheute</a> · <a href=\"https://www.srf.ch/news/international/serbien-explosion-in-sprengstofffabrik-bei-belgrad-ueber-1300-verletzte\">SRF</a>",
+  "krass": 6
  }
 ]

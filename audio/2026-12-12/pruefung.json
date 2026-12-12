@@ -1,7 +1,7 @@
 [
  {
   "funde": [],
-  "woerter": 103,
+  "woerter": 108,
   "bid": "kurz",
   "teil": 0
  },
@@ -109,13 +109,8 @@
    [
     "wort",
     [
-     "stopps",
      "sankt"
     ]
-   ],
-   [
-    "pause",
-    "0.45 s nach „Flugdaten“ (mitten im Satz)"
    ]
   ],
   "woerter": 162,
@@ -153,14 +148,30 @@
  },
  {
   "funde": [],
-  "woerter": 47,
+  "woerter": 42,
   "bid": "m10",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 161,
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Jetzt“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 189,
   "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 47,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "fehlt": true,
+  "bid": "m11",
   "teil": 1
  }
 ]
