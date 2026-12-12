@@ -2770,5 +2770,104 @@
   "fakt": "In der Nacht auf den 12. Dezember ist eine Sprengstofffabrik südwestlich von Belgrad explodiert. Laut ZDF und SRF sind mindestens 11 Menschen gestorben und mehr als 1.600 verletzt, der Ort ist geräumt.",
   "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html\">ZDFheute</a> · <a href=\"https://www.srf.ch/news/international/serbien-explosion-in-sprengstofffabrik-bei-belgrad-ueber-1300-verletzte\">SRF</a>",
   "krass": 6
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Laut Veranstaltern über 130.000: So viele waren gegen die AfD-Regierung auf der Straße",
+  "fakt": "Am 12. Dezember haben in mehr als 40 Städten Menschen gegen die erste AfD-Landesregierung in Sachsen-Anhalt demonstriert. Die Veranstalter sprechen von über 130.000, die Polizei hat in einzelnen Städten aber deutlich weniger gezählt.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html\">ZDFheute</a> · <a href=\"https://taz.de/Demonstrationen-am-Samstag/!6238061/\">taz</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/politbarometer-afd-regierung-zweifel-an-reformschritten-100.html\">ZDFheute Politbarometer</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m2",
+  "rubrik": "CDU",
+  "titel": "Staatssekretär bei der AfD? Die CDU will Mike Mohring rauswerfen",
+  "fakt": "Der CDU-Bundesvorstand hat einstimmig beschlossen, Mike Mohring aus der Partei auszuschließen, und am 11. Dezember hat er das Parteigericht in Thüringen angerufen. Mohring arbeitet als Staatssekretär in der neuen AfD-Regierung von Sachsen-Anhalt.",
+  "quellen_html": "<a href=\"https://www.tagesspiegel.de/politik/dpa-cdu-vorstand-einstimmig-fur-parteiausschluss-mohrings-16394898.html\">Tagesspiegel / dpa</a> · <a href=\"https://derstandard.at/story/3000000353679/cdu-bundesvorstand-beschliesst-parteiausschluss-von-afd-ueberlaeufer-mike-mohring\">Der Standard</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/politbarometer-afd-regierung-zweifel-an-reformschritten-100.html\">ZDFheute</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m3",
+  "rubrik": "SPD",
+  "titel": "Einstimmig: Manuela Schwesig soll die SPD führen, aber mit wem?",
+  "fakt": "Präsidium und Vorstand der SPD haben am 12. Dezember Manuela Schwesig einstimmig als neue Parteichefin nominiert. Wer neben ihr die Doppelspitze bildet, ist noch offen, und gewählt wird auf einem Parteitag im Januar in Bremen.",
+  "quellen_html": "<a href=\"https://www.handelsblatt.com/politik/deutschland/fuehrungswechsel-bei-der-spd-spd-praesidium-nominiert-schwesig-einstimmig/100277278.html\">Handelsblatt / dpa</a> · <a href=\"https://www.berliner-zeitung.de/article/einstimmig-nominiert-schwesig-soll-die-spd-fuehren-doch-mit-wem-10694377\">Berliner Zeitung</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html\">ZDFheute</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m4",
+  "rubrik": "AfD",
+  "titel": "Erstmals ein CDU-Innenminister dabei: 10 Länder wollen ein AfD-Verbot prüfen lassen",
+  "fakt": "10 Bundesländer unterstützen einen Vorstoß aus Hamburg, der ein mögliches Verbotsverfahren gegen die AfD prüfen lassen will. Der Bundesrat soll sich am 18. Dezember damit befassen. Laut t-online soll eine Arbeitsgruppe von Bund und Ländern dann bis Ende 2027 die Möglichkeiten ausloten.",
+  "quellen_html": "<a href=\"https://www.schwaebische.de/regional/baden-wuerttemberg/cdu-innenminister-warnt-vor-permanenter-afd-verbotsdebatte-5071691\">Schwäbische / dpa</a> · <a href=\"https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101567084/manuel-hagel-als-erster-cdu-innenminister-fuer-afd-verbotsverfahren.html\">t-online</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m5",
+  "rubrik": "Energie",
+  "titel": "Gasheizung im Keller? Dein Gasanschluss kann künftig gekappt werden",
+  "fakt": "Der Bundestag hat am 10. Dezember beschlossen, dass Netzbetreiber Haushalte auch gegen ihren Willen vom Gasnetz trennen dürfen. Sie müssen das aber mindestens 7 Jahre vorher ankündigen, und der Bundesrat muss sich noch damit befassen.",
+  "quellen_html": "<a href=\"https://www.t-online.de/finanzen/energie/id_101568354/bundestag-beschliesst-gas-gesetz-verbraucher-duerfen-vom-gas-getrennt-werden.html\">t-online</a> · <a href=\"https://www.cleanthinking.de/enwg-novelle-gas-anschlusstrennung/\">Clean Thinking</a> · <a href=\"https://www.t-online.de/finanzen/energie/id_101572522/gasrechnung-was-sich-fuer-14-5-millionen-kunden-aendert.html\">t-online Gasrechnung</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m6",
+  "rubrik": "Ukraine",
+  "titel": "Autobombe mitten in Kiew: Unter den Toten ist ein General",
+  "fakt": "Am 11. Dezember ist mitten in Kiew ein Auto explodiert, und dabei sind 4 Menschen gestorben. Laut Berichten ist unter den Toten ein Brigadegeneral, und die Ukraine spricht von einem Terroranschlag und macht Russland verantwortlich.",
+  "quellen_html": "<a href=\"https://www.euronews.com/2026/12/11/four-killed-after-car-explodes-in-kyiv-city-centre-authorities-say\">Euronews</a> · <a href=\"https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/\">Kyiv Independent</a> · <a href=\"https://meduza.io/en/feature/2026/12/11/car-explosion-in-kyiv-kills-four-ukrainian-servicemen-including-a-general\">Meduza</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m7",
+  "rubrik": "Ukraine",
+  "titel": "Der größte Austausch des Krieges: 3.404 Gefangene sollen nach Hause",
+  "fakt": "Russland und die Ukraine sollen bald 3.404 Gefangene austauschen, also 1.702 auf jeder Seite. Das hat Donald Trump am 11. Dezember verkündet, und es wäre der größte Austausch seit Beginn des Krieges.",
+  "quellen_html": "<a href=\"https://www.kyivpost.com/post/92757\">Kyiv Post</a> · <a href=\"https://www.handelsblatt.com/politik/international/ukraine-krieg-ukraine-krieg-auch-selenskyj-unterstuetzt-waffenruhen/100277191.html\">Handelsblatt / dpa</a> · <a href=\"https://www.washingtontimes.com/news/2026/dec/11/trump-says-putin-agrees-holiday-ceasefires-exchange-3404-prisoners/\">Washington Times</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m8",
+  "rubrik": "Israel",
+  "titel": "Netanjahu ist raus und ruft zum Protest: 2 Demos in Tel Aviv",
+  "fakt": "Am 12. Dezember haben in Tel Aviv Tausende demonstriert, für und gegen die neue Regierung von Gadi Eisenkot. Nach Krawallen am Rand der Demo des abgewählten Benjamin Netanjahu gab es laut Polizei 16 Festnahmen.",
+  "quellen_html": "<a href=\"https://www.france24.com/en/live-news/20261212-thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government\">France 24 / AFP</a> · <a href=\"https://www.haaretz.com/israel-news/israel-politics/2026-12-12/ty-article/.premium/netanyahu-era-is-over-thousands-at-tel-aviv-rally-in-support-of-eisenkot/000001a2-6c11-de6e-a7a2-ff5f5ad50000\">Haaretz</a> · <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-917951\">Jerusalem Post</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m9",
+  "rubrik": "Jemen",
+  "titel": "Luftangriff auf ein Gefängnis im Jemen: Die Huthis melden 55 Tote",
+  "fakt": "Saudi-Arabien soll am 11. Dezember eine Haftanstalt im Norden des Jemen bombardiert haben. Die Nachrichtenagentur der Huthi-Miliz meldet mindestens 55 Tote und 27 Verletzte, und unabhängig bestätigt ist das nicht.",
+  "quellen_html": "<a href=\"http://www.jpost.com/middle-east/article-917953\">Jerusalem Post / Reuters</a> · <a href=\"https://www.iranintl.com/en/202612121017\">Iran International</a> · <a href=\"https://www.thedailystar.net/news/world/middle-east/news/55-killed-saudi-strike-detention-facility-yemen-4359356\">The Daily Star</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m10",
+  "rubrik": "Spanien",
+  "titel": "Nach 9 Jahren im Exil: Puigdemont ist zurück, und niemand nimmt ihn fest",
+  "fakt": "Der katalanische Separatist Carles Puigdemont ist am 12. Dezember nach 9 Jahren in Belgien nach Spanien zurückgekehrt. Festgenommen wurde er nicht, weil das Oberste Gericht im November ein Amnestiegesetz auf ihn angewendet hat.",
+  "quellen_html": "<a href=\"https://abcnews.com/International/wireStory/catalan-separatist-puigdemont-returns-spain-after-9-years-138867231\">ABC News / AP</a> · <a href=\"https://www.euronews.com/2026/12/12/carles-puigdemont-returns-to-spain-says-his-return-is-a-form-of-victory\">Euronews</a> · <a href=\"https://www.aljazeera.com/news/2026/12/12/puigdemont-returns-to-catalonia-can-he-revive-its-independence-push\">Al Jazeera</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-13",
+  "id": "m11",
+  "rubrik": "Raumfahrt",
+  "titel": "Gute Nachricht: Die Sonde aus Europa und Japan ist am Merkur und hat sich geteilt",
+  "fakt": "Die europäisch-japanische Mission BepiColombo hat in der Nacht zum 10. Dezember ihre 2 Sonden am Merkur erfolgreich getrennt. Damit kreisen zum ersten Mal 2 Raumsonden gleichzeitig um den Planeten, der der Sonne am nächsten ist.",
+  "quellen_html": "<a href=\"https://www.dlr.de/en/latest/news/2026/bepicolombo-two-spacecraft-successfully-separate-at-mercury\">DLR</a> · <a href=\"https://www.esa.int/Science_Exploration/Space_Science/BepiColombo/Latest_updates_BepiColombo_s_arrival_at_Mercury\">ESA</a> · <a href=\"https://www.mps.mpg.de/8869663/pm20261124-ankunft-am-planeten-der-extreme?c=2728\">Max-Planck-Institut</a>",
+  "krass": 4
  }
 ]
