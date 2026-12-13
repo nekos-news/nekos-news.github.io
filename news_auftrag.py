@@ -150,6 +150,14 @@ def sprich(s, stil, text, ziel):
         if funde: print("  Prüfer:", "; ".join("%s: %s" % f for f in funde), flush=True)
         if not schlecht or runde == 2: break
         for p in glob.glob(roh[:-4] + "*"): subprocess.run(["osascript", "-e", 'tell application "Finder" to delete POSIX file "%s"' % p], capture_output=True)
+    # Heikle Wörter (Gewalt/Sex/Schimpf) ab ~55 % stumm + Zensur-Ton (Nicolas 2026-12-13: „gut“, nur Videos, nicht die Website-Zeitung)
+    try:
+        sys.path.insert(0, os.path.expanduser("~/NekoTools/qwen_tts")); import heikle_woerter as HW, straffen as ST
+        if any(HW.heikel(x) for x in t.split()):
+            w0, sr0 = sf.read(c, dtype="float32"); w1, liste = HW.anschneiden(w0, sr0, ST._woerter(w0, sr0), ton=HW.ton_laden(sr0))
+            if liste:
+                c = ziel[:-4] + ".zensur.wav"; sf.write(c, w1, sr0); print("  Zensiert:", ", ".join(x[1] for x in liste), flush=True)
+    except Exception as x: print("  Zensur ging nicht:", x, flush=True)
     Z.ff("-i", c, "-af", Z.LN, *Z.ENDE, ziel)
     json.dump(woerter(ziel), open(ziel[:-4] + ".woerter.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
 
