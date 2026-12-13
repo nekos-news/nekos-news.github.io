@@ -1,0 +1,195 @@
+[
+ {
+  "funde": [],
+  "woerter": 100,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 46,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „10.000.“"
+   ],
+   [
+    "pause",
+    "0.45 s nach „Aufgerufen“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 202,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Die“ (mitten im Satz)"
+   ],
+   [
+    "geräusch",
+    "in der Pause nach „rauswerfen.“"
+   ]
+  ],
+  "woerter": 42,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 179,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 45,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 170,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 53,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „Bundesrat.“"
+   ]
+  ],
+  "woerter": 181,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 44,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "geräusch",
+    "in der Pause nach „will.“"
+   ]
+  ],
+  "woerter": 206,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 45,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Festnahmen“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 157,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 42,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "kyiv",
+     "kyiv",
+     "kyiv"
+    ]
+   ],
+   [
+    "geräusch",
+    "in der Pause nach „losgehen.“"
+   ],
+   [
+    "ende",
+    "Teil endet mitten im Ton"
+   ]
+  ],
+  "woerter": 200,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 46,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 167,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 41,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 184,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 46,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 154,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "pause",
+    "0.45 s nach „Ab“ (mitten im Satz)"
+   ]
+  ],
+  "woerter": 188,
+  "bid": "m11",
+  "teil": 1
+ }
+]
