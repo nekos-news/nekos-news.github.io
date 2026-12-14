@@ -1,13 +1,12 @@
 [
  {
   "funde": [],
-  "woerter": 108,
+  "woerter": 129,
   "bid": "kurz",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 43,
+  "fehlt": true,
   "bid": "m1",
   "teil": 0
  },
@@ -18,14 +17,12 @@
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 43,
+  "fehlt": true,
   "bid": "m2",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 192,
+  "fehlt": true,
   "bid": "m2",
   "teil": 1
  },
@@ -37,37 +34,32 @@
  },
  {
   "funde": [],
-  "woerter": 168,
+  "woerter": 171,
   "bid": "m3",
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 40,
+  "fehlt": true,
   "bid": "m4",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 161,
+  "fehlt": true,
   "bid": "m4",
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 60,
+  "fehlt": true,
   "bid": "m5",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 159,
+  "fehlt": true,
   "bid": "m5",
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 40,
+  "fehlt": true,
   "bid": "m6",
   "teil": 0
  },
@@ -78,32 +70,27 @@
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 46,
+  "fehlt": true,
   "bid": "m7",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 133,
+  "fehlt": true,
   "bid": "m7",
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 51,
+  "fehlt": true,
   "bid": "m8",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 140,
+  "fehlt": true,
   "bid": "m8",
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 46,
+  "fehlt": true,
   "bid": "m9",
   "teil": 0
  },
@@ -115,8 +102,20 @@
  },
  {
   "funde": [],
-  "woerter": 41,
+  "woerter": 51,
   "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 185,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 41,
+  "bid": "m11",
   "teil": 0
  },
  {
@@ -128,14 +127,14 @@
     ]
    ]
   ],
-  "woerter": 169,
-  "bid": "m10",
+  "woerter": 168,
+  "bid": "m11",
   "teil": 1
  },
  {
   "funde": [],
-  "woerter": 40,
-  "bid": "m11",
+  "woerter": 41,
+  "bid": "m12",
   "teil": 0
  },
  {
@@ -148,8 +147,8 @@
     ]
    ]
   ],
-  "woerter": 178,
-  "bid": "m11",
+  "woerter": 180,
+  "bid": "m12",
   "teil": 1
  }
 ]

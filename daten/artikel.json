@@ -2954,6 +2954,15 @@
  {
   "datum": "2026-12-14",
   "id": "m10",
+  "rubrik": "China",
+  "titel": "Erdbeben bei Schnee und Kälte, in China sterben mindestens 61 Menschen",
+  "fakt": "Am frühen Morgen des 14. Dezember Ortszeit hat ein Erdbeben die Provinz Gansu im Nordwesten von China getroffen, und mindestens 61 Menschen sind gestorben. Mehr als 120 Menschen wurden verletzt, und Schnee und vereiste Straßen haben die Rettung schwer gemacht.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/panorama/china-erdbeben-tote-nordwesten-100.html\">ZDF</a> · <a href=\"https://de.nachrichten.yahoo.com/schnee-eis-erschwerte-suche-%C3%BCberlebenden-073037141.html\">Tagesspiegel/dpa</a> · <a href=\"https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39\">Al Jazeera</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-14",
+  "id": "m11",
   "rubrik": "Gesundheit",
   "titel": "Sauberes Wasser wirkt: 3,8 Millionen Leben gerettet",
   "fakt": "Laut einem neuen Bericht der Weltgesundheitsorganisation WHO haben sauberes Trinkwasser, Toiletten und Seife seit dem Jahr 2000 rund 3,8 Millionen Todesfälle verhindert. Die Zahl der Toten durch schmutziges Wasser hat sich seitdem fast halbiert.",
@@ -2962,7 +2971,7 @@
  },
  {
   "datum": "2026-12-14",
-  "id": "m11",
+  "id": "m12",
   "rubrik": "Natur",
   "titel": "Gute Nachricht: Die Otter sind zurück in Wales",
   "fakt": "In einer großen Zählung in Wales haben Fachleute an 93 Prozent der untersuchten Stellen Spuren von Ottern gefunden. Bei der ersten Zählung in den Jahren 1977 und 1978 waren es nur 20 Prozent.",
