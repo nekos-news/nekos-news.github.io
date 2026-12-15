@@ -2759,12 +2759,24 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
         x.beginPath(); x.arc(rr2.x + 4.5, rr2.y + rr2.h / 2, 4.4, 0, Math.PI * 2); x.fill(); }
       var det = a.querySelector('details.mehr'); if (det && sichtbar(det)) { var dr = pos(det.getBoundingClientRect()); x.save(); x.strokeStyle = 'rgba(122,114,104,0.8)'; x.setLineDash([4, 3]); x.lineWidth = 1;
         x.beginPath(); x.moveTo(dr.x, dr.y); x.lineTo(dr.x + dr.w, dr.y); x.stroke(); x.restore();
-        var su = det.querySelector('summary'); if (su) { var sr = pos(su.getBoundingClientRect()); x.strokeStyle = getComputedStyle(su).color; x.lineWidth = 1.5; x.strokeRect(sr.x + 0.75, sr.y + 0.75, sr.w - 1.5, sr.h - 1.5); } }
+        var su = det.querySelector('summary'); if (su) { var sr = pos(su.getBoundingClientRect()); x.fillStyle = getComputedStyle(su).backgroundColor; x.fillRect(sr.x, sr.y, sr.w, sr.h); x.strokeStyle = getComputedStyle(su).color; x.lineWidth = 1.5; x.strokeRect(sr.x + 0.75, sr.y + 0.75, sr.w - 1.5, sr.h - 1.5); } }
       /* Handmarkierungen: Unterstreichungen und Kreise */
       a.querySelectorAll('.zahl, mark.strich').forEach(function (m) { if (!sichtbar(m) || auslassen(m)) return; var rs = m.getClientRects(); for (var i = 0; i < rs.length; i++) { var r = pos(rs[i]);
         x.strokeStyle = 'rgba(142,42,34,0.95)'; x.lineWidth = 1.8; x.lineCap = 'round'; x.beginPath(); x.moveTo(r.x, r.y + r.h - 1); x.bezierCurveTo(r.x + r.w * 0.3, r.y + r.h + 2, r.x + r.w * 0.6, r.y + r.h - 3, r.x + r.w, r.y + r.h); x.stroke(); } });
       a.querySelectorAll('mark.kreis').forEach(function (m) { if (!sichtbar(m)) return; var r = pos(m.getBoundingClientRect()); x.strokeStyle = 'rgba(236,200,140,0.95)'; x.lineWidth = 2;
         x.beginPath(); x.ellipse(r.x + r.w / 2, r.y + r.h / 2 + 2, r.w / 2 + 8, r.h / 2 + 1, -0.02, 0, Math.PI * 2); x.stroke(); });
+      /* Bricht ein Wort um („Sachsen-/Anhalt“), in Stücke je Zeile teilen, sonst läuft es über den Rand (2026-12-15) */
+      function wortStuecke(n, ab, w, cs) {
+        var g = document.createRange(); g.setStart(n, ab); g.setEnd(n, ab + w.length); var ganz = Array.prototype.filter.call(g.getClientRects(), function (q) { return q.width > 0; });
+        if (!ganz.length) return []; if (ganz.length === 1) return [{ t: w, r: ganz[0] }];
+        var aus = [], i = 0, j, start = 0, oben = null;
+        for (i = 0; i <= w.length; i++) { var q = null; if (i < w.length) { g.setStart(n, ab + i); g.setEnd(n, ab + i + 1); q = Array.prototype.filter.call(g.getClientRects(), function (z) { return z.width > 0; }).pop(); if (!q) continue; }
+          if (oben !== null && (!q || Math.abs(q.top - oben) > q.height / 2)) { g.setStart(n, ab + start); g.setEnd(n, ab + i); var rr = g.getClientRects(), l = Infinity, re2 = -Infinity, o = 0, h = 0;
+            for (j = 0; j < rr.length; j++) if (rr[j].width > 0 && Math.abs(rr[j].top - oben) < 2) { l = Math.min(l, rr[j].left); re2 = Math.max(re2, rr[j].right); o = rr[j].top; h = rr[j].height; }
+            var t = w.slice(start, i).replace(/\u00AD/g, ''); if (q && cs.hyphens !== 'none' && /[\wäöüß]$/i.test(t) && (w[i - 1] === '\u00AD' || cs.hyphens === 'auto' || cs.webkitHyphens === 'auto')) t += '-';
+            if (h) aus.push({ t: t, r: { left: l, top: o, width: re2 - l, height: h } }); start = i; }
+          if (q) oben = q.top; }
+        return aus; }
       /* Text: jedes Wort an seiner echten Stelle, in seiner echten Schrift */
       x.textBaseline = 'alphabetic';
       var tw = document.createTreeWalker(a, NodeFilter.SHOW_TEXT, null), n, rg = document.createRange();
@@ -2772,10 +2784,14 @@ function mzFuss(a) { var f = a.querySelector(':scope > .karten-fuss'); if (!f) {
         var cs = getComputedStyle(el), fs = parseFloat(cs.fontSize); if (fs < 2) continue; if (cs.color === 'rgba(0, 0, 0, 0)' || cs.webkitTextFillColor === 'rgba(0, 0, 0, 0)') continue;
         x.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily; x.fillStyle = cs.color;
         var tt = cs.textTransform, re = /\S+/g, m;
-        while ((m = re.exec(n.nodeValue))) { rg.setStart(n, m.index); rg.setEnd(n, m.index + m[0].length); var rs = rg.getClientRects(); if (!rs.length) continue; var r = pos(rs[0]);
-          var wort = tt === 'uppercase' ? m[0].toUpperCase() : m[0], mt = x.measureText(wort), asc = mt.fontBoundingBoxAscent || fs * 0.8, desc = mt.fontBoundingBoxDescent || fs * 0.2;
-          x.save(); var ls = parseFloat(cs.letterSpacing); if (ls && 'letterSpacing' in x) x.letterSpacing = ls + 'px';
-          x.fillText(wort, r.x, r.y + (r.h - (asc + desc)) / 2 + asc); x.restore(); } }
+        var ls = parseFloat(cs.letterSpacing) || 0, strich = parseFloat(cs.webkitTextStrokeWidth) || 0;
+        while ((m = re.exec(n.nodeValue))) { wortStuecke(n, m.index, m[0], cs).forEach(function (st) { var r = pos(st.r), wort = tt === 'uppercase' ? st.t.toUpperCase() : st.t;
+          x.save(); if (ls && 'letterSpacing' in x) x.letterSpacing = ls + 'px';
+          /* Leinwand kennt font-size-adjust nicht (Handschrift der Überschrift): Schriftgröße an die echte Wortbreite anpassen (2026-12-15) */
+          var f = r.w / (x.measureText(wort).width || r.w); if (f > 0.5 && f < 2 && Math.abs(f - 1) > 0.02) x.font = cs.fontStyle + ' ' + cs.fontWeight + ' ' + (fs * f) + 'px ' + cs.fontFamily;
+          var mt = x.measureText(wort), asc = mt.fontBoundingBoxAscent || fs * 0.8, desc = mt.fontBoundingBoxDescent || fs * 0.2, gy = r.y + (r.h - (asc + desc)) / 2 + asc;
+          if (strich) { x.strokeStyle = cs.color; x.lineWidth = strich; x.lineJoin = 'round'; x.strokeText(wort, r.x, gy); }
+          x.fillText(wort, r.x, gy); x.restore(); }); } }
       /* „Quellen:“ (eigene Zeile über den Links), Unterstreichungen und Mittelpunkte zwischen den Quellen */
       var q = a.querySelector('.quelle'); if (q && sichtbar(q)) { var ls2 = q.querySelectorAll('a'), qc = getComputedStyle(q, '::before');
         if (ls2.length) { var f0 = pos(ls2[0].getClientRects()[0]), qR = pos(q.getBoundingClientRect()); x.font = qc.fontWeight + ' ' + qc.fontSize + ' ' + qc.fontFamily; x.fillStyle = qc.color;
