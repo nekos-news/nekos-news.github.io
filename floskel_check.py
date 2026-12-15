@@ -45,6 +45,9 @@ for mid, a in arts:
         if re.match(r"(?:Das|Dies) (?:berichte[tn]|melde[tn]|schreib(?:t|en))\b", satz) or re.search(r",\s+(?:das|so) (?:berichte[tn]|melde[tn]|schreib(?:t|en))\b[^.]*\.$", satz):
             fehler.append("%s: Quelle als eigener Satz – streichen, die Quellen stehen unten: %s" % (mid, satz[:80]))
         if re.search(r"\b(?:sagte|sagt|erklärte|meinte|betonte)\b[^.]{0,80}\b(?:sei|seien|habe|hätten|wäre|werde)\b", satz): hinweise.append("%s: indirekte Rede im Konjunktiv – gesprochen Indikativ (außer Vorwürfe): %s …" % (mid, satz[:60]))
+    # Keine Doppelpunkte (Nicolas 2026-12-14: „ich will nie Doppelpunkte haben, es soll ja wie einfach locker runter erzählt sein, auch im Text nicht“)
+    td = re.sub(r"\d:\d", "", tm)   # Uhrzeiten/Ergebnisse wie 3:1 zählen nicht
+    for x in re.finditer(r"[^.!?]{0,40}:(?=\s)", td): fehler.append("%s: Doppelpunkt – als normalen Satz erzählen (Punkt, Komma, „und“, „weil“): „…%s …“" % (mid, x.group(0).strip()[-50:]))
 for f, n in zahl.items():
     if n > 1: fehler.append("„%s“ %d-mal (höchstens 1, besser als normaler Satz erzählen)" % (f, n))
 for a, n in anf.most_common():

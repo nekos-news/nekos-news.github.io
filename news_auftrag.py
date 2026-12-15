@@ -205,7 +205,7 @@ def main():
     entwurf = json.load(open(os.path.join(ordner, "entwurf.json"), encoding="utf-8"))
     warte_bis_frei(); lade()
     seite = seite_fuer(datum); bl = dict(Z.bloecke(seite))
-    stil = os.environ.get("STIL", "probe4"); s = Z.Stimme(stil=stil)
+    stil = os.environ.get("STIL", __import__("stimme").STANDARD); s = Z.Stimme(stil=stil)   # 2026-12-14: Standard aus stimme.STANDARD
     nur = sys.argv[sys.argv.index("--nur") + 1] if "--nur" in sys.argv else None
     aus = []
     for m in entwurf["meldungen"]:

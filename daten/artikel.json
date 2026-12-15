@@ -3094,5 +3094,113 @@
   "fakt": "Russland und die Ukraine haben am 15. Dezember mit dem größten Gefangenenaustausch seit Beginn des Krieges begonnen. Jede Seite soll 1.702 Kriegsgefangene übergeben. Vereinbart wurde das im November in Abu Dhabi, und die USA haben dabei vermittelt.",
   "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/russland-ukraine-krieg-gefangenenaustausch-100.html\">ZDFheute</a> · <a href=\"https://www.rte.ie/news/2026/1215/1602937-russia-ukraine/\">Irischer Rundfunk</a> · <a href=\"https://www.ksat.com/news/world/2026/12/15/the-biggest-prisoner-swap-of-the-russia-ukraine-war-is-expected-to-take-place-in-belarus/\">Associated Press</a> · <a href=\"https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/\">Irish Times</a>",
   "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Siegmund will sogar bei den Frauenhäusern sparen",
+  "fakt": "Die AfD-Regierung in Sachsen-Anhalt bewilligt vorerst keine neuen freiwilligen Ausgaben mehr, außer in begründeten Einzelfällen, und das trifft auch die Frauenhäuser. Wenn es keine Ausnahme gibt, müssten laut taz wohl alle 19 Häuser im Januar schließen, und die meisten Beratungsstellen auch. Ministerpräsident Ulrich Siegmund nennt Einsparungen dort eine „logische Konsequenz“.",
+  "quellen_html": "<a href=\"https://taz.de/Haushaltssperre-in-Sachsen-Anhalt/!6238919/\">taz</a> · <a href=\"https://hallespektrum.de/aktuelles/siegmund-kuendigt-in-erster-regierungserklaerung-drastische-eingriffe-in-zivilgesellschaft-an/480595/\">Hallespektrum</a> · <a href=\"https://www.berliner-zeitung.de/article/sachsen-anhalt-haushaltssperre-linke-klage-einstellungen-10700319\">Berliner Zeitung</a>",
+  "krass": 8
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m2",
+  "rubrik": "Wohnen",
+  "titel": "In Berlin wollen 3 Parteien Konzern-Wohnungen vergesellschaften, und Dobrindt will das per Gesetz stoppen",
+  "fakt": "Innenminister Alexander Dobrindt von der CSU will verhindern, dass Länder wie Berlin Wohnungen großer Konzerne vergesellschaften. Seine Eckpunkte dafür sollen am 16. Dezember ins Kabinett. In Berlin haben Linke, Grüne und SPD rund 160.000 Wohnungen im Blick, falls sie zusammen regieren.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/innenpolitik/dobrindt-gesetz-gegen-enteignung-von-wohnungen-100.html\">tagesschau</a> · <a href=\"https://taz.de/Gesetz-gegen-Enteignungen/!6238616/\">taz</a> · <a href=\"https://www.t-online.de/finanzen/boerse/ticker/dobrindt-macht-bei-gesetz-gegen-vergesellschaftung-tempo/0DBB1E00005F3C26/\">t-online</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m3",
+  "rubrik": "AfD",
+  "titel": "682 Seiten über die AfD, so begründet der Verfassungsschutz seine Einstufung",
+  "fakt": "Der Verfassungsschutz hat dem Verwaltungsgericht in Köln neues Material über die AfD geschickt, darunter ein Schriftstück mit 682 Seiten. Er will damit belegen, dass die ganze Partei gesichert rechtsextremistisch ist. Verhandelt wird ab dem 10. März 2027, und die AfD wollte mehr Zeit, aber das hat das Gericht abgelehnt.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/afd-einstufung-104.html\">tagesschau</a> · <a href=\"https://correctiv.org/aktuelles/afd/2026/12/15/remigration-und-demokratie-angriffe-verfassungsschutz-legt-auf-682-seiten-gegen-afd-nach/\">Correctiv</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m4",
+  "rubrik": "Bundeswehr",
+  "titel": "Zur Musterung ins Einkaufscenter? In Schwerin geht das jetzt",
+  "fakt": "In einem Einkaufscenter in Schwerin hat die Bundeswehr das 1. von 24 neuen Musterungszentren eröffnet. Für Männer ab Jahrgang 2008 ist die Musterung Pflicht, der Wehrdienst danach aber freiwillig. Gleichzeitig wollen immer mehr den Kriegsdienst verweigern, denn bis Ende November sind schon über 18.000 Anträge eingegangen.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/musterungs-zentrum-bundeswehr-schleswig-holstein-100.html\">ZDFheute</a> · <a href=\"https://taz.de/Neues-Musterungszentrum-in-Schwerin/!6238387/\">taz</a> · <a href=\"https://www.berliner-zeitung.de/article/erst-musterung-dann-wehrpflicht-pistorius-setzt-in-schwerin-den-startschuss-10699001\">Berliner Zeitung</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m5",
+  "rubrik": "Geld",
+  "titel": "Der Mindestlohn steigt auf 14,60 Euro, aber die Steuersenkung kommt wohl später",
+  "fakt": "Ab dem 1. Januar 2027 gibt es beim Mindestlohn 14,60 statt 13,90 Euro pro Stunde. Auf die versprochene Entlastung bei der Einkommensteuer musst du dagegen warten, denn die Koalition wird sich in diesem Jahr wohl nicht mehr einig.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/innenpolitik/steuerreform-108.html\">tagesschau</a> · <a href=\"https://www.dgb.de/service/ratgeber/mindestlohn/\">DGB</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m6",
+  "rubrik": "Justiz",
+  "titel": "Kein Konto für Martin Sellner, die Sparkasse muss sogar Nein sagen",
+  "fakt": "Der Rechtsextremist Martin Sellner bekommt für sein „Institut für Remigration“ kein Konto bei der Sparkasse Magdeburg. Das Oberverwaltungsgericht sagt sogar, dass die Sparkasse ablehnen muss, denn als öffentliche Stelle darf sie nichts unterstützen, was gegen die Verfassung geht. Der Beschluss aus dem Eilverfahren ist rechtskräftig.",
+  "quellen_html": "<a href=\"https://taz.de/Oberverwaltungsgericht-entscheidet-Rechtsextremist-Martin-Sellner-darf-kein-Konto-in-Deutschland-eroeffnen/!6238911/\">taz</a> · <a href=\"https://de.nachrichten.yahoo.com/ovg-sparkasse-muss-kein-gesch%C3%A4ftskonto-131942791.html\">AFP bei Yahoo</a> · <a href=\"https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html\">tagesschau zur Regierungserklärung</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m7",
+  "rubrik": "Gaming",
+  "titel": "Krank oder GTA 6? Zum Start ließen sich in Berlin mehr junge Männer krankschreiben",
+  "fakt": "Als am 19. November GTA 6 erschienen ist, gab es bei jungen Männern in Berlin auffällig viele neue Krankschreibungen, nämlich rund 30 Prozent mehr als in den Jahren davor. Das zeigen Daten der AOK Nordost, aber ob wirklich das Spiel schuld war, kann niemand beweisen.",
+  "quellen_html": "<a href=\"https://www.aok.de/pp/nordost/pm/gta-6-krankschreibungen/\">AOK Nordost</a> · <a href=\"https://www.zdfheute.de/panorama/gta-6-mehr-urlaubsantraege-100.html\">ZDFheute</a> · <a href=\"https://www.computerbase.de/news/gaming/vice-city-statt-buero-aok-zaehlte-zum-gta-vi-launch-mehr-krankmeldungen.100809/\">ComputerBase</a>",
+  "krass": 3
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m8",
+  "rubrik": "Auto",
+  "titel": "Doch kein komplettes Verbrenner-Aus? Das EU-Parlament will Ausnahmen",
+  "fakt": "Das EU-Parlament will das Verbrenner-Aus lockern. Neue Autos sollen ab 2035 im Schnitt 95 Prozent weniger CO2 ausstoßen als 2021, bisher sind 100 Prozent vorgeschrieben. Damit könnten auch danach noch neue Verbrenner und Hybride verkauft werden, aber die EU-Länder müssen erst noch mitmachen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/europa/eu-parlament-verbrenner-aus-106.html\">tagesschau</a> · <a href=\"https://taz.de/EU-Parlament-Im-Rueckwaertsgang-zum-Verbrenner-Aus-Aus/!6238723/\">taz</a> · <a href=\"https://ecomento.de/2026/12/15/eu-parlament-stimmt-fuer-lockerung-des-verbrenner-aus-ab-2035/\">ecomento</a> · <a href=\"https://ecomento.de/2026/12/10/eu-staaten-vertagen-verhandlungen-zur-verbrenner-zukunft/\">ecomento zu den EU-Ländern</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m9",
+  "rubrik": "G20",
+  "titel": "Zum ersten Mal fehlt der Klimawandel in der Abschlusserklärung beim G20-Gipfel",
+  "fakt": "Der G20-Gipfel in Miami ist mit einer Erklärung zu Ende gegangen, in der weder der Klimawandel noch der Ukraine-Krieg ausdrücklich genannt wird. Beim Klima ist das laut ZDF das erste Mal überhaupt. Gastgeber Donald Trump hatte schon vorher klargemacht, dass ihm beide Themen nicht so wichtig sind.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html\">ZDFheute</a> · <a href=\"https://www.spiegel.de/ausland/g20-gipfel-in-miami-keine-erwaehnung-von-klimawandel-und-ukrainekrieg-in-abschlusserklaerung-a-2d0ac62c-82b0-424e-afac-710064a572dc\">Spiegel</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m10",
+  "rubrik": "Internet",
+  "titel": "Der KI-Freund ist pleite, und jetzt sollen die privaten Chats mitverkauft werden",
+  "fakt": "Millionen Menschen haben KI-Figuren bei Character.AI ihre Sorgen erzählt, und jetzt ist die Firma insolvent. Mit der Plattform sollen auch die Chats von Erwachsenen an einen Käufer gehen. 42 US-Generalstaatsanwälte haben Einspruch eingelegt, und ein Gericht in den USA muss dem Verkauf noch zustimmen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/wissen/technologie/ki-chats-versteigerung-100.html\">tagesschau</a> · <a href=\"https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/\">Rest of World</a> · <a href=\"https://www.malwarebytes.com/blog/privacy/2026/12/character-ai-has-a-buyer-and-your-private-chats-could-go-with-it\">Malwarebytes</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m11",
+  "rubrik": "Südafrika",
+  "titel": "„Ich dachte, sie will das“ soll in Südafrika nicht mehr als Ausrede reichen",
+  "fakt": "Das höchste Gericht in Südafrika hat eine Lücke im Vergewaltigungsrecht für verfassungswidrig erklärt. Im Moment kann ein Angeklagter freikommen, wenn er ohne vernünftigen Grund an eine Zustimmung geglaubt hat. Das Parlament hat jetzt 2 Jahre Zeit, um das zu ändern, und so lange bleibt die Lücke offen.",
+  "quellen_html": "<a href=\"https://www.bbc.co.uk/news/articles/ck792p1rv0xyo\">BBC</a> · <a href=\"https://groundup.org.za/article/concourt-declares-rape-law-loophole-unconstitutional/\">GroundUp</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-16",
+  "id": "m12",
+  "rubrik": "Tiere",
+  "titel": "Gute Nachricht, in deutschen Laboren gibt es weniger Tierversuche",
+  "fakt": "In Deutschland sind 2025 rund 8 Prozent weniger Tiere für Versuche eingesetzt worden als im Jahr davor. Laut Bundesinstitut für Risikobewertung sind es immer noch rund 1,2 Millionen, aber die Zahl geht damit weiter zurück.",
+  "quellen_html": "<a href=\"https://www.onvista.de/news/2026/12-15-offizielle-korrektur-zahl-der-tierversuche-in-deutschland-gesunken-0-10-26592578\">dpa bei onvista</a> · <a href=\"https://www.bfr.bund.de/presseinformation/rueckgang-bei-tierversuchen-haelt-an/\">Bundesinstitut für Risikobewertung</a>",
+  "krass": 4
  }
 ]
