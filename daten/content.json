@@ -34,13 +34,23 @@
   "angepinnt": true
  },
  {
+  "code": "Dg-EreDh6O8",
+  "titel": "Freiheit ja, Kritik nein?",
+  "themen": [
+   "Gesellschaft"
+  ],
+  "bild": "bilder/reels/Dg-EreDh6O8.jpg",
+  "aufrufe": "128",
+  "stand": "2026-12-15"
+ },
+ {
   "code": "Dg61mykJJxB",
   "titel": "AfD-Verbot prüfen? 10 zu 6",
   "themen": [
    "AfD & Rechts"
   ],
   "bild": "bilder/reels/Dg61mykJJxB.jpg",
-  "aufrufe": "540",
+  "aufrufe": "591",
   "stand": "2026-12-15"
  },
  {
@@ -50,7 +60,7 @@
    "Gesellschaft"
   ],
   "bild": "bilder/reels/Dg5g-mhNJHV.jpg",
-  "aufrufe": "1.024",
+  "aufrufe": "1.057",
   "stand": "2026-12-15"
  },
  {
@@ -60,7 +70,7 @@
    "Geld & Gerechtigkeit"
   ],
   "bild": "bilder/reels/Dg0tXs3BwP-.jpg",
-  "aufrufe": "509",
+  "aufrufe": "511",
   "stand": "2026-12-15"
  },
  {
@@ -70,7 +80,7 @@
    "AfD & Rechts"
   ],
   "bild": "bilder/reels/Dgvf5ZTOiIN.jpg",
-  "aufrufe": "1.206",
+  "aufrufe": "1.225",
   "stand": "2026-12-15"
  },
  {
@@ -80,7 +90,7 @@
    "Gesellschaft"
   ],
   "bild": "bilder/reels/DgqUukKBVf1.jpg",
-  "aufrufe": "710",
+  "aufrufe": "711",
   "stand": "2026-12-15"
  },
  {
@@ -234,16 +244,6 @@
   ],
   "bild": "bilder/reels/DVJRmexjIM1.jpg",
   "aufrufe": "210.000",
-  "stand": "2026-12-15"
- },
- {
-  "code": "DU_jw4xCIDa",
-  "titel": "#heißgetränkegegenrechts",
-  "themen": [
-   "AfD & Rechts"
-  ],
-  "bild": "bilder/reels/DU_jw4xCIDa.jpg",
-  "aufrufe": "2.485",
   "stand": "2026-12-15"
  }
 ]

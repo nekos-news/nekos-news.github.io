@@ -3000,8 +3000,8 @@
   "datum": "2026-12-15",
   "id": "m3",
   "rubrik": "Miete",
-  "titel": "Wer gegen die Mietpreisbremse verstößt, soll weiter kein Bußgeld zahlen",
-  "fakt": "Die Mietrechtskommission hat Justizministerin Stefanie Hubig am 14. Dezember rund 30 Vorschläge übergeben. Verstöße gegen die Mietpreisbremse sollen danach weiter ohne Bußgeld bleiben. Bei überhöhten Mieten soll ein schwieriger Nachweis wegfallen, aber ein Bußgeld soll es erst ab 30 statt 20 Prozent über der ortsüblichen Miete geben.",
+  "titel": "Bußgeld bei der Mietpreisbremse? Darauf konnten sich die Fachleute nicht einigen",
+  "fakt": "Die Mietrechtskommission hat Justizministerin Stefanie Hubig am 14. Dezember rund 30 Vorschläge übergeben. Auf ein Bußgeld bei Verstößen gegen die Mietpreisbremse konnte sie sich nicht einigen. Bei überhöhten Mieten soll ein schwieriger Nachweis wegfallen, aber ein Bußgeld soll es erst ab 30 statt 20 Prozent über der ortsüblichen Miete geben.",
   "quellen_html": "<a href=\"https://www.lto.de/recht/nachrichten/n/mietrecht-kommission-abschlussbericht-mietwucher-mietpreisbremse-mietwucher-eigenbedarf-kuendigung\">LTO</a> · <a href=\"https://www.handelsblatt.com/politik/deutschland/wohnungskrise-kommission-liefert-vorschlaege-zum-staerkeren-schutz-vor-mietwucher/100275957.html\">Handelsblatt</a> · <a href=\"https://de.investing.com/news/economy-news/kommission-macht-justizministerium-vorschlage-zum-mietrecht-3810086\">dpa-AFX</a>",
   "krass": 6
  },
@@ -3067,5 +3067,32 @@
   "fakt": "Die Weltgesundheitsorganisation hat Anfang Dezember bestätigt, dass Guyana die Übertragung von HIV und Syphilis von Müttern auf ihre Babys als Gesundheitsproblem beendet hat. Geschafft hat das Land das, weil Schwangeren bei der Vorsorge routinemäßig Tests angeboten werden und die öffentliche Gesundheitsversorgung kostenlos ist.",
   "quellen_html": "<a href=\"https://www.who.int/news/item/01-12-2026-guyana-s-innovative-approach-helps-eliminate-mother-to-child-transmission-of-hiv-and-syphilis\">WHO</a> · <a href=\"https://www.paho.org/en/news/1-12-2026-paho-congratulates-guyana-eliminating-mother-child-transmission-hiv-and-syphilis\">PAHO</a> · <a href=\"https://unaids.org/en/resources/presscentre/pressreleaseandstatementarchive/2026/december/20261201_PS_Guyana_emtct\">UNAIDS</a> · <a href=\"https://healthpolicy-watch.news/guyana-eliminates-mother-to-child-hiv-transmission-eswatini-makes-progress/\">Health Policy Watch</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-15",
+  "id": "m11",
+  "rubrik": "AfD",
+  "titel": "Siegmund will eine Stelle für „Remigration“, und zwar direkt in seiner Staatskanzlei",
+  "fakt": "Ulrich Siegmund hat am 15. Dezember seine erste Regierungserklärung als Ministerpräsident von Sachsen-Anhalt gehalten. Darin kündigt er eine „Koordinierungsstelle Remigration“ in der Staatskanzlei an. Die Grünen greifen das scharf an, und auch Linke, SPD und CDU kritisieren seinen Start deutlich.",
+  "quellen_html": "<a href=\"https://www.ariva.de/news/roundup-siegmund-will-koordinierungsstelle-remigration-12241854\">dpa-AFX</a> · <a href=\"https://www.tagesspiegel.de/politik/dpa-regierungserklarung-im-landtag-siegmund-will-vernunftigen-umgang-mit-opposition-reden-16409557.html\">Tagesspiegel</a> · <a href=\"https://zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html\">ZDFheute</a> · <a href=\"https://www.kreisbote.de/politik/siegmunds-regierungserklaerung-scharfe-kritik-im-landtag-zr-94640199.html\">Kreisbote</a> · <a href=\"https://www.wiwo.de/politik/deutschland/sachsen-anhalt-wie-afd-und-bsw-den-mdr-co-umbauen-wollen/100277675.html\">WirtschaftsWoche</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-15",
+  "id": "m12",
+  "rubrik": "Gesundheit",
+  "titel": "Bis zu 50 Euro, wenn du einfach so in die Notaufnahme gehst? Das schlagen Fachleute vor",
+  "fakt": "Die Finanzkommission Gesundheit hat am 15. Dezember 76 Empfehlungen an Gesundheitsminister Carsten Linnemann übergeben, denn den gesetzlichen Krankenkassen könnten im Jahr 2040 rund 81 Milliarden Euro fehlen. Vorgeschlagen werden unter anderem Gebühren, wenn man ohne Ersteinschätzung in die Notaufnahme oder ohne Überweisung zum Facharzt geht.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html\">ZDFheute</a> · <a href=\"https://www.t-online.de/gesundheit/aktuelles/id_101578126/gesundheitsreform-kommission-empfiehlt-notaufnahmen-gebuehr-.html\">t-online</a> · <a href=\"https://www.berliner-zeitung.de/article/400-euro-selbstbehalt-bis-zu-50-euro-fuer-die-notaufnahme-das-kommt-auf-kassenpatienten-zu-10703859\">Berliner Zeitung</a> · <a href=\"https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101577464/alkohol-ab-22-uhr-tabu-das-planen-die-gesundheitsexperten.html\">t-online zum Alkohol</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-15",
+  "id": "m13",
+  "rubrik": "Ukraine",
+  "titel": "1.702 Menschen pro Seite, der größte Gefangenenaustausch des Krieges läuft",
+  "fakt": "Russland und die Ukraine haben am 15. Dezember mit dem größten Gefangenenaustausch seit Beginn des Krieges begonnen. Jede Seite soll 1.702 Kriegsgefangene übergeben. Vereinbart wurde das im November in Abu Dhabi, und die USA haben dabei vermittelt.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/russland-ukraine-krieg-gefangenenaustausch-100.html\">ZDFheute</a> · <a href=\"https://www.rte.ie/news/2026/1215/1602937-russia-ukraine/\">Irischer Rundfunk</a> · <a href=\"https://www.ksat.com/news/world/2026/12/15/the-biggest-prisoner-swap-of-the-russia-ukraine-war-is-expected-to-take-place-in-belarus/\">Associated Press</a> · <a href=\"https://www.irishtimes.com/world/europe/2026/12/15/ukraine-and-russia-to-begin-biggest-prisoner-swap-since-2022-invasion/\">Irish Times</a>",
+  "krass": 6
  }
 ]
