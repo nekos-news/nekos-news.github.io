@@ -1,0 +1,245 @@
+[
+ {
+  "funde": [],
+  "woerter": 104,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 57,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.41)"
+    ]
+   ]
+  ],
+  "woerter": 203,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 56,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "BILD (0.45)"
+    ]
+   ]
+  ],
+  "woerter": 173,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "AfD, (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 60,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 188,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 55,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Heute, (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 164,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 51,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "2.531 (0.45)"
+    ]
+   ]
+  ],
+  "woerter": 182,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Eilverfahren (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 57,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 166,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 59,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "1.000 (0.45)"
+    ]
+   ]
+  ],
+  "woerter": 173,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Prozent (0.48)",
+     "Zickzack-Kurs. (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 194,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 58,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "heute (0.45)"
+    ]
+   ]
+  ],
+  "woerter": 176,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 57,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "malwarebytes"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Terry (0.36)",
+     "Malware (0.50)",
+     "Appies. (0.37)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Terry",
+     "Appies."
+    ]
+   ]
+  ],
+  "woerter": 213,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 60,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 160,
+  "bid": "m11",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Nachricht, (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 43,
+  "bid": "m12",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 166,
+  "bid": "m12",
+  "teil": 1
+ }
+]
