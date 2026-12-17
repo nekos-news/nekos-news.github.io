@@ -1,0 +1,245 @@
+[
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "der (0.42)",
+     "Bhutan (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 116,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 51,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "dagegen, (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 209,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 63,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "warnt (0.47)",
+     "und (0.46)"
+    ]
+   ]
+  ],
+  "woerter": 191,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 51,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 174,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 176,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 53,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Centre (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 164,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Trialogen (0.28)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Trialogen"
+    ]
+   ]
+  ],
+  "woerter": 59,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "taz. (0.43)"
+    ]
+   ]
+  ],
+  "woerter": 166,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 62,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Mediamarkt (0.47)",
+     "Meta. (0.43)"
+    ]
+   ]
+  ],
+  "woerter": 191,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 45,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Yahoo! (0.47)"
+    ]
+   ]
+  ],
+  "woerter": 165,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Pretti (0.46)"
+    ]
+   ]
+  ],
+  "woerter": 49,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "nach (0.46)"
+    ]
+   ]
+  ],
+  "woerter": 224,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 65,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Extra (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 175,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 55,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 171,
+  "bid": "m11",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 45,
+  "bid": "m12",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "95% (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 161,
+  "bid": "m12",
+  "teil": 1
+ }
+]
