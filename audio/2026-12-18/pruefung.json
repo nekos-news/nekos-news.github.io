@@ -1,0 +1,239 @@
+[
+ {
+  "funde": [],
+  "woerter": 89,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "ersten (0.45)"
+    ]
+   ]
+  ],
+  "woerter": 49,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 181,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 64,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 217,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 61,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Quick-Freeze. (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 177,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 56,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "ZerbOnline. (0.41)"
+    ]
+   ]
+  ],
+  "woerter": 176,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Netto-Umsatzes (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 49,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 154,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 57,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "4.000 (0.44)",
+     "Teuer (0.42)",
+     "Top-Agra (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 174,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "gekippt, (0.33)",
+     "und (0.48)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "gekippt,"
+    ]
+   ]
+  ],
+  "woerter": 59,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.40)",
+     "erfolgreich, (0.43)"
+    ]
+   ]
+  ],
+  "woerter": 172,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.50)"
+    ]
+   ]
+  ],
+  "woerter": 49,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 162,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Nicht-Präsidentin. (0.45)"
+    ]
+   ]
+  ],
+  "woerter": 48,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "anfang",
+    "erstes Wort „erst“ gehört als „erstmal“"
+   ],
+   [
+    "unsicher",
+    [
+     "für (0.38)",
+     "zwei (0.50)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "für"
+    ]
+   ]
+  ],
+  "woerter": 130,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "alt, (0.38)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "alt,"
+    ]
+   ]
+  ],
+  "woerter": 154,
+  "bid": "m10",
+  "teil": 1
+ }
+]
