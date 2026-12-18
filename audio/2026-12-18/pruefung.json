@@ -1,26 +1,19 @@
 [
  {
   "funde": [],
-  "woerter": 89,
+  "woerter": 88,
   "bid": "kurz",
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "ersten (0.45)"
-    ]
-   ]
-  ],
-  "woerter": 49,
+  "funde": [],
+  "woerter": 58,
   "bid": "m1",
   "teil": 0
  },
  {
   "funde": [],
-  "woerter": 181,
+  "woerter": 227,
   "bid": "m1",
   "teil": 1
  },
@@ -64,8 +57,8 @@
  },
  {
   "funde": [],
-  "woerter": 56,
-  "bid": "m4",
+  "woerter": 53,
+  "bid": "m11",
   "teil": 0
  },
  {
@@ -73,11 +66,22 @@
    [
     "unsicher",
     [
-     "ZerbOnline. (0.41)"
+     "Deutschland, (0.50)"
     ]
    ]
   ],
-  "woerter": 176,
+  "woerter": 207,
+  "bid": "m11",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 56,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "fehlt": true,
   "bid": "m4",
   "teil": 1
  },
@@ -95,8 +99,7 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 154,
+  "fehlt": true,
   "bid": "m5",
   "teil": 1
  },
@@ -107,51 +110,19 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "4.000 (0.44)",
-     "Teuer (0.42)",
-     "Top-Agra (0.40)"
-    ]
-   ]
-  ],
-  "woerter": 174,
+  "fehlt": true,
   "bid": "m6",
   "teil": 1
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "gekippt, (0.33)",
-     "und (0.48)"
-    ]
-   ],
-   [
-    "genuschelt",
-    [
-     "gekippt,"
-    ]
-   ]
-  ],
+  "funde": [],
   "woerter": 59,
   "bid": "m7",
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "und (0.40)",
-     "erfolgreich, (0.43)"
-    ]
-   ]
-  ],
-  "woerter": 172,
+  "funde": [],
+  "woerter": 173,
   "bid": "m7",
   "teil": 1
  },
@@ -169,8 +140,7 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 162,
+  "fehlt": true,
   "bid": "m8",
   "teil": 1
  },
@@ -188,26 +158,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "anfang",
-    "erstes Wort „erst“ gehört als „erstmal“"
-   ],
-   [
-    "unsicher",
-    [
-     "für (0.38)",
-     "zwei (0.50)"
-    ]
-   ],
-   [
-    "genuschelt",
-    [
-     "für"
-    ]
-   ]
-  ],
-  "woerter": 130,
+  "fehlt": true,
   "bid": "m9",
   "teil": 1
  },
@@ -218,21 +169,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "alt, (0.38)"
-    ]
-   ],
-   [
-    "genuschelt",
-    [
-     "alt,"
-    ]
-   ]
-  ],
-  "woerter": 154,
+  "fehlt": true,
   "bid": "m10",
   "teil": 1
  }

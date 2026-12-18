@@ -3360,9 +3360,9 @@
   "datum": "2026-12-18",
   "id": "m1",
   "rubrik": "AfD",
-  "titel": "Ausgerechnet bei Siegmunds erstem Auftritt stimmt der Bundesrat für die Prüfung eines AfD-Verbots",
-  "fakt": "Der Bundesrat hat am 18. Dezember beschlossen, dass Bund und Länder gemeinsam prüfen sollen, ob ein Verbot der AfD Chancen hat. 12 der 16 Länder haben dafür gestimmt, aber ein Verbotsverfahren ist damit noch nicht gestartet.",
-  "quellen_html": "<a href=\"https://www.t-online.de/nachrichten/deutschland/parteien/id_101584080/bundesrat-stimmt-fuer-pruefung-von-afd-verbotsverfahren.html\">t-online</a> · <a href=\"https://www.handelsblatt.com/politik/deutschland/laenderkammer-hat-entschieden-bundesrat-beschliesst-pruefung-eines-afd-verbotsantrags/100278815.html\">Handelsblatt</a> · <a href=\"https://www.volksstimme.de/panorama/siegmund-im-bundesrat-kommen-sie-zur-vernunft-4376386\">Volksstimme</a>",
+  "titel": "Der Bundesrat will ein AfD-Verbot prüfen lassen, aber Dobrindt macht offenbar nicht mit",
+  "fakt": "Der Bundesrat hat am 18. Dezember beschlossen, dass Bund und Länder gemeinsam prüfen sollen, ob ein Verbot der AfD Chancen hat, und 12 der 16 Länder waren dafür. Nur Stunden später hat die Bild berichtet, dass Bundesinnenminister Alexander Dobrindt die Arbeitsgruppe dafür nicht einberufen will.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html\">tagesschau</a> · <a href=\"https://www.t-online.de/nachrichten/deutschland/parteien/id_101585022/afd-verbot-dobrindt-will-arbeitsgruppe-nicht-einberufen.html\">t-online</a> · <a href=\"https://www.tagesschau.de/inland/afd-einstufung-104.html\">tagesschau zur Einstufung</a> · <a href=\"https://www.volksstimme.de/panorama/siegmund-im-bundesrat-kommen-sie-zur-vernunft-4376386\">Volksstimme</a>",
   "krass": 8
  },
  {
@@ -3445,5 +3445,14 @@
   "fakt": "Laut der US-Gesundheitsbehörde CDC lag die Lebenserwartung in den USA 2025 bei 79,3 Jahren, so hoch wie noch nie, denn 2024 waren es noch 79 Jahre. Vor allem sind weniger Menschen an Herzkrankheiten, Krebs und Überdosen gestorben.",
   "quellen_html": "<a href=\"https://abcnews.com/GMA/Wellness/us-life-expectancy-rise-reaches-high-793-cdc/story?id=139000193\">ABC News</a> · <a href=\"https://www.bostonglobe.com/2026/12/17/nation/us-life-expectancy-hit-another-record-high-2025/\">AP im Boston Globe</a> · <a href=\"https://www.npr.org/2026/01/29/nx-s1-5689902/us-life-expectancy-rises\">NPR zum Rekord 2024</a>",
   "krass": 4
+ },
+ {
+  "datum": "2026-12-18",
+  "id": "m11",
+  "rubrik": "Asyl",
+  "titel": "Kurz vor Weihnachten lässt eine Behörde eine Gemeindetür aufbrechen, um eine Familie abzuschieben",
+  "fakt": "Im Münsterland hat eine Ausländerbehörde am 18. Dezember zusammen mit der Polizei die Tür einer evangelischen Gemeinde aufbrechen lassen. Sie wollte eine Familie aus dem Irak nach Litauen abschieben, aber die Mutter wurde nicht gefunden, und der Einsatz ist gescheitert.",
+  "quellen_html": "<a href=\"https://www1.wdr.de/politik/politik-in-nrw/kirchenasyl-gebrochen-abschiebung-steinfurt-100.html\">WDR</a> · <a href=\"https://www.spiegel.de/panorama/justiz/schale-nordrhein-westfalen-auslaenderbehoerde-dringt-in-kirche-ein-um-familie-abzuschieben-a-e0ff0644-e704-416b-9b91-1f4ba5e43c3b\">Spiegel</a> · <a href=\"https://www.evangelisch-in-westfalen.de/aktuelles/detailansicht/news/kirchenasyl-in-schale-bleibt-bestehen\">Evangelische Kirche von Westfalen</a>",
+  "krass": 6
  }
 ]
