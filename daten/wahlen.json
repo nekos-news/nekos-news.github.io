@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14",
+ "stand": "2026-12-20",
  "bundestag": {
   "wahl_datum": "2025-02-23",
   "sitze_gesamt": 630,
@@ -184,10 +184,10 @@
     ],
     "ministerpraesident": "Markus Söder",
     "partei_mp": "CSU",
-    "status": "im Amt (Kabinett Söder III); FW-Chef und Vize-MP Hubert Aiwanger am 04.11.2026 verstorben, Nachfolge offen",
+    "status": "im Amt (Kabinett Söder III); neuer Vize-MP ist Thorsten Glauber (Freie Wähler), nachdem Hubert Aiwanger am 04.11.2026 verstorben ist",
     "titel": "Ministerpräsident",
     "laeuft": false,
-    "hinweis": "Kabinett Söder III; FW-Chef und Vize-MP Hubert Aiwanger am 04.11.2026 verstorben, Nachfolge offen"
+    "hinweis": "Kabinett Söder III; neuer Vize-MP ist Thorsten Glauber (Freie Wähler), nachdem Hubert Aiwanger am 04.11.2026 verstorben ist"
    },
    "naechste_wahl": "Herbst 2028",
    "quellen": [
@@ -1054,7 +1054,7 @@
   },
   {
    "partei": "SPD",
-   "vorsitz": "Lars Klingbeil (nach Rücktritt von Bärbel Bas Mitte Oktober 2026; er tritt nicht noch einmal an. Präsidium und Vorstand haben am 12.12.2026 einstimmig Manuela Schwesig als neue Vorsitzende nominiert, Partner/in für die Doppelspitze offen; gewählt wird auf dem Parteitag 16./17.01.2027 in Bremen)",
+   "vorsitz": "Lars Klingbeil (nach Rücktritt von Bärbel Bas Mitte Oktober 2026; er tritt nicht noch einmal an. Präsidium und Vorstand haben am 12.12.2026 einstimmig Manuela Schwesig als neue Vorsitzende nominiert, Hubertus Heil soll mit ihr die Doppelspitze bilden; gewählt wird auf dem Parteitag 16./17.01.2027 in Bremen)",
    "gegruendet": 1863,
    "website": "https://www.spd.de",
    "farbe_hinweis": "Rot",
@@ -1062,6 +1062,7 @@
     "https://www.zdfheute.de/politik/deutschland/spd-vorstand-vorschlag-kluessendorf-100.html",
     "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
     "https://www.handelsblatt.com/politik/deutschland/fuehrungswechsel-bei-der-spd-spd-praesidium-nominiert-schwesig-einstimmig/100277278.html",
+    "https://www.tagesschau.de/inland/innenpolitik/spd-spitze-personal-100.html",
     "https://de.wikipedia.org/wiki/Sozialdemokratische_Partei_Deutschlands",
     "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558913/sozialdemokratische-partei-deutschlands/",
     "https://www.bpb.de/themen/parteien/parteien-in-deutschland/spd/"
@@ -1165,13 +1166,14 @@
   {
    "partei": "Freie Wähler",
    "vorsitz": null,
-   "hinweis": "Bundesvorsitzender Hubert Aiwanger am 04.11.2026 verstorben; Nachfolge offen, Bundesparteitag vom 14.11.2026 abgesagt",
+   "hinweis": "Bundesvorsitzender Hubert Aiwanger am 04.11.2026 verstorben; Fabian Mehring soll auf dem Parteitag am 23.01.2027 zum Nachfolger gewählt werden",
    "gegruendet": 2009,
    "website": "https://www.freiewaehler.eu",
    "farbe_hinweis": "Orange (mit Blau)",
    "quellen": [
     "https://www.infranken.de/bayern/freie-waehler-trauern-um-hubert-aiwanger-aber-was-kommt-danach-fuer-die-partei-art-6409427",
     "https://de.wikipedia.org/wiki/Liste_der_politischen_Parteien_in_Deutschland",
+    "https://www.n-tv.de/politik/Freie-Waehler-waehlen-nach-Aiwangers-Tod-erstmals-Doppelspitze-id31664331.html",
     "https://de.wikipedia.org/wiki/Freie_Wähler_(Partei)",
     "https://www.bpb.de/themen/parteien/wer-steht-zur-wahl/bundestagswahl-2025/558922/freie-waehler/",
     "https://www.boersen-zeitung.de/personen/bayerns-wirtschaftsminister-hubert-aiwanger-ploetzlich-gestorben"
