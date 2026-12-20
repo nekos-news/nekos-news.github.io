@@ -1,0 +1,203 @@
+[
+ {
+  "funde": [],
+  "woerter": 88,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 55,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "taz.t (0.41)",
+     "online (0.43)"
+    ]
+   ]
+  ],
+  "woerter": 193,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 57,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Osnabrücker (0.43)"
+    ]
+   ]
+  ],
+  "woerter": 187,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "1.998. (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 53,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 199,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 49,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 169,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "rigaer",
+     "rigaer"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Riegerer (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 61,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 192,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 47,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 180,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Prozent. (0.48)",
+     "dpa. (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 52,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 152,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 44,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 180,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 49,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 178,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 48,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 198,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 46,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 180,
+  "bid": "m11",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m12",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Pantanal. (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 186,
+  "bid": "m12",
+  "teil": 1
+ }
+]

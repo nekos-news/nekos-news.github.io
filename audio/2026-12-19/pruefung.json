@@ -4,11 +4,11 @@
    [
     "unsicher",
     [
-     "Nekos (0.42)"
+     "Bootsunglück (0.41)"
     ]
    ]
   ],
-  "woerter": 89,
+  "woerter": 91,
   "bid": "kurz",
   "teil": 0
  },
@@ -22,6 +22,42 @@
   "funde": [],
   "woerter": 217,
   "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 45,
+  "bid": "m13",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "warken",
+     "kritik"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Sigmund (0.48)",
+     "hinwegsetzt (0.43)",
+     "NTV, (0.42)",
+     "zur (0.43)",
+     "TEC. (0.36)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "TEC."
+    ]
+   ]
+  ],
+  "woerter": 258,
+  "bid": "m13",
   "teil": 1
  },
  {
@@ -54,14 +90,15 @@
    [
     "wort",
     [
+     "buergergeld",
      "buerger"
     ]
    ],
    [
     "unsicher",
     [
-     "und (0.45)",
-     "ECHO24 (0.47)"
+     "viereinhalb (0.48)",
+     "Bürgergeldbook.org, (0.47)"
     ]
    ]
   ],
@@ -90,6 +127,18 @@
  },
  {
   "funde": [],
+  "woerter": 61,
+  "bid": "m15",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 200,
+  "bid": "m15",
+  "teil": 1
+ },
+ {
+  "funde": [],
   "woerter": 48,
   "bid": "m5",
   "teil": 0
@@ -103,8 +152,7 @@
    [
     "unsicher",
     [
-     "krankgeschrieben. (0.49)",
-     "Gelenken. (0.41)"
+     "Nein, (0.49)"
     ]
    ]
   ],
@@ -151,6 +199,25 @@
   "teil": 1
  },
  {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m14",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.41)"
+    ]
+   ]
+  ],
+  "woerter": 201,
+  "bid": "m14",
+  "teil": 1
+ },
+ {
   "funde": [
    [
     "unsicher",
@@ -170,9 +237,21 @@
     [
      "kattowitz"
     ]
+   ],
+   [
+    "unsicher",
+    [
+     "33,32 (0.34)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "33,32"
+    ]
    ]
   ],
-  "woerter": 171,
+  "woerter": 170,
   "bid": "m8",
   "teil": 1
  },
@@ -195,14 +274,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "Platz. (0.50)"
-    ]
-   ]
-  ],
+  "funde": [],
   "woerter": 200,
   "bid": "m10",
   "teil": 1
