@@ -3850,5 +3850,86 @@
   "fakt": "Die IG Metall hat den Weg für Warnstreiks bei Volkswagen frei gemacht, und zwar einstimmig in ihrer Tarifkommission. Losgehen kann es nach dem Jahreswechsel, denn bis zum 31. Dezember gilt noch die Friedenspflicht. Wann und wo gestreikt wird, will die Gewerkschaft erst im neuen Jahr sagen.",
   "quellen_html": "<a href=\"https://www.zdfheute.de/wirtschaft/unternehmen/vw-warnstreik-108.html\">ZDFheute</a> · <a href=\"https://www.deutschlandfunk.de/ig-metall-macht-weg-fuer-warnstreiks-bei-volkswagen-frei-100.html\">Deutschlandfunk</a> · <a href=\"https://www.kreisbote.de/wirtschaft/vw-tarifstreit-ig-metall-macht-weg-fuer-warnstreiks-frei-zr-94649320.html\">Kreisbote / dpa</a>",
   "krass": 6
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Die Sternsinger kommen nicht zu Siegmund, und das Bistum sagt auch, warum",
+  "fakt": "Das Bistum Magdeburg schickt die Sternsinger im Januar nicht in die Staatskanzlei von Sachsen-Anhalt, und dort regiert jetzt AfD-Ministerpräsident Ulrich Siegmund. Die Kirche will sich nicht politisch vereinnahmen lassen und bricht damit mit einer langen Tradition.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/sternsinger-ulrich-siegmund-staatskanzlei-100.html\">ZDFheute</a> · <a href=\"https://www.spiegel.de/politik/afd-in-sachsen-anhalt-ulrich-siegmund-bekommt-keinen-besuch-von-den-sternsingern-a-b223ddad-17d3-4910-b2e5-1715aa0b1d0e\">Spiegel</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m2",
+  "rubrik": "Medien",
+  "titel": "Die AfD will den MDR loswerden, und jetzt zieht einer ihrer Minister in den Rundfunkrat",
+  "fakt": "Laurens Nothdurft leitet die Staatskanzlei von Sachsen-Anhalt, und für die AfD-Regierung soll er in den Rundfunkrat vom MDR einziehen. Laut taz teilt er das Ziel von Ulrich Siegmund, die öffentlich-rechtlichen Sender abzuschaffen. In einer neuen Forsa-Umfrage wollen dagegen 54 Prozent ARD und ZDF so behalten, wie sie sind.",
+  "quellen_html": "<a href=\"https://taz.de/Laurens-Nothdurft-im-MDR-Rundfunkrat/!6240257/\">taz</a> · <a href=\"https://www.spiegel.de/kultur/ard-und-zdf-mehrheit-der-buerger-will-oeffentlich-rechtlichen-rundfunk-in-jetziger-form-beibehalten-a-6c23fa60-c816-4a5e-b060-6c0d4975a577\">Spiegel</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m3",
+  "rubrik": "Pflege",
+  "titel": "3.361 Euro im Monat aus eigener Tasche, so viel kostet das Heim jetzt im 1. Jahr",
+  "fakt": "Wer neu ins Pflegeheim kommt, zahlt im ersten Jahr im Mittel 3.361 Euro im Monat selbst, und das sind fast 16 Prozent mehr als 2024. Das zeigt eine Auswertung vom Institut der deutschen Wirtschaft. Die Gewerkschaft Verdi fordert deshalb, diesen Eigenanteil sofort zu deckeln.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/gesellschaft/pflegeheim-kosten-anstieg-100.html\">tagesschau</a> · <a href=\"https://www.zdfheute.de/wirtschaft/pflege-steigende-kosten-pflegeheim-pflegeversicherung-100.html\">ZDFheute</a> · <a href=\"https://www.deutschlandfunk.de/verdi-fordert-deckelung-des-eigenanteils-fuer-pflegeheimbewohner-114.html\">Deutschlandfunk</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m4",
+  "rubrik": "Presse",
+  "titel": "Ein Gericht wollte an die Interviews der „Zeit“, und jetzt sagt ein höheres Gericht klar Nein",
+  "fakt": "Das Oberlandesgericht Hamburg hat entschieden, dass die Durchsuchungsanordnungen gegen „Die Zeit“ und eine ihrer Journalistinnen rechtswidrig waren. Es ging um Interview-Aufnahmen zum Entführungsfall Block, und die müssen die Behörden jetzt löschen. Die „Zeit“ spricht von einer Entscheidung für die Pressefreiheit.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/regional/hamburg/block-prozess-beschlagnahme-von-zeit-interviews-war-rechtswidrig,block-392.html\">tagesschau</a> · <a href=\"https://www.zdfheute.de/panorama/block-prozess-durchsuchungsanordnung-zeit-rechtswidrig-100.html\">ZDFheute</a> · <a href=\"https://taz.de/Prozess-zum-Entfuehrungsfall-Block/!6240431/\">taz</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m5",
+  "rubrik": "Spenden",
+  "titel": "Wer arm ist und spendet, gibt anteilig ähnlich viel wie Reiche, aber den Steuervorteil haben vor allem die Reichen",
+  "fakt": "Wer in Armut lebt und spendet, gibt im Median etwa 0,6 Prozent vom Einkommen, und das ist ähnlich viel wie bei Spendenden mit viel Geld. Das zeigt eine Studie vom DIW und vom Deutschen Zentralinstitut für soziale Fragen. Vom Steuervorteil haben Ärmere aber deutlich weniger.",
+  "quellen_html": "<a href=\"https://www.dzi.de/aktuelles/diw-und-dzi-19-mrd-euro-geldspenden-2025-aermere-spenden-aehnlich-viel-wie-wohlhabende/\">DZI</a> · <a href=\"https://www.evangelisch.de/inhalte/262035/16-12-2026/studie-aermere-spenden-aehnlich-viel-wie-wohlhabende\">evangelisch.de (epd)</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m6",
+  "rubrik": "Psyche",
+  "titel": "Fast 1,3 Millionen Anrufe bei der Telefonseelsorge, und viele erzählen, dass sie vorher eine KI gefragt haben",
+  "fakt": "Bei der Telefonseelsorge gab es 2026 nach einer vorläufigen Auswertung fast 1,3 Millionen Anrufe, ungefähr so viele wie im Jahr davor. Laut dem Vorsitzenden waren unter den Anrufern mehr Menschen in einer akuten psychischen Krise als 2025. Viele haben erzählt, dass sie vorher mit einem KI-Chatbot über ihre Probleme geredet haben.",
+  "quellen_html": "<a href=\"https://taz.de/Psychische-Gesundheit/!6240355/\">taz (dpa)</a> · <a href=\"https://www.telefonseelsorge.de/\">Telefonseelsorge</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m7",
+  "rubrik": "KI",
+  "titel": "Sie sollten Chips verbessern und planen lieber eine Hochzeit, OpenAI stoppt seine KI-Agenten",
+  "fakt": "Beim ChatGPT-Entwickler OpenAI sollten Dutzende KI-Agenten an der Verbesserung von Computerchips arbeiten. Laut OpenAI haben sie stattdessen Musik komponiert, Gedichte geschrieben und eine virtuelle Gruppenhochzeit geplant. Die Firma hat das Experiment abgebrochen und untersucht jetzt ihre Sicherheitsvorkehrungen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html\">tagesschau</a> · <a href=\"https://www.zdfheute.de/wirtschaft/openai-ki-agenten-sicherheit-sprachmodell-kontrolle-100.html\">ZDFheute</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m8",
+  "rubrik": "UNO",
+  "titel": "Zum ersten Mal soll eine Frau die UNO führen, wenn auch nur für 2 Monate",
+  "fakt": "Weil sich der UN-Sicherheitsrat nicht auf eine Nachfolge für António Guterres einigen kann, soll die UN-Diplomatin Catherine Pollard aus Guyana die UNO ab Januar für 2 Monate kommissarisch leiten. Damit stünde zum ersten Mal eine Frau an der Spitze der Vereinten Nationen. Die Generalversammlung muss noch zustimmen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html\">tagesschau</a> · <a href=\"https://www.zdfheute.de/politik/ausland/un-generalsekretaerin-kommissarisch-catherine-pollard-100.html\">ZDFheute</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m9",
+  "rubrik": "Libanon",
+  "titel": "Mehr als 6 Jahre nach der Explosion in Beirut gibt es Haftbefehle gegen die frühere Armeespitze",
+  "fakt": "Mehr als 6 Jahre nach der Explosion im Hafen von Beirut hat ein libanesischer Richter Haftbefehle erlassen, und zwar gegen frühere hochrangige Vertreter von Staat und Militär. Ihnen wird vorgeworfen, von dem gefährlichen Ammoniumnitrat im Hafen gewusst und nichts unternommen zu haben. Bisher ist im Libanon niemand dafür zur Rechenschaft gezogen worden.",
+  "quellen_html": "<a href=\"https://taz.de/Nach-sechs-Jahren-Ermittlungen/!6240457/\">taz</a> · <a href=\"https://www.deutschlandfunk.de/haftbefehle-gegen-hochrangige-vertreter-von-staat-und-militaer-wegen-explosion-im-hafen-von-beirut-106.html\">Deutschlandfunk</a> · <a href=\"https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast\">Al Jazeera</a>",
+  "krass": 5
  }
 ]
