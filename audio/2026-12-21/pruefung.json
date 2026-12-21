@@ -1,0 +1,243 @@
+[
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Nekos (0.46)",
+     "Vance (0.45)"
+    ]
+   ]
+  ],
+  "woerter": 101,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "zwölf (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 58,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 191,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Die (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 53,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 202,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "267. (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 50,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Frey (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 188,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Google-Mutterkonzern-Alphabet (0.46)"
+    ]
+   ]
+  ],
+  "woerter": 59,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 153,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "71% (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 48,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 135,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 46,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Jahren, (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 137,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 54,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.40)",
+     "auszubuhnen. (0.49)",
+     "und (0.41)",
+     "heute (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 170,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 55,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Schnellhilfe (0.46)",
+     "MiningMX (0.39)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "MiningMX"
+    ]
+   ]
+  ],
+  "woerter": 150,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 52,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "neun (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 134,
+  "bid": "m9",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 44,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "dritte"
+    ]
+   ]
+  ],
+  "woerter": 159,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Nachricht, (0.41)",
+     "Geld. (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 51,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 98,
+  "bid": "m11",
+  "teil": 1
+ }
+]
