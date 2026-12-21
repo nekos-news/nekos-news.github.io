@@ -1,17 +1,19 @@
 [
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "Nekos (0.46)",
-     "Vance (0.45)"
-    ]
-   ]
-  ],
-  "woerter": 101,
+  "fehlt": true,
   "bid": "kurz",
   "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 66,
+  "bid": "m12",
+  "teil": 0
+ },
+ {
+  "fehlt": true,
+  "bid": "m12",
+  "teil": 1
  },
  {
   "funde": [
@@ -30,6 +32,17 @@
   "funde": [],
   "woerter": 191,
   "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 72,
+  "bid": "m13",
+  "teil": 0
+ },
+ {
+  "fehlt": true,
+  "bid": "m13",
   "teil": 1
  },
  {
@@ -78,6 +91,16 @@
   "teil": 1
  },
  {
+  "fehlt": true,
+  "bid": "m14",
+  "teil": 0
+ },
+ {
+  "fehlt": true,
+  "bid": "m14",
+  "teil": 1
+ },
+ {
   "funde": [
    [
     "unsicher",
@@ -91,27 +114,17 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 153,
+  "fehlt": true,
   "bid": "m4",
   "teil": 1
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "71% (0.49)"
-    ]
-   ]
-  ],
-  "woerter": 48,
+  "fehlt": true,
   "bid": "m5",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 135,
+  "fehlt": true,
   "bid": "m5",
   "teil": 1
  },
@@ -163,22 +176,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "Schnellhilfe (0.46)",
-     "MiningMX (0.39)"
-    ]
-   ],
-   [
-    "genuschelt",
-    [
-     "MiningMX"
-    ]
-   ]
-  ],
-  "woerter": 150,
+  "fehlt": true,
   "bid": "m8",
   "teil": 1
  },
@@ -202,17 +200,16 @@
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 44,
+  "fehlt": true,
   "bid": "m10",
   "teil": 0
  },
  {
   "funde": [
    [
-    "wort",
+    "unsicher",
     [
-     "dritte"
+     "ihrem (0.50)"
     ]
    ]
   ],
