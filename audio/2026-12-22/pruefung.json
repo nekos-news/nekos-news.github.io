@@ -1,0 +1,238 @@
+[
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Kesserin (0.17)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Kesserin"
+    ]
+   ]
+  ],
+  "woerter": 112,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 48,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 163,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 62,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 196,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 60,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 187,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "nein. (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 55,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "werden, (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 199,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 64,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Euro. (0.50)"
+    ]
+   ]
+  ],
+  "woerter": 181,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "tschättbott"
+    ]
+   ]
+  ],
+  "woerter": 68,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "null",
+     "null"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "800-111-0111-800-111-0222 (0.21)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "800-111-0111-800-111-0222"
+    ]
+   ]
+  ],
+  "woerter": 182,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "tschätt"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Chat-Dashi-PT-Entwickler (0.17)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Chat-Dashi-PT-Entwickler"
+    ]
+   ]
+  ],
+  "woerter": 50,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "kipker"
+    ]
+   ]
+  ],
+  "woerter": 176,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Kessarin (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 62,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 171,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "hochrangige (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 68,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "6.000 (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 183,
+  "bid": "m9",
+  "teil": 1
+ }
+]
