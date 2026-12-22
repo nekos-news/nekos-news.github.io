@@ -3864,10 +3864,10 @@
   "datum": "2026-12-22",
   "id": "m2",
   "rubrik": "Medien",
-  "titel": "Die AfD will den MDR loswerden, und jetzt zieht einer ihrer Minister in den Rundfunkrat",
-  "fakt": "Laurens Nothdurft leitet die Staatskanzlei von Sachsen-Anhalt, und für die AfD-Regierung soll er in den Rundfunkrat vom MDR einziehen. Laut taz teilt er das Ziel von Ulrich Siegmund, die öffentlich-rechtlichen Sender abzuschaffen. In einer neuen Forsa-Umfrage wollen dagegen 54 Prozent ARD und ZDF so behalten, wie sie sind.",
-  "quellen_html": "<a href=\"https://taz.de/Laurens-Nothdurft-im-MDR-Rundfunkrat/!6240257/\">taz</a> · <a href=\"https://www.spiegel.de/kultur/ard-und-zdf-mehrheit-der-buerger-will-oeffentlich-rechtlichen-rundfunk-in-jetziger-form-beibehalten-a-6c23fa60-c816-4a5e-b060-6c0d4975a577\">Spiegel</a>",
-  "krass": 5
+  "titel": "Siegmund bringt den Ausstieg aus ARD, ZDF und MDR auf den Weg, aber gekündigt ist noch nichts",
+  "fakt": "Ulrich Siegmund hat am 22. Dezember den Auftrag unterschrieben, die Medienstaatsverträge von Sachsen-Anhalt zu kündigen. Gekündigt sind sie damit noch nicht, denn vorher braucht der AfD-Ministerpräsident ein eigenes Gesetz vom Landtag. In einer bundesweiten Forsa-Umfrage wollen 54 Prozent ARD und ZDF weitgehend so behalten, wie sie sind.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html\">ZDFheute</a> · <a href=\"https://www.berliner-zeitung.de/article/afd-regierung-in-sachsen-anhalt-leitet-kuendigung-der-rundfunkstaatsvertraege-ein-10728448\">Berliner Zeitung</a> · <a href=\"https://taz.de/Laurens-Nothdurft-im-MDR-Rundfunkrat/!6240257/\">taz</a> · <a href=\"https://www.spiegel.de/kultur/ard-und-zdf-mehrheit-der-buerger-will-oeffentlich-rechtlichen-rundfunk-in-jetziger-form-beibehalten-a-6c23fa60-c816-4a5e-b060-6c0d4975a577\">Spiegel</a>",
+  "krass": 7
  },
  {
   "datum": "2026-12-22",
@@ -3930,6 +3930,24 @@
   "titel": "Mehr als 6 Jahre nach der Explosion in Beirut gibt es Haftbefehle gegen die frühere Armeespitze",
   "fakt": "Mehr als 6 Jahre nach der Explosion im Hafen von Beirut hat ein libanesischer Richter Haftbefehle erlassen, und zwar gegen frühere hochrangige Vertreter von Staat und Militär. Ihnen wird vorgeworfen, von dem gefährlichen Ammoniumnitrat im Hafen gewusst und nichts unternommen zu haben. Bisher ist im Libanon niemand dafür zur Rechenschaft gezogen worden.",
   "quellen_html": "<a href=\"https://taz.de/Nach-sechs-Jahren-Ermittlungen/!6240457/\">taz</a> · <a href=\"https://www.deutschlandfunk.de/haftbefehle-gegen-hochrangige-vertreter-von-staat-und-militaer-wegen-explosion-im-hafen-von-beirut-106.html\">Deutschlandfunk</a> · <a href=\"https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast\">Al Jazeera</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m10",
+  "rubrik": "AfD-Verbot",
+  "titel": "12 von 16 Ländern wollen ein AfD-Verbot prüfen, aber Merz macht nicht mit",
+  "fakt": "Friedrich Merz will keine gemeinsame Arbeitsgruppe von Bund und Ländern, die ein Verbot der AfD prüft. Damit stellt sich der Kanzler gegen den Bundesrat und auch gegen 5 Ministerpräsidenten aus seiner eigenen Partei. Von SPD, Grünen und Linken kommt scharfe Kritik.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html\">ZDFheute</a> · <a href=\"https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html\">tagesschau</a> · <a href=\"https://nd-aktuell.de/artikel/1204752.afd-verbot-merz-lehnt-gemeinsame-afd-pruefung-ab.html\">nd</a>",
+  "krass": 8
+ },
+ {
+  "datum": "2026-12-22",
+  "id": "m11",
+  "rubrik": "Familie",
+  "titel": "Deine Eltern müssen ins Heim? Unter 100.000 Euro im Jahr zahlst du dafür weiter keinen Unterhalt",
+  "fakt": "Wer ein Einkommen von höchstens 100.000 Euro brutto im Jahr hat, muss weiterhin keinen Unterhalt für pflegebedürftige Eltern zahlen. 7 Städte und Kreise aus Nordrhein-Westfalen haben gegen diese Regel geklagt, und das Bundesverfassungsgericht hat ihre Beschwerde jetzt zurückgewiesen.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/elternunterhalt-pflege-bundesverfassungsgericht-100.html\">ZDFheute</a> · <a href=\"https://www.lto.de/recht/nachrichten/n/2bvr3121-bverfg-angehoerigen-entlastungsgesetz-kommunen-nrw-sozialrecht\">LTO</a> · <a href=\"https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-083.html\">Bundesverfassungsgericht</a> · <a href=\"https://www.t-online.de/finanzen/aktuelles/verbraucher/id_101588476/beschluss-zur-pflege-100000-euro-grenze-bleibt-das-muessen-sie-wissen.html\">t-online</a>",
   "krass": 5
  }
 ]

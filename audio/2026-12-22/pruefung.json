@@ -4,19 +4,33 @@
    [
     "unsicher",
     [
-     "Kesserin (0.17)"
+     "NECO's (0.27)",
+     "Kesserin (0.38)"
     ]
    ],
    [
     "genuschelt",
     [
+     "NECO's",
      "Kesserin"
     ]
    ]
   ],
-  "woerter": 112,
+  "woerter": 121,
   "bid": "kurz",
   "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 54,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 223,
+  "bid": "m10",
+  "teil": 1
  },
  {
   "funde": [
@@ -45,14 +59,41 @@
   "teil": 1
  },
  {
-  "funde": [],
-  "woerter": 62,
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Weg, (0.27)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Weg,"
+    ]
+   ]
+  ],
+  "woerter": 64,
   "bid": "m2",
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 196,
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Laurens (0.37)",
+     "heute, (0.49)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Laurens"
+    ]
+   ]
+  ],
+  "woerter": 201,
   "bid": "m2",
   "teil": 1
  },
@@ -66,6 +107,25 @@
   "funde": [],
   "woerter": 187,
   "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 54,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Erspartes (0.46)"
+    ]
+   ]
+  ],
+  "woerter": 213,
+  "bid": "m11",
   "teil": 1
  },
  {
