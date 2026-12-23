@@ -4030,5 +4030,86 @@
   "fakt": "In Städten in Westeuropa kommt vom Verkehr viel weniger Stickstoffdioxid als 2015. Das zeigt eine Studie der Universität Reading mit Daten von 300 Messstellen. In Großbritannien hat es sich bis 2025 etwa halbiert, und in Deutschland und 5 anderen Ländern ist es bis 2023 ähnlich schnell gesunken. Der wahrscheinlichste Grund sind sauberere Autos.",
   "quellen_html": "<a href=\"https://www.irishexaminer.com/world/arid-41953465.html\">Irish Examiner</a> · <a href=\"https://iopscience.iop.org/article/10.1088/2515-7620/aeca91\">Studie</a> · <a href=\"https://www.natureworldnews.com/articles/74651/20261222/traffic-no2-pollution-has-roughly-halved-uk-western-european-cities-over-past-decade-study-finds.htm\">Nature World News</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Trotz klarer Urteile stoppt der AfD-Innenminister vorerst den Waffenentzug bei Leuten aus seiner Partei",
+  "fakt": "Sachsen-Anhalts neuer Innenminister Matthias Büttner von der AfD lässt rund 100 Verfahren ruhen, in denen AfD-Mitglieder ihre Waffenerlaubnis verlieren könnten. Er will erst prüfen, ob sein Landesverband weiter als gesichert rechtsextremistisch gelten soll. Gerichte haben schon bestätigt, dass man AfD-Mitgliedern dort die Erlaubnis wegnehmen darf.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/afd-waffenerlaubnis-sachsen-anhalt-100.html\">ZDFheute</a> · <a href=\"https://www.hersfelder-zeitung.de/politik/waffenbesitz-sachsen-anhalt-stoppt-verfahren-bei-afd-mitgliedern-zr-94651811.html\">Hersfelder Zeitung</a>",
+  "krass": 8
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m2",
+  "rubrik": "Schule",
+  "titel": "Nach dem Messerangriff in Mühlhausen prüfen die Ermittler auch eine rechtsextreme Spur",
+  "fakt": "Ein 17-Jähriger soll an einer Schule in Mühlhausen 3 Menschen mit einem Messer verletzt haben, und die Staatsanwaltschaft sagt jetzt, dass er Sympathien für rechtsextreme Ideologie hat. Ob das bei der Tat eine Rolle gespielt hat, wird jetzt geprüft. Als Hauptmotiv vermuten die Ermittler weiter einen Konflikt an der Schule.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/panorama/kriminalitaet/amoktat-muelhausen-rechtsextreme-gesinnung-100.html\">ZDFheute</a> · <a href=\"https://www.tagesspiegel.de/gesellschaft/panorama/dpa-ermittler-finden-ss-runen-auf-der-tatwaffe-16450722.html\">Tagesspiegel</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m3",
+  "rubrik": "FDP",
+  "titel": "Die FDP-Basis stimmt gegen die Brandmauer, aber die meisten Mitglieder haben gar nicht mitgemacht",
+  "fakt": "Die FDP soll ihre Anträge künftig auch dann durchbringen, wenn sie dafür Stimmen von der AfD braucht. Dafür haben in einer Mitgliederbefragung 76,3 Prozent gestimmt. Beteiligt hat sich nur knapp ein Viertel der Mitglieder, und bindend ist das Ergebnis nicht.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/fdp-afd-abstimmung-zusammenarbeit-100.html\">ZDFheute</a> · <a href=\"https://www.spiegel.de/politik/deutschland/mehrheiten-mit-afd-stimmen-fdp-basis-stimmt-gegen-die-brandmauer-in-parlament-a-a99f1ec2-943c-4905-859f-07afac24c05a\">Spiegel</a> · <a href=\"https://www.nordkurier.de/politik/15-000-mitglieder-haben-abgestimmt-richtungsstreit-zwischen-kubicki-und-strack-zimmermann-entschieden-5108731\">Nordkurier</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m4",
+  "rubrik": "Arbeit",
+  "titel": "Unter 25 und nur ein Job auf Zeit? So geht es laut Umfrage jedem 3., und die Regierung will die Regeln noch lockern",
+  "fakt": "Laut einer Umfrage vom Gewerkschaftsbund DGB haben 34 Prozent der Beschäftigten unter 25 nur einen befristeten Vertrag, und über alle Altersgruppen sind es 7 Prozent. Die Bundesregierung will Befristungen ohne Grund trotzdem erleichtern, und zwar auf bis zu 4 Jahre am Stück.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/wirtschaft/befristeter-arbeitsvertrag-studie-dgb-junge-menschen-100.html\">ZDFheute</a> · <a href=\"https://taz.de/Befristete-Arbeitsvertraege/!6240802/\">taz</a> · <a href=\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/08/PD26_N056_13.html\">Statistisches Bundesamt</a> · <a href=\"https://www.bundestag.de/presse/hib/kurzmeldungen-1246924\">Bundestag</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m5",
+  "rubrik": "Migration",
+  "titel": "Ein Bundesamt gibt Tipps für friedliche Gespräche an Weihnachten, und kurz darauf ist alles gelöscht",
+  "fakt": "Das Bundesamt für Migration und Flüchtlinge hat auf Instagram einen Spickzettel gepostet, mit Tipps für Gespräche über Migration an Weihnachten, und ihn dann wieder gelöscht. Das Amt sagt, die Leitung hat davon nichts gewusst und steht nicht dahinter. Aus der CSU kam vorher Kritik.",
+  "quellen_html": "<a href=\"https://www.spiegel.de/politik/bamf-zieht-spickzettel-fuer-migrationsdiskussionen-zurueck-a-3fcda4d0-0ed8-472c-b20e-b7d7b4dc640e\">Spiegel</a> · <a href=\"https://de.nachrichten.yahoo.com/bamf-zieht-spickzettel-f%C3%BCr-migrationsdiskussionen-215959075.html\">dpa bei Yahoo</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m6",
+  "rubrik": "Sicherheit",
+  "titel": "Brandanschlag auf eine Firma für Drohnenteile geplant? 2 Männer sitzen wegen Terrorverdachts in Haft",
+  "fakt": "In Baden-Württemberg haben Ermittler wohl einen Brandanschlag verhindert, und zwar auf eine Firma, die Drohnenteile für die Ukraine baut. 2 Männer aus Lettland sitzen wegen Terrorverdachts in Untersuchungshaft. Dass die Auftraggeber in Russland sitzen, schließt das Landeskriminalamt nicht aus, aber belegt ist das nicht.",
+  "quellen_html": "<a href=\"https://taz.de/Suedbaden/!6240559/\">taz</a> · <a href=\"https://www.landtag-bw.de/de/aktuelles/dpa-nachrichten/brandanschlag-auf-ruestungsfirma-zwei-maenner-festgenommen-673064\">dpa beim Landtag BW</a> · <a href=\"https://taz.de/Sprengstofffabrik-in-Serbien/!6240867/\">taz zu Serbien</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m7",
+  "rubrik": "Ukraine",
+  "titel": "Über Weihnachten sollen in der Ukraine 2 Tage lang die Waffen schweigen, aber kurz davor sind noch viele Menschen gestorben",
+  "fakt": "Seit dem späten Abend des 23. Dezember gilt zwischen Russland und der Ukraine eine Waffenruhe für 48 Stunden. Es ist die erste von 3 kurzen Pausen über die Feiertage, und vermittelt haben sie die USA. Laut der Nachrichtenagentur AP sind kurz vorher bei russischen Angriffen mindestens 17 Menschen getötet worden.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html\">tagesschau</a> · <a href=\"https://www.t-online.de/nachrichten/ausland/id_101590082/kiew-und-moskau-melden-massive-luftangriffe-vor-waffenruhe.html\">t-online</a> · <a href=\"https://www.zdfheute.de/politik/ausland/ukraine-angriffe-zivilisten-weihnachten-100.html\">ZDFheute</a> · <a href=\"https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine\">AP bei PBS</a>",
+  "krass": 8
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m8",
+  "rubrik": "Ungarn",
+  "titel": "Orbán ist weg, und jetzt bekommt Ungarn 9 Milliarden Euro von der EU",
+  "fakt": "Die EU hat rund 9 Milliarden Euro an Ungarn ausgezahlt, die vorher eingefroren waren. Unter Viktor Orbán hat Brüssel das Geld wegen Verstößen gegen den Rechtsstaat zurückgehalten. Seit Mai regiert sein Nachfolger Péter Magyar, und der hat einen anderen Kurs eingeschlagen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/europa/eu-wiederaufbaufond-ungarn-100.html\">tagesschau</a> · <a href=\"https://taz.de/Demokratie-lohnt-sich/!6240878/\">taz</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m9",
+  "rubrik": "Gesundheit",
+  "titel": "42 Tage ohne einen neuen Fall, Kenia hat Ebola besiegt",
+  "fakt": "Kenia hat sich am 23. Dezember offiziell für ebolafrei erklärt. Nach dem letzten geheilten Patienten gab es 42 Tage lang keinen neuen Fall. Insgesamt haben sich dort 9 Menschen angesteckt, und 2 sind gestorben.",
+  "quellen_html": "<a href=\"https://www.bbc.co.uk/news/articles/cqm22902kn23o\">BBC</a> · <a href=\"https://taz.de/42-Tage-ohne-einen-neuen-Krankheitsfall/!6240831/\">taz</a>",
+  "krass": 5
  }
 ]
