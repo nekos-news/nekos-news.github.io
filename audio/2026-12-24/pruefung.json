@@ -1,0 +1,200 @@
+[
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Nekos (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 106,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 59,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 218,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "AfD-Justizminister. (0.48)",
+     "Und (0.42)",
+     "Bennett (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 63,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Landesschef (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 232,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 62,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Verdacht? (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 190,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 53,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "nordkurier"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Agnes (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 180,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 65,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 235,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 59,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 204,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 58,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 212,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 64,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "überwachen",
+     "gruppe",
+     "militärgeheimdiensten",
+     "käsch",
+     "usa"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Der (0.47)"
+    ]
+   ]
+  ],
+  "woerter": 217,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "anfang",
+    "erstes Wort „orb“ gehört als „orban“"
+   ]
+  ],
+  "woerter": 54,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 178,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Kenia (0.50)"
+    ]
+   ]
+  ],
+  "woerter": 45,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 181,
+  "bid": "m9",
+  "teil": 1
+ }
+]

@@ -4087,15 +4087,6 @@
  },
  {
   "datum": "2026-12-24",
-  "id": "m7",
-  "rubrik": "Ukraine",
-  "titel": "Über Weihnachten sollen in der Ukraine 2 Tage lang die Waffen schweigen, aber kurz davor sind noch viele Menschen gestorben",
-  "fakt": "Seit dem späten Abend des 23. Dezember gilt zwischen Russland und der Ukraine eine Waffenruhe für 48 Stunden. Es ist die erste von 3 kurzen Pausen über die Feiertage, und vermittelt haben sie die USA. Laut der Nachrichtenagentur AP sind kurz vorher bei russischen Angriffen mindestens 17 Menschen getötet worden.",
-  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html\">tagesschau</a> · <a href=\"https://www.t-online.de/nachrichten/ausland/id_101590082/kiew-und-moskau-melden-massive-luftangriffe-vor-waffenruhe.html\">t-online</a> · <a href=\"https://www.zdfheute.de/politik/ausland/ukraine-angriffe-zivilisten-weihnachten-100.html\">ZDFheute</a> · <a href=\"https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine\">AP bei PBS</a>",
-  "krass": 8
- },
- {
-  "datum": "2026-12-24",
   "id": "m8",
   "rubrik": "Ungarn",
   "titel": "Orbán ist weg, und jetzt bekommt Ungarn 9 Milliarden Euro von der EU",
@@ -4111,5 +4102,23 @@
   "fakt": "Kenia hat sich am 23. Dezember offiziell für ebolafrei erklärt. Nach dem letzten geheilten Patienten gab es 42 Tage lang keinen neuen Fall. Insgesamt haben sich dort 9 Menschen angesteckt, und 2 sind gestorben.",
   "quellen_html": "<a href=\"https://www.bbc.co.uk/news/articles/cqm22902kn23o\">BBC</a> · <a href=\"https://taz.de/42-Tage-ohne-einen-neuen-Krankheitsfall/!6240831/\">taz</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m7",
+  "rubrik": "Ukraine",
+  "titel": "Die Waffenruhe in der Ukraine hält bisher weitgehend, aber eine Verlängerung sagt Russland nicht zu",
+  "fakt": "Seit dem späten Abend des 23. Dezember gilt zwischen Russland und der Ukraine eine Waffenruhe für 48 Stunden, und bisher scheint sie weitgehend zu halten. Beide Seiten werfen sich trotzdem Verstöße vor. Präsident Wolodymyr Selenskyj will die Pause verlängern, aber der Kreml sagt, vereinbart sind nur 3 kurze Waffenruhen.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html\">ZDFheute</a> · <a href=\"https://www.handelsblatt.com/politik/international/weihnachts-feuerpause-selenskyj-will-verlaengerung-der-waffenruhe-kreml-bremst/100280087.html\">Handelsblatt</a> · <a href=\"https://www.lbc.co.uk/article/russia-ukraine-break-christmas-ceasefire-5Hjdpsb_2/\">LBC</a> · <a href=\"https://www.cash.ch/news/top-news/weihnachtswaffenruhe-in-der-ukraine-halt-weitgehend-994856\">cash.ch</a> · <a href=\"https://orf.at/stories/3451835/\">ORF</a>",
+  "krass": 8
+ },
+ {
+  "datum": "2026-12-24",
+  "id": "m10",
+  "rubrik": "Justiz",
+  "titel": "Ein Vorbestrafter leitet das Büro vom AfD-Justizminister, und jetzt will der Richterbund eine Erklärung",
+  "fakt": "Der Deutsche Richterbund fordert eine Erklärung von Sachsen-Anhalts Justizminister Bennet Brämer von der AfD, weil laut Medienberichten ein Vorbestrafter sein Büro leitet. Brämer soll sagen, ob er Stellen in der Justiz künftig nur nach Eignung und Leistung besetzt. Das Ministerium sagt, bei der Einstellung wurden die gesetzlichen Vorgaben beachtet.",
+  "quellen_html": "<a href=\"https://www.lto.de/recht/nachrichten/n/richterbund-sachsen-justiz-anhalt-personal-bennet-braemer-rechtsextremismus\">LTO</a> · <a href=\"https://www.lto.de/recht/nachrichten/n/richterbund-afd-sachsen-anhalt-abschaffung-weisungsrecht-politik-staatsanwaelte\">LTO zum Weisungsrecht</a> · <a href=\"https://www.lto.de/recht/nachrichten/n/sachsen-anhalt-afd-justizminister-bennet-braemer-verurteilter-gewalttaeter-felix-cassel-buerochef\">LTO zum Büroleiter</a> · <a href=\"https://www.tagesspiegel.de/politik/dpa-richterbund-fordert-erklarung-von-sachsen-anhalts-afd-justizminister-bramer-16451223.html\">Tagesspiegel</a>",
+  "krass": 6
  }
 ]
