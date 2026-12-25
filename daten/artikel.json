@@ -4177,6 +4177,24 @@
  },
  {
   "datum": "2026-12-25",
+  "id": "m10",
+  "rubrik": "NATO",
+  "titel": "Finnland schießt eine Rakete ab, und die kam wohl aus Russland und hatte Sprengstoff dabei",
+  "fakt": "Kampfjets haben am 23. Dezember über Finnland einen Flugkörper abgeschossen. Laut Präsident Alexander Stubb war das sehr wahrscheinlich ein russischer Marschflugkörper mit Sprengstoff. Einen gezielten Angriff auf sein Land sieht er bisher nicht, aber die Untersuchung läuft noch.",
+  "quellen_html": "<a href=\"https://www.tagesspiegel.de/internationales/mit-sprengstoff-bestuckt-abgeschossenes-objekt-uber-finnland-war-offenbar-russischer-marschflugkorper-16452565.html\">Tagesspiegel</a> · <a href=\"https://www.helsinkitimes.com/finland/finland-news/domestic/29640-stubb-missile-shot-down-over-finland-was-most-likely-russian-no-evidence-of-deliberate-attack.html\">Helsinki Times</a> · <a href=\"https://www.cbsnews.com/news/finnish-president-says-downed-object-was-highly-likely-a-russian-cruise-missile/\">CBS News</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-25",
+  "id": "m11",
+  "rubrik": "Kuba",
+  "titel": "Greifen die USA Kuba an? Trump hat sich noch nicht entschieden",
+  "fakt": "Donald Trump will in den kommenden Wochen entscheiden, ob er das Militär gegen Kuba einsetzt. Das hat er an Heiligabend dem Sender NBC News am Telefon gesagt. Beschlossen ist noch nichts, und sein Außenminister Marco Rubio redet laut Trump gerade mit der Regierung in Havanna.",
+  "quellen_html": "<a href=\"https://taz.de/Drohung-mit-US-Militaereinsatz-gegen-Kuba/!6240949/\">taz</a> · <a href=\"https://www.srf.ch/news/international/drohkulisse-gegen-kuba-trump-erhoeht-druck-auf-kuba-und-laesst-militaerschlag-offen\">SRF</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-25",
   "id": "m7",
   "rubrik": "Israel",
   "titel": "Nach Angriffen auf arabische Busfahrer und Ärzte haben in Israel die Kollegen aus Protest gestreikt",

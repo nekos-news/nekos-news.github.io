@@ -2,9 +2,15 @@
  {
   "funde": [
    [
+    "wort",
+    [
+     "stubb"
+    ]
+   ],
+   [
     "unsicher",
     [
-     "und (0.49)"
+     "Stupp (0.43)"
     ]
    ]
   ],
@@ -118,6 +124,64 @@
   "funde": [],
   "woerter": 202,
   "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 53,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "njus"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "nicht, (0.43)",
+     "News. (0.35)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "News."
+    ]
+   ]
+  ],
+  "woerter": 221,
+  "bid": "m10",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "njus"
+    ]
+   ]
+  ],
+  "woerter": 56,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Öllieferungen. (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 205,
+  "bid": "m11",
   "teil": 1
  },
  {
