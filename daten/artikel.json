@@ -4278,9 +4278,9 @@
   "datum": "2026-12-26",
   "id": "m7",
   "rubrik": "Ukraine",
-  "titel": "Kaum ist die Waffenruhe vorbei, fliegen wieder Raketen auf Kiew",
-  "fakt": "Russland hat Kiew in der Nacht zum 26. Dezember wieder mit Raketen angegriffen, gut 1 Stunde nach dem Ende der Weihnachts-Waffenruhe. Bürgermeister Vitali Klitschko meldet einen Treffer auf eine Versorgungsanlage. Nach Angaben der Militärverwaltung sind mindestens 11 Menschen verletzt worden.",
-  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html\">ZDFheute</a> · <a href=\"https://www.spiegel.de/ausland/ukraine-krieg-weihnachts-waffenruhe-offiziell-beendet-a-834859b8-cf08-4e01-8c7f-ea9a941a1862\">Spiegel</a> · <a href=\"https://www.bbc.co.uk/news/articles/cqlyyvv34eydo\">BBC</a> · <a href=\"https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/\">Kyiv Independent</a>",
+  "titel": "Kaum ist die Waffenruhe vorbei, sterben in der Ukraine wieder Menschen durch russische Angriffe",
+  "fakt": "Etwa 1 Stunde nach dem Ende der Weihnachts-Waffenruhe hat Russland wieder Raketen auf Kiew geschossen. Dort ist nach Angaben der Behörden 1 Mensch gestorben, und mindestens 13 sind verletzt worden. Im Laufe des 26. Dezember sind bei Angriffen auf andere Orte mindestens 4 weitere Menschen gestorben.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html\">ZDFheute</a> · <a href=\"https://www.stuttgarter-nachrichten.de/politik/ukraine-krieg-nach-waffenruhe-an-weihnachten-russische-raketen-schlagen-in-kiew-ein-79896007.html\">Stuttgarter Nachrichten</a> · <a href=\"https://taz.de/Verletzte-und-eine-Tote-in-der-Ukraine/!6240965/\">taz</a> · <a href=\"https://orf.at/stories/3452052/\">ORF</a> · <a href=\"https://www.pravda.com.ua/news/2026/12/26/8069525/\">Ukrajinska Prawda</a> · <a href=\"https://interfax.com.ua/news/general/1258210.html\">Interfax Ukraine</a>",
   "krass": 7
  },
  {
@@ -4300,5 +4300,14 @@
   "fakt": "In der Stadt New York dürfen Firmen ab Ende 2027 keine Preise mehr machen, die ein Computer aus deinen persönlichen Daten berechnet. Das Gesetz der Stadt steht seit dem 12. Dezember fest und gilt ab Dezember 2027. Pro Verstoß kann es bis zu 1.000 Dollar Strafe geben.",
   "quellen_html": "<a href=\"https://council.nyc.gov/press/2026/11/12/3339/\">Stadtrat New York</a> · <a href=\"https://therecord.media/nyc-council-passes-bill-ban-surveillance-pricing\">The Record</a> · <a href=\"https://www.insurancejournal.com/news/east/2026/12/22/896785.htm\">Insurance Journal</a> · <a href=\"https://advocacy.consumerreports.org/press_release/consumer-reports-statement-on-governor-hochuls-veto-of-new-yorks-one-fair-price-act/\">Consumer Reports</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-26",
+  "id": "m10",
+  "rubrik": "Asyl",
+  "titel": "Die UNO wollte es stoppen, aber die 4-Jährige vom Münchner Flughafen ist wieder in Syrien",
+  "fakt": "Eine Mutter aus Syrien und ihre 4-jährige Tochter sind nach etwa 6 Wochen am Münchner Flughafen zurück in Damaskus. Erst an Heiligabend hatte der Kinderrechtsausschuss der UNO von Deutschland verlangt, sie nicht zurückzuschicken. Das Innenministerium bestätigt, dass 2 Personen vom Münchner Flughafen nach Syrien zurückgewiesen wurden, aber zur Forderung der UNO sagt es inhaltlich nichts.",
+  "quellen_html": "<a href=\"https://taz.de/Deutsche-Migrationspolitik/!6240966/\">taz</a> · <a href=\"https://tagesspiegel.de/politik/dpa-flughafen-transit-in-munchen-mutter-und-tochter-nach-wochen-am-flughafen-zuruck-in-syrien-16453258.html\">Tagesspiegel</a> · <a href=\"https://www.handelsblatt.com/politik/deutschland/flughafen-muenchen-mutter-und-tochter-sollten-nach-syrien-zurueckgebracht-werden/100280307.html\">Handelsblatt</a>",
+  "krass": 7
  }
 ]
