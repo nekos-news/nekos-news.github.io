@@ -1,0 +1,229 @@
+[
+ {
+  "funde": [],
+  "woerter": 118,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 57,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "zettdee"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Widerspruch, (0.40)",
+     "Taz (0.41)"
+    ]
+   ]
+  ],
+  "woerter": 237,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Melnyk (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 59,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 176,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 57,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Taz, (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 218,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "perri",
+     "dschouw"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Perichu (0.37)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Perichu"
+    ]
+   ]
+  ],
+  "woerter": 56,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "perri",
+     "dschouw"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "und (0.30)",
+     "Perichu (0.35)",
+     "Weitere (0.49)",
+     "T-Online (0.46)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "und",
+     "Perichu"
+    ]
+   ]
+  ],
+  "woerter": 205,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 61,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Netzpolitik.org (0.46)"
+    ]
+   ]
+  ],
+  "woerter": 199,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 72,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "zettdee"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "1.100 (0.43)"
+    ]
+   ]
+  ],
+  "woerter": 219,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 50,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "zettdee"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "und (0.36)",
+     "gegeben, (0.40)",
+     "laufend, (0.50)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "und"
+    ]
+   ]
+  ],
+  "woerter": 214,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 67,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 209,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 65,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 222,
+  "bid": "m9",
+  "teil": 1
+ }
+]
