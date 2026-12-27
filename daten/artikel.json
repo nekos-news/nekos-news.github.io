@@ -4408,5 +4408,86 @@
   "fakt": "Laut Medienberichten hat das US-Militär rund 20 Tankflugzeuge nach Florida verlegt, also in die Nähe von Kuba. Das Militär verweist auf Übungen, sagt aber nicht, ob die Flugzeuge für einen Angriff gebraucht werden. Donald Trump will in den nächsten Wochen entscheiden, ob er das Militär gegen Kuba einsetzt, und im US-Kongress warnen ihn Demokraten und auch einzelne Republikaner davor.",
   "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html\">Tagesschau</a> · <a href=\"https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo\">BBC</a> · <a href=\"https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba\">Al Jazeera</a> · <a href=\"https://www.n-tv.de/politik/US-Armee-verlegt-fast-20-Tankflugzeuge-nach-Florida-nahe-Kuba-id31680890.html\">n-tv</a>",
   "krass": 7
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Beten im Bürgerhaus? In Velten ist für Muslime ab Januar Schluss, und beantragt hat das die AfD",
+  "fakt": "In Velten bei Berlin darf eine muslimische Gruppe ab Januar nicht mehr im Bürgerhaus beten. Das Stadtparlament hat das im Frühjahr auf Antrag der AfD beschlossen, und zugestimmt haben auch Pro Velten und Die Heimat, also die frühere NPD. Der Vertrag für den Raum läuft jetzt zum Jahresende aus.",
+  "quellen_html": "<a href=\"https://taz.de/AfD-Antrag-gegen-Gebet-in-Velten/!6239104/\">taz</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m2",
+  "rubrik": "Tanken",
+  "titel": "Der Tankrabatt endet, der Preisdeckel kommt erst später, und deshalb rät der ADAC zum Tanken bis zum 30. Dezember",
+  "fakt": "Am 31. Dezember läuft der Tankrabatt von knapp 17 Cent pro Liter aus, und der neue Preisdeckel gilt erst ab dem 6. Januar. In den Tagen dazwischen gibt es also weder das eine noch das andere. Der ADAC empfiehlt deshalb, spätestens am 30. Dezember zu tanken.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/innenpolitik/tanken-jahreswechsel-100.html\">Tagesschau</a> · <a href=\"https://www.werra-rundschau.de/wirtschaft/tankrabatt-ende-spritpreise-januar-2027-spritpreisdeckel-zr-94654896.html\">Werra-Rundschau</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m3",
+  "rubrik": "Umfragen",
+  "titel": "„Rechts von der Mitte war nichts zu holen“, ein Wahlforscher gibt Merz eine Mitschuld am Aufstieg der AfD",
+  "fakt": "Der Wahlforscher Matthias Jung macht Kanzler Friedrich Merz mitverantwortlich für den Aufstieg der AfD. Nach Ansicht von Jung hat Merz die CDU konservativer gemacht und sich teilweise an der AfD orientiert, und genau das ist für ihn gescheitert. In der Umfrage von seinem Institut liegt die AfD bei 28 Prozent und die Union bei 20.",
+  "quellen_html": "<a href=\"https://www.spiegel.de/politik/deutschland/friedrich-merz-meinungsforscher-sieht-kurs-des-kanzlers-als-treiber-fuer-afd-aufstieg-a-0a51d1a9-c856-468d-9038-baa203028d97\">Spiegel</a> · <a href=\"https://www.fr.de/politik/umfrage-tief-fuer-merz-experte-und-seehofer-ueben-scharfe-kritik-zr-94655064.html\">Frankfurter Rundschau</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m4",
+  "rubrik": "Internet",
+  "titel": "Bei allen steht 11 Uhr und nur bei dir 13 Uhr, so lassen sich Gruppenchats manipulieren",
+  "fakt": "In einer Chatgruppe können verschiedene Leute unterschiedliche Versionen derselben Nachricht bekommen, ohne dass es jemand merkt. Das haben Forscher aus Österreich beim Kongress vom Chaos Computer Club in Hamburg vorgeführt. Betroffen sind WhatsApp, Signal und 2 weitere Messenger. Die Anbieter wissen seit Februar davon.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/wirtschaft/unternehmen/gruppenchats-luecke-whatsapp-signal-chaos-communication-congress-100.html\">ZDFheute</a> · <a href=\"https://www.heise.de/news/40C3-Warum-verschluesselte-Gruppenchats-truegerische-Sicherheit-bieten-11572173.html\">Heise</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m5",
+  "rubrik": "Silvester",
+  "titel": "69 Prozent wollen laut Umfrage ein Böllerverbot, aber die Bundesländer dürfen es allein gar nicht beschließen",
+  "fakt": "Kurz vor dem Verkaufsstart am 29. Dezember fordern Ärzte, Polizisten und Naturschützer, dass die Bundesländer private Böller selbst verbieten dürfen. Dafür müsste der Bund das Sprengstoffrecht ändern. In einer Umfrage von YouGov sind 69 Prozent für ein bundesweites Verbot und 24 dagegen, und in Auftrag gegeben haben sie die Berliner Polizeigewerkschaft und eine Petitionsplattform.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/deutschland/aerztekammer-boellerverbot-silvester-100.html\">ZDFheute</a> · <a href=\"https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html\">Tagesschau</a> · <a href=\"https://taz.de/Boeller-Debatte/!6241086/\">taz</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m6",
+  "rubrik": "Schutz",
+  "titel": "Kommt der Täter zu nah, gibt es Alarm, und laut Minister hat die neue Fußfessel allein in Hessen schon 81 Menschen geschützt",
+  "fakt": "Seit rund 2 Jahren gibt es in Deutschland eine neue Fußfessel, und sie schlägt Alarm, sobald ein Täter seinem Opfer zu nahe kommt. In Hessen sind damit nach Angaben vom Justizminister schon 81 Menschen geschützt worden. Bundesweit ist demnach kein einziger tätlicher Angriff auf ein Opfer bekannt, solange die Überwachung lief.",
+  "quellen_html": "<a href=\"https://www.wnoz.de/nachrichten/baden-wuerttemberg-und-hessen/zwei-jahre-neue-fussfessel-in-hessen-81-menschen-geschuetzt-1234616.html\">Weinheimer Nachrichten</a> · <a href=\"https://justizministerium.hessen.de/praevention/spanische-fussfessel\">Justizministerium Hessen</a> · <a href=\"https://www.hilfetelefon.de/\">Hilfetelefon</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m7",
+  "rubrik": "Serbien",
+  "titel": "Erst das Parlament und jetzt der Präsident, Serbiens Studentenbewegung gewinnt schon wieder",
+  "fakt": "Bei der Präsidentenwahl in Serbien hat der Kandidat der Studentenbewegung nach vorläufigen Zahlen mehr als 80 Prozent der Stimmen geholt. Der 65-jährige Chemieprofessor folgt auf den langjährigen Machthaber, der im September zurückgetreten ist. Schon im Oktober hat die Bewegung die Parlamentswahl gewonnen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html\">Tagesschau</a> · <a href=\"https://www.bbc.co.uk/news/articles/cw2447qzr0vro\">BBC</a> · <a href=\"https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html\">ZDFheute</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m8",
+  "rubrik": "USA",
+  "titel": "Trump will Überweisungen nach Somalia verbieten, dabei brauchen viele Familien dort Geld von Verwandten im Ausland",
+  "fakt": "Donald Trump hat angekündigt, dass er Geldüberweisungen aus den USA nach Somalia per Dekret verbieten will. Er behauptet, dass Somalier in den USA Sozialleistungen plündern und das Geld in Somalia bei Kriminellen und Terroristen landet. Belege hat er dafür nicht genannt.",
+  "quellen_html": "<a href=\"https://www.n-tv.de/politik/Trump-will-Geldtransfers-nach-Somalia-verbieten-id31681797.html\">n-tv</a> · <a href=\"https://www.pbs.org/newshour/politics/trump-targets-somali-remittances-in-new-national-security-move\">PBS</a> · <a href=\"https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers\">Al Jazeera</a> · <a href=\"https://www.justice.gov/opa/pr/two-more-defendants-plead-guilty-feeding-our-future-fraud-scheme\">US-Justizministerium</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-28",
+  "id": "m9",
+  "rubrik": "Sport",
+  "titel": "74 Jahre lang durften nur Männer, und jetzt springen auch die Frauen bei der Vierschanzentournee",
+  "fakt": "Am 28. Dezember beginnt in Oberstdorf die erste Vierschanzentournee der Frauen, 74 Jahre nach der ersten für Männer. Die Skispringerinnen treten auf denselben 4 Schanzen an und bekommen auch dieselbe Trophäe. Dafür haben mehrere Generationen von Sportlerinnen gekämpft.",
+  "quellen_html": "<a href=\"https://www.sportschau.de/wintersport/skispringen/endlich-vierschanzentournee-skispringerinnen-schreiben-geschichte,vierschanzentournee-vorschau-frauen-100.html\">Sportschau</a> · <a href=\"https://www.mdr.de/sport/andere_sportarten/vierschanzentournee-frauen,skispringen-frauen-176.html\">MDR</a> · <a href=\"https://www.n-tv.de/sport/Medizinischer-Quatsch-wird-bei-der-Tournee-endlich-getilgt-id31681047.html\">n-tv</a>",
+  "krass": 4
  }
 ]
