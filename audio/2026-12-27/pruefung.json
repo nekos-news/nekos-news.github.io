@@ -4,14 +4,26 @@
    [
     "unsicher",
     [
-     "Nekos (0.45)",
-     "anzutreten, (0.48)"
+     "Euro (0.48)",
+     "Ex-Regierung-Chef (0.48)"
     ]
    ]
   ],
-  "woerter": 144,
+  "woerter": 156,
   "bid": "kurz",
   "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 61,
+  "bid": "m10",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 193,
+  "bid": "m10",
+  "teil": 1
  },
  {
   "funde": [],
@@ -46,20 +58,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "und (0.31)"
-    ]
-   ],
-   [
-    "genuschelt",
-    [
-     "und"
-    ]
-   ]
-  ],
+  "funde": [],
   "woerter": 237,
   "bid": "m2",
   "teil": 1
@@ -151,7 +150,19 @@
  },
  {
   "funde": [],
-  "woerter": 67,
+  "woerter": 73,
+  "bid": "m11",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 211,
+  "bid": "m11",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 69,
   "bid": "m7",
   "teil": 0
  },

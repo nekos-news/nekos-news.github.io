@@ -4369,7 +4369,7 @@
   "id": "m7",
   "rubrik": "Israel",
   "titel": "„Pogrome auf den Straßen“, 136 frühere Politiker warnen in Israel vor einem Bürgerkrieg",
-  "fakt": "In Tel Aviv haben am 26. Dezember wieder Tausende gegen Israels neue Regierung protestiert, und dabei sind nach Angaben der Polizei 31 Beamte verletzt und 29 Menschen festgenommen worden. Schon vorher haben 136 frühere Abgeordnete, Minister und Regierungschefs vor einem Bürgerkrieg gewarnt. Sie machen eine rassistische Hetzkampagne für die Angriffe auf arabische Bürger verantwortlich.",
+  "fakt": "In Tel Aviv haben am 26. Dezember wieder Tausende gegen Israels neue Regierung protestiert, und dabei sind nach Angaben der Polizei mindestens 31 Beamte verletzt und etwa 100 Menschen festgenommen worden. Schon vorher haben 136 frühere Abgeordnete, Minister und Regierungschefs vor einem Bürgerkrieg gewarnt. Sie machen eine rassistische Hetzkampagne für die Angriffe auf arabische Bürger verantwortlich.",
   "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/asien/israel-proteste-210.html\">Tagesschau</a> · <a href=\"https://www.bbc.co.uk/news/articles/c50mmvep8xwzo\">BBC</a> · <a href=\"https://www.jpost.com/israel-news/politics-and-diplomacy/article-919389\">Jerusalem Post</a> · <a href=\"https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html\">ZDFheute</a> · <a href=\"https://taz.de/Rechte-Gewalt-in-Israel/!6240967/\">taz</a>",
   "krass": 7
  },
@@ -4390,5 +4390,23 @@
   "fakt": "Beim Einkaufen in England hat eine schwangere Frau 19-mal heimlich um Hilfe gebeten, mit einem stillen Zeichen und direkt neben ihrem gewalttätigen Partner. Eine Kundin hat es bemerkt und der Polizei gemeldet. Die Frau ist gerettet, und der Mann ist am 23. Dezember zu 11 Jahren Haft verurteilt worden.",
   "quellen_html": "<a href=\"https://uk.news.yahoo.com/life-saving-hand-signal-domestic-134824578.html\">Yahoo</a> · <a href=\"https://wgme.com/news/nation-world/shopper-spots-abuse-victims-hand-signal-helping-lead-to-11-year-sentence\">WGME</a> · <a href=\"https://en.protothema.gr/2026/12/24/pregnant-woman-rescued-from-abusive-partner-by-hand-signal-she-learnt-on-tiktok/\">Proto Thema</a> · <a href=\"https://www.hilfetelefon.de/\">Hilfetelefon</a>",
   "krass": 5
+ },
+ {
+  "datum": "2026-12-27",
+  "id": "m10",
+  "rubrik": "Bundestag",
+  "titel": "AfD-Verbot prüfen? Die Grünen wollen, dass im Bundestag jeder nach seinem Gewissen abstimmt",
+  "fakt": "Die Grünen wollen Anfang 2027 im Bundestag einen Antrag vorbereiten, damit ein Verbot der AfD geprüft wird. Abstimmen sollen die Abgeordneten dabei nicht nach Fraktion, sondern jeder für sich. Ob es dafür eine Mehrheit gibt, ist offen, denn Kanzler Friedrich Merz und Teile der Union halten nichts davon.",
+  "quellen_html": "<a href=\"https://www.spiegel.de/politik/deutschland/belastungstest-fuer-koalition-gruene-bereiten-abstimmung-zu-afd-pruefung-im-bundestag-vor-a-dc9ec94b-15e7-4840-999c-6da9c5607556\">Spiegel</a> · <a href=\"https://www.n-tv.de/politik/Gruene-bereiten-Abstimmung-zu-AfD-Verbot-im-Bundestag-vor-id31680784.html\">n-tv</a> · <a href=\"https://taz.de/AfD-Verbotsverfahren-im-Bundestag/!6241019/\">taz</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-27",
+  "id": "m11",
+  "rubrik": "Kuba",
+  "titel": "Die USA schicken Tankflugzeuge in die Nähe von Kuba, und sogar Republikaner warnen Trump",
+  "fakt": "Laut Medienberichten hat das US-Militär rund 20 Tankflugzeuge nach Florida verlegt, also in die Nähe von Kuba. Das Militär verweist auf Übungen, sagt aber nicht, ob die Flugzeuge für einen Angriff gebraucht werden. Donald Trump will in den nächsten Wochen entscheiden, ob er das Militär gegen Kuba einsetzt, und im US-Kongress warnen ihn Demokraten und auch einzelne Republikaner davor.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html\">Tagesschau</a> · <a href=\"https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo\">BBC</a> · <a href=\"https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba\">Al Jazeera</a> · <a href=\"https://www.n-tv.de/politik/US-Armee-verlegt-fast-20-Tankflugzeuge-nach-Florida-nahe-Kuba-id31680890.html\">n-tv</a>",
+  "krass": 7
  }
 ]
