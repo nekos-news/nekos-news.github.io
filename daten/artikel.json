@@ -4570,5 +4570,86 @@
   "fakt": "Im Schwarzwald sind 2026 zum ersten Mal seit rund 200 Jahren wieder junge Luchse geboren worden, und 4 Jungtiere sind schon nachgewiesen. Die Umweltorganisation WWF zählt den Luchs deshalb zu den Gewinnern des Jahres, genauso wie die Tiger in Nepal.",
   "quellen_html": "<a href=\"https://taz.de/Gemischte-WWF-Bilanz-beim-Artenschutz/!6241161/\">taz</a> · <a href=\"https://www.stimme.de/leben/technik/wissenschaft/wwf-einigen-arten-geht-es-besser-andere-sind-verlierer-art-5250717\">Heilbronner Stimme</a> · <a href=\"https://www.wwf.de/themen-projekte/bedrohte-tier-und-pflanzenarten/luchs/luchse-in-baden-wuerttemberg\">WWF</a>",
   "krass": 4
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m1",
+  "rubrik": "Explosion",
+  "titel": "Jetzt sind es 4 Tote in Leverkusen, und die Ermittler haben einen Bewohner im Verdacht",
+  "fakt": "Nach dem Einsturz eines Wohnhauses in Leverkusen haben die Retter am 29. Dezember 2 weitere Tote geborgen, damit sind es jetzt 4. Genauso viele Menschen werden noch vermisst. Die Staatsanwaltschaft ermittelt gegen einen Bewohner, weil er eine Explosion herbeigeführt haben soll. Er liegt schwer verletzt im Krankenhaus, und für ihn gilt die Unschuldsvermutung.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html\">Tagesschau</a> · <a href=\"https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html\">ZDFheute</a> · <a href=\"https://www.leverkusen.de/pressemodul/pressemitteilungen/dezember/einsturz-gebaeude-alkenrath\">Stadt Leverkusen</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m2",
+  "rubrik": "Gedenken",
+  "titel": "Erst haben Nazis die Synagoge in Cottbus angezündet, und jetzt klaut jemand die Gedenktafel",
+  "fakt": "In Cottbus haben Unbekannte die Gedenktafel für die frühere Synagoge gestohlen, wahrscheinlich über die Weihnachtsfeiertage. Nazis hatten das Gotteshaus 1938 in Brand gesteckt. Der Staatsschutz ermittelt, das Motiv ist noch offen. Oberbürgermeister Tobias Schick spricht von einem Angriff auf die Gedenkkultur.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/regional/brandenburg/cottbus-synagoge-100.html\">Tagesschau</a> · <a href=\"https://taz.de/Cottbus/!6241895/\">taz</a> · <a href=\"https://www.spiegel.de/panorama/justiz/antisemitismus-in-brandenburg-gedenktafel-an-synagoge-in-cottbus-verschwunden-a-244312ec-f8aa-49cf-a1c2-593aa565294c\">Spiegel</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m3",
+  "rubrik": "Rente",
+  "titel": "Über 42 Jahre Rentenversicherung, und trotzdem braucht sie Geld vom Sozialamt",
+  "fakt": "Im Juni 2026 haben 773.735 Menschen im Rentenalter Grundsicherung bekommen, so viele wie noch nie. Eine Recherche der ARD zeigt, dass auch jahrzehntelange Arbeit davor nicht sicher schützt. In Dänemark stehen gerade Leute mit kleinem Einkommen im Alter deutlich besser da. Das Arbeitsministerium hält so ein Modell in Deutschland nicht für nötig.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/wirtschaft/verbraucher/rente-altersarmut-deutschland-100.html\">Tagesschau</a> · <a href=\"https://kommunal.de/grundsicherung-im-alter-2026-rekord-auslaender-kosten\">Kommunal</a> · <a href=\"https://radioosnabrueck.de/zahl-der-grundsicherungsbezieher-im-alter-auf-rekordhoch/\">Radio Osnabrück</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m4",
+  "rubrik": "AfD",
+  "titel": "Erst wollte Weidel ihn aus der AfD werfen, und dann hat sie sich mit Björn Höcke verbündet",
+  "fakt": "Alice Weidel hat 2017 gefordert, Björn Höcke aus der AfD auszuschließen, und 2025 hat sie das öffentlich als Fehler bezeichnet. Die ARD hat nachgezeichnet, wie aus den beiden Verbündete geworden sind. Demnach ist Weidel nach einer Spendenaffäre auf Höcke und das rechtsextreme Lager zugegangen, offenbar um ihre Macht in der Partei zu sichern.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/innenpolitik/weidel-hoecke-afd-annaeherung-100.html\">Tagesschau</a> · <a href=\"https://www.handelsblatt.com/politik/deutschland/afd-chefin-weidel-bezeichnet-eigenen-umgang-mit-hoecke-als-fehler/100108306.html\">Handelsblatt</a> · <a href=\"https://www.zdfheute.de/politik/deutschland/weidel-afd-spenden-affaere-leaks-100.html\">ZDFheute</a> · <a href=\"https://www.echo24.de/welt/streit-um-holocaust-gedenken-in-afd-zr-7302877.html\">Echo 24</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m5",
+  "rubrik": "Internet",
+  "titel": "Die Alterskontrolle für TikTok soll Kinder schützen, aber Hacker glauben, dass sie eher Oma aussperrt",
+  "fakt": "Die EU-Kommission will soziale Medien für Kinder unter 13 sperren und ein eigenes Konto erst ab 15 erlauben. 13 Organisationen haben am 29. Dezember auf dem Hacker-Kongress in Hamburg eine Kampagne gegen die geplanten Alterskontrollen gestartet. Sie warnen, dass auch Erwachsene ausgeschlossen werden. Beschlossen ist das Gesetz noch nicht.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/politik/social-media-kinder-alterskontrollen-eu-kids-act-100.html\">ZDFheute</a> · <a href=\"https://netzpolitik.org/2026/kampagne-gegen-kids-act-digital-und-jugendorganisationen-warnen-vor-digitalem-hausarrest/\">Netzpolitik.org</a> · <a href=\"https://digital-strategy.ec.europa.eu/en/faqs/kids-act-explained\">EU-Kommission</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m6",
+  "rubrik": "Klima",
+  "titel": "Hitze, Hagel und Fluten haben 2026 Milliarden gekostet, und viele Folgen sind noch gar nicht mitgezählt",
+  "fakt": "Die 10 teuersten Wetterkatastrophen des Jahres haben laut der Hilfsorganisation Christian Aid direkte Schäden von mehr als 136 Milliarden Dollar verursacht. An der Sommerhitze in Europa sind Schätzungen zufolge mehr als 51.000 Menschen gestorben. In Deutschland haben die Versicherer nach ersten Schätzungen 4,2 Milliarden Euro für Naturschäden gezahlt, mehr als doppelt so viel wie 2025.",
+  "quellen_html": "<a href=\"https://taz.de/Schaeden-durch-Extremwetter-2026/!6241671/\">taz</a> · <a href=\"https://www.zdfheute.de/wirtschaft/versicherung-deutschland-unwetter-schaden-bilanz-2026-100.html\">ZDFheute</a> · <a href=\"https://www.gdv.de/gdv/medien/medieninformationen/naturgefahrenbilanz-2026-versicherer-erwarten-schaeden-von-rund-4-2-milliarden-euro-222978\">Versicherungsverband GDV</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m7",
+  "rubrik": "Kuba",
+  "titel": "Viel Kritik an Trump im Sicherheitsrat, aber einen Beschluss zum Angriff auf Kuba gibt es nicht",
+  "fakt": "Der Sicherheitsrat der UNO hat am 29. Dezember über den US-Angriff auf Kuba beraten, ohne Abstimmung und ohne gemeinsame Erklärung. UNO-Chef António Guterres und viele Länder sehen einen Verstoß gegen das Völkerrecht. Die USA bleiben dabei, dass Kuba sie mit Drohnen und Raketen bedroht. Menschenrechtsgruppen berichten, dass dort seit dem Angriff mindestens 7 Oppositionelle festgenommen worden sind.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-104.html\">Tagesschau</a> · <a href=\"https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html\">Tagesschau</a> · <a href=\"https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html\">ZDFheute</a> · <a href=\"https://amerika21.de/2026/12/293944/sondersitzung-sicherheitsrat-usa-kuba\">amerika21</a> · <a href=\"https://www.stuttgarter-zeitung.de/politik/us-angriff-auf-kuba-was-heute-um-16-uhr-im-un-sicherheitsrat-passiert-mke-79902713.html\">Stuttgarter Zeitung</a> · <a href=\"https://www.yahoo.com/news/politics/articles/democrats-demand-halt-future-military-170714605.html\">Yahoo</a>",
+  "krass": 8
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m8",
+  "rubrik": "Ukraine",
+  "titel": "700 gegen 700, kurz vor Neujahr sollen wieder Kriegsgefangene nach Hause kommen",
+  "fakt": "Russland und die Ukraine wollen am 30. und 31. Dezember jeweils 700 Kriegsgefangene freilassen, das haben beide Seiten bestätigt. Vermittelt haben die USA. Es ist der letzte Teil einer Vereinbarung über 3.404 Gefangene, und so einen großen Austausch gab es seit Beginn des Krieges noch nicht. An Silvester soll außerdem eine Waffenruhe von 2 Tagen beginnen.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html\">Tagesschau</a> · <a href=\"https://www.fr.de/politik/gefangenenaustausch-ukraine-und-russland-lassen-1400-frei-zr-94658496.html\">Frankfurter Rundschau</a> · <a href=\"https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html\">Deutschlandfunk</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-30",
+  "id": "m9",
+  "rubrik": "Gesundheit",
+  "titel": "Seit die Kassen die HPV-Impfung bezahlen, bekommen nur noch halb so viele junge Frauen Gebärmutterhalskrebs",
+  "fakt": "Seit 2007 zahlen die Kassen die HPV-Impfung, und die ersten Jahrgänge damit bekommen nur noch halb so oft Gebärmutterhalskrebs wie Jahrgänge davor. Verglichen wurde bis zum Alter von 31. Das zeigt eine Auswertung aller deutschen Krebsregister, und die AOK und mehrere Krebsorganisationen haben sie Ende November veröffentlicht. Trotzdem waren 2025 bei den 15-Jährigen erst 56 Prozent der Mädchen und 40 Prozent der Jungen vollständig geimpft.",
+  "quellen_html": "<a href=\"https://www.krebsgesellschaft.de/pressemitteilungen/analyse-tag-der-krebsvorsorge-hpv-impfung\">Deutsche Krebsgesellschaft</a> · <a href=\"https://www.t-online.de/gesundheit/heilmittel-medikamente/id_101578868/gebaermutterhalskrebs-hpv-impfung-hat-krebsfaelle-um-die-haelfte-reduziert.html\">t-online</a> · <a href=\"https://www.hs.mh.tum.de/mh/news/article/studie-des-lehrstuhls-fuer-epidemiologie-zeigt-hpv-impfung-senkt-risiko-fuer-gebaermutterhalskrebs-deutlich/\">TU München</a> · <a href=\"https://www.aok.de/pk/leistungen/impfungen/hpv/\">AOK</a> · <a href=\"https://www.rki.de/SharedDocs/FAQs/DE/Impfen/HPV/FAQ-Liste_HPV_Impfen.html\">Robert Koch-Institut</a>",
+  "krass": 5
  }
 ]
