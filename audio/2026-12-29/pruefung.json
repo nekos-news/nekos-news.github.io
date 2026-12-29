@@ -19,14 +19,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "web.de, (0.48)"
-    ]
-   ]
-  ],
+  "funde": [],
   "woerter": 246,
   "bid": "m1",
   "teil": 1
@@ -40,25 +33,44 @@
  {
   "funde": [
    [
+    "wort",
+    [
+     "april"
+    ]
+   ],
+   [
     "unsicher",
     [
-     "Hatz (0.42)",
-     "Taz, (0.30)"
+     "Hatz (0.48)",
+     "Also (0.21)"
     ]
    ],
    [
     "genuschelt",
     [
-     "Taz,"
+     "Also"
     ]
    ]
   ],
-  "woerter": 266,
+  "woerter": 264,
   "bid": "m2",
   "teil": 1
  },
  {
-  "funde": [],
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Vonovia-Chef. (0.35)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Vonovia-Chef."
+    ]
+   ]
+  ],
   "woerter": 69,
   "bid": "m3",
   "teil": 0
@@ -83,14 +95,7 @@
   "teil": 0
  },
  {
-  "funde": [
-   [
-    "unsicher",
-    [
-     "und (0.46)"
-    ]
-   ]
-  ],
+  "funde": [],
   "woerter": 223,
   "bid": "m4",
   "teil": 1
@@ -106,7 +111,7 @@
    [
     "unsicher",
     [
-     "Kassenbonn (0.44)"
+     "Kassenbonn (0.41)"
     ]
    ]
   ],
@@ -119,7 +124,13 @@
    [
     "unsicher",
     [
-     "noch (0.42)"
+     "noch (0.35)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "noch"
     ]
    ]
   ],
@@ -132,8 +143,15 @@
    [
     "unsicher",
     [
-     "TATZ (0.43)",
-     "hat. (0.48)"
+     "TATZ (0.47)",
+     "und (0.33)",
+     "und (0.50)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "und"
     ]
    ]
   ],
@@ -159,7 +177,13 @@
    [
     "unsicher",
     [
-     "Chatsch, (0.42)"
+     "Chatsch, (0.33)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Chatsch,"
     ]
    ]
   ],
@@ -174,8 +198,16 @@
   "teil": 0
  },
  {
-  "funde": [],
-  "woerter": 272,
+  "funde": [
+   [
+    "unsicher",
+    [
+     "abgeworfen. (0.42)",
+     "Uhr, (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 417,
   "bid": "m8",
   "teil": 1
  },
@@ -191,12 +223,18 @@
     "unsicher",
     [
      "rübergelaufen, (0.48)",
-     "Kaiserpinguin (0.43)",
-     "Taz, (0.40)"
+     "WWF (0.20)",
+     "taz, (0.40)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "WWF"
     ]
    ]
   ],
-  "woerter": 226,
+  "woerter": 225,
   "bid": "m9",
   "teil": 1
  }
