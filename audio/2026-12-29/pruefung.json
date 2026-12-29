@@ -1,0 +1,203 @@
+[
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Nekos (0.47)"
+    ]
+   ]
+  ],
+  "woerter": 116,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 55,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "web.de, (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 246,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 56,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Hatz (0.42)",
+     "Taz, (0.30)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Taz,"
+    ]
+   ]
+  ],
+  "woerter": 266,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 69,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 211,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.50)"
+    ]
+   ]
+  ],
+  "woerter": 54,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.46)"
+    ]
+   ]
+  ],
+  "woerter": 223,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 54,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Kassenbonn (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 253,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "noch (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 58,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "TATZ (0.43)",
+     "hat. (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 223,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 53,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "wort",
+    [
+     "tschättbotts",
+     "tschättbotts"
+    ]
+   ],
+   [
+    "unsicher",
+    [
+     "Chatsch, (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 226,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 61,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 272,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 56,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "rübergelaufen, (0.48)",
+     "Kaiserpinguin (0.43)",
+     "Taz, (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 226,
+  "bid": "m9",
+  "teil": 1
+ }
+]
