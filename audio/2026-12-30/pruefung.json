@@ -1,0 +1,185 @@
+[
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Neko's (0.11)",
+     "geborgen, (0.41)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Neko's"
+    ]
+   ]
+  ],
+  "woerter": 114,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 67,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "gesucht, (0.47)"
+    ]
+   ]
+  ],
+  "woerter": 269,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 55,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 253,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 63,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 301,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 70,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "eine (0.49)"
+    ]
+   ]
+  ],
+  "woerter": 341,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 64,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "ZDF, (0.35)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "ZDF,"
+    ]
+   ]
+  ],
+  "woerter": 286,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 71,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 246,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 73,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Guterres (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 314,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 68,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 217,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Prozent (0.47)"
+    ]
+   ]
+  ],
+  "woerter": 80,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Jahren, (0.48)"
+    ]
+   ]
+  ],
+  "woerter": 280,
+  "bid": "m9",
+  "teil": 1
+ }
+]
