@@ -4660,5 +4660,86 @@
   "fakt": "Das Bundesverfassungsgericht hat 2 asylsuchenden Frauen recht gegeben, die monatelang im Transitbereich vom Frankfurter Flughafen waren. Das Verwaltungsgericht Frankfurt hat ihre Eilanträge abgelehnt, aber aus der Begründung geht nicht hervor, dass es den Fall selbst ausreichend geprüft hat. Ob die Frauen Asyl bekommen, ist damit noch nicht entschieden.",
   "quellen_html": "<a href=\"https://www.tagesschau.de/inland/bundesverfassungsgericht-asylverfahren-flughafen-100.html\">Tagesschau</a> · <a href=\"https://www.tagesspiegel.de/politik/dpa-bundesverfassungsgericht-was-karlsruhe-zum-rechtsschutz-in-asylverfahren-sagt-16464898.html\">Tagesspiegel</a> · <a href=\"https://www.bundesverfassungsgericht.de/SharedDocs/Pressemitteilungen/DE/2026/bvg26-085.html\">Bundesverfassungsgericht</a> · <a href=\"https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/rk20261221_2bvr173526.html\">Bundesverfassungsgericht</a> · <a href=\"https://www.bundesverfassungsgericht.de/SharedDocs/Entscheidungen/DE/2026/12/rk20261221_2bvr178826.html\">Bundesverfassungsgericht</a>",
   "krass": 6
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m1",
+  "rubrik": "AfD",
+  "titel": "Kein Besuch bei der AfD, und das Hilfswerk der Sternsinger steht voll dahinter",
+  "fakt": "Das Hilfswerk der Sternsinger verteidigt die Absage an die Staatskanzlei in Magdeburg, wo jetzt AfD-Ministerpräsident Ulrich Siegmund regiert. Hilfswerk-Chef Dirk Bingener sagt, die Haltung der AfD passt nicht zur christlichen Nächstenliebe. Siegmund ist enttäuscht, und auch auf dem Portal der katholischen Kirche hält ein Kommentar die Absage für falsch.",
+  "quellen_html": "<a href=\"https://www.domradio.de/artikel/sternsinger-verteidigen-absage-von-staatskanzlei-besuch-magdeburg\">Domradio</a> · <a href=\"https://www.kirche-und-leben.de/artikel/sternsinger-muenster-magdeburg-afd-sachsen-anhalt-bingener-ulrich-siegmund\">Kirche und Leben</a> · <a href=\"https://www.kreisbote.de/politik/sternsinger-absage-kirche-streicht-besuch-bei-afd-regierungschef-zr-94650297.html\">Kreisbote</a> · <a href=\"https://www.katholisch.de/gesellschaft-und-politik/kein-cmb-fuer-die-afd-die-falsche-entscheidung\">katholisch.de</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m2",
+  "rubrik": "Explosion",
+  "titel": "8 Tote in Leverkusen, und gegen einen Bewohner gibt es jetzt einen Haftbefehl",
+  "fakt": "Das Amtsgericht Köln hat am 30. Dezember Haftbefehl gegen einen 56-jährigen Bewohner des eingestürzten Hauses in Leverkusen erlassen. Der Vorwurf lautet unter anderem achtfacher Mord. Er soll in seiner Wohnung Feuer gelegt und so eine Explosion ausgelöst haben. Der Mann liegt im Koma, und für ihn gilt die Unschuldsvermutung.",
+  "quellen_html": "<a href=\"https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html\">ZDFheute</a> · <a href=\"https://koeln.t-online.de/region/koeln/id_101597888/leverkusen-ermittlugen-nach-hauseinsturz-wegen-achtfachen-mordes.html\">t-online</a> · <a href=\"https://koeln.polizei.nrw/presse/hauseinsturz-in-leverkusen-haftbefehl-gegen-den-beschuldigten-erlassen\">Polizei Köln</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m3",
+  "rubrik": "Geheimdienst",
+  "titel": "Der Verfassungsschutz darf Angreifer jetzt auch anlügen, aber nur unter strengen Bedingungen",
+  "fakt": "Seit dem 31. Dezember gilt die Reform der Geheimdienste. Der Verfassungsschutz darf jetzt nicht mehr nur Informationen sammeln, sondern bei schweren Bedrohungen auch selbst eingreifen und Angreifer mit falschen Informationen täuschen. Ein Kontrollrat muss jede solche Aktion genehmigen, in Eilfällen auch erst nachträglich. Ein Rechtsprofessor hat die Pläne schon im Bundestag verfassungswidrig genannt, weil Betroffene nichts davon erfahren.",
+  "quellen_html": "<a href=\"https://www.lto.de/recht/hintergruende/h/reform-bundesnachrichtendienst-verfassungsschutz-begrenzte-befugnis-desinformation\">LTO</a> · <a href=\"https://taz.de/Geheimdienstreform-tritt-in-Kraft/!6242008/\">taz</a> · <a href=\"https://dserver.bundestag.de/btd/21/091/2109161.pdf\">Bundestag</a> · <a href=\"https://www.bundesregierung.de/breg-de/service/newsletter-und-abos/bulletin/bmi-nachrichtendienstrecht-bt-2461152\">Bundesregierung</a>",
+  "krass": 7
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m4",
+  "rubrik": "Arbeit",
+  "titel": "70 Cent mehr pro Stunde, ab Januar steigt der Lohn in bis zu 7 Millionen Jobs",
+  "fakt": "Am 1. Januar 2027 steigt der Mindestlohn von 13,90 auf 14,60 Euro pro Stunde. Laut Statistischem Bundesamt liegen bis zu 7 Millionen Jobs bisher unter dieser Grenze. Bei einer vollen Stelle mit 40 Stunden sind das rund 121 Euro brutto mehr im Monat. Die Grenze für Minijobs steigt auf 633 Euro.",
+  "quellen_html": "<a href=\"https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010\">Bundesregierung</a> · <a href=\"https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_025_62.html\">Statistisches Bundesamt</a> · <a href=\"https://www.ad-hoc-news.de/wirtschaft/mindestlohn-2027-14-60-euro-bringen-rund-sieben-millionen-beschaeftigten-mehr/70709949\">Ad-hoc-News</a> · <a href=\"https://www.dgb.de/presse/pressemitteilungen/pressemitteilung/mindestlohn-steigt-auf-1460-euro/\">DGB</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m5",
+  "rubrik": "Justiz",
+  "titel": "2 Faustschläge ins Gesicht bei einer Demo, und der Polizist bekommt 6 Monate auf Bewährung",
+  "fakt": "Das Amtsgericht Tiergarten in Berlin hat einen 24-jährigen Polizisten wegen Körperverletzung im Amt zu 6 Monaten Haft auf Bewährung verurteilt. Er hat Kitty O’Brien aus Irland im August 2025 bei einer propalästinensischen Demo mit der Faust ins Gesicht geschlagen. Der Richter nennt die Schläge gezielt und grundlos. Das Urteil ist noch nicht rechtskräftig.",
+  "quellen_html": "<a href=\"https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/faustschlaegen-demo-polizist-verurteilt-2026-12-29\">Beck aktuell</a> · <a href=\"https://www.nd-aktuell.de/artikel/1204827.polizeigewalt-berlin-sechs-monate-auf-bewaehrung-fuer-faustschlaege-bei-demo.html\">nd</a> · <a href=\"https://www.berliner-zeitung.de/article/nach-schlaegen-auf-demo-gericht-verurteilt-berliner-polizisten-10743100\">Berliner Zeitung</a> · <a href=\"https://www.heute.at/s/polizist-schlug-studentin-verurteilt-120303404\">Heute.at</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m6",
+  "rubrik": "Geld",
+  "titel": "1 Jahr nach dem großen Einbruch kämpfen viele Kunden der Sparkasse noch um ihr Geld",
+  "fakt": "1 Jahr nach dem Einbruch in eine Sparkasse in Gelsenkirchen sind die Täter weiter unbekannt. Betroffen sind 3.116 Menschen, und laut Polizei haben sie Schäden von mehr als 150 Millionen Euro gemeldet. Versichert ist ein Schließfach normalerweise nur bis 10.300 Euro. Beim Landgericht Essen liegen deshalb 33 Klagen gegen die Bank.",
+  "quellen_html": "<a href=\"https://stuttgarter-zeitung.de/panorama/spektakulaerer-einbruch-ein-jahr-nach-dem-sparkassen-coup-taeter-ueber-alle-berge-79898267.html\">Stuttgarter Zeitung</a> · <a href=\"https://www.zdfheute.de/panorama/kriminalitaet/sparkasse-einbruch-prozess-schadenersatz-gelsenkirchen-100.html\">ZDFheute</a> · <a href=\"https://www.ingenieur.de/sparkassen-einbruch-in-gelsenkirchen-warum-massive-tresorwaende-allein-nicht-genuegen-ac4f11c7-10dc-4587-8e16-efa1f767ec6b/\">Ingenieur.de</a> · <a href=\"https://www.zdfheute.de/panorama/gelsenkirchen-sparkasse-einbruch-gutachten-100.html\">ZDFheute</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m7",
+  "rubrik": "Gesundheit",
+  "titel": "Starke Schmerzen, und keiner sagt dir, warum? Das Saarland will bei Endometriose Vorbild werden",
+  "fakt": "Das Saarland will Pilotregion für die Behandlung von Endometriose werden, und jetzt gibt es dort eine zweite zertifizierte Klinik. Das Gesundheitsministerium sagt, dass mehr Fälle erkannt werden und die Wartezeiten kürzer sind. Eine Selbsthilfegruppe merkt davon noch nichts. Bis zur Diagnose vergehen oft 7 bis 10 Jahre.",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/inland/gesellschaft/endometriose-pilotregion-saarland-100.html\">Tagesschau</a> · <a href=\"https://taz.de/Pilotprojekt-zu-Endometriose-im-Saarland/!6241753/\">taz</a> · <a href=\"https://www.selbsthilfe-saar.de/saarland-will-pilotregion-bei-endometriose-forschung-werden/\">Selbsthilfe Saar</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m8",
+  "rubrik": "USA",
+  "titel": "100.000 Dollar im Monat, damit du Trumps Posts früher bekommst? Ein Richter hält das für wahrscheinlich verfassungswidrig",
+  "fakt": "Für bis zu 100.000 Dollar im Monat verkauft die Firma von Donald Trump einen Zugang, mit dem Kunden seine Posts auf Truth Social früher bekommen als alle anderen. Ein Bundesrichter in New York hält das für wahrscheinlich verfassungswidrig. Gestoppt hat er den Dienst noch nicht. Das Weiße Haus will gegen die Entscheidung vorgehen.",
+  "quellen_html": "<a href=\"https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/\">Time</a> · <a href=\"https://www.france24.com/en/live-news/20261230-paid-early-access-to-trump-truth-social-posts-likely-unconstitutional-judge\">France 24</a> · <a href=\"https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/\">Engadget</a>",
+  "krass": 6
+ },
+ {
+  "datum": "2026-12-31",
+  "id": "m9",
+  "rubrik": "Impfung",
+  "titel": "Eine Impfung gegen Malaria rettet Kindern das Leben, und das zeigt jetzt auch eine große Studie",
+  "fakt": "In Ghana, Kenia und Malawi hat eine Impfung gegen Malaria etwa jeden 8. Todesfall bei Kindern im Impfalter verhindert. Das zeigt eine Studie über fast 4 Jahre, und die Weltgesundheitsorganisation zählt sie zu den großen Fortschritten von 2026. Bis Ende 2025 haben 24 Länder so eine Impfung eingeführt.",
+  "quellen_html": "<a href=\"https://www.who.int/news-room/spotlight/12-reasons-to-be-positive-about-global-health\">WHO</a> · <a href=\"https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(26)00248-5/fulltext\">The Lancet</a> · <a href=\"https://www.who.int/news-room/fact-sheets/detail/malaria\">WHO</a> · <a href=\"https://www.gavi.org/vaccineswork/major-study-confirms-impact-malaria-vaccine-saving-lives-and-reducing\">Gavi</a>",
+  "krass": 6
  }
 ]
