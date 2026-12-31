@@ -34,6 +34,27 @@
   "angepinnt": true
  },
  {
+  "code": "Dhml25moCOR",
+  "titel": "Warum ist Böllern nicht verboten?",
+  "themen": [
+   "Gesellschaft"
+  ],
+  "bild": "bilder/reels/Dhml25moCOR.jpg",
+  "aufrufe": "1.955",
+  "stand": "2026-12-31"
+ },
+ {
+  "code": "DhmZh_zKcxv",
+  "titel": "Politik Wrapped 2026",
+  "themen": [
+   "AfD & Rechts",
+   "Gesellschaft"
+  ],
+  "bild": "bilder/reels/DhmZh_zKcxv.jpg",
+  "aufrufe": "472",
+  "stand": "2026-12-31"
+ },
+ {
   "code": "Dhh65vfQ70Z",
   "titel": "1932 NSDAP, 2026 AfD",
   "themen": [
@@ -41,7 +62,7 @@
    "Geschichte"
   ],
   "bild": "bilder/reels/Dhh65vfQ70Z.jpg",
-  "aufrufe": "623",
+  "aufrufe": "677",
   "stand": "2026-12-31"
  },
  {
@@ -51,7 +72,7 @@
    "AfD & Rechts"
   ],
   "bild": "bilder/reels/DhgWcKVOPce.jpg",
-  "aufrufe": "878",
+  "aufrufe": "928",
   "stand": "2026-12-31",
   "meme": true
  },
@@ -63,7 +84,7 @@
   ],
   "bild": "bilder/reels/DhIVZx9hPyq.jpg",
   "meme": true,
-  "aufrufe": "512",
+  "aufrufe": "526",
   "stand": "2026-12-31"
  },
  {
@@ -73,7 +94,7 @@
   "themen": [
    "Gesellschaft"
   ],
-  "aufrufe": "1.636",
+  "aufrufe": "1.638",
   "stand": "2026-12-31"
  },
  {
@@ -83,7 +104,7 @@
   "themen": [
    "AfD & Rechts"
   ],
-  "aufrufe": "9.320",
+  "aufrufe": "9.349",
   "stand": "2026-12-31"
  },
  {
@@ -225,27 +246,7 @@
    "Persönlich"
   ],
   "bild": "bilder/reels/DXp1BASCPCQ.jpg",
-  "aufrufe": "1.957",
-  "stand": "2026-12-31"
- },
- {
-  "code": "DXFKDcUiHKE",
-  "titel": "Orbán verliert",
-  "themen": [
-   "Welt"
-  ],
-  "bild": "bilder/reels/DXFKDcUiHKE.jpg",
-  "aufrufe": "6.142",
-  "stand": "2026-12-31"
- },
- {
-  "code": "DV8oUcriIcV",
-  "titel": "Gesundes Mindset",
-  "themen": [
-   "Persönlich"
-  ],
-  "bild": "bilder/reels/DV8oUcriIcV.jpg",
-  "aufrufe": "3.290",
+  "aufrufe": "1.959",
   "stand": "2026-12-31"
  }
 ]
