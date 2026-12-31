@@ -2402,6 +2402,14 @@ function mzVideoZeit(code, i) {
       zh.insertAdjacentElement('afterend', vh);
     });
   });
+  /* Weiterlaufen im Hintergrund (Nicolas 2026-12-31: „stoppt die ganze Zeit, wenn ich die App minimiere“): dem iPhone sagen, dass hier vorgelesen wird
+     wie bei einem Podcast, dazu Titel und Pause/Weiter für den Sperrbildschirm. Erst beim Abspielen, damit bloßes Stöbern keine andere Musik anhält. */
+  player.addEventListener('play', function () {
+    try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch (e) {}
+    try { var x = liste[pos], h = x && x.el.querySelector('h3, h2'); if (window.MediaMetadata && x) navigator.mediaSession.metadata = new MediaMetadata({ title: x.el.id === 'kurz' || !h ? 'Das Wichtigste des Tages' : h.textContent.trim(), artist: 'Nekos News', artwork: [{ src: '/icon-512.png', sizes: '512x512', type: 'image/png' }] }); } catch (e) {}
+  });
+  try { navigator.mediaSession.setActionHandler('play', function () { if (pos >= 0 && player.paused) { player.play().catch(function () {}); knoepfe(pos); } });
+    navigator.mediaSession.setActionHandler('pause', function () { if (pos >= 0 && !stopDing() && !player.paused) { player.pause(); knoepfe(-1); } }); } catch (e) {}
   // Unten zeigt immer, was gerade läuft: Pause, solange irgendetwas abgespielt wird
   player.addEventListener('play', function () { if (pos >= 0) zeigeLaeuft(); });
   player.addEventListener('pause', function () { if (!dingt && pos >= 0 && !player.ended) zeigePause(); });
