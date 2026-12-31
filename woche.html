@@ -2276,6 +2276,8 @@ function mzVideoZeit(code, i) {
     if (!w) return; var gruss = -1; /* seit 2026-11-11: „Willkommen bei Nekos News am <Datum>.“ (bis zum Datum); ältere Ausgaben: KI-Hinweis bis „Originalartikel“ */
     for (var k = 0; k < Math.min(w.length - 1, 80); k++) {
       if (/^willkommen/i.test(w[k][1])) gruss = k;
+      /* Ende der Begrüßung ist der Monat, egal ob Punkt oder Komma dahinter steht (2026-12-31: bei „Dezember,“ lief „Das Wichtigste des Tages in 46 Sekunden“ noch mit, dann kam gleich der nächste Artikel) */
+      if (gruss >= 0 && k > gruss + 3 && /^(januar|februar|märz|april|mai|juni|juli|august|september|oktober|november|dezember)/i.test(w[k][1])) { introEnde = Math.max(0, w[k + 1][0] - 0.35); return; }
       if (gruss >= 0 && k > gruss + 3 && /\.$/.test(w[k][1]) && !/^\d+\.$/.test(w[k][1])) { introEnde = Math.max(0, w[k + 1][0] - 0.2); return; }
       if (/^originalartikel/i.test(w[k][1])) { introEnde = Math.max(0, w[k + 1][0] - 0.2); return; } } }).catch(function () {});
   window.mzStandP.then(function () { return listenSeite ? null : fetch(basis + 'liste.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : []; }).catch(function () { return []; }); }).then(function (ids) {
