@@ -1,0 +1,223 @@
+[
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Impfalter (0.42)"
+    ]
+   ]
+  ],
+  "woerter": 118,
+  "bid": "kurz",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 62,
+  "bid": "m1",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 260,
+  "bid": "m1",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "eingestürzten (0.40)"
+    ]
+   ]
+  ],
+  "woerter": 62,
+  "bid": "m2",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "befragen, (0.44)"
+    ]
+   ]
+  ],
+  "woerter": 241,
+  "bid": "m2",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 70,
+  "bid": "m3",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "AfD. (0.11)",
+     "Die (0.39)",
+     "Jahrhundertreform. (0.42)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "AfD.",
+     "Die"
+    ]
+   ]
+  ],
+  "woerter": 260,
+  "bid": "m3",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Stunde. (0.44)",
+     "sieben (0.33)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "sieben"
+    ]
+   ]
+  ],
+  "woerter": 68,
+  "bid": "m4",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 249,
+  "bid": "m4",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 68,
+  "bid": "m5",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.50)"
+    ]
+   ]
+  ],
+  "woerter": 255,
+  "bid": "m5",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 66,
+  "bid": "m6",
+  "teil": 0
+ },
+ {
+  "funde": [],
+  "woerter": 271,
+  "bid": "m6",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 62,
+  "bid": "m7",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "und (0.43)"
+    ]
+   ]
+  ],
+  "woerter": 273,
+  "bid": "m7",
+  "teil": 1
+ },
+ {
+  "funde": [],
+  "woerter": 70,
+  "bid": "m8",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Nachrichtenportal, (0.40)",
+     "Intercept (0.44)",
+     "Fronts24 (0.35)",
+     "Engadjet. (0.25)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Fronts24",
+     "Engadjet."
+    ]
+   ]
+  ],
+  "woerter": 240,
+  "bid": "m8",
+  "teil": 1
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "Impfalter (0.47)"
+    ]
+   ]
+  ],
+  "woerter": 64,
+  "bid": "m9",
+  "teil": 0
+ },
+ {
+  "funde": [
+   [
+    "unsicher",
+    [
+     "gestorben, (0.46)",
+     "Malaria-Mittel (0.37)",
+     "Selenzet (0.33)",
+     "Okay. (0.06)"
+    ]
+   ],
+   [
+    "genuschelt",
+    [
+     "Malaria-Mittel",
+     "Selenzet",
+     "Okay."
+    ]
+   ]
+  ],
+  "woerter": 243,
+  "bid": "m9",
+  "teil": 1
+ }
+]
