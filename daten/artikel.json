@@ -4782,9 +4782,9 @@
   "datum": "2027-01-01",
   "id": "m3",
   "rubrik": "Jugend",
-  "titel": "Demo statt Party, an Silvester geht die Gen Z in mehreren Städten auf die Straße",
-  "fakt": "In mehreren deutschen Städten haben an Silvester junge Menschen demonstriert, unter anderem gegen Sozialkürzungen und Militarisierung. In Leipzig waren es laut Polizei knapp 1.000 und in Münster etwa 60. In Berlin kamen rund 350. Ein Teil der Bewegung „Gen Z regelt“ hatte sich vorher von den Aufrufen distanziert.",
-  "quellen_html": "<a href=\"https://www.tagesspiegel.de/gesellschaft/panorama/dpa-demos-zu-silvester-hunderte-bei-jugendprotesten-zu-silvester-16471919.html\">Tagesspiegel</a> · <a href=\"https://taz.de/Jugendproteste-Wer-ist-Gen-Z-regelt-und-was-wollen-sie/!6225282/\">taz</a> · <a href=\"https://volksverpetzer.de/analyse/gen-z-proteste/\">Volksverpetzer</a> · <a href=\"https://www.leinetal24.de/welt/gen-proteste-schwere-krawalle-und-viele-festnahmen-zr-94568116.html\">LeineTal24</a> · <a href=\"https://de.headtopics.com/news/gen-z-regelt-plant-silvesterdemos-trotz-interner-spaltung-91142634\">Head Topics</a> · <a href=\"https://www.volksstimme.de/panorama/polizei-ermittelt-nach-angriffen-bei-gen-z-regelt-demo-4360343\">Volksstimme</a>",
+  "titel": "Demo statt Party, an Silvester gehen junge Leute in mehreren Städten auf die Straße",
+  "fakt": "In mehreren deutschen Städten haben an Silvester junge Menschen demonstriert, unter anderem gegen Sozialkürzungen und Militarisierung. In Hamburg waren es laut Polizei rund 1.200 und in Leipzig knapp 1.000, und in Berlin kamen rund 350. Ein Teil der Bewegung „Gen Z regelt“ hatte sich vorher von den Aufrufen distanziert.",
+  "quellen_html": "<a href=\"https://www.tagesspiegel.de/gesellschaft/panorama/dpa-demos-zu-silvester-hunderte-bei-jugendprotesten-zu-silvester-16471919.html\">Tagesspiegel</a> · <a href=\"https://taz.de/Jugendproteste-Wer-ist-Gen-Z-regelt-und-was-wollen-sie/!6225282/\">taz</a> · <a href=\"https://volksverpetzer.de/analyse/gen-z-proteste/\">Volksverpetzer</a> · <a href=\"https://www.leinetal24.de/welt/gen-proteste-schwere-krawalle-und-viele-festnahmen-zr-94568116.html\">LeineTal24</a> · <a href=\"https://de.headtopics.com/news/gen-z-regelt-plant-silvesterdemos-trotz-interner-spaltung-91142634\">Head Topics</a> · <a href=\"https://www.volksstimme.de/panorama/polizei-ermittelt-nach-angriffen-bei-gen-z-regelt-demo-4360343\">Volksstimme</a> · <a href=\"https://www.presseportal.de/blaulicht/pm/6337/6418749\">Polizei Hamburg</a> · <a href=\"https://www.diesachsen.de/blaulicht/silvesternacht-in-leipzig-polizei-registriert-mehr-als-60-straftaten-3217415\">Die Sachsen</a> · <a href=\"https://perspektive-online.net/2027/01/silvester-zwischen-feuerwerk-partystimmung-und-gen-z-protest/\">Perspektive</a> · <a href=\"https://www.polizei.sachsen.de/de/einsatz-anlaesslich-des-versammlungsgeschehens-von-genz-regelt-am-31-dezember-2026-44961.html\">Polizei Sachsen</a> · <a href=\"https://www.berliner-zeitung.de/article/leipzig-connewitz-silvester-randale-pluenderungen-braende-10750740\">Berliner Zeitung</a>",
   "krass": 5
  },
  {
@@ -4811,7 +4811,7 @@
   "rubrik": "Kuba",
   "titel": "Trump nennt Kubas Drohnen eine direkte Bedrohung, aber laut CIA kommen die selbst gebauten gar nicht bis in die USA",
   "fakt": "Die CIA geht laut CNN und CBS davon aus, dass in Kuba gebaute Drohnen das Festland der USA nicht erreichen können. US-Präsident Donald Trump hat seinen Angriff vom 28. Dezember aber genau mit so einer direkten Bedrohung begründet. Seine Regierung bleibt dabei und sagt, dass man Drohnen auch von einem Boot aus starten kann.",
-  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html\">tagesschau</a> · <a href=\"https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump\">CNN</a> · <a href=\"https://www.cbsnews.com/news/cia-cuba-made-drones-us/\">CBS News</a>",
+  "quellen_html": "<a href=\"https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html\">tagesschau</a> · <a href=\"https://www.cnn.com/2026/12/30/politics/cia-assessment-cuba-drones-trump\">CNN</a> · <a href=\"https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack\">CNN</a> · <a href=\"https://www.cbsnews.com/news/cia-cuba-made-drones-us/\">CBS News</a> · <a href=\"https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/\">CBS News</a>",
   "krass": 8
  },
  {
@@ -4819,8 +4819,8 @@
   "id": "m7",
   "rubrik": "Ungarn",
   "titel": "Ein Roma-Mädchen wird in Ungarn erschossen, und die Familie hatte am Tag davor Anzeige erstattet",
-  "fakt": "In Ungarn ist am 30. Dezember ein 9-jähriges Roma-Mädchen in seinem Zuhause erschossen worden. Verdächtig ist ein 56-jähriger Nachbar, der vorher rassistische Drohungen im Netz verbreitet haben soll. Die Familie hatte das der Polizei gemeldet. Laut Polizei hat der Mann gestanden. Ob Rassismus oder ein Streit unter Nachbarn dahintersteckt, wird noch ermittelt.",
-  "quellen_html": "<a href=\"https://www.cnn.com/2026/12/31/europe/hungary-man-shoots-roma-girl-intl\">CNN</a> · <a href=\"https://www.wral.com/news/ap/7aecb-hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl/\">AP</a> · <a href=\"https://www.budapesttimes.hu/hungary/neighbour-feud-ends-in-fatal-shooting/\">Budapest Times</a> · <a href=\"https://www.fr.de/politik/schuss-auf-roma-maedchen-rassistische-tat-in-ungarn-zr-94660468.html\">Frankfurter Rundschau</a> · <a href=\"https://www.errc.org/news/nine-year-old-romani-girl-shot-dead-in-suspected-racist-attack-in-zalaszentbalazs-hungary\">ERRC</a>",
+  "fakt": "In Ungarn ist am 30. Dezember ein 9-jähriges Roma-Mädchen in seinem Zuhause erschossen worden. Verdächtig ist ein 56-jähriger Nachbar, der vorher rassistische Drohungen im Netz verbreitet haben soll. Die Familie hatte das der Polizei gemeldet. Laut Polizei hat der Mann gestanden, und er sitzt jetzt in Untersuchungshaft. Ob Rassismus oder ein Streit unter Nachbarn dahintersteckt, wird noch ermittelt.",
+  "quellen_html": "<a href=\"https://www.cnn.com/2026/12/31/europe/hungary-man-shoots-roma-girl-intl\">CNN</a> · <a href=\"https://www.wral.com/news/ap/7aecb-hungarian-police-to-probe-possible-racist-motive-in-fatal-shooting-of-9-year-old-roma-girl/\">AP</a> · <a href=\"https://www.budapesttimes.hu/hungary/neighbour-feud-ends-in-fatal-shooting/\">Budapest Times</a> · <a href=\"https://www.fr.de/politik/schuss-auf-roma-maedchen-rassistische-tat-in-ungarn-zr-94660468.html\">Frankfurter Rundschau</a> · <a href=\"https://www.errc.org/news/nine-year-old-romani-girl-shot-dead-in-suspected-racist-attack-in-zalaszentbalazs-hungary\">ERRC</a> · <a href=\"https://mti.hu/hirek/2026/12/31/gyermekgyilkossag-zalaban-birosag-letartoztatta-gyanusitottat\">MTI</a> · <a href=\"https://telex.hu/belfold/2027/01/01/zalaszentbalazs-gyilkossag-nyomozocsoport-nemzeti-nyomozo-iroda\">Telex</a> · <a href=\"https://index.hu/belfold/2027/01/01/budapest-gyertyagyujtas-virrasztas-megemlekezes-zalaszentbalazsi-tragedia\">Index</a>",
   "krass": 7
  },
  {
@@ -4839,6 +4839,24 @@
   "titel": "London oder Zürich mit Erasmus? Ab dem Wintersemester 2027 soll das wieder klappen",
   "fakt": "Großbritannien und die Schweiz sind seit dem 1. Januar 2027 wieder bei Erasmus+ dabei. Damit machen jetzt 35 Länder mit, so viele wie noch nie. Wer an einer deutschen Hochschule studiert, kann voraussichtlich ab dem Wintersemester 2027 mit Förderung dorthin.",
   "quellen_html": "<a href=\"https://idw-online.de/en/news882798\">DAAD</a> · <a href=\"https://ijab.de/alle-kurzmeldungen/uk-kehrt-zu-erasmus-zurueck\">IJAB</a> · <a href=\"https://imticker.ch/schweiz-nimmt-ab-2027-wieder-vollstaendig-an-erasmus-teil/\">imTicker</a> · <a href=\"https://www.openaccessgovernment.org/uk-set-to-rejoin-eus-erasmus-student-exchange-programme-from-2027/202739/\">Open Access Government</a> · <a href=\"https://monitor.icef.com/2026/09/uk-eases-entry-rules-for-erasmus-participants/\">ICEF</a> · <a href=\"https://www.kmk.org/aktuelles-1/artikelansicht/schweiz-nur-partnerland-bei-erasmus.html\">KMK</a>",
+  "krass": 4
+ },
+ {
+  "datum": "2027-01-01",
+  "id": "m10",
+  "rubrik": "Silvester",
+  "titel": "2 Männer sterben durch Feuerwerk, und trotzdem nennen viele Behörden die Nacht überwiegend friedlich",
+  "fakt": "In der Silvesternacht sind in Niedersachsen und Brandenburg 2 Männer durch Feuerwerk gestorben. In Berlin gab es 409 Festnahmen, und in mehreren Städten wurden Einsatzkräfte mit Böllern und Raketen angegriffen. Viele Behörden sprechen trotzdem von einer überwiegend friedlichen Nacht. Die Deutsche Umwelthilfe fordert jetzt wieder ein bundesweites Böllerverbot.",
+  "quellen_html": "<a href=\"https://taz.de/Bilanz-der-Silvesternacht/!6242348/\">taz</a> · <a href=\"https://www.berliner-zeitung.de/article/berlin-silvester-polizei-ermittlungsverfahren-pyrotechnik-10750584\">Berliner Zeitung</a> · <a href=\"https://www.tagesspiegel.de/berlin/dpa-bilanz-der-silvesternacht-rund-20-bollerverletzte-im-berliner-unfallkrankenhaus-16472538.html\">Tagesspiegel</a> · <a href=\"https://www.kurierverlag.de/welt/silvester-2027-bilanz-der-polizei-zu-festnahmen-und-verletzten-toter-deutschland-zr-94660717.html\">Kurierverlag</a> · <a href=\"https://www.tagesspiegel.de/gesellschaft/panorama/dpa-silvester-niederlander-bollern-trotz-verbot-aber-deutlicher-weniger-16473357.html\">Tagesspiegel</a> · <a href=\"https://www.tagesspiegel.de/berlin/liveblog/berlin-hat-in-weiten-teilen-friedlich-gefeiert-innensenatorin-zieht-nach-silvester-bilanz--409-festnahmen-und-294-strafanzeigen-16459350.html\">Tagesspiegel</a> · <a href=\"https://taz.de/Bilanz-der-Silvesternacht/!6242338/\">taz</a> · <a href=\"https://www.evangelisch.de/inhalte/262453/01-01-2027/umwelthilfe-zu-silvesternacht-boellerverbot-jetzt-beschliessen\">epd</a> · <a href=\"https://taz.de/Boeller-Debatte/!6241086/\">taz</a> · <a href=\"https://www.presseportal.de/blaulicht/pm/125951/6418758\">Polizei Erfurt</a> · <a href=\"https://www.nordkurier.de/regional/brandenburg/zahl-der-boeller-verletzten-steigt-zahlreiche-kinder-5121595\">Nordkurier</a> · <a href=\"https://www.volksstimme.de/panorama/polizei-mindestens-13-verletzte-einsatzkrafte-an-silvester-4382463\">Volksstimme</a>",
+  "krass": 5
+ },
+ {
+  "datum": "2027-01-01",
+  "id": "m11",
+  "rubrik": "CDU",
+  "titel": "„Warum ist Friedrich Merz eigentlich noch im Amt?“, das steht plötzlich im CDU-Portal, und die Partei vermutet Hacker",
+  "fakt": "Im internen Mitgliederportal der CDU sind am Silvesterabend Beiträge aufgetaucht, die Parteichef und Kanzler Friedrich Merz indirekt zum Rücktritt auffordern. Sie standen dort im Namen von Kreis- und Bezirksverbänden. Die CDU sagt, dass die Beiträge nicht erlaubt waren, und geht von einem Angriff aus. Wer dahintersteckt, ist nicht bekannt.",
+  "quellen_html": "<a href=\"https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599378/an-silvester-cdu-plattform-wohl-gehackt.html\">t-online</a> · <a href=\"https://www.berliner-zeitung.de/article/brandenburg-landtag-glomas-cyberangriff-10750569\">Berliner Zeitung</a> · <a href=\"https://www.tagesspiegel.de/politik/afpes-reicht-merz-kann-es-nicht-cdu-ortsverband-fordert-rucktritt-von-friedrich-merz-16288752.html\">Tagesspiegel</a> · <a href=\"https://www.wnoz.de/nachrichten/deutschland-und-die-welt/politik/deutschland/internes-cdu-portal-offline-partei-geht-von-angriff-aus-1239543.html\">WNOZ</a>",
   "krass": 4
  }
 ]
